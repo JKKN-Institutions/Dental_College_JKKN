@@ -40,10 +40,10 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
       post.seo.canonical_url.replace(/\/+$/, '') === url.replace(/\/+$/, '') ? url : post.seo.canonical_url;
     return {
       // absolute: a written SEO title is the whole title, so the layout's suffix is not added to it.
-      title:
-        post.seo.title === post.title
-          ? `${post.title} | JKKN Dental College Blog`
-          : { absolute: post.seo.title },
+      // No suffix on the fallback either: the layout template already adds " | JKKN Dental College",
+      // and the old " | JKKN Dental College Blog" here made titles like "... | JKKN Dental College
+      // Blog | JKKN Dental College" (109 characters on the NEET BDS cutoff post, read 2026-11-30).
+      title: post.seo.title === post.title ? post.title : { absolute: post.seo.title },
       description,
       ...(post.seo.keywords.length > 0 && { keywords: post.seo.keywords }),
       alternates: { canonical },
@@ -91,7 +91,8 @@ export async function generateMetadata({ params, searchParams }: PageProps): Pro
     return { title: 'Blog Post Not Found | JKKN Dental College' };
   }
 
-  const title = `${post.title} | JKKN Dental College Blog`;
+  // The layout template adds " | JKKN Dental College" (see the MyJKKN branch above).
+  const title = post.title;
   const description =
     post.excerpt || `Read ${post.title} on the JKKN Dental College campus blog.`;
   const url = `https://dental.jkkn.ac.in/blog/campus/${post.slug}/`;
