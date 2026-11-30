@@ -17,6 +17,7 @@ import {
   JKKN_BDS_CODE,
 } from '@/data/tnBdsSeatMatrix';
 import { NIRF_2025_DENTAL_SOURCE, NIRF_2025_DENTAL_TN } from '@/data/nirf2025DentalTN';
+import { TN_BDS_CUTOFF_2026_SOURCE, TN_BDS_GOVT_ROUND1_2026 } from '@/data/tnBdsCutoff2026';
 
 /**
  * "Dental colleges in Tamil Nadu" - the highest-impression money keyword in the dental
@@ -150,6 +151,7 @@ export default function DentalCollegesInTamilNadu() {
   };
 
   const jkkn = TN_BDS_COLLEGES.find((c) => c.code === JKKN_BDS_CODE)!;
+  const govtColleges = TN_BDS_COLLEGES.filter((c) => c.kind === 'Government');
 
   return (
     <main className="overflow-x-hidden bg-[#FBFBEE]">
@@ -417,6 +419,69 @@ export default function DentalCollegesInTamilNadu() {
                 the management quota is filled, not the sanctioned intake or the NEET requirement.
               </p>
             </div>
+          </div>
+
+          {/* 2026-11-30 quick win: "government dental colleges in tamilnadu" sat at 8.08 (GSC mobile 90 days)
+              with no heading for it - the answer lived only in the FAQ and the filter. Seats from the
+              university matrix; closing marks from the Selection Committee's own Round 1 allotment list. */}
+          <div id="government" className="mt-8 rounded-xl border border-gray-200 bg-white p-5 sm:p-6">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
+              Government dental colleges in Tamil Nadu &mdash; {TN_BDS_TOTALS.governmentColleges} colleges,{' '}
+              {TN_BDS_TOTALS.governmentSeats} BDS seats
+            </h2>
+            <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              Tamil Nadu has {TN_BDS_TOTALS.governmentColleges} government dental colleges affiliated to{' '}
+              {TN_BDS_SOURCE.authority}:{' '}
+              {govtColleges.map((c) => `${c.name}, ${c.location} (${c.intake} seats)`).join('; ')}. Together
+              they hold {TN_BDS_TOTALS.governmentSeats} of the {TN_BDS_TOTALS.seats.toLocaleString('en-IN')}{' '}
+              sanctioned BDS seats for {TN_BDS_SOURCE.academicYear}. Their seats are filled through Tamil Nadu
+              state counselling on NEET marks.
+            </p>
+            <div className="overflow-x-auto">
+              <table className="w-full text-xs sm:text-sm">
+                <caption className="text-left text-gray-700 font-semibold mb-2">
+                  BDS cut off 2026 for government colleges &mdash; Round 1 (allotted {TN_BDS_CUTOFF_2026_SOURCE.allottedOn})
+                </caption>
+                <thead>
+                  <tr className="bg-[#0b6d41] text-white text-left">
+                    <th className="px-3 py-2">Community</th>
+                    <th className="px-3 py-2">Lowest NEET mark allotted</th>
+                    <th className="px-3 py-2">BDS seats allotted</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {TN_BDS_GOVT_ROUND1_2026.map((r) => (
+                    <tr key={r.community} className="border-b border-gray-200">
+                      <td className="px-3 py-2 font-semibold text-gray-900">{r.community}</td>
+                      <td className="px-3 py-2 text-gray-900">{r.lowestMark}</td>
+                      <td className="px-3 py-2 text-gray-700">{r.allotted}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+              Government Quota (92.5%), by the candidate&rsquo;s community. The 7.5% government-school
+              reservation, special categories and the 15% All India Quota are allotted separately and are not
+              in this table; seats left after Round 1 went to lower marks in later rounds. Source:{' '}
+              <a
+                href={TN_BDS_CUTOFF_2026_SOURCE.url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-[#0b6d41] underline hover:no-underline"
+              >
+                {TN_BDS_CUTOFF_2026_SOURCE.authority}, {TN_BDS_CUTOFF_2026_SOURCE.document}
+              </a>
+              . Read {TN_BDS_CUTOFF_2026_SOURCE.retrieved}.
+            </p>
+            <p className="mt-3 text-sm sm:text-base">
+              <Link
+                href="/blog/campus/neet-cutoff-for-bds-2026-category-wise-marks-college-list/"
+                className="font-semibold text-[#0b6d41] underline hover:no-underline"
+              >
+                BDS cut off 2026 for government and private colleges &rarr;
+              </Link>
+            </p>
           </div>
 
           <div id="nirf" className="mt-8 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
