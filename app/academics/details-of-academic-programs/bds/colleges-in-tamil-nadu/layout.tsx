@@ -6,7 +6,9 @@ export const metadata: Metadata = {
   // 95 characters and the description about 300, so both were cut in the result. "Affiliated" stays in
   // the title: deemed universities are not in this list (see the page), so "22 dental colleges" alone
   // would read as the whole state.
-  title: { absolute: 'Dental Colleges in Tamil Nadu: 22 Affiliated BDS Colleges' },
+  // 2026-11-30: "Tamilnadu" as one word - the spelling of "dental colleges in tamilnadu" (254 mobile
+  // impressions at 8.83, GSC 2026-08-25..11-23), the query this page ranks lowest for.
+  title: { absolute: 'Dental Colleges in Tamilnadu: 22 Affiliated BDS Colleges' },
   description:
     '22 dental colleges in Tamilnadu affiliated to TN Dr M.G.R. Medical University: 2,100 BDS seats for 2025-26, the 19 private colleges and NIRF 2025 ranks.',
   keywords:
