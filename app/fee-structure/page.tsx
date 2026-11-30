@@ -255,7 +255,10 @@ export default function FeesStructure() {
               (seat split as printed in the{' '}
               <a href={TN_BDS_FEES.source.url} target="_blank" rel="noopener noreferrer" className="underline text-[#0b6d41]">
                 DME Selection Committee prospectus {TN_BDS_FEES.source.session}
-              </a>).
+              </a>). Seats, eligibility and counselling for the same course:{' '}
+              <a href="/academics/details-of-academic-programs/bds/" className="underline text-[#0b6d41]">
+                BDS management quota fees in Tamil Nadu 2026-27 at JKKN
+              </a>.
             </p>
           </div>
 

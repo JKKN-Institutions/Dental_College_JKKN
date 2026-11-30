@@ -794,7 +794,7 @@ export default function BDSProgram() {
           </div>
 
           <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] text-center mb-4">
-            BDS Fee Structure at JKKN Dental College — 2026-27
+            BDS Fees 2026-27 at JKKN Dental College — Government Quota &amp; Management Quota
           </h2>
           <p className="text-gray-600 text-center mb-8 max-w-3xl mx-auto">
             Affordable dental education with government-regulated fees. <a href="/fees-structure/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View complete fee details</a>.
