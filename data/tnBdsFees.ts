@@ -11,8 +11,11 @@
 //   p.146 - Seat split in self-financing colleges: non-minority 65:35, minority 50:50
 //           (Government : Management). JKKN is a minority institution (TNMGRMU seat matrix).
 //
-// This is the 2025-26 prospectus - the latest one published. Say "2025-26" wherever a figure from it
-// is shown; a 2026-27 revision is notified at counselling and must replace it here first.
+// This is the 2025-26 prospectus. Say "2025-26" wherever a figure from it is shown.
+// 2026-11-30: the 2026-27 prospectus is out (https://tnmedicalselection.net/news/30062026003157.pdf,
+// G.O.(D) No.667, 05-06-2026). Re-read there: Government dental college allotment Rs 16,073
+// (OC/BC/BCM/MBC) and Rs 12,073 (SC/SCA/ST) - unchanged. The seat split (65:35 / 50:50) was NOT found
+// in it, so the link below stays on 2025-26, the document that prints the split the fee page quotes.
 // Management Quota fees differ by college; publish only JKKN's own (see the fee-structure page).
 
 export const TN_BDS_FEES = {
