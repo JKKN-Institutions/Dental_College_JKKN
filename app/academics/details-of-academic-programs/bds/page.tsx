@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
@@ -14,6 +15,7 @@ import EnquiryButton from "@/components/lead/EnquiryButton";
 import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/dental-programmes";
 import { jkknSameAsUrls } from '@/lib/metadata';
+import { JKKN_BDS_CUTOFF_2026_ANSWER, TN_BDS_CUTOFF_2026_SOURCE } from '@/data/tnBdsCutoff2026';
 
 export default function BDSProgram() {
 
@@ -51,7 +53,7 @@ export default function BDSProgram() {
               },
               {
                 q: 'What is the NEET cutoff for BDS admission at JKKN?',
-                a: 'NEET cutoff scores for BDS admission vary each year based on Tamil Nadu state counselling results and differ by category (General, OBC, SC, ST). Contact the admissions team at +91 93458 55001 for the latest cutoff information and admission guidance for the 2026-27 academic year.'
+                a: JKKN_BDS_CUTOFF_2026_ANSWER
               },
               {
                 q: 'Is JKKN Dental College NAAC accredited?',
@@ -775,6 +777,22 @@ export default function BDSProgram() {
           <p className="text-xs text-gray-500 mt-4 text-center">
             Note: Cutoff ranks are approximate and based on Tamil Nadu state counselling data. Actual cutoffs may vary each year. Contact admissions at <a href="tel:+919345855001" className="text-[#0b6d41] underline">+91 93458 55001</a> for the latest information.
           </p>
+
+          {/* 2026-11-30: the official 2026 figures beside the older table, and the page that carries them for every college type. */}
+          <div className="mt-6 rounded-xl border border-[#d4f1e4] bg-white p-5 text-sm sm:text-base text-gray-700 leading-relaxed">
+            <p>
+              <strong className="text-[#0b6d41]">2026, official:</strong> {JKKN_BDS_CUTOFF_2026_ANSWER} Source:{' '}
+              <a href={TN_BDS_CUTOFF_2026_SOURCE.url} target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] underline">
+                Selection Committee, Government of Tamil Nadu
+              </a>
+              .
+            </p>
+            <p className="mt-2">
+              <Link href="/blog/campus/neet-cutoff-for-bds-2026-category-wise-marks-college-list/" className="font-semibold text-[#0b6d41] underline">
+                NEET cutoff for BDS 2026 - government and private colleges &rarr;
+              </Link>
+            </p>
+          </div>
         </div>
       </section>
 
