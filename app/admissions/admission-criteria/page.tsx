@@ -6,6 +6,7 @@ import EnquirySection from '@/components/lead/EnquirySection';
 import { Metadata } from 'next';
 import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
+import { JKKN_BDS_CUTOFF_2026_ANSWER } from '@/data/tnBdsCutoff2026';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/admissions/admission-criteria/' },
@@ -40,7 +41,7 @@ const faqSchema = {
       "name": "What is the NEET cutoff for JKKN Dental College?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "JKKN Dental College admission for BDS is based on NEET-UG scores. The exact cutoff varies each year depending on the number of applicants, seat availability, and state counseling rank lists. For the most current cutoff information, contact the admissions office at +91 9345855001 or visit the Tamil Nadu state dental counseling authority."
+        "text": JKKN_BDS_CUTOFF_2026_ANSWER
       }
     },
     {

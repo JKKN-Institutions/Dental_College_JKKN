@@ -12,6 +12,7 @@
  * clean and the visible card can still link out.
  */
 import collegeFacts from '@/data/collegeFacts';
+import { JKKN_BDS_CUTOFF_2026_ANSWER } from '@/data/tnBdsCutoff2026';
 
 export type HomeFaq = {
   question: string;
@@ -76,8 +77,9 @@ export const homeFaqs: HomeFaq[] = [
   },
   {
     question: 'What is the NEET cutoff for JKKN Dental College?',
-    answer:
-      'The closing NEET score for BDS at JKKN changes every year with the counselling round and the quota (government or management), so there is no fixed cutoff. Students must qualify NEET-UG and register for Tamil Nadu state counselling or All India Quota counselling. Our admission team can tell you the latest closing scores.',
+    // 2026-11-30: official 2026 figures (TN Selection Committee Round 1 lists) instead of "no fixed cutoff".
+    answer: JKKN_BDS_CUTOFF_2026_ANSWER,
+    link: { href: '/blog/campus/neet-cutoff-for-bds-2026-category-wise-marks-college-list/', label: 'NEET cutoff for BDS 2026 - government and private colleges' },
   },
   {
     question: 'How many dental colleges are there in Tamil Nadu?',

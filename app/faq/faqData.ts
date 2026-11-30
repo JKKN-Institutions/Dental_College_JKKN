@@ -1,3 +1,5 @@
+import { JKKN_BDS_CUTOFF_2026_ANSWER } from '@/data/tnBdsCutoff2026';
+
 export const faqCategories = [
   {
     id: 'about',
@@ -91,8 +93,8 @@ export const faqCategories = [
       },
       {
         question: 'What is the NEET cutoff for JKKN Dental College?',
-        answer:
-          'NEET cutoff for BDS admission at JKKN Dental College varies annually based on counseling rounds. Approximate cutoff ranges from 350 to 450 marks depending on admission quota category — government or management. Students must register for Tamil Nadu state counseling or All India Quota counseling with valid NEET-UG qualification.',
+        // 2026-11-30: the unsourced "approximately 350 to 450 marks" replaced by the official 2026 figures.
+        answer: JKKN_BDS_CUTOFF_2026_ANSWER,
       },
       {
         question: 'How does MDS admission work at JKKN Dental College?',
