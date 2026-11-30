@@ -133,7 +133,13 @@ export default function MDSComparisonTables() {
             management or NRI alike, both prospectuses say the tuition is
             &ldquo;as prescribed by the {TN_MDS_FEE_SOURCE.committee}&rdquo; and
             publish no figure at all. The table below therefore carries the
-            government&rsquo;s own numbers and nothing else.
+            government&rsquo;s own numbers and nothing else. The self-financing amounts came out
+            separately on 28.08.2026, in the{' '}
+            <a href="https://tnmedicalselection.net/news/30082026222317.pdf" target="_blank" rel="noopener noreferrer"
+               className="text-[#0b6d41] underline hover:no-underline">
+              Selection Committee&rsquo;s MDS fee structure notice 2026-27 (PDF)
+            </a>
+            .
           </p>
           <div className="overflow-x-auto rounded-xl border-2 border-[#0f8f56]">
             <table className="w-full text-left border-collapse bg-white">

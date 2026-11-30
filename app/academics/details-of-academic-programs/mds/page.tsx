@@ -51,7 +51,7 @@ const mdsFAQs = [
   {
     question: "What is the MDS course fees in Tamil Nadu?",
     answer:
-      "Tamil Nadu’s MDS prospectuses for 2026-27 put the fee in Government Institutions at As Per Government Norm. For self-financing colleges, on government-quota and management or NRI seats alike, the prospectuses state the tuition is fixed by the Committee on Fixation of Fees in respect of Self-Financing Professional Colleges and publish no figure, so no reliable private-college range can be quoted. Security deposits: As Per Government Norm for government colleges and for government-quota seats in self-financing colleges, and ₹2,00,000 for management quota. Source: Selection Committee, Directorate of Medical Education and Research, MDS Prospectus 2026-2027.",
+      "Tamil Nadu’s MDS prospectuses for 2026-27 put the fee in Government Institutions at As Per Government Norm. For self-financing colleges, on government-quota and management or NRI seats alike, the prospectuses state the tuition is fixed by the Committee on Fixation of Fees in respect of Self-Financing Professional Colleges and publish no figure; the amounts for self-financing colleges were published separately in the Selection Committee’s MDS fee structure notice for 2026-27 (Notification No.1152/SCS1(1)/2026, dated 28.08.2026). Security deposits: As Per Government Norm for government colleges and for government-quota seats in self-financing colleges, and ₹2,00,000 for management quota. Source: Selection Committee, Directorate of Medical Education and Research, MDS Prospectus 2026-2027.",
   },
   {
     question: "Which are the top MDS dental colleges in Tamil Nadu?",
@@ -1001,6 +1001,12 @@ export default function MDSProgram() {
           <a href="/pdf/TN-MDS-Seat-Matrix-2025-26.pdf" download
              className="inline-flex items-center gap-2 mt-6 bg-[#0b6d41] hover:bg-[#085032] text-white font-semibold px-5 py-3 rounded-full text-sm sm:text-base transition-colors">
             Download the Tamil Nadu MDS seat matrix 2025-26 (PDF)
+          </a>
+          {/* 2026-11-30: "mds fees structure in tamilnadu pdf" (73 impressions at 6.56) - the only PDF on this
+              page was the seat matrix. This is the State's own fee notice; the amounts stay in the PDF. */}
+          <a href="https://tnmedicalselection.net/news/30082026222317.pdf" target="_blank" rel="noopener noreferrer"
+             className="inline-flex items-center gap-2 mt-3 sm:mt-6 sm:ml-3 border-2 border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white font-semibold px-5 py-3 rounded-full text-sm sm:text-base transition-colors">
+            MDS fee structure in Tamil Nadu 2026-27 &mdash; official notice (PDF)
           </a>
         </div>
       </section>
