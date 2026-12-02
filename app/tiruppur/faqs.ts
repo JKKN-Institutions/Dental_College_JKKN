@@ -32,7 +32,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'How can I apply for admission at JKKN Dental?',
-    a: 'Tiruppur learners can apply online at https://dental.jkkn.ac.in/ or call +91 9345855001 for personalised guidance. The campus is accessible via Erode (NH-544). Admissions for BDS and MDS 2026-27 are currently open — hostel accommodation is available for outstation learners.',
+    a: 'Tiruppur learners can apply online at https://dental.jkkn.ac.in/ or call +91 9345855001 for personalised guidance. The campus is accessible via Erode (NH-544). Tamil Nadu counselling for 2026-27 BDS and MDS has ended (last date to join: 28 November 2026), and enquiries for 2027-28 are open — hostel accommodation is available for outstation learners.',
   },
   {
     q: 'How many dental colleges are there in Tiruppur district?',

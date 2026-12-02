@@ -54,7 +54,7 @@ export const faqs: (FaqItem & { voice?: string })[] = [
   },
   {
     q: 'How can I apply for admission at JKKN Dental?',
-    a: 'Erode learners can apply online at https://dental.jkkn.ac.in/ or visit the campus directly — just a 35-minute drive on NH-544. Admissions for BDS and MDS 2026-27 are currently open. Call +91 9345855001 for personalised guidance on eligibility, fees, and the counselling process.',
+    a: 'Erode learners can apply online at https://dental.jkkn.ac.in/ or visit the campus directly — just a 35-minute drive on NH-544. Tamil Nadu counselling for 2026-27 BDS and MDS has ended (last date to join: 28 November 2026), and enquiries for 2027-28 are open. Call +91 9345855001 for personalised guidance on eligibility, fees, and the counselling process.',
   },
   {
     q: 'What is the BDS fee at dental colleges near Erode?',

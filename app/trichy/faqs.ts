@@ -38,7 +38,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'How can Trichy students apply for admission at JKKN Dental?',
-    a: 'Trichy learners can apply online at https://dental.jkkn.ac.in/ or visit the campus on NH-544 at Komarapalayam. Admissions for BDS and MDS 2026-27 are currently open. Call +91 9345855001 for personalised guidance on eligibility, fees, and the counselling process.',
+    a: 'Trichy learners can apply online at https://dental.jkkn.ac.in/ or visit the campus on NH-544 at Komarapalayam. Tamil Nadu counselling for 2026-27 BDS and MDS has ended (last date to join: 28 November 2026), and enquiries for 2027-28 are open. Call +91 9345855001 for personalised guidance on eligibility, fees, and the counselling process.',
   },
   {
     q: 'What is the BDS fee at JKKN Dental College?',
