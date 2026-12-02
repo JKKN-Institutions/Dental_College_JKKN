@@ -5,9 +5,10 @@ import { faqs } from './faqs';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 
+// 2026-12-02 (GL6-401): plural 'Dental Colleges ... Compared' - the page now carries the official compare table.
 export const metadata: Metadata = {
-  title: { absolute: 'Dental College near Trichy | JKKN Dental College & Hospital' },
-  description: 'BDS/MDS from Trichy? JKKN Dental College at Komarapalayam is ~145 km via NH-44. NAAC Accredited (A), NDC approved. BDS 100 seats, MDS 5 specialisations.',
+  title: { absolute: 'Dental Colleges near Trichy — BDS & MDS Compared (2026) | JKKN Dental' },
+  description: 'Dental colleges near Trichy, compared from official university seat lists. JKKN Dental at Komarapalayam: ~145 km via NH-44, 100 BDS + 18 MDS seats, NAAC A.',
   keywords: 'dental college in trichy, dental college near trichy, bds colleges in trichy, trichy dental college, mds college trichy, jkkn dental trichy',
   robots: {
     index: true,
@@ -20,8 +21,8 @@ export const metadata: Metadata = {
     canonical: 'https://dental.jkkn.ac.in/trichy/',
   },
   openGraph: {
-    title: 'Dental College near Trichy | JKKN Dental College & Hospital',
-    description: 'BDS/MDS from Trichy? JKKN Dental College at Komarapalayam is ~145 km via NH-44. NAAC Accredited (A), NDC approved. BDS 100 seats, MDS 5 specialisations.',
+    title: 'Dental Colleges near Trichy — BDS & MDS Compared (2026) | JKKN Dental',
+    description: 'Dental colleges near Trichy, compared from official university seat lists. JKKN Dental at Komarapalayam: ~145 km via NH-44, 100 BDS + 18 MDS seats, NAAC A.',
     url: 'https://dental.jkkn.ac.in/trichy/',
     siteName: 'JKKN Dental College & Hospital',
     images: [
@@ -37,8 +38,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Dental College near Trichy | JKKN Dental College & Hospital',
-    description: 'BDS/MDS from Trichy? JKKN Dental College at Komarapalayam is ~145 km via NH-44. NAAC Accredited (A), NDC approved. BDS 100 seats, MDS 5 specialisations.',
+    title: 'Dental Colleges near Trichy — BDS & MDS Compared (2026) | JKKN Dental',
+    description: 'Dental colleges near Trichy, compared from official university seat lists. JKKN Dental at Komarapalayam: ~145 km via NH-44, 100 BDS + 18 MDS seats, NAAC A.',
     images: ['https://dental.jkkn.ac.in/images/og-jkkn-dental-clinical-training.jpg'],
     site: '@jaborejkkn',
   },
@@ -87,9 +88,9 @@ const breadcrumbSchema = {
 const speakableSchema = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  "name": "Dental College near Trichy | JKKN Dental College & Hospital",
+  "name": "Dental Colleges near Trichy — BDS & MDS Compared (2026) | JKKN Dental",
   "url": "https://dental.jkkn.ac.in/trichy/",
-  "dateModified": "2026-07-09",
+  "dateModified": "2026-12-02",
   "speakable": {
     "@type": "SpeakableSpecification",
     "cssSelector": ["h1", ".snippet-answer", ".voice-answer"],

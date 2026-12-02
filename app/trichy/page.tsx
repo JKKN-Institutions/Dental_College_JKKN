@@ -3,6 +3,8 @@ import EnquirySection from '@/components/lead/EnquirySection';
 import { Hospital, Stethoscope, Microscope, TrendingUp, Users, Bus, Route, Train, Plane, Home, MapPin, BookOpen, Award, Wifi, GraduationCap, Target, Sparkles, Shield } from 'lucide-react';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { faqs } from './faqs';
+import { TN_BDS_SOURCE } from '@/data/tnBdsSeatMatrix';
+import { TN_MDS_SOURCE } from '@/data/tnMdsSeatMatrix';
 
 export default function TrichyPage() {
 
@@ -145,9 +147,54 @@ export default function TrichyPage() {
           </h2>
           <div className="snippet-answer voice-answer">
             <p className="text-gray-700 leading-relaxed mb-4" style={{ fontSize: 'clamp(0.95rem, 1vw + 0.4rem, 1.1rem)' }}>
-              Trichy city itself has very limited dental college options, so most BDS and MDS aspirants from Trichy district look towards western Tamil Nadu. <strong>JKKN Dental College &amp; Hospital</strong> at Komarapalayam, Namakkal — approximately 145 km from Trichy via NH-44 — is one of the region&apos;s most established choices. Founded in 1987 and affiliated to TN Dr. MGR Medical University, Chennai, it offers BDS with 100 government-sanctioned seats and MDS in 5 specialisations, and operates a 200-chair teaching hospital treating 500+ patients daily.
+              {/* 2026-12-02 (GL6-401): the old text said Trichy had "very limited" options and that most
+                  aspirants "look towards western Tamil Nadu" - unsourced, and silent on the college Google
+                  shows first for Trichy (Dhanalakshmi Srinivasan, on the Trichy-Chennai highway). */}
+              The Tamil Nadu Dr. M.G.R. Medical University&apos;s BDS list has no college inside Tiruchirappalli district. On the same list, Dhanalakshmi Srinivasan Dental College is at Siruvachur, Perambalur district, on the Trichy–Chennai highway (NH-45), and Government Dental College is at Pudukottai. <strong>JKKN Dental College &amp; Hospital</strong> at Komarapalayam, Namakkal — approximately 145 km from Trichy via NH-44 — offers both BDS and MDS. Founded in 1987 and affiliated to TN Dr. MGR Medical University, Chennai, it has 100 BDS seats and 18 MDS seats in 5 specialisations, and operates a 200-chair teaching hospital treating 500+ patients daily.
             </p>
           </div>
+          <h2 id="bds-colleges-trichy" className="font-bold text-gray-900 mb-3 text-xl">Dental Colleges near Trichy — Compared (2026)</h2>
+          <p className="text-gray-700 mb-4" style={{ fontSize: 'clamp(0.9rem, 1vw + 0.4rem, 1.05rem)' }}>
+            Three colleges to compare from Trichy: Dhanalakshmi Srinivasan Dental College on the Trichy–Chennai highway, Government Dental College at Pudukottai, and JKKN in Namakkal district. Of the three, only JKKN is on the university&apos;s 2025-2026 MDS list.
+          </p>
+          <div className="overflow-x-auto mb-4">
+            <table className="w-full border-collapse bg-white rounded-xl shadow-sm overflow-hidden text-sm">
+              <caption className="sr-only">Dental colleges near Trichy, 2026</caption>
+              <thead>
+                <tr className="bg-[#0b6d41] text-white">
+                  <th className="px-4 py-3 text-left font-semibold">College</th>
+                  <th className="px-4 py-3 text-left font-semibold">Where</th>
+                  <th className="px-4 py-3 text-left font-semibold">Type</th>
+                  <th className="px-4 py-3 text-left font-semibold">BDS seats</th>
+                  <th className="px-4 py-3 text-left font-semibold">MDS</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-gray-100">
+                  <td className="px-4 py-3 font-semibold text-gray-900">JKKN Dental College &amp; Hospital</td>
+                  <td className="px-4 py-3 text-gray-700">Komarapalayam, Namakkal district — ~145 km from Trichy via NH-44</td>
+                  <td className="px-4 py-3 text-gray-700">Self-financing</td>
+                  <td className="px-4 py-3 text-gray-700">100</td>
+                  <td className="px-4 py-3 text-gray-700">Yes — 18 seats, 5 specialisations</td>
+                </tr>
+                <tr className="border-b border-gray-100 bg-gray-50">
+                  <td className="px-4 py-3 font-semibold text-gray-900">Dhanalakshmi Srinivasan Dental College</td>
+                  <td className="px-4 py-3 text-gray-700">Siruvachur, Perambalur district — on the Trichy–Chennai highway (NH-45)</td>
+                  <td className="px-4 py-3 text-gray-700">Self-financing</td>
+                  <td className="px-4 py-3 text-gray-700">100</td>
+                  <td className="px-4 py-3 text-gray-700">Not on the 2025-2026 MDS list</td>
+                </tr>
+                <tr>
+                  <td className="px-4 py-3 font-semibold text-gray-900">Government Dental College, Pudukottai</td>
+                  <td className="px-4 py-3 text-gray-700">Pudukottai</td>
+                  <td className="px-4 py-3 text-gray-700">Government</td>
+                  <td className="px-4 py-3 text-gray-700">50</td>
+                  <td className="px-4 py-3 text-gray-700">Not on the 2025-2026 MDS list</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <p className="text-gray-500 text-sm mb-6">All three are affiliated to The Tamil Nadu Dr. M.G.R. Medical University and admit students through NEET UG counselling. Seats, type and MDS availability are from the university&apos;s sanctioned-intake documents for 2025-2026 (<a href={TN_BDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">BDS</a>, <a href={TN_MDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">MDS</a>), read 2 December 2026; the Siruvachur address is as printed in that BDS document.</p>
           <h3 className="font-bold text-gray-900 mb-3 text-lg">Why Trichy Students Look Towards Namakkal District</h3>
           <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4" style={{ fontSize: 'clamp(0.9rem, 1vw + 0.4rem, 1.05rem)' }}>
             <li>Direct NH-44 connectivity — Trichy to Namakkal is a smooth ~90 km highway drive</li>

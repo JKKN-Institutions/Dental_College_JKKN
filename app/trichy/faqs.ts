@@ -8,11 +8,13 @@ import type { FaqItem } from '@/lib/faq';
 export const faqs: FaqItem[] = [
   {
     q: 'Are there any dental colleges in Trichy?',
-    a: 'Trichy city has very limited dental college options, and most BDS aspirants from Trichy district travel to colleges in western Tamil Nadu. JKKN Dental College & Hospital at Komarapalayam, Namakkal — approximately 145 km from Trichy via NH-44 — offers BDS with 100 seats and MDS in 5 specialisations, affiliated to TN Dr. MGR Medical University, Chennai.',
+    // 2026-12-02 (GL6-401): both answers below were rewritten - the first omitted the colleges Google shows
+    // for Trichy, the second implied a ranking no source publishes.
+    a: 'The Tamil Nadu Dr. M.G.R. Medical University\'s BDS list has no college inside Tiruchirappalli district. On the same list, Dhanalakshmi Srinivasan Dental College is at Siruvachur, Perambalur district, on the Trichy–Chennai highway (NH-45), with 100 BDS seats, and Government Dental College, Pudukottai has 50. JKKN Dental College & Hospital at Komarapalayam, Namakkal — approximately 145 km from Trichy via NH-44 — has 100 BDS seats and 18 MDS seats in 5 specialisations.',
   },
   {
     q: 'Which is the best dental college near Trichy?',
-    a: 'JKKN Dental College & Hospital at Komarapalayam is one of the most established NDC-approved dental colleges accessible from Trichy. Founded in 1987, NAAC accredited (A) and affiliated to The Tamil Nadu Dr. M.G.R. Medical University, it operates a 200+ chair teaching hospital treating 500+ patients daily.',
+    a: 'No published ranking compares the dental colleges near Trichy, and none of them is in the NIRF 2025 dental top 40. What can be compared is published: Dhanalakshmi Srinivasan Dental College (Siruvachur, 100 BDS seats) and Government Dental College, Pudukottai (50 BDS seats) are not on the university\'s 2025-2026 MDS list; JKKN Dental College & Hospital, Komarapalayam has 100 BDS and 18 MDS seats, NAAC A grade (2025) and a 200+ chair teaching hospital.',
   },
   {
     q: 'How far is JKKN Dental College from Trichy?',
