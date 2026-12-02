@@ -311,13 +311,13 @@ export default function TrichyPage() {
       <section className="bg-white py-16 px-4">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-extrabold text-gray-900 mb-3 text-center" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
-            BDS Admission 2026 — How to Apply from Trichy
+            BDS Admission 2027-28 — How to Apply from Trichy
           </h2>
           <p className="text-gray-500 text-base mb-4 text-center">Step-by-step admission process for Trichy learners</p>
           <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-10" />
           <ol className="space-y-4 list-none p-0 m-0">
             {[
-              { step: 'Step 1', title: 'Qualify NEET UG 2026', desc: 'Secure minimum 50th percentile (General) or 40th percentile (Reserved) in NEET UG 2026.' },
+              { step: 'Step 1', title: 'Qualify NEET UG 2027', desc: 'NTA has not announced NEET UG 2027 dates yet; the qualifying percentile is given in its official notice.' },
               { step: 'Step 2', title: 'Register for TN State Counselling', desc: 'Register on the DME Tamil Nadu portal for Government Quota seat allotment.' },
               { step: 'Step 3', title: 'Apply for Management Quota (Optional)', desc: 'Contact JKKN Dental College directly at +91 9345855001 or apply via www.jkkn.ai/apply/jkkn-admission-2026.' },
               { step: 'Step 4', title: 'Document Verification', desc: 'Submit 10+2 marksheets, NEET scorecard, community certificate, and transfer certificate.' },

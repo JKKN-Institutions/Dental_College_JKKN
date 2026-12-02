@@ -386,7 +386,7 @@ export default function SalemPage() {
       <section className="bg-white py-16 px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-extrabold text-gray-900 mb-3 text-center" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
-            NEET Admission from Salem — BDS 2026 Guide
+            NEET Admission from Salem — BDS 2027-28 Guide
           </h2>
           <p className="text-gray-500 text-base mb-4 text-center">Step-by-step process for Salem learners</p>
           <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-10" />
@@ -394,12 +394,12 @@ export default function SalemPage() {
             Salem learners can secure BDS admission at JKKN Dental College &amp; Hospital through NEET-UG scores via Tamil Nadu DME state quota counselling or management quota. Seats are filled through the Tamil Nadu state counselling (government quota) and the management quota; the current seat split by quota is published on the admissions page.
           </p>
           <div className="bg-[#FBFBEE] rounded-2xl p-6 mb-6">
-            <h3 className="font-bold text-gray-900 text-base mb-4">Eligibility for BDS Admission 2026</h3>
+            <h3 className="font-bold text-gray-900 text-base mb-4">Eligibility for BDS Admission 2027-28</h3>
             <ul className="space-y-2 text-sm text-gray-600">
               <li className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" /> Completed 10+2 with Physics, Chemistry, and Biology as compulsory subjects</li>
               <li className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" /> Minimum 50% aggregate in PCB for General category (40% for reserved categories)</li>
               <li className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" /> Qualified NEET-UG with a valid score</li>
-              <li className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" /> Age: Minimum 17 years as of December 31, 2026</li>
+              <li className="flex items-start gap-2"><CheckCircle className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" /> Age: Minimum 17 years as of 31 December of the admission year</li>
             </ul>
           </div>
           <div className="mb-6">

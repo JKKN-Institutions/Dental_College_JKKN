@@ -308,16 +308,16 @@ export default function CoimbatorePage() {
       <section className="bg-[#FBFBEE] py-16 px-4">
         <div className="max-w-3xl mx-auto">
           <h2 className="font-extrabold text-gray-900 mb-3 text-center" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
-            BDS Admission Near Coimbatore 2026 — How to Apply
+            BDS Admission Near Coimbatore 2027-28 — How to Apply
           </h2>
           <p className="text-gray-500 text-base mb-4 text-center">Step-by-step process for Coimbatore learners applying to JKKN Dental</p>
           <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-10" />
           <p className="text-gray-600 mb-5 leading-relaxed">
-            Learners from Coimbatore can apply for BDS or MDS admission at JKKN Dental College &amp; Hospital through the following process for the 2026–27 academic year:
+            Learners from Coimbatore can apply for BDS or MDS admission at JKKN Dental College &amp; Hospital through the following process for the 2027–28 academic year:
           </p>
           <ol className="space-y-4 mb-6">
             {[
-              'Qualify NEET UG 2026 with a minimum score of 50th percentile for general category candidates.',
+              'Qualify NEET UG 2027 — NTA has not announced the dates yet; the qualifying percentile is given in its official notice.',
               'Register for Tamil Nadu MBBS/BDS state counseling at tnmedicalselection.net after NEET results are declared.',
               'Management-quota seats, including minority and NRI seats, are also filled through the Selection Committee counselling - register for the quota you want. For guidance, enquire at www.jkkn.ai/apply/jkkn-admission-2026.',
               'Submit documents: NEET scorecard, Class 10 and 12 mark sheets, transfer certificate, and category certificate (if applicable).',

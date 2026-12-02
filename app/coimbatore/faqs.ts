@@ -40,7 +40,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'How to apply for BDS at JKKN Dental College from Coimbatore?',
-    a: 'To apply for BDS at JKKN Dental College & Hospital: (1) Qualify NEET UG 2026. (2) Register for Tamil Nadu state counseling at tnmedicalselection.net. (3) For management quota, apply at www.jkkn.ai/apply/jkkn-admission-2026. (4) Submit NEET scorecard, 10+2 mark sheets, and category certificate. Tamil Nadu counselling for 2026-27 has ended (last date to join: 28 November 2026); enquiries for 2027-28 are open.',
+    a: 'To apply for BDS at JKKN Dental College & Hospital: (1) Qualify NEET UG 2027 (NTA has not announced the dates yet). (2) Register for Tamil Nadu state counseling at tnmedicalselection.net. (3) For management quota, apply at www.jkkn.ai/apply/jkkn-admission-2026. (4) Submit NEET scorecard, 10+2 mark sheets, and category certificate. Tamil Nadu counselling for 2026-27 has ended (last date to join: 28 November 2026); enquiries for 2027-28 are open.',
   },
   {
     q: 'What clinical exposure does JKKN Dental College provide?',
