@@ -1,7 +1,9 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: { absolute: 'MDS Colleges in Tamil Nadu — All 19 Affiliated Colleges, Seats & NIRF Top Ranks 2025-26 | JKKN' },
+  // 2026-12-02 (GL6-401): the one-word spelling leads the searches (mds college in tamilnadu 36 mobile impr
+  // @ 6.97, mds colleges in tamilnadu 29 @ 6.48); same change as the BDS list title on 2026-11-30.
+  title: { absolute: 'MDS Colleges in Tamilnadu — All 19 Affiliated Colleges, Seats & NIRF Ranks 2025-26 | JKKN' },
   description:
     'Every MDS college in Tamil Nadu (Tamilnadu) affiliated to the TN Dr M.G.R. Medical University — 19 colleges, 435 seats, location, government or self-financing, speciality-wise intake for 2025-26, plus the 9 Tamil Nadu institutions in the NIRF 2025 dental top 40.',
   keywords:
@@ -10,7 +12,7 @@ export const metadata: Metadata = {
     canonical: '/academics/details-of-academic-programs/mds/colleges-in-tamil-nadu/',
   },
   openGraph: {
-    title: 'MDS Colleges in Tamil Nadu — All 19 Affiliated Colleges, Seats & NIRF Top Ranks 2025-26',
+    title: 'MDS Colleges in Tamilnadu — All 19 Affiliated Colleges, Seats & NIRF Ranks 2025-26',
     description:
       '19 affiliated MDS colleges, 435 seats, location and speciality-wise intake, from the university’s own matrix.',
     url: 'https://dental.jkkn.ac.in/academics/details-of-academic-programs/mds/colleges-in-tamil-nadu/',
@@ -28,7 +30,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'MDS Colleges in Tamil Nadu — All 19 Affiliated Colleges, Seats & NIRF Top Ranks 2025-26',
+    title: 'MDS Colleges in Tamilnadu — All 19 Affiliated Colleges, Seats & NIRF Ranks 2025-26',
     description: '19 affiliated MDS colleges, 435 seats, location and speciality-wise intake.',
     images: ['/images/og-jkkn-dental-clinical-training.jpg'],
   },

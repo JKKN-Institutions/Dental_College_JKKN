@@ -3,6 +3,7 @@
 import MdsClusterPage from '@/components/mds/MdsClusterPage';
 import { TN_MDS_COLLEGES, TN_MDS_TOTALS } from '@/data/tnMdsSeatMatrix';
 import { NIRF_2025_DENTAL_SOURCE, NIRF_2025_DENTAL_TN } from '@/data/nirf2025DentalTN';
+import { TN_MDS_MATRIX_STATUS } from '@/data/tnMdsSeatMatrixStatus';
 
 export default function MdsCollegesInTamilNadu() {
   const faqs = [
@@ -10,6 +11,10 @@ export default function MdsCollegesInTamilNadu() {
       question: 'How many MDS colleges are there in Tamil Nadu?',
       answer:
         'There are 19 MDS colleges in Tamil Nadu affiliated to The Tamil Nadu Dr. M.G.R. Medical University for 2025-26 — two government and 17 self-financing — holding 435 sanctioned seats between them. Deemed-to-be universities such as Saveetha and SRM are separate and are not part of this list.',
+    },
+    {
+      question: 'Is there a 2026-27 list of MDS colleges in Tamil Nadu?',
+      answer: `Not from the university yet. On ${TN_MDS_MATRIX_STATUS.checkedOn}, The Tamil Nadu Dr. M.G.R. Medical University's affiliated-institutions page listed seat matrices for ${TN_MDS_MATRIX_STATUS.yearsListed} only, so the ${TN_MDS_MATRIX_STATUS.latestPublishedYear} list of 19 colleges on this page is the latest it has published. The 2026-27 counselling seats appear in the Selection Committee's round-wise MDS vacancy lists.`,
     },
     {
       question: 'Which are the government MDS colleges in Tamil Nadu?',
