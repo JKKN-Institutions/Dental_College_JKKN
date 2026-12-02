@@ -125,7 +125,7 @@ export default function TestimonialsPage() {
                 rel="nofollow noopener noreferrer"
                 className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm"
               >
-                Apply Now — 2026-27
+                Enquire for 2027-28
               </a>
               <Link
                 href="/admissions/"

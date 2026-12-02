@@ -146,7 +146,7 @@ export default function NamakkalPage() {
         </ul>
         <div className="flex flex-col sm:flex-row gap-4 items-center">
           <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=namakkal" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-base">
-            Apply Now — 2026-27
+            Enquire for 2027-28
           </a>
           <a href="tel:+919345855001" className="bg-[#0b6d41] hover:bg-[#032816] text-white font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-base">Call Us</a>
         </div>
@@ -411,7 +411,7 @@ export default function NamakkalPage() {
                 target="_blank" rel="noopener noreferrer"
                 className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow text-base text-center"
               >
-                Apply for Admission 2026-27
+                Enquire for Admission 2027-28
               </a>
               <a href="tel:+919345855001" className="bg-[#FBFBEE] hover:bg-[#d4f1e4] text-[#0b6d41] font-semibold px-8 py-4 rounded-full transition-colors text-base text-center">
                 Call Admission Helpline
