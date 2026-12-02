@@ -3,6 +3,8 @@ import EnquirySection from '@/components/lead/EnquirySection';
 import { Hospital, Stethoscope, Microscope, TrendingUp, Users, Bus, Route, Train, Plane, Home, MapPin, BookOpen, Award, Wifi, GraduationCap, Target, Sparkles, Shield, CheckCircle } from 'lucide-react';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { faqs } from './faqs';
+import { JKKN_BDS_CUTOFF_2026_ANSWER, TN_BDS_CUTOFF_2026_SOURCE } from '@/data/tnBdsCutoff2026';
+import { NEET_UG_2026_QUALIFYING, NEET_UG_2026_QUALIFYING_LINE } from '@/data/neetUg2026Qualifying';
 
 export default function NamakkalPage() {
 
@@ -71,7 +73,7 @@ export default function NamakkalPage() {
   ];
 
   const admissionSteps = [
-    'Qualify NEET-UG with minimum 144 marks (General category)',
+    `Qualify NEET-UG — the qualifying mark changes every year (2026: ${NEET_UG_2026_QUALIFYING.generalEws} for General / EWS, ${NEET_UG_2026_QUALIFYING.obcScSt} for OBC / SC / ST, per NTA)`,
     'Register for Tamil Nadu DME counselling (state quota) or All India Quota counselling',
     'Receive allotment to JKKN Dental College & Hospital based on NEET rank',
     'Report to the campus in Komarapalayam, Namakkal district with original documents',
@@ -421,9 +423,19 @@ export default function NamakkalPage() {
 
           {/* NEET Cutoff Reference */}
           <div className="bg-[#FBFBEE] rounded-2xl p-6">
-            <h3 className="text-base font-bold text-gray-900 mb-2">NEET 2026 — Qualifying Marks</h3>
+            {/* 2026-12-02 (GL6-403): this block showed the 2025 qualifying marks (144 / 113) labelled "NEET 2026",
+                said NEET 2026 "is scheduled for 3 May 2026" (that exam was replaced by the 21 June re-examination)
+                and promised a cut-off "after counselling" that the site already publishes. */}
+            <h3 className="text-base font-bold text-gray-900 mb-2">NEET (UG) 2026 — Qualifying Marks and JKKN&apos;s 2026 Cut-off</h3>
             <p className="text-gray-600 text-sm leading-relaxed mb-3">
-              NEET-UG qualifying marks for BDS admission: <strong>General category — 144 marks</strong> | SC/ST/OBC — 113 marks. NEET 2026 is scheduled for <strong>3 May 2026</strong>. JKKN-specific cutoff ranks for 2026-27 will be updated after Tamil Nadu DME counselling concludes at <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=namakkal" target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] hover:underline font-medium">www.jkkn.ai/apply/jkkn-admission-2026</a>.
+              {NEET_UG_2026_QUALIFYING_LINE}
+            </p>
+            <p className="text-gray-600 text-sm leading-relaxed mb-3">
+              {JKKN_BDS_CUTOFF_2026_ANSWER}
+            </p>
+            <p className="text-gray-500 text-xs mb-3 flex flex-wrap gap-x-4">
+              <a href={NEET_UG_2026_QUALIFYING.source.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline hover:no-underline">NTA — NEET (UG) 2026 key data (PDF)</a>
+              <a href={TN_BDS_CUTOFF_2026_SOURCE.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline hover:no-underline">Selection Committee — Round 1 allotment, 27.08.2026 (PDF)</a>
             </p>
             <p className="text-gray-400 text-xs">For personalised guidance on eligibility and cut-off ranks, call <a href="tel:+919345855001" className="text-[#0b6d41] hover:underline">+91 9345855001</a>.</p>
           </div>

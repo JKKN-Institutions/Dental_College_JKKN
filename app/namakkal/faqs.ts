@@ -4,6 +4,8 @@
  * had drifted: Google requires the marked-up answer to match the visible one.
  */
 import type { FaqItem } from '@/lib/faq';
+import { JKKN_BDS_CUTOFF_2026_ANSWER } from '@/data/tnBdsCutoff2026';
+import { NEET_UG_2026_QUALIFYING } from '@/data/neetUg2026Qualifying';
 
 // voice = the spoken Tanglish form, printed under the answer as "Also asked"; it is not part of the JSON-LD.
 export const faqs: (FaqItem & { voice?: string })[] = [
@@ -21,7 +23,10 @@ export const faqs: (FaqItem & { voice?: string })[] = [
   },
   {
     q: 'What is the NEET cut-off for BDS at JKKN Dental?',
-    a: 'The NEET cut-off for BDS admission at JKKN Dental College & Hospital varies each year based on Tamil Nadu DME counselling rounds. NEET 2026 is scheduled for 3 May 2026. JKKN-specific cutoff ranks for 2026-27 will be updated after counselling at www.jkkn.ai/apply/jkkn-admission-2026. Contact the admission office at +91 9345855001 for the latest information.',
+    // 2026-12-02 (GL6-403): was "NEET 2026 is scheduled for 3 May 2026 ... cutoff will be updated after counselling" -
+    // the 3 May exam was replaced by the 21 June re-examination and counselling is over. Same answer as the homepage,
+    // FAQ page, BDS page and admission criteria now.
+    a: `${JKKN_BDS_CUTOFF_2026_ANSWER} To qualify NEET (UG) 2026 at all, NTA's minimum was ${NEET_UG_2026_QUALIFYING.generalEws} marks (General / EWS) and ${NEET_UG_2026_QUALIFYING.obcScSt} (OBC / SC / ST). Contact the admission office at +91 9345855001 for guidance.`,
   },
   {
     q: 'Does JKKN Dental have its own hospital?',
