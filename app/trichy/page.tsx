@@ -194,7 +194,11 @@ export default function TrichyPage() {
               </tbody>
             </table>
           </div>
-          <p className="text-gray-500 text-sm mb-6">All three are affiliated to The Tamil Nadu Dr. M.G.R. Medical University and admit students through NEET UG counselling. Seats, type and MDS availability are from the university&apos;s sanctioned-intake documents for 2025-2026 (<a href={TN_BDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">BDS</a>, <a href={TN_MDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="underline">MDS</a>), read 2 December 2026; the Siruvachur address is as printed in that BDS document.</p>
+          <p className="text-gray-500 text-sm">All three are affiliated to The Tamil Nadu Dr. M.G.R. Medical University and admit students through NEET UG counselling. Seats, type and MDS availability are from the university&apos;s sanctioned-intake documents for 2025-2026, read 2 December 2026; the Siruvachur address is as printed in the BDS document.</p>
+          <p className="text-gray-500 text-sm mb-6 flex flex-wrap gap-x-4">
+            <a href={TN_BDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline">BDS seat list 2025-2026 (PDF)</a>
+            <a href={TN_MDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-[44px] items-center underline">MDS seat list 2025-2026 (PDF)</a>
+          </p>
           <h3 className="font-bold text-gray-900 mb-3 text-lg">Why Trichy Students Look Towards Namakkal District</h3>
           <ul className="list-disc list-inside space-y-2 text-gray-700 mb-4" style={{ fontSize: 'clamp(0.9rem, 1vw + 0.4rem, 1.05rem)' }}>
             <li>Direct NH-44 connectivity — Trichy to Namakkal is a smooth ~90 km highway drive</li>
