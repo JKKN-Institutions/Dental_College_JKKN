@@ -171,12 +171,12 @@ export const faqCategories = [
       {
         question: 'What is the BDS fee structure at JKKN Dental College?',
         answer:
-          'The BDS (Bachelor of Dental Surgery) tuition fee at JKKN Dental College is ₹4,50,000 per year (Dayscholar with Instruments) or ₹5,50,000 per year (With Hostel & Instruments) under Management Quota. Government Quota fee is As Per Government Norm. The ₹5,50,000 fee includes hostel and instruments and the ₹4,50,000 day-scholar fee includes instruments; mess charges and university examination fees are confirmed in writing by the admission office.',
+          'The BDS (Bachelor of Dental Surgery) tuition fee at JKKN Dental College is ₹4,50,000 per year (Dayscholar with Instruments) or ₹5,50,000 per year (With Hostel & Instruments) under Management Quota. Government Quota fee is As Per Government Norm. The ₹5,50,000 fee includes hostel and instruments and the ₹4,50,000 day-scholar fee includes instruments; mess is ₹42,500 or ₹62,500 a year, and university examination fees are confirmed in writing by the admission office.',
       },
       {
         question: 'What is the MDS fee structure at JKKN Dental College?',
         answer:
-          'The MDS (Master of Dental Surgery) annual tuition fee at JKKN Dental College is ₹8,50,000 per year under Management Quota across all 5 specializations. Government Quota fee is As Per Government Norm. The ₹8,50,000 is tuition only; hostel, mess and university fees are separate and are confirmed in writing by the admission office.',
+          'The MDS (Master of Dental Surgery) annual tuition fee at JKKN Dental College is ₹8,50,000 per year under Management Quota across all 5 specializations. Government Quota fee is As Per Government Norm. The ₹8,50,000 is tuition only. Hostel room is ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year; university fees are confirmed in writing by the admission office.',
       },
       {
         question: 'What is the MDS course fee range in Tamil Nadu?',
@@ -186,7 +186,7 @@ export const faqCategories = [
       {
         question: 'Are there any hidden charges beyond the tuition fee?',
         answer:
-          'The BDS Management Quota fee of ₹5,50,000 a year includes hostel and instruments, and the day-scholar fee of ₹4,50,000 a year includes instruments. Mess charges and university registration and examination fees (as per university norms) are confirmed in writing by the admission office.',
+          'The BDS Management Quota fee of ₹5,50,000 a year includes hostel and instruments, and the day-scholar fee of ₹4,50,000 a year includes instruments. Mess is ₹42,500 or ₹62,500 a year. University registration and examination fees (as per university norms) are confirmed in writing by the admission office.',
       },
       {
         question: 'Is fee payment available in installments at JKKN Dental College?',

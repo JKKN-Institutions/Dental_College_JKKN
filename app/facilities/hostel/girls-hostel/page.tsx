@@ -47,7 +47,7 @@ const faqSchema = {
       "name": "Is there a separate mess for the girls hostel at JKKN Dental College?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "JKKN Dental College provides dining facilities for girls hostel residents. For specific details about mess arrangements, meal timings, and whether food is included in the hostel fee, please contact the hostel or admissions office at +91 93458 55001 or email dental@jkkn.ac.in."
+        "text": "JKKN Dental College provides dining facilities for girls hostel residents. Mess is billed separately from the room: Classic ₹42,500 or Premium ₹62,500 a year. For meal timings, contact the hostel office at +91 93458 55001."
       }
     },
     {
@@ -63,7 +63,7 @@ const faqSchema = {
       "name": "What is the girls hostel fee at JKKN Dental College?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Girls hostel fees at JKKN Dental College are charged separately from tuition — contact the admissions office for the current hostel fee. Mess arrangements are confirmed by the hostel office at admission. Hostel accommodation is optional and charged separately from tuition fees. For the current fee structure, contact the admissions office at +91 93458 55001 or email dental@jkkn.ac.in."
+        "text": "Girls hostel fees at JKKN Dental College are separate from tuition, and the hostel is optional. Room fees per year: Classic ₹27,500, Deluxe ₹35,000, Deluxe Plus ₹37,500, Premium ₹42,500, Premium with AC ₹72,500. Mess per year: Classic ₹42,500 or Premium ₹62,500."
       }
     }
   ]

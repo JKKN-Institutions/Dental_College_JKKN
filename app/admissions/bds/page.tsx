@@ -292,7 +292,7 @@ const feeBreakdown = [
   {
     quota: 'Management Quota — With Hostel',
     tuition: '₹ 5,50,000 / year',
-    note: 'Includes tuition, instruments and hostel. Mess charges: confirm with the admission office.',
+    note: 'Includes tuition, instruments and hostel. Mess: ₹42,500 or ₹62,500 a year.',
   },
   {
     quota: 'NRI / Foreign National',
@@ -390,7 +390,7 @@ const bdsFaqs = [
   },
   {
     q: 'Is hostel accommodation available for BDS learners?',
-    a: 'Yes. JKKN provides separate boys and girls hostels with 24/7 security, Wi-Fi, mess facilities, and learning commons. Hostel is included in the ₹5,50,000/year Management Quota package; mess charges are confirmed by the admission office.',
+    a: 'Yes. JKKN provides separate boys and girls hostels with 24/7 security, Wi-Fi, mess facilities, and learning commons. Hostel is included in the ₹5,50,000/year Management Quota package; mess is ₹42,500 or ₹62,500 a year.',
   },
   {
     q: 'What career options are available after BDS from JKKN?',

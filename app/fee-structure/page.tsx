@@ -107,7 +107,7 @@ const faqSchema = {
       "name": "What is the BDS fee structure at JKKN Dental College?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The BDS (Bachelor of Dental Surgery) tuition fee at JKKN Dental College is: Government Quota (GQ) – As Per Government Norm. Management Quota (MQ) – ₹5,50,000/year (With Hostel & Instruments) or ₹4,50,000/year (Dayscholar with Instruments). The ₹5,50,000 fee includes hostel and instruments and the ₹4,50,000 day-scholar fee includes instruments; mess charges and university examination fees are confirmed in writing by the admission office. Contact the admissions office at +91 9345855001 or dental@jkkn.ac.in for complete fee details."
+        "text": "The BDS (Bachelor of Dental Surgery) tuition fee at JKKN Dental College is: Government Quota (GQ) – As Per Government Norm. Management Quota (MQ) – ₹5,50,000/year (With Hostel & Instruments) or ₹4,50,000/year (Dayscholar with Instruments). The ₹5,50,000 fee includes hostel and instruments and the ₹4,50,000 day-scholar fee includes instruments; mess is ₹42,500 or ₹62,500 a year, and university examination fees are confirmed in writing by the admission office. Contact the admissions office at +91 9345855001 or dental@jkkn.ac.in for complete fee details."
       }
     },
     {
@@ -115,7 +115,7 @@ const faqSchema = {
       "name": "Are there any hidden charges beyond the tuition fee at JKKN Dental College?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The BDS Management Quota fee of ₹5,50,000 a year includes hostel and instruments, and the day-scholar fee of ₹4,50,000 a year includes instruments. Mess charges and university registration and examination fees (as per university norms) are confirmed in writing by the admission office. Ask the admissions office for the current amount of each component before admission."
+        "text": "The BDS Management Quota fee of ₹5,50,000 a year includes hostel and instruments, and the day-scholar fee of ₹4,50,000 a year includes instruments. Mess is ₹42,500 or ₹62,500 a year. University registration and examination fees (as per university norms) are confirmed in writing by the admission office. Ask the admissions office for the current amount of each component before admission."
       }
     },
     {
@@ -131,7 +131,7 @@ const faqSchema = {
       "name": "What is the MDS fee structure at JKKN Dental College?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "The MDS (Master of Dental Surgery) annual tuition fee at JKKN Dental College is As Per Government Norm (Government Quota) and ₹8,50,000 per year (Management Quota) across all 5 specializations. MDS programs available include Periodontics (2 seats), Orthodontics (5 seats), Prosthodontics (3 seats), Endodontics (5 seats), and Oral Medicine (3 seats). The ₹8,50,000 is tuition only; hostel, mess and university fees are separate and are confirmed in writing by the admission office. Contact admissions for complete fee details."
+        "text": "The MDS (Master of Dental Surgery) annual tuition fee at JKKN Dental College is As Per Government Norm (Government Quota) and ₹8,50,000 per year (Management Quota) across all 5 specializations. MDS programs available include Periodontics (2 seats), Orthodontics (5 seats), Prosthodontics (3 seats), Endodontics (5 seats), and Oral Medicine (3 seats). The ₹8,50,000 is tuition only. Hostel room is ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year; university fees are confirmed in writing by the admission office. Contact admissions for complete fee details."
       }
     }
   ]
@@ -283,7 +283,7 @@ export default function FeesStructure() {
               <li>Duration: 4 years academic program + 1 year compulsory rotating internship</li>
               <li>Total Seats: 100 seats per year (subject to National Dental Commission (NDC) approval)</li>
               <li>Admission: Through NEET-UG and state counseling</li>
-              <li>Hostel: the ₹5,50,000 a year fee includes hostel and instruments; the day-scholar fee of ₹4,50,000 a year includes instruments. Mess charges: confirm with the admission office.</li>
+              <li>Hostel: the ₹5,50,000 a year fee includes hostel and instruments; the day-scholar fee of ₹4,50,000 a year includes instruments. Mess: ₹42,500 or ₹62,500 a year.</li>
               <li>Fees are regulated by fee fixation committee and may change annually</li>
               <li>Payment can be made in installments (contact admission office for details)</li>
               <li>Scholarships available for eligible students (merit-based and need-based)</li>
@@ -356,7 +356,7 @@ export default function FeesStructure() {
             </table>
             <p className="text-xs text-gray-500 px-6 py-3">* Fees are per year. GQ = Government Quota &nbsp;|&nbsp; MQ = Management Quota</p>
             {/* Three-year total (marketing audit T8, 2026-10-21): 3 x the published MQ tuition. */}
-            <p className="text-sm text-gray-800 font-semibold px-6 pb-4">MQ tuition for the full 3 years: &#8377;25,50,000 for every specialisation (tuition only; hostel, mess and university fees are separate and are confirmed in writing by the admission office).</p>
+            <p className="text-sm text-gray-800 font-semibold px-6 pb-4">MQ tuition for the full 3 years: &#8377;25,50,000 for every specialisation (tuition only; hostel room ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year are extra, and university fees are confirmed in writing by the admission office).</p>
           </div>
 
           {/* Other charges (user's choice 2026-11-13, perception audit): the old list named fees
