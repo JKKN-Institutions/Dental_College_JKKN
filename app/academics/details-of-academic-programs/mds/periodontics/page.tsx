@@ -95,7 +95,7 @@ export default function MDSPeriodontics() {
         "name": "What clinical exposure will I get during the program?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our 150-bed dental hospital provides extensive clinical exposure. You'll handle diverse cases including scaling and root planing, flap surgeries, bone grafting, implant placement, periodontal plastic surgeries, and management of peri-implant diseases under expert supervision."
+          "text": "Our dental hospital has 200+ dental chairs and gives extensive clinical exposure. You'll handle diverse cases including scaling and root planing, flap surgeries, bone grafting, implant placement, periodontal plastic surgeries, and management of peri-implant diseases under expert supervision."
         }
       }
     ]
@@ -1195,7 +1195,7 @@ export default function MDSPeriodontics() {
               </summary>
               <div className="px-6 pb-5">
                 <p className="text-gray-700">
-                  Our 150-bed dental hospital provides extensive clinical exposure. You'll handle diverse cases including scaling and root planing, flap surgeries, bone grafting, implant placement, periodontal plastic surgeries, and management of peri-implant diseases under expert supervision.
+                  Our dental hospital has 200+ dental chairs and gives extensive clinical exposure. You'll handle diverse cases including scaling and root planing, flap surgeries, bone grafting, implant placement, periodontal plastic surgeries, and management of peri-implant diseases under expert supervision.
                 </p>
               </div>
             </details>

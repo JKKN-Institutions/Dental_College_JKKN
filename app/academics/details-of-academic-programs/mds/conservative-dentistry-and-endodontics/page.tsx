@@ -95,7 +95,7 @@ export default function MDSConservativeDentistry() {
         "name": "What clinical exposure will I get during the program?",
         "acceptedAnswer": {
           "@type": "Answer",
-          "text": "Our 150-bed dental hospital provides extensive clinical exposure. You'll handle diverse cases including routine to complex endodontic procedures, microsurgery, traumatic injuries, and geriatric dental care under expert supervision."
+          "text": "Our dental hospital has 200+ dental chairs and gives extensive clinical exposure. You'll handle diverse cases including routine to complex endodontic procedures, microsurgery, traumatic injuries, and geriatric dental care under expert supervision."
         }
       }
     ]
@@ -1236,7 +1236,7 @@ export default function MDSConservativeDentistry() {
                 </svg>
               </summary>
               <div className="px-6 pb-6 text-gray-600 leading-relaxed">
-                Our 150-bed dental hospital provides extensive clinical exposure. You'll handle diverse cases including routine to complex endodontic procedures, microsurgery, traumatic injuries, and geriatric dental care under expert supervision.
+                Our dental hospital has 200+ dental chairs and gives extensive clinical exposure. You'll handle diverse cases including routine to complex endodontic procedures, microsurgery, traumatic injuries, and geriatric dental care under expert supervision.
               </div>
             </details>
           </div>
