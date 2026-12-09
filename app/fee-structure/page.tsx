@@ -178,8 +178,10 @@ export default function FeesStructure() {
               <span className="text-[#ffde59] font-semibold text-sm">Academic Year 2026-27</span>
             </div>
 
+            {/* 2026-12-09 (GL6-406): the H1 was two words. "dental college fees structure" (9 mobile impr @ 3.11),
+                "dental college fees" (5 @ 2.6) - Part1 report, Next List; the college name and year now in it. */}
             <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-              Fee <span className="text-[#ffde59]">Structure</span>
+              JKKN Dental College Fee <span className="text-[#ffde59]">Structure</span> 2026-27
             </h1>
             <p className="text-lg text-gray-100 max-w-3xl mx-auto leading-relaxed">
               Transparent and comprehensive fee breakdown for BDS and MDS programs. All fees are subject to regulatory approvals.
