@@ -818,6 +818,26 @@ export default function BDSProgram() {
             Affordable dental education with government-regulated fees. <a href="/fees-structure/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View complete fee details</a>.
           </p>
 
+          {/* 2026-12-09 (Dental Medium top 30): "bds fees in tamilnadu" (17 mobile impr @ 5.7) asks about the
+              State, and this section only spoke about JKKN. Same wording as the BDS colleges list FAQ; no new
+              amount (user's choice 2026-12-09). */}
+          <div className="mb-8 max-w-3xl mx-auto rounded-xl border border-[#d4f1e4] bg-[#FBFBEE] p-5">
+            <h3 className="font-bold text-[#0b6d41] text-base sm:text-lg mb-2">
+              BDS fees in Tamil Nadu 2026-27 &mdash; how they are fixed
+            </h3>
+            <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed">
+              In Tamil Nadu, the BDS fee depends on the college and the quota. In government dental colleges
+              the fee is As Per Government Norm. On government-quota seats in every self-financing dental
+              college it is also As Per Government Norm &mdash; one fee for all of them, fixed by the Fee
+              Committee and confirmed at counselling. Management-quota fees are also fixed by the Fee
+              Committee but differ by college; JKKN&rsquo;s are in the table below.{' '}
+              <a href="/academics/details-of-academic-programs/bds/colleges-in-tamil-nadu/" className="text-[#0b6d41] underline hover:no-underline">
+                All 22 BDS colleges in Tamil Nadu
+              </a>
+              .
+            </p>
+          </div>
+
           <div className="overflow-x-auto">
             <table className="w-full bg-white rounded-xl overflow-hidden shadow-lg">
               <thead>
