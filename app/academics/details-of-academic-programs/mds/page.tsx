@@ -15,6 +15,17 @@ import {
 } from '@/lib/metadata';
 import DentalEnquiryForm from "@/components/lead/DentalEnquiryForm";
 import EnquiryButton from "@/components/lead/EnquiryButton";
+import { TN_MDS_FEE_SOURCE } from '@/data/tnMdsFees';
+
+// 2026-12-09 (Dental Medium top 30): the State's MDS fee notice, read that day. One page, one notice:
+// amounts by minority / non-minority college, quota and clinical / para-clinical speciality - NOT
+// college-wise. The amounts stay in the PDF (user's choice 2026-12-09: "Amount illa, answer + PDF link").
+const TN_MDS_FEE_NOTICE = {
+  number: 'Notification No.1152/SCS1(1)/2026',
+  dated: '28.08.2026',
+  url: 'https://tnmedicalselection.net/news/30082026222317.pdf',
+  checkedOn: '9 December 2026',
+} as const;
 
 // FAQ data — shared between FAQPage schema and rendered FAQ section
 const mdsFAQs = [
@@ -52,6 +63,20 @@ const mdsFAQs = [
     question: "What is the MDS course fees in Tamil Nadu?",
     answer:
       "Tamil Nadu’s MDS prospectuses for 2026-27 put the fee in Government Institutions at As Per Government Norm. For self-financing colleges, on government-quota and management or NRI seats alike, the prospectuses state the tuition is fixed by the Committee on Fixation of Fees in respect of Self-Financing Professional Colleges and publish no figure; the amounts for self-financing colleges were published separately in the Selection Committee’s MDS fee structure notice for 2026-27 (Notification No.1152/SCS1(1)/2026, dated 28.08.2026). Security deposits: As Per Government Norm for government colleges and for government-quota seats in self-financing colleges, and ₹2,00,000 for management quota. Source: Selection Committee, Directorate of Medical Education and Research, MDS Prospectus 2026-2027.",
+  },
+  {
+    // 2026-12-09: "mds management quota fees in tamilnadu" (50 mobile impr @ 1.86) and "mds management
+    // quota fees" (20 @ 4.40) had no question of their own. No amount here (user's choice 2026-12-09).
+    question: "What is the MDS management quota fee in Tamil Nadu for 2026-27?",
+    answer:
+      "In Tamil Nadu's self-financing dental colleges, the 2026-27 MDS management-quota fee (including NRI seats) is fixed by the Fee Fixation Committee. The Selection Committee published the amounts in its MDS fee structure notice, Notification No.1152/SCS1(1)/2026 dated 28.08.2026: they differ between minority and non-minority colleges and between clinical and para-clinical specialities, not college by college. The notice is linked on this page as a PDF, and JKKN Dental College's own MDS fee is on its fee structure page.",
+  },
+  {
+    // 2026-12-09: "mds self financing fees in tamilnadu pdf" (15 @ 2.27), "mds fees structure in tamilnadu"
+    // (44 @ 3.66), "mds fees structure" (27 @ 3.74), "fee structure for mds in private colleges" (12 @ 3.92).
+    question: "Where is the MDS fee structure for Tamil Nadu private colleges (PDF)?",
+    answer:
+      "The official MDS fee structure for 2026-27 is the Selection Committee's one-page notice, Notification No.1152/SCS1(1)/2026 dated 28.08.2026, published as a PDF on tnmedicalselection.net. It covers self-financing (private) dental colleges, for government-quota and management-quota seats, separately for minority and non-minority colleges and for clinical and para-clinical MDS. Government dental colleges charge As Per Government Norm. The fee rules for each quota are in the two MDS prospectuses for 2026-27, issued under G.O.(D) No.665 and No.663.",
   },
   {
     question: "Which are the top MDS dental colleges in Tamil Nadu?",
@@ -265,6 +290,72 @@ export default function MDSProgram() {
         <div className="max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7">
           <h2 className="mb-4 text-xl lg:text-2xl font-bold text-[#032816] leading-snug">Get the MDS fee and seat details</h2>
           <DentalEnquiryForm sourcePage="mds-top" compact bare />
+        </div>
+      </section>
+
+      {/* 2026-12-09 (Dental Medium top 30): 10 MDS fee searches land on this page at positions 1.9-7.9
+          (GSC mobile 2026-08-25..11-23) - management quota, fee structure, private / self-financing fees,
+          "pdf". Their answer sat only in the FAQ near the bottom, and the State's fee notice was the last
+          button on the page. This block answers them right after the short form: who fixes each fee and
+          where the official figure is. No amounts (user's choice 2026-12-09); JKKN's own fee stays in the
+          hero and on /fees-structure/. */}
+      <section id="mds-fee-structure" className="bg-white py-10 sm:py-14 px-4">
+        <div className="max-w-5xl mx-auto">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#0b6d41] mb-3 leading-snug">
+            MDS fee structure in Tamil Nadu 2026-27 &mdash; government, self-financing and management quota
+          </h2>
+          <p className="mds-direct-answer text-gray-700 text-sm sm:text-base leading-relaxed mb-6 max-w-3xl">
+            MDS fees in Tamil Nadu for 2026-27 depend on the college and the quota. In government dental
+            colleges the fee is As Per Government Norm. In self-financing (private) dental colleges, the
+            fee for government-quota seats and for management-quota seats (including NRI) is fixed by the
+            Fee Fixation Committee, and the Selection Committee published the amounts in its MDS fee
+            structure notice, {TN_MDS_FEE_NOTICE.number} dated {TN_MDS_FEE_NOTICE.dated}. The notice
+            gives one set of amounts for minority colleges and one for non-minority colleges, each split
+            by quota and by clinical or para-clinical speciality.
+          </p>
+          <div className="overflow-x-auto rounded-xl border border-gray-200">
+            <table className="min-w-full text-xs sm:text-sm">
+              <caption className="sr-only">Who fixes the MDS fee in Tamil Nadu for 2026-27, and where it is published</caption>
+              <thead>
+                <tr className="bg-[#0b6d41] text-white text-left">
+                  <th scope="col" className="px-3 py-2.5 font-semibold">College and seat</th>
+                  <th scope="col" className="px-3 py-2.5 font-semibold">MDS fee 2026-27</th>
+                  <th scope="col" className="px-3 py-2.5 font-semibold">Where it is published</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr className="border-b border-gray-200">
+                  <th scope="row" className="px-3 py-2.5 text-left font-semibold text-gray-900">Government dental colleges</th>
+                  <td className="px-3 py-2.5 text-gray-700">As Per Government Norm</td>
+                  <td className="px-3 py-2.5 text-gray-700">MDS prospectus 2026-27, government quota ({TN_MDS_FEE_SOURCE.gq.order.split(',')[0]})</td>
+                </tr>
+                <tr className="border-b border-gray-200 bg-gray-50">
+                  <th scope="row" className="px-3 py-2.5 text-left font-semibold text-gray-900">Self-financing colleges &mdash; government quota</th>
+                  <td className="px-3 py-2.5 text-gray-700">Fixed by the Fee Fixation Committee</td>
+                  <td className="px-3 py-2.5 text-gray-700">{TN_MDS_FEE_NOTICE.number}, {TN_MDS_FEE_NOTICE.dated}</td>
+                </tr>
+                <tr>
+                  <th scope="row" className="px-3 py-2.5 text-left font-semibold text-gray-900">Self-financing colleges &mdash; management quota, incl. NRI</th>
+                  <td className="px-3 py-2.5 text-gray-700">Fixed by the Fee Fixation Committee</td>
+                  <td className="px-3 py-2.5 text-gray-700">{TN_MDS_FEE_NOTICE.number}, {TN_MDS_FEE_NOTICE.dated}</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div className="mt-5 flex flex-col sm:flex-row sm:flex-wrap gap-3">
+            <a href={TN_MDS_FEE_NOTICE.url} target="_blank" rel="noopener noreferrer"
+               className="inline-flex items-center justify-center min-h-[44px] bg-[#0b6d41] hover:bg-[#085032] text-white font-semibold px-5 py-3 rounded-full text-sm sm:text-base transition-colors">
+              MDS fee structure 2026-27 &mdash; official notice (PDF)
+            </a>
+            <a href="/fees-structure/"
+               className="inline-flex items-center justify-center min-h-[44px] border-2 border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white font-semibold px-5 py-3 rounded-full text-sm sm:text-base transition-colors">
+              JKKN Dental College fee structure
+            </a>
+          </div>
+          <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            Source: {TN_MDS_FEE_SOURCE.authority}. Notice read {TN_MDS_FEE_NOTICE.checkedOn}; it says the
+            fees are subject to change by the Fee Fixation Committee.
+          </p>
         </div>
       </section>
 
