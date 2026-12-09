@@ -28,6 +28,14 @@ export default function BDSProgram() {
                 a: 'The Bachelor of Dental Surgery (BDS) program at JKKN Dental College is a 5-year course. This includes 4 years of academic study covering pre-clinical, para-clinical, and clinical subjects, followed by 1 year of compulsory rotating internship where learners gain hands-on clinical experience across all 9 departments.'
               },
               {
+                // 2026-12-09 info FAQ (GL6-406): "bds 1st year subjects" (8 mobile impr @ 7.75), "bds subjects 1st
+                // year", "bds first year syllabus" - Part1 report info list. Same six subjects as this page's
+                // own First Year curriculum tab.
+                q: 'What are the BDS 1st year subjects?',
+                voice: 'BDS first year-la enna subjects?',
+                a: 'In the BDS curriculum at JKKN Dental College, the first year covers six pre-clinical subjects: General Human Anatomy, General Human Physiology, Biochemistry, Dental Anatomy & Histology, Dental Materials and Pre-Clinical Prosthodontics. They build the base for the clinical years; the year-wise list is in the curriculum section of this page.'
+              },
+              {
                 q: 'What is the eligibility criteria for BDS admission?',
                 a: 'Candidates must have completed 10+2 with Physics, Chemistry, and Biology as mandatory subjects with a minimum of 50% aggregate marks (40% for reserved categories). Additionally, candidates must qualify NEET-UG and be at least 17 years old as on 31st December of the admission year. Indian nationals and NRI/Foreign nationals are eligible as per NDC guidelines.'
               },
@@ -36,7 +44,9 @@ export default function BDSProgram() {
                 a: 'Yes, the BDS program at JKKN Dental College is fully approved by the National Dental Commission (NDC), formerly the Dental Council of India. The college is recognized by the Government of Tamil Nadu and affiliated with the Tamil Nadu Dr. M.G.R. Medical University, Chennai. JKKN is also NAAC Accredited (A), ensuring quality standards in dental education.'
               },
               {
-                q: 'What are the career opportunities after completing BDS?',
+                // 2026-12-09 (GL6-406): "bds scope" (10 @ 10.3), "what after bds" (7 @ 46.4) - question now names them.
+                q: 'What is the scope after BDS: career options and further study?',
+                voice: 'BDS mudichaa apram enna pannalam?',
                 a: 'BDS graduates from JKKN have diverse career paths including private dental practice, government dental hospitals, corporate dental chains like Clove Dental and Dental Planet, MDS specialization (5 options available at JKKN), research and academics, armed forces dental corps, dental product industry, and public health dentistry. In the 2024-25 batch, 93 of 99 graduates were placed or in higher studies (JKKN NIRF 2026 data). Practising abroad needs the dental licensing exam of that country.'
               },
               {
@@ -1429,7 +1439,14 @@ export default function BDSProgram() {
             {bdsPageFaqs.map((faq, idx) => (
               <details key={idx} className="group border-2 border-gray-200 rounded-xl overflow-hidden bg-white">
                 <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-[#0b6d41] text-lg hover:bg-green-50 transition-colors duration-300">
-                  {faq.q}
+                  {/* 2026-12-09: spoken Tanglish form under the question (user's AEO rule); visible only,
+                      faqPageSchema reads q / a. */}
+                  <span className="flex flex-col">
+                    {faq.q}
+                    {'voice' in faq && faq.voice ? (
+                      <span className="mt-1 text-sm font-normal text-gray-500">Also asked: {faq.voice}</span>
+                    ) : null}
+                  </span>
                   <svg className="w-5 h-5 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180 flex-shrink-0 ml-4" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                   </svg>
