@@ -72,14 +72,25 @@ export default function DentalCollegesInTamilNadu() {
         'Twenty-two dental colleges in Tamil Nadu affiliated to The Tamil Nadu Dr. M.G.R. Medical University are listed on this page for 2025-26, holding 2,100 sanctioned BDS seats between them. Three are government colleges with 250 seats and nineteen are self-financing with 1,850. Deemed-to-be universities such as Saveetha and SRM award their own degrees and are not in the university matrix, so a larger number quoted elsewhere is usually counting both sets without saying so.',
     },
     {
-      question: 'Which are the government dental colleges in Tamil Nadu?',
+      // 2026-12-09 (Dental Medium top 30): "how many government dental colleges in tamilnadu" (43 mobile
+      // impr @ 4.70) and "govt dental colleges in tamilnadu" (32 @ 8.38) ask HOW MANY; the question now
+      // says it. The answer already opened with the number.
+      question: 'How many government dental colleges are there in Tamil Nadu?',
       answer:
         'Three: Tamil Nadu Government Dental College, Chennai with 100 BDS seats; Government Dental College & Hospital, Cuddalore with 100; and Government Dental College, Pudukottai with 50. Together they hold 250 of the 2,100 sanctioned BDS seats listed here, which is why government-quota cutoffs are so much higher than private ones.',
     },
     {
+      // 2026-12-09: "total bds seats in tamilnadu" (30 @ 4.43) - the answer now leads with the total and
+      // its split. TNMGRMU's seat-matrix pages still listed nothing newer than 2025-26 on 2026-12-09.
       question: 'How many BDS seats are there in Tamil Nadu?',
       answer:
-        'There are 2,100 sanctioned BDS seats across the 22 affiliated colleges listed on this page for the 2025-26 academic year. Most colleges are sanctioned 100 seats each; Government Dental College Pudukottai and Sree Mookambika Institute of Dental Sciences are sanctioned 50 each.',
+        `Tamil Nadu has a total of ${TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for 2025-26 in the ${TN_BDS_TOTALS.colleges} affiliated colleges listed on this page: ${TN_BDS_TOTALS.governmentSeats} in the ${TN_BDS_TOTALS.governmentColleges} government colleges and ${TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} in the ${TN_BDS_TOTALS.selfFinancingColleges} self-financing colleges. Most colleges are sanctioned 100 seats each; Government Dental College Pudukottai and Sree Mookambika Institute of Dental Sciences are sanctioned 50 each. The university had not published a 2026-27 BDS seat matrix when this page was last checked on 9 December 2026.`,
+    },
+    {
+      // 2026-12-09: "deemed dental colleges in tamilnadu" (37 @ 5.70) had no question of its own.
+      question: 'Which are the deemed dental colleges in Tamil Nadu?',
+      answer:
+        'Deemed-to-be universities with dental colleges in Tamil Nadu include Saveetha, SRM, Sri Ramachandra, Meenakshi Ammal, Sathyabama, Bharath, Sree Balaji and Vinayaka Mission’s. They award their own degrees, so they are not in The Tamil Nadu Dr. M.G.R. Medical University’s matrix of affiliated colleges, and this page gives no seat count for them because that document carries none.',
     },
     {
       question: 'Which dental colleges are near Erode, Salem and Namakkal?',
@@ -310,9 +321,10 @@ export default function DentalCollegesInTamilNadu() {
           {/* The deemed universities. They are NOT in the university's matrix, so no seat count
               is published for them here - inventing one to look complete is the exact failure
               this page exists to correct. */}
-          <div className="mt-10 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
+          <div id="deemed" className="mt-10 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
+            {/* 2026-12-09: heading names the search ("deemed dental colleges in tamilnadu", 37 @ 5.70). */}
             <h2 className="text-lg sm:text-xl font-bold text-[#0b6d41] mb-2">
-              The deemed universities, and why they are not in the table
+              Deemed dental colleges in Tamil Nadu, and why they are not in the table
             </h2>
             <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-3">
               Several well-known Tamil Nadu dental institutions are deemed-to-be universities.
@@ -377,7 +389,9 @@ export default function DentalCollegesInTamilNadu() {
             here is a BDS college. They hold{' '}
             {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for{' '}
             {TN_BDS_SOURCE.academicYear}, and the table above lists all of them with location,
-            type, minority status and intake.
+            type, minority status and intake. A BDS college is a dental college, not a medical
+            college: MBBS is taught in medical colleges and BDS in dental colleges, though both are
+            entered through NEET UG.
           </p>
 
           <div className="grid sm:grid-cols-3 gap-4">
@@ -481,6 +495,40 @@ export default function DentalCollegesInTamilNadu() {
               >
                 BDS cut off 2026 for government and private colleges &rarr;
               </Link>
+            </p>
+          </div>
+
+          {/* 2026-12-09 (Dental Medium top 30): "private dental colleges in tamilnadu" (39 mobile impr @ 12.13,
+              page 2) and "self financing dental colleges in tamilnadu" (27 @ 5.85) had no heading - the
+              answer sat in a stat card and an FAQ. Same shape as the government block above; names and
+              seats from the university matrix, no fee figure (fees: Fee Committee, see the FAQ). */}
+          <div id="self-financing" className="mt-8 rounded-xl border border-gray-200 bg-white p-5 sm:p-6">
+            <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
+              Private (self-financing) dental colleges in Tamil Nadu &mdash;{' '}
+              {TN_BDS_TOTALS.selfFinancingColleges} colleges,{' '}
+              {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} BDS seats
+            </h2>
+            <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+              Tamil Nadu has {TN_BDS_TOTALS.selfFinancingColleges} self-financing dental colleges
+              affiliated to {TN_BDS_SOURCE.authority} &mdash; the colleges most people mean by private
+              dental colleges. Together they hold{' '}
+              {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} of the{' '}
+              {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for{' '}
+              {TN_BDS_SOURCE.academicYear}, split between government-quota and management-quota seats.
+              Deemed-to-be universities are private too, but they are not in this list.
+            </p>
+            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-gray-800">
+              {TN_BDS_COLLEGES.filter((c) => c.kind === 'Self-financing')
+                .sort((a, b) => a.name.localeCompare(b.name))
+                .map((c) => (
+                  <li key={c.code} className={c.code === JKKN_BDS_CODE ? 'font-semibold text-[#0b6d41]' : undefined}>
+                    {c.name}, {c.location} &mdash; {c.intake} seats{c.minority ? ' (minority)' : ''}
+                  </li>
+                ))}
+            </ul>
+            <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+              Source: {TN_BDS_SOURCE.authority}, {TN_BDS_SOURCE.document}. Retrieved{' '}
+              {TN_BDS_SOURCE.retrieved}.
             </p>
           </div>
 
