@@ -35,6 +35,15 @@ const mdsFAQs = [
       "MDS (Master of Dental Surgery) is a 3-year postgraduate dental program that provides specialized training in specific areas of dentistry. It is the highest clinical degree in dental sciences, preparing graduates for specialized practice, academic careers, and advanced research in their chosen field.",
   },
   {
+    // 2026-12-09 info FAQ (GL6-406): "how many years is mds course in india" (4 mobile impr @ 4), "mds course
+    // duration" (1 @ 3) - Part1 report info list. Google's page for "mds how many years" is the MDS three-years
+    // blog (desktop #3, 2026-12-09), which already answers it; this states the number on the course page too.
+    question: "How many years is the MDS course?",
+    voice: "MDS evlo varusham padikkanum?",
+    answer:
+      "MDS is a 3-year full-time postgraduate course in India, taken after BDS. BDS itself takes 5 years including the 1-year compulsory internship, so BDS and MDS together take 8 years. At JKKN Dental College the 3-year MDS runs in 5 specialities with 18 seats.",
+  },
+  {
     question: "What MDS specializations are available at JKKN?",
     answer:
       "JKKN Dental College offers 5 NDC-permitted MDS specializations: Endodontics (Conservative Dentistry), Prosthodontics (Crown & Bridge), Periodontics (Oral Implantology), Oral Medicine & Radiology, and Orthodontics (Dentofacial Orthopedics). A total of 18 seats are available annually across all specializations.",
@@ -68,6 +77,7 @@ const mdsFAQs = [
     // 2026-12-09: "mds management quota fees in tamilnadu" (50 mobile impr @ 1.86) and "mds management
     // quota fees" (20 @ 4.40) had no question of their own. No amount here (user's choice 2026-12-09).
     question: "What is the MDS management quota fee in Tamil Nadu for 2026-27?",
+    voice: "MDS management quota fees evlo?",
     answer:
       "In Tamil Nadu's self-financing dental colleges, the 2026-27 MDS management-quota fee (including NRI seats) is fixed by the Fee Fixation Committee. The Selection Committee published the amounts in its MDS fee structure notice, Notification No.1152/SCS1(1)/2026 dated 28.08.2026: they differ between minority and non-minority colleges and between clinical and para-clinical specialities, not college by college. The notice is linked on this page as a PDF, and JKKN Dental College's own MDS fee is on its fee structure page.",
   },
@@ -75,6 +85,7 @@ const mdsFAQs = [
     // 2026-12-09: "mds self financing fees in tamilnadu pdf" (15 @ 2.27), "mds fees structure in tamilnadu"
     // (44 @ 3.66), "mds fees structure" (27 @ 3.74), "fee structure for mds in private colleges" (12 @ 3.92).
     question: "Where is the MDS fee structure for Tamil Nadu private colleges (PDF)?",
+    voice: "MDS fees structure PDF enga kidaikkum?",
     answer:
       "The official MDS fee structure for 2026-27 is the Selection Committee's one-page notice, Notification No.1152/SCS1(1)/2026 dated 28.08.2026, published as a PDF on tnmedicalselection.net. It covers self-financing (private) dental colleges, for government-quota and management-quota seats, separately for minority and non-minority colleges and for clinical and para-clinical MDS. Government dental colleges charge As Per Government Norm. The fee rules for each quota are in the two MDS prospectuses for 2026-27, issued under G.O.(D) No.665 and No.663.",
   },
@@ -952,7 +963,14 @@ export default function MDSProgram() {
                 className="group border-2 border-gray-200 rounded-xl overflow-hidden bg-white"
               >
                 <summary className="flex items-center justify-between cursor-pointer p-6 font-bold text-[#0b6d41] text-lg hover:bg-[#FBFBEE] transition-colors duration-300">
-                  {faq.question}
+                  {/* 2026-12-09: the spoken Tanglish form sits under the question (user's AEO rule) - visible
+                      text only, never in the FAQPage JSON-LD (generateFAQSchema reads question / answer). */}
+                  <span className="flex flex-col">
+                    {faq.question}
+                    {'voice' in faq && faq.voice ? (
+                      <span className="mt-1 text-sm font-normal text-gray-500">Also asked: {faq.voice}</span>
+                    ) : null}
+                  </span>
                   <svg
                     className="w-5 h-5 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180 flex-shrink-0 ml-4"
                     fill="currentColor"
