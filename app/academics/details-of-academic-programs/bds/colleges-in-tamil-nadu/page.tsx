@@ -123,6 +123,14 @@ export default function DentalCollegesInTamilNadu() {
         'Twenty-two, and they are the same twenty-two dental colleges listed above. BDS is the only undergraduate dental degree recognised in India, so every affiliated dental college in Tamil Nadu is a BDS college \u2014 the two phrases describe one list. Between them they are sanctioned 2,100 BDS seats for 2025-26.',
     },
     {
+      // 2026-12-10 (Dental Medium, file data): "tamilnadu dental college list" (16 @ 9.31), "tamilnadu bds
+      // college list" (10 @ 8.60), "list of dental colleges in tamilnadu pdf" (6 @ 10.67) - no question said
+      // "list" or "PDF". The PDF link was opened on 2026-12-10 (200, application/pdf).
+      question: 'Is there a list of dental colleges in Tamil Nadu as a PDF?',
+      voice: 'Tamil Nadu dental college list PDF enga kidaikkum?',
+      answer: `Yes. The official list is ${TN_BDS_SOURCE.authority}'s sanctioned BDS intake for ${TN_BDS_SOURCE.academicYear}, published as a PDF on tnmgrmu.ac.in. It names all ${TN_BDS_TOTALS.colleges} affiliated dental colleges and their seats, and the table on this page lists the same ${TN_BDS_TOTALS.colleges} with location, type and minority status. Deemed universities are not in it.`,
+    },
+    {
       question: 'Which are the private (self-financing) dental colleges in Tamil Nadu?',
       voice: 'Tamil Nadu-la private dental colleges edhu edhu?',
       answer:
@@ -135,6 +143,14 @@ export default function DentalCollegesInTamilNadu() {
       voice: 'Private college-la BDS fees evlo?',
       answer:
         'In every self-financing (private) dental college in Tamil Nadu, the Government Quota fee is As Per Government Norm: one fee for all of them, fixed by the Fee Committee and confirmed at counselling. In government dental colleges the fee is As Per Government Norm. Management Quota fees are also fixed by the Fee Committee but differ by college; at JKKN Dental College they are Rs. 4,50,000 a year for day scholars and Rs. 5,50,000 a year with hostel for 2026-27. Source: DME Selection Committee prospectus 2025-26 (G.O.(D) No.601, 05-06-2025).',
+    },
+    {
+      // 2026-12-10 (Dental Medium, file data): "private dental colleges in tamilnadu with low fees" (22 @ 9.91).
+      // No amounts here: the fee answer above carries the sourced figures.
+      question: 'Which private dental college in Tamil Nadu has the lowest fees?',
+      voice: 'Tamil Nadu-la fees kammiyana private dental college edhu?',
+      answer:
+        'On a government-quota seat, no private dental college in Tamil Nadu is cheaper than another: every self-financing college charges the same Government Quota fee, As Per Government Norm, fixed by the Fee Committee. Only management-quota fees differ by college, so compare each college’s published figure; JKKN Dental College’s is in the answer above.',
     },
     {
       question: 'Which are the best or top dental colleges in Tamil Nadu?',
