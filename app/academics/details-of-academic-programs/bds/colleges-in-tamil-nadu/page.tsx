@@ -65,9 +65,12 @@ export default function DentalCollegesInTamilNadu() {
     `${TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')}. Deemed universities award ` +
     `their own degrees and are counted separately.`;
 
+  // 2026-12-10 (AEO rule): every FAQ shows its spoken Tanglish form under the question as "Also asked".
+  // Visible only - generateFAQSchema maps question + answer, so voice never reaches the JSON-LD.
   const faqs = [
     {
       question: 'How many dental colleges are there in Tamil Nadu?',
+      voice: 'Tamil Nadu-la evlo dental college irukku?',
       answer:
         'Twenty-two dental colleges in Tamil Nadu affiliated to The Tamil Nadu Dr. M.G.R. Medical University are listed on this page for 2025-26, holding 2,100 sanctioned BDS seats between them. Three are government colleges with 250 seats and nineteen are self-financing with 1,850. Deemed-to-be universities such as Saveetha and SRM award their own degrees and are not in the university matrix, so a larger number quoted elsewhere is usually counting both sets without saying so.',
     },
@@ -76,6 +79,7 @@ export default function DentalCollegesInTamilNadu() {
       // impr @ 4.70) and "govt dental colleges in tamilnadu" (32 @ 8.38) ask HOW MANY; the question now
       // says it. The answer already opened with the number.
       question: 'How many government dental colleges are there in Tamil Nadu?',
+      voice: 'Tamil Nadu-la evlo govt dental college irukku?',
       answer:
         'Three: Tamil Nadu Government Dental College, Chennai with 100 BDS seats; Government Dental College & Hospital, Cuddalore with 100; and Government Dental College, Pudukottai with 50. Together they hold 250 of the 2,100 sanctioned BDS seats listed here, which is why government-quota cutoffs are so much higher than private ones.',
     },
@@ -83,37 +87,44 @@ export default function DentalCollegesInTamilNadu() {
       // 2026-12-09: "total bds seats in tamilnadu" (30 @ 4.43) - the answer now leads with the total and
       // its split. TNMGRMU's seat-matrix pages still listed nothing newer than 2025-26 on 2026-12-09.
       question: 'How many BDS seats are there in Tamil Nadu?',
+      voice: 'Tamil Nadu-la motham evlo BDS seats?',
       answer:
         `Tamil Nadu has a total of ${TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for 2025-26 in the ${TN_BDS_TOTALS.colleges} affiliated colleges listed on this page: ${TN_BDS_TOTALS.governmentSeats} in the ${TN_BDS_TOTALS.governmentColleges} government colleges and ${TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} in the ${TN_BDS_TOTALS.selfFinancingColleges} self-financing colleges. Most colleges are sanctioned 100 seats each; Government Dental College Pudukottai and Sree Mookambika Institute of Dental Sciences are sanctioned 50 each. The university had not published a 2026-27 BDS seat matrix when this page was last checked on 9 December 2026.`,
     },
     {
       // 2026-12-09: "deemed dental colleges in tamilnadu" (37 @ 5.70) had no question of its own.
       question: 'Which are the deemed dental colleges in Tamil Nadu?',
+      voice: 'Tamil Nadu-la deemed dental colleges edhu edhu?',
       answer:
         'Deemed-to-be universities with dental colleges in Tamil Nadu include Saveetha, SRM, Sri Ramachandra, Meenakshi Ammal, Sathyabama, Bharath, Sree Balaji and Vinayaka Mission’s. They award their own degrees, so they are not in The Tamil Nadu Dr. M.G.R. Medical University’s matrix of affiliated colleges, and this page gives no seat count for them because that document carries none.',
     },
     {
       question: 'Which dental colleges are near Erode, Salem and Namakkal?',
+      voice: 'Erode, Salem, Namakkal pakkathula dental college edhu?',
       answer:
         'Three of the 22 affiliated colleges listed here sit in the Kongu belt: JKKN Dental College & Hospital at Komarapalayam in Namakkal district, K.S.R. Institute of Dental Science & Research at Tiruchengode, and Vivekanandha Dental College for Women at Elayampalayam. Each is sanctioned 100 BDS seats.',
     },
     {
       question: 'What does minority status mean on this list?',
+      voice: 'Minority college-na enna artham?',
       answer:
         'A minority institution reserves a share of its seats for the community it was founded to serve, which changes how its management quota is filled. Eight of the 22 affiliated colleges listed here carry minority status in the university document, including JKKN. It does not affect the sanctioned intake or the NEET requirement.',
     },
     {
       question: 'How do I get admission to a dental college in Tamil Nadu?',
+      voice: 'Tamil Nadu dental college-la admission eppadi kidaikkum?',
       answer:
         'Through NEET UG. Candidates qualify the national entrance exam, then take part in Tamil Nadu state counselling for government-quota seats or institutional counselling for management-quota seats. Seats are allotted on NEET rank, category and availability, and the BDS course runs five years including a compulsory rotatory internship.',
     },
     {
       question: 'How many BDS colleges are there in Tamil Nadu (Tamilnadu)?',
+      voice: 'Tamilnadu-la evlo BDS college irukku?',
       answer:
         'Twenty-two, and they are the same twenty-two dental colleges listed above. BDS is the only undergraduate dental degree recognised in India, so every affiliated dental college in Tamil Nadu is a BDS college \u2014 the two phrases describe one list. Between them they are sanctioned 2,100 BDS seats for 2025-26.',
     },
     {
       question: 'Which are the private (self-financing) dental colleges in Tamil Nadu?',
+      voice: 'Tamil Nadu-la private dental colleges edhu edhu?',
       answer:
         'Nineteen of the twenty-two affiliated colleges listed here are self-financing, which is what most people mean by private, and they hold 1,850 of the 2,100 sanctioned BDS seats: ' +
         TN_BDS_COLLEGES.filter((c) => c.kind === 'Self-financing').map((c) => c.name).join('; ') +
@@ -121,11 +132,13 @@ export default function DentalCollegesInTamilNadu() {
     },
     {
       question: 'What is the BDS fee structure in private colleges in Tamilnadu?',
+      voice: 'Private college-la BDS fees evlo?',
       answer:
         'In every self-financing (private) dental college in Tamil Nadu, the Government Quota fee is As Per Government Norm: one fee for all of them, fixed by the Fee Committee and confirmed at counselling. In government dental colleges the fee is As Per Government Norm. Management Quota fees are also fixed by the Fee Committee but differ by college; at JKKN Dental College they are Rs. 4,50,000 a year for day scholars and Rs. 5,50,000 a year with hostel for 2026-27. Source: DME Selection Committee prospectus 2025-26 (G.O.(D) No.601, 05-06-2025).',
     },
     {
       question: 'Which are the best or top dental colleges in Tamil Nadu?',
+      voice: 'Tamil Nadu-la best dental college edhu?',
       answer:
         'The only published ranking is NIRF, the Ministry of Education\u2019s national framework. Its 2025 dental ranking places nine Tamil Nadu institutions in the national top 40: Saveetha (2), SRM Dental College (8), Sri Ramachandra (13), Amrita Coimbatore (14), Meenakshi (16), Sree Balaji (27), Dr. M.G.R. Educational and Research Institute (30), Chettinad (32) and SRM Kattankulathur (39). NIRF ranks only the institutions that take part, so it is not a list of all 22 affiliated colleges and JKKN is not in it. ' +
         'The Tamil Nadu Dr. M.G.R. Medical University publishes sanctioned intake, not a merit order. No published source ranks all 22 affiliated colleges listed here, which is why a state-wide \u201ctop 10\u201d is an opinion. What the university document does let you compare is factual: whether a college is government or self-financing, how many BDS seats it is sanctioned, where it is, and whether it carries minority status \u2014 all four are in the table above.',
@@ -601,6 +614,9 @@ export default function DentalCollegesInTamilNadu() {
                 <h3 className="font-semibold text-gray-900 text-base sm:text-lg mb-1.5">
                   {f.question}
                 </h3>
+                {f.voice ? (
+                  <p className="text-sm text-gray-500 mb-1.5">Also asked: {f.voice}</p>
+                ) : null}
                 <p className="faq-answer text-gray-700 text-sm sm:text-base leading-relaxed">
                   {f.answer}
                 </p>
