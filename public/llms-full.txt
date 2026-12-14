@@ -36,12 +36,12 @@
 
 ### Distance to Major Cities (by road)
 - Erode: ~22 km
-- Salem: ~58 km
-- Namakkal town: ~66 km
+- Salem: ~60 km
+- Namakkal town: ~65 km
 - Tiruppur: ~67 km
 - Coimbatore: ~105 km
 
-Note: the college is in Namakkal DISTRICT but about 66 km from Namakkal town.
+Note: the college is in Namakkal DISTRICT but about 65 km from Namakkal town.
 The nearest town is Komarapalayam, about 3 km away.
 
 ## Accreditation, Approvals & Affiliation
