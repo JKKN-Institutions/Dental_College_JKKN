@@ -5,6 +5,7 @@ import { Clock, Calendar, Tag, MessageSquare, Send, Check, Loader2, ChevronUp, C
 import { createClient } from '@/lib/supabase/client';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
 import type { InlineCta } from '@/lib/blog-inline-cta';
+import { quickAnswerFor } from '@/lib/blog/campus-quick-answer';
 
 // ── Types ──────────────────────────────────────────────────────────────────
 interface Post {
@@ -104,6 +105,7 @@ export default function CampusBlogContent({
   const [commentError, setCommentError] = useState<string | null>(null);
 
   const tags = parseTags(post.tags);
+  const quickAnswer = quickAnswerFor(post.slug, post.excerpt);
   const date = formatDate(post.published_at ?? post.created_at);
   const readMins = post.read_time
     ? post.read_time.replace(/[^0-9]/g, '') || '5'
@@ -206,7 +208,13 @@ export default function CampusBlogContent({
         {post.excerpt && (
           <div className="bg-white border-l-4 border-[#0b6d41] rounded-r-xl p-5 mb-10 shadow-sm">
             <p className="text-[#0b6d41] text-xs font-bold uppercase tracking-wider mb-2">Quick Answer</p>
+            {quickAnswer && (
+              <h2 className="text-[#032816] text-base font-semibold mb-2">{quickAnswer.question}</h2>
+            )}
             <p className="text-gray-700 text-sm leading-relaxed">{post.excerpt}</p>
+            {quickAnswer && (
+              <p className="text-gray-500 text-xs italic mt-2">Also asked: {quickAnswer.voiceTanglish}</p>
+            )}
           </div>
         )}
 

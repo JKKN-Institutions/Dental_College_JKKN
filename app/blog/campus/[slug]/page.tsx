@@ -6,10 +6,11 @@ import Footer from '@/components/Footer';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import CampusBlogContent from './CampusBlogContent';
 import StructuredData from '@/components/StructuredData';
-import { generateSpeakableWebPageSchema } from '@/lib/metadata';
+import { generateFAQSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import { dentalOrgRef, DENTAL_LOGO_URL } from '@/lib/schema/organization';
 import { renderBlogBody } from '@/lib/blog-render';
 import { inlineCtaFor } from '@/lib/blog-inline-cta';
+import { quickAnswerFor } from '@/lib/blog/campus-quick-answer';
 import { blogFromMyJkkn, blogSiteKey, getPost, listPosts } from '@/lib/blog/myjkkn';
 import { MYJKKN_URL } from '@/lib/careers/config';
 
@@ -150,6 +151,9 @@ async function MyJkknBlogPost({ slug, previewToken }: { slug: string; previewTok
     speakableCssSelectors: ['h1', '.hero-description', 'article p'],
   });
 
+  // Only a post listed in lib/blog/campus-quick-answer.ts, and only when its excerpt is an answer.
+  const quickAnswer = quickAnswerFor(post.slug, post.excerpt);
+
   // Same BlogPosting as the page below; every value is a field written in MyJKKN.
   const blogPostingSchema = {
     "@context": "https://schema.org",
@@ -184,6 +188,7 @@ async function MyJkknBlogPost({ slug, previewToken }: { slug: string; previewTok
           <StructuredData data={breadcrumbSchema} />
           <StructuredData data={speakableSchema} />
           <StructuredData data={blogPostingSchema} />
+          {quickAnswer && <StructuredData data={generateFAQSchema([quickAnswer])} />}
         </>
       )}
       <Header />
