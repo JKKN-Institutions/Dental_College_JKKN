@@ -1,5 +1,6 @@
 import { cache } from 'react';
 import { MYJKKN_URL } from '@/lib/careers/config';
+import { withAdmissionYear } from '@/lib/blog/admission-year';
 
 /**
  * Blog posts read from MyJKKN (Website Blog) instead of this site's own
@@ -84,23 +85,24 @@ export interface SiteComment {
 
 function toSitePost(p: ApiPost): SitePost {
   const when = p.published_at ?? p.updated_at;
+  const fix = <T extends string | null | undefined>(text: T): T => withAdmissionYear(p.slug, text);
   return {
     id: p.id,
-    title: p.title,
+    title: fix(p.title),
     slug: p.slug,
     category: p.category?.name ?? null,
     author_name: p.author_name,
     cover_image_url: p.cover_image?.url ?? null,
-    excerpt: p.excerpt,
+    excerpt: fix(p.excerpt),
     published_at: p.published_at,
     created_at: when,
     updated_at: p.updated_at,
     tags: p.tags.length ? p.tags.join(', ') : null,
     read_time: p.read_time_minutes ? `${p.read_time_minutes} min read` : null,
-    content: p.content_html ?? '',
+    content: fix(p.content_html ?? ''),
     sections: null,
     allow_comments: p.allow_comments,
-    seo: p.seo,
+    seo: { ...p.seo, title: fix(p.seo.title), description: fix(p.seo.description) },
   };
 }
 
