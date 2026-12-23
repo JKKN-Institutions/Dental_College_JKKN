@@ -401,8 +401,8 @@ function EnquiryDialog({
               className="col-start-1 row-start-1 md:row-span-2 self-start md:self-center block rounded-lg overflow-hidden shadow-lg"
             >
               <Image
-                src="/images/dental-pop-up-poster.webp"
-                alt="JKKN Dental College Admission 2026"
+                src="/images/dental-pop-up-poster-2027-28.webp"
+                alt="JKKN Dental College Admissions 2027-28"
                 width={500}
                 height={700}
                 className="w-full h-auto"

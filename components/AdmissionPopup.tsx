@@ -92,8 +92,8 @@ export default function AdmissionPopup() {
           rel="noopener noreferrer"
         >
           <Image
-            src="/images/dental-pop-up-poster.webp"
-            alt="JKKN Dental College Admission 2026"
+            src="/images/dental-pop-up-poster-2027-28.webp"
+            alt="JKKN Dental College Admissions 2027-28"
             width={500}
             height={700}
             className="w-full h-auto max-h-[85vh] object-contain rounded-lg shadow-2xl cursor-pointer"
