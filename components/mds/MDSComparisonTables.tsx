@@ -37,7 +37,7 @@ export default function MDSComparisonTables() {
         </h2>
         <p className="text-gray-600 text-center mb-6 max-w-4xl mx-auto leading-relaxed">
           JKKN&rsquo;s own seats, speciality by speciality, and what an MDS costs by quota
-          across Tamil Nadu. Updated for MDS admissions 2026-27.
+          across Tamil Nadu. Fees are from the 2026-27 MDS notice.
         </p>
         {/* The full Tamil Nadu list lives on its own page. This heading deliberately does NOT
             say "MDS colleges in Tamil Nadu" - that phrase belongs to the child page, and the

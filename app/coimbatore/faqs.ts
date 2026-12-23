@@ -16,7 +16,7 @@ export const faqs: FaqItem[] = [
   },
   {
     q: 'What is the NEET cutoff for dental colleges near Coimbatore?',
-    a: 'NEET cutoff for BDS admission in Tamil Nadu dental colleges varies by category and quota. For government quota seats, candidates typically require a minimum of 450 marks. For private dental college management quota seats, the 50th percentile applies for general category candidates. For JKKN Dental College & Hospital admission, visit www.jkkn.ai/apply/jkkn-admission-2026 for current 2026 cutoff data.',
+    a: 'NEET cutoff for BDS admission in Tamil Nadu dental colleges varies by category and quota. For government quota seats, candidates typically require a minimum of 450 marks. For private dental college management quota seats, the 50th percentile applies for general category candidates. For the actual 2026 closing marks, see dental.jkkn.ac.in/blog/campus/neet-cutoff-for-bds-2026-category-wise-marks-college-list/. For JKKN admission 2027-28, enquire at www.jkkn.ai/apply/jkkn-admission-2026.',
   },
   {
     q: 'What is the fee for BDS at JKKN Dental College?',

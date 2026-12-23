@@ -77,8 +77,17 @@ export const ADMISSION_YEAR_FIXES: Readonly<Record<string, readonly Pair[]>> = {
     ['choosing BDS makes sense in 2026,', 'choosing BDS makes sense in 2027,'],
   ],
   'neet-cutoff-for-bds-2026-category-wise-marks-college-list': [
-    // the link to our own admission page only; every mark on this post stays 2026
+    // the link to our own admission page and the "how to apply" steps; every mark stays 2026
     ['>BDS admission 2026-27 at JKKN</a>', '>BDS admission 2027-28 at JKKN</a>'],
+    [
+      'from the beginning of the exam year.</p>',
+      'from the beginning of the exam year. The months below are the usual ones; the official 2027 dates come from NTA, MCC and the Selection Committee.</p>',
+    ],
+    ['Examination (January – May 2026)', 'Examination (usually January – May)'],
+    ['Appear for the exam in May 2026.', 'Appear for the exam on the date NTA announces.'],
+    ['Score Download (June 2026)', 'Score Download (usually June)'],
+    ['MCC (July – August 2026)', 'MCC (usually July – August)'],
+    ['DME Tamil Nadu (August – September 2026)', 'DME Tamil Nadu (usually August – September)'],
   ],
 };
 
