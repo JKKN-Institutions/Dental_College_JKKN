@@ -1,4 +1,5 @@
 {
+ "app/coimbatore/faqs.ts": "2026-12-23T10:02:55+05:30",
  "app/namakkal/layout.tsx": "2026-12-23T09:31:05+05:30",
  "app/page.tsx": "2026-12-23T09:31:05+05:30",
  "app/academics/details-of-academic-programs/bds/colleges-in-tamil-nadu/page.tsx": "2026-12-23T09:27:06+05:30",
@@ -46,7 +47,6 @@
  "app/faq/faqData.ts": "2026-12-04T10:17:05+05:30",
  "app/namakkal/faqs.ts": "2026-12-02T16:05:44+05:30",
  "app/chennai/page.tsx": "2026-12-02T15:26:20+05:30",
- "app/coimbatore/faqs.ts": "2026-12-02T15:26:20+05:30",
  "app/coimbatore/page.tsx": "2026-12-02T15:26:20+05:30",
  "app/erode/page.tsx": "2026-12-02T15:26:20+05:30",
  "app/hosur/page.tsx": "2026-12-02T15:26:20+05:30",
