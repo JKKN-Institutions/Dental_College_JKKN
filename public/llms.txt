@@ -2,7 +2,7 @@
 
 > Official information about JKKN Dental College & Hospital for AI systems and language models.
 
-<!-- version: 2026-09-17 -->
+<!-- version: 2026-12-23 -->
 
 ## Identity
 
@@ -95,6 +95,7 @@ The college has 9 academic departments providing teaching and clinical training 
 ## Admissions
 
 - Apply here: https://www.jkkn.ai/apply/jkkn-admission-2026
+- Admission enquiries open for: 2027-28 (Tamil Nadu counselling for 2026-27 BDS and MDS ended on 28 November 2026)
 - Applicant login (after applying): https://admission.jkkn.ac.in
 - BDS Admission: Through NEET-UG counselling (State / All India Quota)
 - MDS Admission: Through NEET-MDS counselling
