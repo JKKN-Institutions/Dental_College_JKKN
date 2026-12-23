@@ -1,15 +1,15 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: { absolute: 'BDS Admission 2026-27 in Tamil Nadu — Fees & Seats | JKKN' },
-  description: 'NDC-approved BDS at JKKN Dental College, Namakkal. 100 seats, NEET admission 2026-27, management quota fee Rs 4.5-5.5 lakh/yr, scholarships & hostel.',
-  keywords: 'bds admission 2026 tamil nadu, bds colleges in tamilnadu, bds course fees in private college in tamilnadu, bds colleges in tamil nadu, private bds colleges in tamilnadu, top 10 bds colleges in tamilnadu, bds colleges in tamilnadu with fee structure',
+  title: { absolute: 'BDS Admission 2027-28 in Tamil Nadu — Fees & Seats | JKKN' },
+  description: 'NDC-approved BDS at JKKN Dental College, Namakkal. 100 seats, NEET admission 2027-28, management quota fee Rs 4.5-5.5 lakh/yr (2026-27), hostel.',
+  keywords: 'bds admission 2027 tamil nadu, bds colleges in tamilnadu, bds course fees in private college in tamilnadu, bds colleges in tamil nadu, private bds colleges in tamilnadu, top 10 bds colleges in tamilnadu, bds colleges in tamilnadu with fee structure',
   alternates: {
     canonical: 'https://dental.jkkn.ac.in/academics/details-of-academic-programs/bds/',
   },
   openGraph: {
-    title: 'BDS Admission 2026-27 in Tamil Nadu — Fees & Seats | JKKN',
-    description: 'NDC-approved BDS at JKKN Dental College, Namakkal. 100 seats, NEET admission 2026-27, management quota fee Rs 4.5-5.5 lakh/yr, scholarships & hostel.',
+    title: 'BDS Admission 2027-28 in Tamil Nadu — Fees & Seats | JKKN',
+    description: 'NDC-approved BDS at JKKN Dental College, Namakkal. 100 seats, NEET admission 2027-28, management quota fee Rs 4.5-5.5 lakh/yr (2026-27), hostel.',
     url: 'https://dental.jkkn.ac.in/academics/details-of-academic-programs/bds',
     siteName: 'JKKN Dental College & Hospital',
     images: [
@@ -25,8 +25,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BDS Admission 2026-27 in Tamil Nadu — Fees & Seats | JKKN',
-    description: 'NDC-approved BDS at JKKN Dental College, Namakkal. 100 seats, NEET admission 2026-27, management quota fee Rs 4.5-5.5 lakh/yr, scholarships & hostel.',
+    title: 'BDS Admission 2027-28 in Tamil Nadu — Fees & Seats | JKKN',
+    description: 'NDC-approved BDS at JKKN Dental College, Namakkal. 100 seats, NEET admission 2027-28, management quota fee Rs 4.5-5.5 lakh/yr (2026-27), hostel.',
     images: ['/images/og-jkkn-dental-clinical-training.jpg'],
   },
 };

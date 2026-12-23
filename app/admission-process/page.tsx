@@ -9,14 +9,14 @@ import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateSpeakableWebPageSchema, generateFAQSchema } from '@/lib/metadata';
 
 export const metadata: Metadata = {
-  title: 'Admission Process 2026 | JKKN Dental College',
+  title: 'Admission Process 2027-28 | JKKN Dental College',
   description: 'BDS & MDS admission process at JKKN Dental College. NEET eligibility, counseling steps, document requirements, fee structure, and important dates.',
   keywords: 'admission process, how to apply, JKKN admission, BDS admission process, MDS admission process, NEET counseling, admission steps, dental college admission',
   alternates: {
     canonical: '/admission-process/',
   },
   openGraph: {
-    title: 'Admission Process 2026 | JKKN Dental College',
+    title: 'Admission Process 2027-28 | JKKN Dental College',
     description: 'BDS & MDS admission process at JKKN Dental College. NEET eligibility, counseling steps, document requirements, fee structure, and important dates.',
     url: 'https://dental.jkkn.ac.in/admission-process/',
     type: 'website',
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Admission Process 2026 | JKKN Dental College',
+    title: 'Admission Process 2027-28 | JKKN Dental College',
     description: 'BDS & MDS admission process at JKKN Dental College. NEET eligibility, counseling steps, document requirements, fee structure, and important dates.',
   },
 };
@@ -57,7 +57,7 @@ const faqSchema = generateFAQSchema([
   },
 ]);
 const speakableSchema = generateSpeakableWebPageSchema({
-  title: 'Admission Process 2026 | JKKN Dental College',
+  title: 'Admission Process 2027-28 | JKKN Dental College',
   description: 'BDS & MDS admission process at JKKN Dental College. NEET eligibility, counseling steps, document requirements, fee structure, and important dates.',
   url: 'https://dental.jkkn.ac.in/admission-process/',
   speakableCssSelectors: ['h1', '.hero-description', 'article p'],

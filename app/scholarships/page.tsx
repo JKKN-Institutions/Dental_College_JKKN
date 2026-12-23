@@ -7,13 +7,13 @@ import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateWebPageSchema } from '@/lib/metadata';
 
 export const metadata: Metadata = {
-  title: 'Scholarships 2026-27 | JKKN Dental College',
+  title: 'Scholarships for 2027-28 Admission | JKKN Dental College',
   description: 'Scholarship details for BDS students at JKKN Dental College. PMSS, Maintenance, First Graduate, Community, Trust, and Naan Mudhalvan scholarships available for eligible students.',
   alternates: {
     canonical: '/scholarships/',
   },
   openGraph: {
-    title: 'Scholarships 2026-27 | JKKN Dental College',
+    title: 'Scholarships for 2027-28 Admission | JKKN Dental College',
     description: 'Scholarship details for BDS students at JKKN Dental College. PMSS, Maintenance, First Graduate, Community, Trust, and Naan Mudhalvan scholarships available for eligible students.',
     url: 'https://dental.jkkn.ac.in/scholarships/',
     type: 'website',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Scholarships 2026-27 | JKKN Dental College',
+    title: 'Scholarships for 2027-28 Admission | JKKN Dental College',
     description: 'Scholarship details for BDS students at JKKN Dental College.',
   },
 };
@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 export default function ScholarshipsPage() {
   const breadcrumbSchema = generateBreadcrumbSchema('/scholarships');
   const webPageSchema = generateWebPageSchema({
-    title: 'Scholarships 2026-27 | JKKN Dental College',
+    title: 'Scholarships for 2027-28 Admission | JKKN Dental College',
     description: 'Scholarship details for BDS students at JKKN Dental College.',
     url: 'https://dental.jkkn.ac.in/scholarships/',
     dateModified: '2026-04-27',

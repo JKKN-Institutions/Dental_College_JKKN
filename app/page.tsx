@@ -22,10 +22,10 @@ import { Metadata } from 'next';
 
 export const metadata: Metadata = {
   title: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam',
-  description: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam: NAAC A, BDS 100 & MDS 18 seats, fees, 93.9% placed or in higher studies (2024-25). Apply 2026-27.',
+  description: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam: NAAC A, BDS 100 & MDS 18 seats, fees, 93.9% placed or in higher studies (2024-25). Enquire 2027-28.',
   openGraph: {
     title: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam',
-    description: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam: NAAC A, BDS 100 & MDS 18 seats, fees, 93.9% placed or in higher studies (2024-25). Apply 2026-27.',
+    description: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam: NAAC A, BDS 100 & MDS 18 seats, fees, 93.9% placed or in higher studies (2024-25). Enquire 2027-28.',
     url: 'https://dental.jkkn.ac.in/',
     siteName: 'JKKN Dental College & Hospital',
     images: [
@@ -42,7 +42,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam',
-    description: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam: NAAC A, BDS 100 & MDS 18 seats, fees, 93.9% placed or in higher studies (2024-25). Apply 2026-27.',
+    description: 'JKKN Dental College & Hospital (JKK Nattraja), Komarapalayam: NAAC A, BDS 100 & MDS 18 seats, fees, 93.9% placed or in higher studies (2024-25). Enquire 2027-28.',
     images: ['https://dental.jkkn.ac.in/images/og-jkkn-dental-clinical-training.jpg'],
   },
   alternates: {
@@ -224,9 +224,9 @@ export default function Home() {
         "/html/head/meta[@name='description']/@content"
       ]
     },
-    "description": "JKKN Dental College & Hospital, established in 1987, is a NDC approved and NAAC A Grade accredited dental college offering BDS and MDS programs. Located on an AI-integrated campus in Komarapalayam, Tamil Nadu, with 200+ dental chairs, 100+ bed hospital, and 93.9% placed or in higher studies (2024-25 batch). Apply now for 2026-27 admissions.",
+    "description": "JKKN Dental College & Hospital, established in 1987, is a NDC approved and NAAC A Grade accredited dental college offering BDS and MDS programs. Located on an AI-integrated campus in Komarapalayam, Tamil Nadu, with 200+ dental chairs, 100+ bed hospital, and 93.9% placed or in higher studies (2024-25 batch). Enquiries are open for 2027-28 admission.",
     "datePublished": "2025-01-01",
-    "dateModified": "2026-03-27"
+    "dateModified": "2026-12-23"
   };
 
   // Schema #9: HowTo — Admission Process

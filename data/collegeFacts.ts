@@ -101,7 +101,9 @@ export const collegeFacts = {
   partnerships: 25, // Industry & academic partnerships
 
   // === ADMISSIONS ===
-  currentAdmissionYear: '2026-27',
+  currentAdmissionYear: '2027-28', // the cycle now being enquired for (2026-27 TN counselling ended 28 Nov 2026)
+  // Fees on the site stay labelled 2026-27 until the college publishes the 2027-28 amounts.
+  nextYearFeeNote: 'Fees for 2027-28 will be added here when they are announced.',
   admissionProcess: 'NEET-Based',
 
   // === AFFILIATIONS ===

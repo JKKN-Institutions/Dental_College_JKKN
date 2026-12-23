@@ -5,6 +5,7 @@ import { ScrollToTop } from '@/components/ScrollToTop';
 import { faqs } from './faqs';
 import { JKKN_BDS_CUTOFF_2026_ANSWER, TN_BDS_CUTOFF_2026_SOURCE } from '@/data/tnBdsCutoff2026';
 import { NEET_UG_2026_QUALIFYING, NEET_UG_2026_QUALIFYING_LINE } from '@/data/neetUg2026Qualifying';
+import { collegeFacts } from '@/data/collegeFacts';
 
 export default function NamakkalPage() {
 
@@ -353,13 +354,13 @@ export default function NamakkalPage() {
         </div>
       </section>
 
-      {/* ── Fees and Admission 2026-27 ── */}
+      {/* ── Fees 2026-27 and Admission 2027-28 ── */}
       <section className="bg-white py-16 px-4">
         <div className="max-w-4xl mx-auto">
           <h2 className="font-extrabold text-gray-900 mb-3 text-center" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
-            Fees and Admission for 2026-27 at JKKN Dental College Namakkal
+            Fees 2026-27 and Admission 2027-28 at JKKN Dental College Namakkal
           </h2>
-          <p className="text-gray-500 text-base mb-4 text-center">BDS and MDS admission process, fee structure, and NEET requirements</p>
+          <p className="text-gray-500 text-base mb-4 text-center">BDS and MDS admission process, fee structure, and NEET requirements. {collegeFacts.nextYearFeeNote}</p>
           <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
 
           {/* Fee Table */}

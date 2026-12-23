@@ -84,7 +84,7 @@ export default function TestimonialsPage() {
             {testimonials.length === 0 && (
               <p className="text-center text-gray-500 text-sm leading-relaxed max-w-xl mx-auto">
                 Alumni stories are on the way. Our Career Development Centre is collecting
-                consented graduate interviews for the 2026&ndash;27 cycle.
+                consented graduate interviews.
               </p>
             )}
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">

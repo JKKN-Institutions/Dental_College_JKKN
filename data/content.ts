@@ -310,9 +310,9 @@ export const siteContent = {
   // Hero Section
   hero: {
     title: "JKKN DENTAL COLLEGE & HOSPITAL",
-    subtitle: "Online Admissions 2026-2027",
+    subtitle: "Online Admissions 2027-28",
     buttons: [
-      { label: "Online Admissions 2026-2027", href: "/admissions" },
+      { label: "Online Admissions 2027-28", href: "/admissions" },
       { label: "Academic Calendar", href: "/academic-calendar" },
     ],
     backgroundImage: "/images/college-building.jpg",
@@ -518,8 +518,8 @@ Our learning framework emphasizes clinical excellence, research, and community s
         // is still unexplained and is tracked separately, not closed by this line.
         { name: "MDS Colleges in Tamil Nadu", url: "/academics/details-of-academic-programs/mds/colleges-in-tamil-nadu/" },
         { name: "MDS Courses in Tamil Nadu", url: "/academics/details-of-academic-programs/mds/specialities-in-tamil-nadu/" },
-        { name: "BDS Admission 2026-27", url: "/academics/details-of-academic-programs/bds/" },
-        { name: "MDS Admission 2026-27", url: "/academics/details-of-academic-programs/mds/" },
+        { name: "BDS Admission 2027-28", url: "/academics/details-of-academic-programs/bds/" },
+        { name: "MDS Admission 2027-28", url: "/academics/details-of-academic-programs/mds/" },
         { name: "Fee Structure", url: "/fees-structure/" },
         { name: "Admissions for BDS & MDS", url: "/admissions/" },
       ],

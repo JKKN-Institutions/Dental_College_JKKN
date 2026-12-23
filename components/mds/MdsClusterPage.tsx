@@ -220,7 +220,7 @@ export default function MdsClusterPage({
       <section className="py-10 sm:py-14 px-4 sm:px-6 bg-[#d4f1e4]">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
-            MDS admission 2026-27 at JKKN Dental College
+            MDS admission 2027-28 at JKKN Dental College
           </h2>
           <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
             JKKN holds 18 of the {TN_MDS_TOTALS.seats} sanctioned MDS seats in the university&rsquo;s

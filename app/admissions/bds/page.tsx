@@ -44,13 +44,13 @@ import { jkknSameAsUrls } from '@/lib/metadata';
 /* ------------------------------------------------------------------ */
 
 export const metadata: Metadata = {
-  title: 'BDS Admission 2026-27 | JKKN Dental College Komarapalayam',
+  title: 'BDS Admission 2027-28 | JKKN Dental College Komarapalayam',
   description:
     'Apply for BDS admission at JKKN Dental College, Komarapalayam. NEET-UG based, 100 NDC-recognised seats, scholarships, hostel & 93.9% placed or in higher studies (2024-25 batch).',
   keywords:
-    'BDS admission 2026, BDS admission Tamil Nadu, JKKN BDS admission, NEET BDS counselling, BDS seats Namakkal, dental college admission Komarapalayam, BDS fees Tamil Nadu',
+    'BDS admission 2027, BDS admission Tamil Nadu, JKKN BDS admission, NEET BDS counselling, BDS seats Namakkal, dental college admission Komarapalayam, BDS fees Tamil Nadu',
   openGraph: {
-    title: 'BDS Admission 2026-27 | JKKN Dental College & Hospital',
+    title: 'BDS Admission 2027-28 | JKKN Dental College & Hospital',
     description:
       'NEET-based BDS admission at JKKN Dental College. 100 seats, NDC approved, NAAC A grade, scholarships and hostel available.',
     url: 'https://dental.jkkn.ac.in/admissions/bds/',
@@ -61,13 +61,13 @@ export const metadata: Metadata = {
         url: '/images/og-jkkn-dental-clinical-training.jpg',
         width: 1200,
         height: 630,
-        alt: 'BDS Admission 2026-27 at JKKN Dental College',
+        alt: 'BDS Admission 2027-28 at JKKN Dental College',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'BDS Admission 2026-27 | JKKN Dental College',
+    title: 'BDS Admission 2027-28 | JKKN Dental College',
     description:
       'NEET-based BDS admission at JKKN Dental College. 100 seats, NDC approved, NAAC A grade, scholarships available.',
     images: ['/images/og-jkkn-dental-clinical-training.jpg'],
@@ -85,7 +85,7 @@ const bdsCourseSchema = {
   '@context': 'https://schema.org',
   '@type': 'Course',
   '@id': 'https://dental.jkkn.ac.in/admissions/bds/#course',
-  name: 'Bachelor of Dental Surgery (BDS) — Admission 2026-27',
+  name: 'Bachelor of Dental Surgery (BDS) — Admission 2027-28',
   description:
     '5-year NDC-approved BDS program (4 years academic + 1 year compulsory rotating internship) at JKKN Dental College & Hospital, Komarapalayam, Tamil Nadu. 100 seats, NEET-UG based admission, affiliated to TN Dr. MGR Medical University.',
   provider: {
@@ -108,7 +108,7 @@ const bdsCourseSchema = {
   timeRequired: 'P5Y',
   occupationalCategory: 'Dentist',
   coursePrerequisites:
-    '10+2 with Physics, Chemistry, Biology (PCB) with minimum 50% aggregate (40% for reserved); NEET-UG qualification required; minimum 17 years of age as on 31 December 2026',
+    '10+2 with Physics, Chemistry, Biology (PCB) with minimum 50% aggregate (40% for reserved); NEET-UG qualification required; minimum 17 years of age as on 31 December of the admission year',
   hasCourseInstance: {
     '@type': 'CourseInstance',
     courseMode: 'Full-time',
@@ -135,7 +135,7 @@ const bdsCourseSchema = {
 const bdsHowToSchema = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'How to Apply for BDS Admission at JKKN Dental College 2026-27',
+  name: 'How to Apply for BDS Admission at JKKN Dental College 2027-28',
   description:
     'Step-by-step guide to apply for BDS admission at JKKN Dental College & Hospital, Komarapalayam, Tamil Nadu.',
   totalTime: 'P30D',
@@ -143,8 +143,8 @@ const bdsHowToSchema = {
     {
       '@type': 'HowToStep',
       position: 1,
-      name: 'Qualify NEET-UG 2026',
-      text: 'Appear for and qualify NEET-UG 2026 with Physics, Chemistry, and Biology. Minimum 50% aggregate in 10+2 PCB required (40% for reserved categories).',
+      name: 'Qualify NEET-UG 2027',
+      text: 'Appear for and qualify NEET-UG 2027 with Physics, Chemistry, and Biology. Minimum 50% aggregate in 10+2 PCB required (40% for reserved categories).',
     },
     {
       '@type': 'HowToStep',
@@ -169,7 +169,7 @@ const bdsHowToSchema = {
       '@type': 'HowToStep',
       position: 5,
       name: 'Fee Payment & Enrollment',
-      text: 'Complete fee payment via demand draft, online transfer, or UPI. Receive your BDS admission confirmation letter and join the 2026-27 batch.',
+      text: 'Complete fee payment via demand draft, online transfer, or UPI. Receive your BDS admission confirmation letter and join the 2027-28 batch.',
     },
   ],
 };
@@ -204,13 +204,13 @@ const eligibility = [
     icon: CheckCircle,
   },
   {
-    title: 'NEET-UG 2026',
-    text: 'Valid NEET-UG 2026 qualifying score is mandatory for all candidates',
+    title: 'NEET-UG 2027',
+    text: 'Valid NEET-UG 2027 qualifying score is mandatory for all candidates',
     icon: ClipboardList,
   },
   {
     title: 'Age Requirement',
-    text: 'Minimum 17 years as on 31 December 2026 (no upper age limit)',
+    text: 'Minimum 17 years as on 31 December of the admission year (no upper age limit)',
     icon: CalendarDays,
   },
   {
@@ -228,9 +228,9 @@ const eligibility = [
 const admissionSteps = [
   {
     step: 1,
-    title: 'Qualify NEET-UG 2026',
+    title: 'Qualify NEET-UG 2027',
     description:
-      'Appear for NEET-UG 2026 and secure the minimum qualifying percentile prescribed by NMC/NDC.',
+      'Appear for NEET-UG 2027 and secure the minimum qualifying percentile prescribed by NMC/NDC.',
     icon: BookOpen,
   },
   {
@@ -258,13 +258,13 @@ const admissionSteps = [
     step: 5,
     title: 'Pay Fees & Enrol',
     description:
-      'Complete fee payment and receive admission confirmation letter for the 2026-27 BDS batch.',
+      'Complete fee payment and receive admission confirmation letter for the 2027-28 BDS batch.',
     icon: CheckCircle,
   },
 ];
 
 const requiredDocs = [
-  'NEET-UG 2026 Scorecard & Rank Letter',
+  'NEET-UG 2027 Scorecard & Rank Letter',
   '10th Standard Marksheet & Certificate',
   '12th Standard Marksheet & Certificate',
   'Transfer Certificate (TC)',
@@ -358,7 +358,7 @@ const whyJKKN = [
 const bdsFaqs = [
   {
     q: 'What is the eligibility for BDS admission at JKKN Dental College?',
-    a: 'Candidates must have passed 10+2 with Physics, Chemistry, and Biology with minimum 50% aggregate marks (40% for SC/ST/OBC), a valid NEET-UG 2026 qualifying score, and must be at least 17 years old as on 31 December 2026.',
+    a: 'Candidates must have passed 10+2 with Physics, Chemistry, and Biology with minimum 50% aggregate marks (40% for SC/ST/OBC), a valid NEET-UG 2027 qualifying score, and must be at least 17 years old as on 31 December of the admission year.',
   },
   {
     q: 'How many BDS seats are available?',
@@ -409,7 +409,7 @@ const bdsFaqSchema = faqPageSchema(bdsFaqs);
 
 export default function BDSAdmissionPage() {
   const speakableSchema = generateSpeakableWebPageSchema({
-    title: 'BDS Admission 2026-27 | JKKN Dental College',
+    title: 'BDS Admission 2027-28 | JKKN Dental College',
     description:
       'Apply for BDS admission at JKKN Dental College, Komarapalayam. NEET-UG based, 100 NDC-recognised seats, scholarships and hostel available.',
     url: 'https://dental.jkkn.ac.in/admissions/bds/',
@@ -542,7 +542,8 @@ export default function BDSAdmissionPage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">BDS Fee Structure 2026-27</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Transparent fee structure across Government Quota and Management Quota seats.
+              Transparent fee structure across Government Quota and Management Quota seats.{' '}
+              {collegeFacts.nextYearFeeNote}
             </p>
           </div>
 

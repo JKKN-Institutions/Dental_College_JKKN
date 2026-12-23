@@ -40,13 +40,13 @@ import {
 /* ------------------------------------------------------------------ */
 
 export const metadata: Metadata = {
-  title: { absolute: 'Admission 2026-27 | BDS & MDS | JKKN Dental College' },
+  title: { absolute: 'Admission 2027-28 | BDS & MDS | JKKN Dental College' },
   description:
     'Apply for BDS & MDS admission at JKKN Dental College, Komarapalayam. NEET-based admission, 100 BDS + 18 MDS seats, scholarships, hostel & placement support.',
   keywords:
-    'JKKN dental college admission, BDS admission Tamil Nadu, MDS admission 2026, dental college admission Namakkal, NEET dental admission, dental college fees, JKKN dental scholarship',
+    'JKKN dental college admission, BDS admission Tamil Nadu, MDS admission 2027, dental college admission Namakkal, NEET dental admission, dental college fees, JKKN dental scholarship',
   openGraph: {
-    title: 'Admission 2026-27 | BDS & MDS | JKKN Dental College & Hospital',
+    title: 'Admission 2027-28 | BDS & MDS | JKKN Dental College & Hospital',
     description:
       'Apply for BDS & MDS admission at JKKN Dental College. NEET-based, 100 BDS + 18 MDS seats, scholarships available.',
     url: 'https://dental.jkkn.ac.in/admissions/',
@@ -57,13 +57,13 @@ export const metadata: Metadata = {
         url: '/images/og-jkkn-dental-clinical-training.jpg',
         width: 1200,
         height: 630,
-        alt: 'JKKN Dental College Admission 2026-27',
+        alt: 'JKKN Dental College Admission 2027-28',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Admission 2026-27 | BDS & MDS | JKKN Dental College',
+    title: 'Admission 2027-28 | BDS & MDS | JKKN Dental College',
     description:
       'Apply for BDS & MDS admission at JKKN Dental College. NEET-based, 100 BDS + 18 MDS seats, scholarships available.',
     images: ['/images/og-jkkn-dental-clinical-training.jpg'],
@@ -406,7 +406,7 @@ const trustBadges = [
 
 export default function AdmissionPage() {
   const speakableSchema = generateSpeakableWebPageSchema({
-    title: 'Admission 2026-27 | BDS & MDS | JKKN Dental College',
+    title: 'Admission 2027-28 | BDS & MDS | JKKN Dental College',
     description:
       'Apply for BDS & MDS admission at JKKN Dental College, Komarapalayam. NEET-based admission, 100 BDS + 18 MDS seats, scholarships, hostel & placement support.',
     url: 'https://dental.jkkn.ac.in/admissions/',

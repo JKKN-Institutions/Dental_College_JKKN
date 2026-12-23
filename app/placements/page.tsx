@@ -333,7 +333,7 @@ export default function PlacementsPage() {
           </div>
           <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
             <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=placements" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-base">
-              Apply Now — {collegeFacts.currentAdmissionYear}
+              Enquire for {collegeFacts.currentAdmissionYear}
             </a>
             <Link href="/committee/placement-cell-cdc/" className="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 text-base">
               Visit Placement Cell Page

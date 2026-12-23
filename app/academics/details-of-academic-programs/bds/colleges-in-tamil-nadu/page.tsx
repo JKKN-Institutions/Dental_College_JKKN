@@ -377,7 +377,7 @@ export default function DentalCollegesInTamilNadu() {
               className="block rounded-xl border border-gray-200 bg-white p-5 hover:border-[#0b6d41] hover:shadow-sm transition-all"
             >
               <span className="font-semibold text-[#0b6d41] text-sm sm:text-base">
-                BDS admission 2026-27 at JKKN
+                BDS admission 2027-28 at JKKN
               </span>
               <span className="block mt-1.5 text-xs sm:text-sm text-gray-600 leading-relaxed">
                 Fees, seats, eligibility and the NEET counselling route for the {jkkn.intake}-seat
@@ -645,7 +645,7 @@ export default function DentalCollegesInTamilNadu() {
       <section className="py-10 sm:py-14 px-4 sm:px-6 bg-[#d4f1e4]">
         <div className="max-w-3xl mx-auto">
           <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
-            BDS admission 2026-27 at JKKN Dental College
+            BDS admission 2027-28 at JKKN Dental College
           </h2>
           <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
             JKKN holds {jkkn.intake} of the {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned

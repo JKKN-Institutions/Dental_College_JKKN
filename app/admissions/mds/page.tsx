@@ -45,13 +45,13 @@ import { jkknSameAsUrls } from '@/lib/metadata';
 /* ------------------------------------------------------------------ */
 
 export const metadata: Metadata = {
-  title: 'MDS Admission 2026-27 | JKKN Dental College Komarapalayam',
+  title: 'MDS Admission 2027-28 | JKKN Dental College Komarapalayam',
   description:
     'Apply for MDS admission at JKKN Dental College — 18 NDC-permitted seats across 5 specialities. NEET-MDS based, scholarships and hostel support available.',
   keywords:
-    'MDS admission 2026, MDS admission Tamil Nadu, JKKN MDS admission, NEET MDS counselling, MDS orthodontics, MDS prosthodontics, MDS periodontics, MDS specialization Namakkal',
+    'MDS admission 2027, MDS admission Tamil Nadu, JKKN MDS admission, NEET MDS counselling, MDS orthodontics, MDS prosthodontics, MDS periodontics, MDS specialization Namakkal',
   openGraph: {
-    title: 'MDS Admission 2026-27 | JKKN Dental College & Hospital',
+    title: 'MDS Admission 2027-28 | JKKN Dental College & Hospital',
     description:
       'NEET-MDS based admission at JKKN — 18 PG seats across Orthodontics, Prosthodontics, Periodontics, Conservative Dentistry & Oral Medicine.',
     url: 'https://dental.jkkn.ac.in/admissions/mds/',
@@ -62,13 +62,13 @@ export const metadata: Metadata = {
         url: '/images/og-jkkn-dental-clinical-training.jpg',
         width: 1200,
         height: 630,
-        alt: 'MDS Admission 2026-27 at JKKN Dental College',
+        alt: 'MDS Admission 2027-28 at JKKN Dental College',
       },
     ],
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'MDS Admission 2026-27 | JKKN Dental College',
+    title: 'MDS Admission 2027-28 | JKKN Dental College',
     description:
       'NEET-MDS based admission at JKKN — 18 PG seats across 5 dental specializations.',
     images: ['/images/og-jkkn-dental-clinical-training.jpg'],
@@ -86,7 +86,7 @@ const mdsCourseSchema = {
   '@context': 'https://schema.org',
   '@type': 'Course',
   '@id': 'https://dental.jkkn.ac.in/admissions/mds/#course',
-  name: 'Master of Dental Surgery (MDS) — Admission 2026-27',
+  name: 'Master of Dental Surgery (MDS) — Admission 2027-28',
   description:
     '3-year NDC-permitted MDS postgraduate program at JKKN Dental College & Hospital, Komarapalayam. 18 seats across 5 specializations — Periodontics, Orthodontics, Prosthodontics, Conservative Dentistry, and Oral Medicine. NEET-MDS based admission.',
   provider: {
@@ -109,7 +109,7 @@ const mdsCourseSchema = {
   timeRequired: 'P3Y',
   occupationalCategory: 'Dental Specialist',
   coursePrerequisites:
-    'BDS degree from a NDC-recognised institution with completed compulsory rotating internship; valid NEET-MDS 2026 qualifying score; registration with State Dental Council.',
+    'BDS degree from a NDC-recognised institution with completed compulsory rotating internship; valid NEET-MDS 2027 qualifying score; registration with State Dental Council.',
   hasCourseInstance: [
     { '@type': 'CourseInstance', name: 'MDS Periodontics', courseMode: 'Full-time', courseWorkload: 'PT3Y' },
     { '@type': 'CourseInstance', name: 'MDS Orthodontics & Dentofacial Orthopedics', courseMode: 'Full-time', courseWorkload: 'PT3Y' },
@@ -138,7 +138,7 @@ const mdsCourseSchema = {
 const mdsHowToSchema = {
   '@context': 'https://schema.org',
   '@type': 'HowTo',
-  name: 'How to Apply for MDS Admission at JKKN Dental College 2026-27',
+  name: 'How to Apply for MDS Admission at JKKN Dental College 2027-28',
   description:
     'Step-by-step guide to apply for MDS postgraduate admission at JKKN Dental College & Hospital.',
   totalTime: 'P30D',
@@ -146,8 +146,8 @@ const mdsHowToSchema = {
     {
       '@type': 'HowToStep',
       position: 1,
-      name: 'Qualify NEET-MDS 2026',
-      text: 'Appear for NEET-MDS 2026 after completing BDS and the compulsory rotating internship. Secure the qualifying percentile prescribed by NBE/NDC.',
+      name: 'Qualify NEET-MDS 2027',
+      text: 'Appear for NEET-MDS 2027 after completing BDS and the compulsory rotating internship. Secure the qualifying percentile prescribed by NBE/NDC.',
     },
     {
       '@type': 'HowToStep',
@@ -233,8 +233,8 @@ const eligibility = [
     icon: CheckCircle,
   },
   {
-    title: 'NEET-MDS 2026',
-    text: 'Valid NEET-MDS 2026 qualifying percentile is mandatory',
+    title: 'NEET-MDS 2027',
+    text: 'Valid NEET-MDS 2027 qualifying percentile is mandatory',
     icon: ClipboardList,
   },
   {
@@ -257,9 +257,9 @@ const eligibility = [
 const admissionSteps = [
   {
     step: 1,
-    title: 'Qualify NEET-MDS 2026',
+    title: 'Qualify NEET-MDS 2027',
     description:
-      'Appear for NEET-MDS 2026 after BDS and internship; secure qualifying percentile prescribed by NBE/NDC.',
+      'Appear for NEET-MDS 2027 after BDS and internship; secure qualifying percentile prescribed by NBE/NDC.',
     icon: BookOpen,
   },
   {
@@ -293,7 +293,7 @@ const admissionSteps = [
 ];
 
 const requiredDocs = [
-  'NEET-MDS 2026 Scorecard & Rank Letter',
+  'NEET-MDS 2027 Scorecard & Rank Letter',
   'BDS Degree Certificate (Provisional / Final)',
   'BDS Year-wise Marksheets (all 4 years)',
   'Compulsory Rotating Internship Completion Certificate',
@@ -390,7 +390,7 @@ const whyJKKN = [
 const mdsFaqs = [
   {
     q: 'What is the eligibility for MDS admission at JKKN?',
-    a: 'BDS degree from a NDC-recognised college, 1-year compulsory rotating internship completed, valid NEET-MDS 2026 qualifying score, and registration with State Dental Council.',
+    a: 'BDS degree from a NDC-recognised college, 1-year compulsory rotating internship completed, valid NEET-MDS 2027 qualifying score, and registration with State Dental Council.',
   },
   {
     q: 'How many MDS seats and specializations are available?',
@@ -402,7 +402,7 @@ const mdsFaqs = [
   },
   {
     q: 'What is the MDS admission process?',
-    a: 'NEET-MDS based: Qualify NEET-MDS 2026 → Apply online → Tamil Nadu Selection Committee counselling (Government or Management Quota) → Document verification → Fee payment & enrolment.',
+    a: 'NEET-MDS based: Qualify NEET-MDS 2027 → Apply online → Tamil Nadu Selection Committee counselling (Government or Management Quota) → Document verification → Fee payment & enrolment.',
   },
   {
     q: 'How long is the MDS programme?',
@@ -441,7 +441,7 @@ const mdsFaqSchema = faqPageSchema(mdsFaqs);
 
 export default function MDSAdmissionPage() {
   const speakableSchema = generateSpeakableWebPageSchema({
-    title: 'MDS Admission 2026-27 | JKKN Dental College',
+    title: 'MDS Admission 2027-28 | JKKN Dental College',
     description:
       'Apply for MDS admission at JKKN Dental College, Komarapalayam. 18 NDC-permitted seats across 5 specializations. NEET-MDS based admission.',
     url: 'https://dental.jkkn.ac.in/admissions/mds/',
@@ -572,7 +572,8 @@ export default function MDSAdmissionPage() {
           <div className="text-center mb-12">
             <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">MDS Fee Structure 2026-27</h2>
             <p className="text-gray-600 max-w-2xl mx-auto">
-              Indicative fee structure across Government Quota and Management Quota seats.
+              Indicative fee structure across Government Quota and Management Quota seats.{' '}
+              {collegeFacts.nextYearFeeNote}
             </p>
           </div>
 

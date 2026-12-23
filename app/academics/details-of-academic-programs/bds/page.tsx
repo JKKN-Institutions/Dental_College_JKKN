@@ -16,6 +16,7 @@ import BlogEnquiryBox from "@/components/lead/BlogEnquiryBox";
 import { DEFAULT_PROGRAMME_BY_PAGE } from "@/lib/dental-programmes";
 import { jkknSameAsUrls } from '@/lib/metadata';
 import { JKKN_BDS_CUTOFF_2026_ANSWER, TN_BDS_CUTOFF_2026_SOURCE } from '@/data/tnBdsCutoff2026';
+import { collegeFacts } from '@/data/collegeFacts';
 
 export default function BDSProgram() {
 
@@ -152,10 +153,10 @@ export default function BDSProgram() {
   // Expanded FAQ Schema — 15 Questions
 
   const speakableSchema = generateSpeakableWebPageSchema({
-    title: 'BDS at JKKN Dental College — Admission 2026-27 in Tamil Nadu',
+    title: 'BDS at JKKN Dental College — Admission 2027-28 in Tamil Nadu',
     description: 'JKKN Dental College, Namakkal offers NDC-approved BDS with 200+ dental chairs, 500+ daily patients, 93.9% placed or in higher studies (2024-25 batch), NAAC A Grade.',
     url: 'https://dental.jkkn.ac.in/academics/details-of-academic-programs/bds/',
-    dateModified: '2026-04-08',
+    dateModified: '2026-12-23',
     speakableCssSelectors: ['h1', '.hero-description', '.answer-capsule', 'article p'],
   });
 
@@ -209,7 +210,7 @@ export default function BDSProgram() {
               {/* H1 — Gap #3 Fixed: Keyword-rich H1 */}
               <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
                 BDS at JKKN Dental College{' '}
-                <span className="text-[#ffde59]">— Admission 2026-27 in Tamil Nadu</span>
+                <span className="text-[#ffde59]">— Admission 2027-28 in Tamil Nadu</span>
               </h1>
 
               {/* Subtitle with schema keywords */}
@@ -285,7 +286,7 @@ export default function BDSProgram() {
                 </div>
                 <div>
                   <div className="font-bold text-gray-800 text-xs sm:text-base">NAAC Accredited (A)</div>
-                  <div className="text-[10px] sm:text-sm text-gray-600">Updated: April 2026</div>
+                  <div className="text-[10px] sm:text-sm text-gray-600">Updated: December 2026</div>
                 </div>
               </div>
             </div>
@@ -578,7 +579,7 @@ export default function BDSProgram() {
           </div>
 
           <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] text-center mb-4">
-            BDS Program at a Glance — Admission 2026-27
+            BDS Program at a Glance — Admission 2027-28
           </h2>
           <p className="text-gray-600 text-center mb-12 max-w-3xl mx-auto">
             Essential information about the Bachelor of Dental Surgery program at JKKN Dental College
@@ -642,12 +643,12 @@ export default function BDSProgram() {
               <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
               </svg>
-              <span className="text-[#0b6d41] font-semibold text-sm">ADMISSIONS 2026-27</span>
+              <span className="text-[#0b6d41] font-semibold text-sm">ADMISSIONS 2027-28</span>
             </div>
           </div>
 
           <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] text-center mb-4">
-            BDS Eligibility & Admission Process — 2026-27
+            BDS Eligibility & Admission Process — 2027-28
           </h2>
           <p className="text-gray-600 text-center mb-12 max-w-3xl mx-auto">
             Your pathway to becoming a dental professional at a NDC-approved, NAAC A Grade BDS college starts here. <a href="/admission/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View full admission details</a>.
@@ -693,7 +694,7 @@ export default function BDSProgram() {
                     <path fillRule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clipRule="evenodd" />
                   </svg>
                 </div>
-                <h3 className="text-2xl font-bold text-[#0b6d41]">Admission Process 2026-27</h3>
+                <h3 className="text-2xl font-bold text-[#0b6d41]">Admission Process 2027-28</h3>
               </div>
 
               <div className="space-y-6">
@@ -825,7 +826,8 @@ export default function BDSProgram() {
             BDS Fees 2026-27 at JKKN Dental College — Government Quota &amp; Management Quota
           </h2>
           <p className="text-gray-600 text-center mb-8 max-w-3xl mx-auto">
-            Affordable dental education with government-regulated fees. <a href="/fees-structure/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View complete fee details</a>.
+            Affordable dental education with government-regulated fees. <a href="/fees-structure/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View complete fee details</a>.{' '}
+            {collegeFacts.nextYearFeeNote}
           </p>
 
           {/* 2026-12-09 (Dental Medium top 30): "bds fees in tamilnadu" (17 mobile impr @ 5.7) asks about the

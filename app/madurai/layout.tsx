@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: { absolute: "Dental College Near Madurai — BDS & MDS" },
-  description: 'BDS/MDS from Madurai? JKKN Dental College at Komarapalayam offers 100 BDS seats + MDS in 5 specialisations with a 200+ chair hospital. Apply 2026.',
+  description: 'BDS/MDS from Madurai? JKKN Dental College at Komarapalayam offers 100 BDS seats + MDS in 5 specialisations with a 200+ chair hospital. Enquire 2027-28.',
   keywords: 'dental college in madurai, dental college near madurai, bds colleges in madurai, madurai dental college, mds college madurai, jkkn dental madurai',
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Dental College near Madurai | JKKN Dental College & Hospital',
-    description: 'BDS/MDS from Madurai? JKKN Dental College at Komarapalayam offers 100 BDS seats + MDS in 5 specialisations with a 200+ chair hospital. Apply 2026.',
+    description: 'BDS/MDS from Madurai? JKKN Dental College at Komarapalayam offers 100 BDS seats + MDS in 5 specialisations with a 200+ chair hospital. Enquire 2027-28.',
     url: 'https://dental.jkkn.ac.in/madurai/',
     siteName: 'JKKN Dental College & Hospital',
     images: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Dental College near Madurai | JKKN Dental College & Hospital',
-    description: 'BDS/MDS from Madurai? JKKN Dental College at Komarapalayam offers 100 BDS seats + MDS in 5 specialisations with a 200+ chair hospital. Apply 2026.',
+    description: 'BDS/MDS from Madurai? JKKN Dental College at Komarapalayam offers 100 BDS seats + MDS in 5 specialisations with a 200+ chair hospital. Enquire 2027-28.',
     images: ['https://dental.jkkn.ac.in/images/og-jkkn-dental-clinical-training.jpg'],
     site: '@jaborejkkn',
   },

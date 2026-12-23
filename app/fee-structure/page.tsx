@@ -8,6 +8,7 @@ import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateWebPageSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import DentalEnquiryForm from "@/components/lead/DentalEnquiryForm";
 import { TN_BDS_FEES } from '@/data/tnBdsFees';
+import { collegeFacts } from '@/data/collegeFacts';
 
 export const metadata: Metadata = {
   title: 'Fee Structure 2026-27 | BDS & MDS Fees | JKKN Dental College',
@@ -202,7 +203,8 @@ export default function FeesStructure() {
                 <AlertTriangle className="w-5 h-5 inline-block mr-2" /> Before you pay
               </p>
               <p className="text-sm text-gray-700">
-                These are the 2026-27 fees published by JKKN Dental College. Government-quota fees: As Per Government Norm.
+                These are the 2026-27 fees published by JKKN Dental College. Government-quota fees: As Per Government Norm.{' '}
+                {collegeFacts.nextYearFeeNote}{' '}
                 Confirm the final amount with the admissions office at <a href="tel:+919345855001" className="text-[#0b6d41] font-semibold hover:underline">+91 93458 55001</a> or
                 email <a href="mailto:dental@jkkn.ac.in" className="text-[#0b6d41] font-semibold hover:underline">dental@jkkn.ac.in</a>.
               </p>
@@ -491,8 +493,7 @@ export default function FeesStructure() {
             Fee questions parents ask
           </h2>
           <p className="text-gray-600 text-center mb-10">
-            Answered for the {new Date().getFullYear()}&ndash;
-            {String(new Date().getFullYear() + 1).slice(2)} admission year. For a figure specific
+            Answered with the 2026&ndash;27 fees. {collegeFacts.nextYearFeeNote} For a figure specific
             to your quota and course, call the admissions office.
           </p>
           <div className="space-y-5">

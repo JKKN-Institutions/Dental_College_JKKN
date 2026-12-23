@@ -8,7 +8,7 @@ export default function AdmissionsSection() {
         <div className="grid md:grid-cols-2 gap-8 sm:gap-10 md:gap-12 lg:gap-16">
           {/* Left - Eligibility */}
           <div>
-            <h3 className="text-[#0b6d41] text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider mb-3 sm:mb-4">Admissions 2026-27</h3>
+            <h3 className="text-[#0b6d41] text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider mb-3 sm:mb-4">Admissions 2027-28</h3>
             <h2 className="text-2xl xs:text-3xl sm:text-4xl font-bold text-[#0b6d41] mb-6 sm:mb-8 leading-tight">
               Begin Your Journey to Dental Excellence
             </h2>

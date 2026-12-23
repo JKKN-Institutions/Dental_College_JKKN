@@ -377,7 +377,7 @@ export default function DSACoursePage() {
                   className="w-[7px] h-[7px] bg-[#ffde59] rounded-full text-[#032816]"
                   style={{ animation: "dsa-blink 1.5s infinite" }}
                 />
-                Admission Open 2026
+                Admission Open 2027
               </div>
 
               {/* Title */}

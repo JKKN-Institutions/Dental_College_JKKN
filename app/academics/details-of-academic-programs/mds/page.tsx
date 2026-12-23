@@ -16,6 +16,7 @@ import {
 import DentalEnquiryForm from "@/components/lead/DentalEnquiryForm";
 import EnquiryButton from "@/components/lead/EnquiryButton";
 import { TN_MDS_FEE_SOURCE } from '@/data/tnMdsFees';
+import { collegeFacts } from '@/data/collegeFacts';
 
 // 2026-12-09 (Dental Medium top 30): the State's MDS fee notice, read that day. One page, one notice:
 // amounts by minority / non-minority college, quota and clinical / para-clinical speciality - NOT
@@ -322,7 +323,7 @@ export default function MDSProgram() {
             Fee Fixation Committee, and the Selection Committee published the amounts in its MDS fee
             structure notice, {TN_MDS_FEE_NOTICE.number} dated {TN_MDS_FEE_NOTICE.dated}. The notice
             gives one set of amounts for minority colleges and one for non-minority colleges, each split
-            by quota and by clinical or para-clinical speciality.
+            by quota and by clinical or para-clinical speciality. {collegeFacts.nextYearFeeNote}
           </p>
           <div className="overflow-x-auto rounded-xl border border-gray-200">
             <table className="min-w-full text-xs sm:text-sm">

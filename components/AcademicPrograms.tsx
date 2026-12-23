@@ -63,7 +63,7 @@ export default function AcademicPrograms() {
                   href="/academics/details-of-academic-programs/bds/"
                   className="block w-full bg-[#ffde59] hover:bg-[#e6c64d] active:bg-[#e6c64d] text-[#032816] font-bold py-3 sm:py-3.5 px-6 sm:px-8 rounded-full transition-all duration-300 text-center text-sm sm:text-base min-h-[44px] flex items-center justify-center touch-manipulation transform hover:scale-105 active:scale-95"
                 >
-                  BDS Admission 2026-27 — Fees &amp; Seats →
+                  BDS Admission 2027-28 — Fees &amp; Seats →
                 </a>
                 <a href="/academics/details-of-academic-programs/bds/colleges-in-tamil-nadu/" className="block text-center text-[#0b6d41] hover:underline text-xs sm:text-sm mt-2">
                   BDS colleges in Tamil Nadu — how JKKN compares →
@@ -122,7 +122,7 @@ export default function AcademicPrograms() {
                   href="/academics/details-of-academic-programs/mds/"
                   className="block w-full bg-[#ffde59] hover:bg-[#e6c64d] active:bg-[#e6c64d] text-[#032816] font-bold py-3 sm:py-3.5 px-6 sm:px-8 rounded-full transition-all duration-300 text-center text-sm sm:text-base min-h-[44px] flex items-center justify-center touch-manipulation transform hover:scale-105 active:scale-95"
                 >
-                  MDS Admission 2026-27 — Fees &amp; Seats →
+                  MDS Admission 2027-28 — Fees &amp; Seats →
                 </a>
                 <a href="/academics/details-of-academic-programs/mds/" className="block text-center text-[#0b6d41] hover:underline text-xs sm:text-sm mt-2">
                   Explore MDS specializations →

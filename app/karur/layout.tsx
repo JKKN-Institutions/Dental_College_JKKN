@@ -7,7 +7,7 @@ import Footer from '@/components/Footer';
 
 export const metadata: Metadata = {
   title: { absolute: "Dental College Near Karur — BDS & MDS" },
-  description: 'Karur district has no dental college. JKKN Dental College at Komarapalayam is ~75 km away via Erode. NDC approved. BDS 100 seats, MDS. Apply 2026.',
+  description: 'Karur district has no dental college. JKKN Dental College at Komarapalayam is ~75 km away via Erode. NDC approved. BDS 100 seats, MDS. Enquire 2027-28.',
   keywords: 'dental college in karur, dental college near karur, bds colleges near karur, karur dental college, mds college karur, jkkn dental karur',
   robots: {
     index: true,
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Dental College near Karur | JKKN Dental College & Hospital',
-    description: 'Karur district has no dental college. JKKN Dental College at Komarapalayam is ~75 km away via Erode. NDC approved. BDS 100 seats, MDS. Apply 2026.',
+    description: 'Karur district has no dental college. JKKN Dental College at Komarapalayam is ~75 km away via Erode. NDC approved. BDS 100 seats, MDS. Enquire 2027-28.',
     url: 'https://dental.jkkn.ac.in/karur/',
     siteName: 'JKKN Dental College & Hospital',
     images: [
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Dental College near Karur | JKKN Dental College & Hospital',
-    description: 'Karur district has no dental college. JKKN Dental College at Komarapalayam is ~75 km away via Erode. NDC approved. BDS 100 seats, MDS. Apply 2026.',
+    description: 'Karur district has no dental college. JKKN Dental College at Komarapalayam is ~75 km away via Erode. NDC approved. BDS 100 seats, MDS. Enquire 2027-28.',
     images: ['https://dental.jkkn.ac.in/images/og-jkkn-dental-clinical-training.jpg'],
     site: '@jaborejkkn',
   },
