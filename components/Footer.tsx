@@ -1,6 +1,9 @@
 import Link from 'next/link';
 import { siteContent } from '@/data/content';
 
+// 2027 is the floor (user's choice, 2026-12-23); later years follow the build date.
+const COPYRIGHT_YEAR = Math.max(2027, new Date().getFullYear());
+
 export default function Footer() {
   return (
     <footer role="contentinfo" className="bg-primary text-white">
@@ -150,7 +153,7 @@ export default function Footer() {
 
         {/* Copyright */}
         <div className="mt-10 pt-6 border-t border-white/30 text-center pb-20 lg:pb-0">
-          <p className="text-sm">&copy; 2026 JKKN Dental College & Hospital. All rights reserved.</p>
+          <p className="text-sm" suppressHydrationWarning>&copy; {COPYRIGHT_YEAR} JKKN Dental College & Hospital. All rights reserved.</p>
         </div>
       </div>
     </footer>
