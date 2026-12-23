@@ -9,9 +9,9 @@ import {
 } from '@/lib/metadata';
 
 const PAGE_URL = 'https://dental.jkkn.ac.in/blog/mds-oral-medicine-radiology-complete-guide-2026/';
-const TITLE = 'MDS Oral Medicine & Radiology 2026: Complete Guide';
+const TITLE = 'MDS Oral Medicine & Radiology 2027: Complete Guide';
 const DESCRIPTION =
-  'MDS Oral Medicine & Radiology 2026 — eligibility, NEET-MDS cutoff, syllabus, fees, career scope, CBCT & oral cancer screening. JKKN Dental College, Tamil Nadu.';
+  'MDS Oral Medicine & Radiology 2027 — eligibility, NEET-MDS cutoff, syllabus, fees, career scope, CBCT & oral cancer screening. JKKN Dental College, Tamil Nadu.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -35,9 +35,9 @@ const faqs = [
       'MDS Oral Medicine & Radiology is a 3-year postgraduate dental specialisation focused on diagnosis and non-surgical management of diseases of the oral cavity, jaws, salivary glands and temporomandibular joints — combined with dental and maxillofacial imaging (intra-oral radiography, OPG, CBCT, ultrasound, MRI/CT interpretation). Oral physicians are the "diagnosticians" of dentistry.',
   },
   {
-    question: 'What is the eligibility for MDS Oral Medicine & Radiology 2026?',
+    question: 'What is the eligibility for MDS Oral Medicine & Radiology 2027?',
     answer:
-      'BDS from a National Dental Commission (NDC), formerly the Dental Council of India recognised institution + completed 1-year compulsory rotational internship before 31st March of the admission year + permanent State Dental Council registration + valid NEET-MDS 2026 score.',
+      'BDS from a National Dental Commission (NDC), formerly the Dental Council of India recognised institution + completed 1-year compulsory rotational internship before 31st March of the admission year + permanent State Dental Council registration + valid NEET-MDS 2027 score.',
   },
   {
     question: 'How many MDS Oral Medicine seats are at JKKN Dental College?',
@@ -45,7 +45,7 @@ const faqs = [
       'JKKN Dental College & Hospital is permitted by the NDC to admit 3 MDS students a year (2026-27) in Oral Medicine and Radiology. Admission is through Tamil Nadu state PG dental counselling based on NEET-MDS All-India ranks, across Government, Management and NRI Quotas.',
   },
   {
-    question: 'What is the career scope after MDS Oral Medicine & Radiology in 2026?',
+    question: 'What is the career scope after MDS Oral Medicine & Radiology in 2027?',
     answer:
       'Career options include: oral physician at multi-specialty dental hospitals, dental & maxillofacial imaging centre (CBCT, OPG specialist), oral cancer screening programs, head & neck oncology team member, dental college faculty, medico-legal forensic dentistry, telemedicine teleradiology, and academic/research roles. Starting salaries: ₹55,000–₹90,000/month; experienced oral medicine consultants and CBCT specialists earn ₹1.5L–4L+ per month.',
   },
@@ -66,7 +66,7 @@ const articleSchema = generateArticleSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   authorName: 'JKKN Dental Admissions Team',
   authorJobTitle: 'PG Admissions & Academics',
   authorCredentials:
@@ -79,7 +79,7 @@ const speakableSchema = generateSpeakableWebPageSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   speakableCssSelectors: ['h1', '.hero-description', 'main p'],
 });
 
@@ -90,7 +90,7 @@ export default function MdsOralMedicineBlogPage() {
         items={[
           { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
           { name: 'Blog', url: 'https://dental.jkkn.ac.in/blog/' },
-          { name: 'MDS Oral Medicine & Radiology Guide 2026', url: PAGE_URL },
+          { name: 'MDS Oral Medicine & Radiology Guide 2027', url: PAGE_URL },
         ]}
       />
       <StructuredData data={articleSchema} />

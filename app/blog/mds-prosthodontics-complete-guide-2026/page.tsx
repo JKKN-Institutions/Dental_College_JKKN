@@ -9,9 +9,9 @@ import {
 } from '@/lib/metadata';
 
 const PAGE_URL = 'https://dental.jkkn.ac.in/blog/mds-prosthodontics-complete-guide-2026/';
-const TITLE = 'MDS Prosthodontics 2026: Eligibility, Fees & Career Guide';
+const TITLE = 'MDS Prosthodontics 2027: Eligibility, Fees & Career Guide';
 const DESCRIPTION =
-  'MDS Prosthodontics Crown & Bridge 2026 — eligibility, NEET-MDS cutoff, syllabus, fees, career scope and salary. JKKN Dental College, Tamil Nadu.';
+  'MDS Prosthodontics Crown & Bridge 2027 — eligibility, NEET-MDS cutoff, syllabus, fees, career scope and salary. JKKN Dental College, Tamil Nadu.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -35,9 +35,9 @@ const faqs = [
       'MDS Prosthodontics & Crown and Bridge is a 3-year postgraduate dental specialisation focused on the design, fabrication and placement of dental prostheses — crowns, bridges, complete and partial dentures, dental implants, and maxillofacial prostheses. Prosthodontists restore missing teeth, lost oral structures and damaged smile aesthetics.',
   },
   {
-    question: 'What is the eligibility for MDS Prosthodontics 2026?',
+    question: 'What is the eligibility for MDS Prosthodontics 2027?',
     answer:
-      'BDS from a National Dental Commission (NDC), formerly the Dental Council of India recognised institution + completed 1-year compulsory rotational internship before 31st March of the admission year + valid NEET-MDS 2026 score + permanent State Dental Council registration at the time of admission.',
+      'BDS from a National Dental Commission (NDC), formerly the Dental Council of India recognised institution + completed 1-year compulsory rotational internship before 31st March of the admission year + valid NEET-MDS 2027 score + permanent State Dental Council registration at the time of admission.',
   },
   {
     question: 'How many MDS Prosthodontics seats are at JKKN Dental College?',
@@ -50,7 +50,7 @@ const faqs = [
       'Strong demand career options: full-mouth rehabilitation specialist, implant prosthodontist, smile-design clinician, maxillofacial prosthodontist (cancer rehab cases), dental college faculty, consultant at corporate dental chains (Clove, Apollo White, FMS), CAD/CAM digital workflow specialist, dental industry roles, and overseas practice. Starting salaries: ₹70,000–₹1.3L/month; experienced implant prosthodontists earn ₹2.5L–8L+ per month in metro practices.',
   },
   {
-    question: 'Why is MDS Prosthodontics a good specialisation in 2026?',
+    question: 'Why is MDS Prosthodontics a good specialisation in 2027?',
     answer:
       'India\'s ageing population, rising disposable income, dental tourism growth and the implant boom (estimated 30%+ annual growth in implant procedures) make prosthodontics one of the highest-revenue dental specialisations. Full-mouth rehabilitation, all-on-4 implants, digital smile design and CAD/CAM workflows drive consistent premium-case demand in urban and Tier-2 markets.',
   },
@@ -66,7 +66,7 @@ const articleSchema = generateArticleSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   authorName: 'JKKN Dental Admissions Team',
   authorJobTitle: 'PG Admissions & Academics',
   authorCredentials:
@@ -79,7 +79,7 @@ const speakableSchema = generateSpeakableWebPageSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   speakableCssSelectors: ['h1', '.hero-description', 'main p'],
 });
 
@@ -90,7 +90,7 @@ export default function MdsProsthodonticsBlogPage() {
         items={[
           { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
           { name: 'Blog', url: 'https://dental.jkkn.ac.in/blog/' },
-          { name: 'MDS Prosthodontics Complete Guide 2026', url: PAGE_URL },
+          { name: 'MDS Prosthodontics Complete Guide 2027', url: PAGE_URL },
         ]}
       />
       <StructuredData data={articleSchema} />

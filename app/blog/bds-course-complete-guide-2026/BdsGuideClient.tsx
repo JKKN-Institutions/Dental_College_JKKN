@@ -17,7 +17,7 @@ import {
 const tocItems = [
   { id: 'what-is-bds', label: 'What is BDS?' },
   { id: 'eligibility', label: 'Eligibility & NEET Cutoff' },
-  { id: 'admission-process', label: 'Admission Process 2026' },
+  { id: 'admission-process', label: 'Admission Process 2027-28' },
   { id: 'duration-internship', label: 'Duration & Internship' },
   { id: 'syllabus', label: 'BDS Syllabus (Year-Wise)' },
   { id: 'fees', label: 'Fee Structure & Scholarships' },
@@ -29,7 +29,7 @@ const tocItems = [
 const popularPosts = [
   {
     category: 'MDS',
-    title: 'MDS Orthodontics 2026: Complete Course Guide & Career Scope',
+    title: 'MDS Orthodontics 2027: Complete Course Guide & Career Scope',
     date: 'May 16, 2026',
   },
   {
@@ -39,7 +39,7 @@ const popularPosts = [
   },
   {
     category: 'Admission',
-    title: 'NEET-UG 2026 Tamil Nadu Counselling: Step-by-Step',
+    title: 'NEET-UG Tamil Nadu Counselling: Step-by-Step',
     date: 'Apr 10, 2026',
   },
 ];
@@ -145,12 +145,12 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
         </div>
 
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
-          BDS Course 2026: Eligibility, Fees, Syllabus &amp; Career — A Complete Guide
+          BDS Course 2027: Eligibility, Fees, Syllabus &amp; Career — A Complete Guide
         </h1>
 
         <p className="hero-description text-lg text-gray-600 leading-relaxed mb-6 max-w-4xl">
           Everything a NEET-UG aspirant and parent needs to know about the Bachelor of Dental
-          Surgery (BDS) program in 2026 — eligibility, NEET cutoff, 5-year course breakdown, fee
+          Surgery (BDS) program in 2027 — eligibility, NEET cutoff, 5-year course breakdown, fee
           structure, scholarships, internship, career options and what makes JKKN Dental College
           &amp; Hospital, Komarapalayam a strong choice.
         </p>
@@ -162,7 +162,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
           <div>
             <p className="font-semibold text-gray-800 text-sm">By JKKN Dental Admissions Team</p>
             <p className="text-gray-400 text-xs">
-              Published May 16, 2026 &bull; Updated May 16, 2026
+              Published May 16, 2026 &bull; Updated December 23, 2026
             </p>
           </div>
         </div>
@@ -172,7 +172,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
         <div className="w-full rounded-2xl bg-gradient-to-br from-[#0f8f56] to-[#032816] flex flex-col items-center justify-center py-16 sm:py-20 gap-3">
           <GraduationCap className="w-12 h-12 text-white" strokeWidth={1.5} />
-          <p className="text-white font-semibold text-lg">BDS Course Complete Guide 2026</p>
+          <p className="text-white font-semibold text-lg">BDS Course Complete Guide 2027</p>
           <p className="text-white/70 text-sm">JKKN Dental College &amp; Hospital</p>
         </div>
       </div>
@@ -196,7 +196,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                 <strong>BDS (Bachelor of Dental Surgery)</strong> is a 5-year undergraduate dental
                 program — 4 years of academic study + 1 year of mandatory rotational internship —
                 approved by the <strong>National Dental Commission (NDC), formerly the Dental Council of India</strong>. Eligibility: 10+2
-                with PCB (50% aggregate) + valid <strong>NEET-UG 2026</strong> score. At{' '}
+                with PCB (50% aggregate) + valid <strong>NEET-UG 2027</strong> score. At{' '}
                 <strong>JKKN Dental College &amp; Hospital, Komarapalayam</strong> (affiliated to TN
                 Dr. MGR Medical University), 100 BDS seats are filled through Tamil Nadu state
                 counselling. Fees follow <strong>Govt. of Tamil Nadu norms</strong>. BDS graduates
@@ -238,11 +238,11 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             <section id="eligibility" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                BDS Eligibility &amp; NEET-UG Cutoff 2026
+                BDS Eligibility &amp; NEET-UG 2027 Qualifying Percentile
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5">
                 BDS admission in India is entirely <strong>NEET-UG based</strong>. There is no
-                separate entrance exam. To be eligible for BDS admission in 2026, a candidate must
+                separate entrance exam. To be eligible for BDS admission in 2027, a candidate must
                 satisfy the following:
               </p>
               <div className="overflow-x-auto mb-5">
@@ -261,8 +261,8 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                     {[
                       ['Qualifying exam', '10+2 / HSC with Physics, Chemistry, Biology (or Biotechnology) and English'],
                       ['Aggregate marks', 'Min. 50% in PCB (General/EWS); 40% for SC/ST/OBC; 45% for PwD'],
-                      ['Entrance test', 'Valid NEET-UG 2026 score (NTA-conducted)'],
-                      ['Minimum age', '17 years on or before 31 Dec 2026'],
+                      ['Entrance test', 'Valid NEET-UG 2027 score (NTA-conducted)'],
+                      ['Minimum age', '17 years on or before 31 December of the admission year'],
                       ['Nationality', 'Indian citizen / OCI / PIO / NRI as per category'],
                       ['Domicile (TN seats)', 'Tamil Nadu domicile required for State Quota seats'],
                     ].map(([k, v], i) => (
@@ -303,7 +303,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             {/* Section 3: Admission Process */}
             <section id="admission-process" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                BDS Admission Process 2026 — Step-by-Step
+                BDS Admission Process 2027-28 — Step-by-Step
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5">
                 Admission to BDS at JKKN Dental College is conducted through the Tamil Nadu state
@@ -312,7 +312,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
               </p>
               <div className="space-y-5 mb-5">
                 {[
-                  { num: 1, title: 'Appear for NEET-UG 2026', desc: 'Apply to NTA, attempt NEET-UG (typically held in May 2026). Result announcement is followed by All India Rank publication.' },
+                  { num: 1, title: 'Appear for NEET-UG 2027', desc: 'Apply to NTA, attempt NEET-UG 2027 (NTA announces the exam date). Result announcement is followed by All India Rank publication.' },
                   { num: 2, title: 'Register for Tamil Nadu Counselling', desc: 'Register on tnmedicalselection.net within the announced window. Pay registration fee, upload NEET scorecard, 10th/12th marksheets, ID proof, community certificate, nativity, and passport-size photo.' },
                   { num: 3, title: 'Choice Filling & Locking', desc: 'Add JKKN Dental College & Hospital (institution code published in counselling handbook) to your preference list along with any other dental colleges of interest. Lock your choices before the deadline.' },
                   { num: 4, title: 'Seat Allotment', desc: 'Allotment is rank-cum-preference based. Round 1, Round 2, Stray Vacancy and Mop-up rounds are conducted. You will receive an allotment order.' },
@@ -456,7 +456,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             {/* Section 7: Career */}
             <section id="career" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                Career &amp; Salary After BDS in 2026
+                Career &amp; Salary After BDS
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 A BDS degree opens up clinical, academic, public health and research career
@@ -552,7 +552,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                 <div className="absolute top-3 right-6 w-20 h-20 rounded-full bg-white/10 pointer-events-none" />
                 <div className="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-white/10 pointer-events-none" />
                 <h3 className="text-xl font-bold text-white mb-2 relative z-10">
-                  Ready to Apply for BDS 2026?
+                  Planning BDS for 2027-28?
                 </h3>
                 <p className="text-white/80 text-sm mb-6 relative z-10">
                   100 NDC-recognised BDS seats. Govt. norm fees. NEET-UG ranks accepted through Tamil
@@ -620,7 +620,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-10 border-b border-gray-100">
               <div className="flex flex-wrap items-center gap-2">
                 <span className="text-gray-500 text-sm font-medium">Tags:</span>
-                {['BDS', 'Dental Admission', 'NEET-UG 2026', 'Tamil Nadu', 'JKKN Dental'].map((tag) => (
+                {['BDS', 'Dental Admission', 'NEET-UG 2027', 'Tamil Nadu', 'JKKN Dental'].map((tag) => (
                   <span key={tag} className="bg-gray-100 text-gray-600 text-xs font-medium px-3 py-1 rounded-full">
                     {tag}
                   </span>
@@ -665,9 +665,9 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
               <div className="bg-[#FBFBEE] border border-[#0f8f56]/40 rounded-xl p-5">
                 <div className="flex items-center gap-1.5 mb-2">
                   <span className="w-2 h-2 rounded-full bg-[#0f8f56]" />
-                  <span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Open</span>
+                  <span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Enquiry open</span>
                 </div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">BDS Admission 2026</h4>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">BDS Admission 2027-28</h4>
                 <p className="text-gray-500 text-xs mb-4">100 NDC-recognised Seats — Govt. norm fees at JKKN Dental College, Komarapalayam</p>
                 <a href="/admissions/bds/" className="block w-full bg-[#0b6d41] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#085032] transition-colors text-center">
                   Apply / Enquire →

@@ -9,9 +9,9 @@ import {
 } from '@/lib/metadata';
 
 const PAGE_URL = 'https://dental.jkkn.ac.in/blog/mds-orthodontics-complete-guide-2026/';
-const TITLE = 'MDS Orthodontics 2026: Eligibility, Fees, Syllabus & Career Guide';
+const TITLE = 'MDS Orthodontics 2027: Eligibility, Fees, Syllabus & Career Guide';
 const DESCRIPTION =
-  'MDS Orthodontics & Dentofacial Orthopedics 2026 — eligibility, NEET-MDS cutoff, 3-year syllabus, fees, scholarships, career scope and salary. JKKN Dental College, Tamil Nadu.';
+  'MDS Orthodontics & Dentofacial Orthopedics 2027 — eligibility, NEET-MDS cutoff, 3-year syllabus, fees, scholarships, career scope and salary. JKKN Dental College, Tamil Nadu.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question: 'What is the eligibility for MDS Orthodontics in 2026?',
+    question: 'What is the eligibility for MDS Orthodontics in 2027?',
     answer:
-      'Candidates must hold a BDS degree from a National Dental Commission (NDC), formerly the Dental Council of India recognised college and have completed a 1-year rotational internship before 31st March of the admission year. A valid NEET-MDS 2026 score is mandatory. Permanent registration with the State Dental Council is required at the time of admission.',
+      'Candidates must hold a BDS degree from a National Dental Commission (NDC), formerly the Dental Council of India recognised college and have completed a 1-year rotational internship before 31st March of the admission year. A valid NEET-MDS 2027 score is mandatory. Permanent registration with the State Dental Council is required at the time of admission.',
   },
   {
     question: 'How long is the MDS Orthodontics course at JKKN Dental College?',
@@ -49,7 +49,7 @@ const faqs = [
       'JKKN Dental College & Hospital is permitted by the NDC to admit 5 MDS students a year (2026-27) in Orthodontics and Dentofacial Orthopedics. Out of total 18 MDS seats across 5 specialisations, Orthodontics is one of the most competitive — typically filled in the early rounds of Tamil Nadu PG counselling.',
   },
   {
-    question: 'What is the career scope after MDS Orthodontics in 2026?',
+    question: 'What is the career scope after MDS Orthodontics in 2027?',
     answer:
       'MDS Orthodontics is consistently rated among the highest-earning dental specialisations. Career options include: independent ortho practice, consultant ortho at multi-specialty clinics, dental college faculty (Senior Lecturer → Reader → Professor), corporate dental chains (Clove, Apollo White, FMS), aligner-tech companies (Invisalign, ClearPath), defence/Railways dental officer, and overseas practice after credential exams. Starting salaries for MDS Ortho range from ₹80,000–₹1.5L/month; experienced ortho consultants earn ₹3L–10L+ per month.',
   },
@@ -70,7 +70,7 @@ const articleSchema = generateArticleSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   authorName: 'JKKN Dental Admissions Team',
   authorJobTitle: 'PG Admissions & Academics',
   authorCredentials:
@@ -84,7 +84,7 @@ const speakableSchema = generateSpeakableWebPageSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   speakableCssSelectors: ['h1', '.hero-description', 'article p'],
 });
 
@@ -95,7 +95,7 @@ export default function MdsOrthodonticsBlogPage() {
         items={[
           { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
           { name: 'Blog', url: 'https://dental.jkkn.ac.in/blog/' },
-          { name: 'MDS Orthodontics Complete Guide 2026', url: PAGE_URL },
+          { name: 'MDS Orthodontics Complete Guide 2027', url: PAGE_URL },
         ]}
       />
       <StructuredData data={articleSchema} />

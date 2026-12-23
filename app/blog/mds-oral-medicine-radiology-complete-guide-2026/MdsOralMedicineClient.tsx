@@ -10,7 +10,7 @@ import { Clock, ScanLine, ChevronUp, Mail, TrendingUp, AlignLeft } from 'lucide-
 const tocItems = [
   { id: 'what-is-omr', label: 'What is MDS Oral Medicine & Radiology?' },
   { id: 'eligibility', label: 'Eligibility & NEET-MDS Cutoff' },
-  { id: 'admission-process', label: 'Admission Process 2026' },
+  { id: 'admission-process', label: 'Admission Process 2027-28' },
   { id: 'duration-structure', label: 'Duration & Course Structure' },
   { id: 'syllabus', label: 'Syllabus — Core Topics' },
   { id: 'fees', label: 'Fee Structure & Stipend' },
@@ -20,8 +20,8 @@ const tocItems = [
 ];
 
 const popularPosts = [
-  { category: 'MDS', title: 'MDS Conservative & Endodontics 2026: Complete Guide', date: 'May 16, 2026' },
-  { category: 'MDS', title: 'MDS Periodontics 2026: Eligibility, Fees & Career', date: 'May 16, 2026' },
+  { category: 'MDS', title: 'MDS Conservative & Endodontics 2027: Complete Guide', date: 'May 16, 2026' },
+  { category: 'MDS', title: 'MDS Periodontics 2027: Eligibility, Fees & Career', date: 'May 16, 2026' },
   { category: 'Career', title: 'Oral Cancer Screening Career Outlook in India', date: 'Apr 14, 2026' },
 ];
 
@@ -95,7 +95,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
           <span className="text-gray-400 text-sm">1,800 words</span>
         </div>
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
-          MDS Oral Medicine &amp; Radiology 2026: Complete Course Guide
+          MDS Oral Medicine &amp; Radiology 2027: Complete Course Guide
         </h1>
         <p className="hero-description text-lg text-gray-600 leading-relaxed mb-6 max-w-4xl">
           A complete guide to MDS Oral Medicine &amp; Radiology — the diagnostic specialty of
@@ -108,7 +108,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
           </div>
           <div>
             <p className="font-semibold text-gray-800 text-sm">By JKKN Dental Admissions Team</p>
-            <p className="text-gray-400 text-xs">Published May 16, 2026 &bull; Updated May 16, 2026</p>
+            <p className="text-gray-400 text-xs">Published May 16, 2026 &bull; Updated December 23, 2026</p>
           </div>
         </div>
       </div>
@@ -137,7 +137,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
                 specialisation focused on diagnosis and non-surgical management of oral diseases
                 plus dental and maxillofacial imaging (CBCT, OPG, IOPA). Eligibility: BDS +
                 completed internship + valid <strong>NEET-MDS</strong> score. JKKN Dental College
-                offers <strong>3 seats permitted by the National Dental Commission (NDC)</strong> per year (2026-27). Career drivers in 2026:
+                offers <strong>3 seats permitted by the National Dental Commission (NDC)</strong> per year (2026-27). Career drivers:
                 rising oral cancer burden, mandatory CBCT for implant planning, AI-assisted oral
                 lesion screening, and growing demand for oral physicians at multi-specialty
                 centres.
@@ -175,7 +175,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
             <BlogEnquiryBox sourcePage="blog-mds-omr-guide" variant="mds" programmeKey="mds-oral-medicine" />
 
             <section id="eligibility" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Eligibility &amp; NEET-MDS Cutoff 2026</h2>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
               <div className="overflow-x-auto mb-5">
                 <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
                   <thead><tr className="bg-gray-50 text-left">
@@ -185,9 +185,9 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
                   <tbody>
                     {[
                       ['Qualifying degree', 'BDS from a NDC-recognised institution'],
-                      ['Internship', '1-year compulsory rotational internship before 31 Mar 2026'],
+                      ['Internship', '1-year compulsory rotational internship before 31 March of the admission year'],
                       ['Dental Council registration', 'Permanent State Dental Council registration'],
-                      ['Entrance test', 'Valid NEET-MDS 2026 score (NBE-conducted)'],
+                      ['Entrance test', 'Valid NEET-MDS 2027 score (NBE-conducted)'],
                       ['Qualifying percentile', '50th — General/EWS; 40th — SC/ST/OBC; 45th — PwD'],
                       ['Nationality', 'Indian / NRI / OCI as per category'],
                     ].map(([k, v], i) => (
@@ -210,10 +210,10 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="admission-process" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Admission Process 2026 — Step-by-Step</h2>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Admission Process 2027-28 — Step-by-Step</h2>
               <div className="space-y-5 mb-5">
                 {[
-                  { num: 1, title: 'Appear for NEET-MDS 2026', desc: 'Apply on the NBE portal and attempt NEET-MDS.' },
+                  { num: 1, title: 'Appear for NEET-MDS 2027', desc: 'Apply on the NBE portal and attempt NEET-MDS.' },
                   { num: 2, title: 'Register for TN PG Counselling', desc: 'Register on tnmedicalselection.net. Upload BDS marksheet, internship cert, NDC registration, NEET-MDS scorecard, ID and category proofs.' },
                   { num: 3, title: 'Choice Filling — JKKN Oral Medicine & Radiology', desc: 'Add JKKN Dental College under MDS Oral Medicine & Radiology in preference list, lock before deadline.' },
                   { num: 4, title: 'Allotment Rounds', desc: 'Round 1, Round 2, Mop-up, Stray Vacancy. Rank-cum-preference allotment.' },
@@ -292,7 +292,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="career" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Career &amp; Salary After MDS Oral Medicine 2026</h2>
+              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Career &amp; Salary After MDS Oral Medicine</h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 Oral Medicine is a uniquely positioned specialisation — strong in academic and
                 public health roles, increasingly relevant in CBCT-driven private practice, and
@@ -362,7 +362,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
               <div className="relative rounded-2xl bg-gradient-to-br from-[#0f8f56] to-[#032816] p-8 text-center overflow-hidden mt-4">
                 <div className="absolute top-3 right-6 w-20 h-20 rounded-full bg-white/10 pointer-events-none" />
                 <div className="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-white/10 pointer-events-none" />
-                <h3 className="text-xl font-bold text-white mb-2 relative z-10">Apply for MDS Oral Medicine &amp; Radiology 2026</h3>
+                <h3 className="text-xl font-bold text-white mb-2 relative z-10">Enquire for MDS Oral Medicine &amp; Radiology 2027-28</h3>
                 <p className="text-white/80 text-sm mb-6 relative z-10">3 NDC-permitted seats (2026-27). NEET-MDS through TN counselling.</p>
                 <div className="flex flex-col sm:flex-row gap-3 justify-center relative z-10">
                   <a href="/admissions/mds/" className="bg-white text-[#0b6d41] font-semibold px-6 py-2.5 rounded-lg text-sm hover:bg-gray-100 transition-colors">MDS Admission Page →</a>
@@ -425,8 +425,8 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
                 </nav>
               </div>
               <div className="bg-[#FBFBEE] border border-[#0f8f56]/40 rounded-xl p-5">
-                <div className="flex items-center gap-1.5 mb-2"><span className="w-2 h-2 rounded-full bg-[#0f8f56]" /><span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Open</span></div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">MDS Oral Medicine 2026</h4>
+                <div className="flex items-center gap-1.5 mb-2"><span className="w-2 h-2 rounded-full bg-[#0f8f56]" /><span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Enquiry open</span></div>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">MDS Oral Medicine 2027-28</h4>
                 <p className="text-gray-500 text-xs mb-4">3 NDC-permitted PG seats at JKKN Dental College</p>
                 <a href="/admissions/mds/" className="block w-full bg-[#0b6d41] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#085032] transition-colors text-center">Apply / Enquire →</a>
                 <a href="tel:+919345855001" className="block text-center text-[#0b6d41] text-xs font-medium mt-3">+91 93458 55001</a>

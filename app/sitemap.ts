@@ -431,12 +431,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     // Hub page — the OTHERS nav dropdown parent. Built 2026-09-01, same reason as /committee/.
     { url: `${baseUrl}/others/`, lastModified: now, changeFrequency: 'yearly', priority: 0.5 },
     { url: `${baseUrl}/others/patient-safety-manual/`, lastModified: now, changeFrequency: 'yearly', priority: 0.4 },
-    { url: `${baseUrl}/blog/bds-course-complete-guide-2026/`, lastModified: '2026-05-16', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog/mds-orthodontics-complete-guide-2026/`, lastModified: '2026-05-16', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog/mds-prosthodontics-complete-guide-2026/`, lastModified: '2026-05-16', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog/mds-periodontics-complete-guide-2026/`, lastModified: '2026-05-16', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog/mds-conservative-dentistry-endodontics-complete-guide-2026/`, lastModified: '2026-05-16', changeFrequency: 'monthly', priority: 0.8 },
-    { url: `${baseUrl}/blog/mds-oral-medicine-radiology-complete-guide-2026/`, lastModified: '2026-05-16', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog/bds-course-complete-guide-2026/`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog/mds-orthodontics-complete-guide-2026/`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog/mds-prosthodontics-complete-guide-2026/`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog/mds-periodontics-complete-guide-2026/`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog/mds-conservative-dentistry-endodontics-complete-guide-2026/`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
+    { url: `${baseUrl}/blog/mds-oral-medicine-radiology-complete-guide-2026/`, lastModified: '2026-12-23', changeFrequency: 'monthly', priority: 0.8 },
 
     // PDFs (Google indexes and ranks these — keep canonical-priority entries here)
     { url: `${baseUrl}/pdf/brochure.pdf`, lastModified: '2026-03-01', changeFrequency: 'yearly', priority: 0.6 },

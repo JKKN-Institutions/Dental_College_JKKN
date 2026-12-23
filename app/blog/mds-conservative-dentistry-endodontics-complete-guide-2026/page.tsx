@@ -9,9 +9,9 @@ import {
 } from '@/lib/metadata';
 
 const PAGE_URL = 'https://dental.jkkn.ac.in/blog/mds-conservative-dentistry-endodontics-complete-guide-2026/';
-const TITLE = 'MDS Endodontics 2026: Eligibility, Fees & Career Guide';
+const TITLE = 'MDS Endodontics 2027: Eligibility, Fees & Career Guide';
 const DESCRIPTION =
-  'MDS Conservative Dentistry & Endodontics 2026 — eligibility, NEET-MDS cutoff, syllabus, fees, career scope & salary. JKKN Dental College, Tamil Nadu.';
+  'MDS Conservative Dentistry & Endodontics 2027 — eligibility, NEET-MDS cutoff, syllabus, fees, career scope & salary. JKKN Dental College, Tamil Nadu.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -35,9 +35,9 @@ const faqs = [
       'MDS Conservative Dentistry & Endodontics is a 3-year postgraduate dental specialisation focused on the preservation of natural teeth — restorative dentistry, root canal treatment (endodontics), microendodontics, aesthetic restorations, post-endodontic rehabilitation and management of dental caries, trauma and discolouration.',
   },
   {
-    question: 'What is the eligibility for MDS Conservative & Endodontics in 2026?',
+    question: 'What is the eligibility for MDS Conservative & Endodontics in 2027?',
     answer:
-      'BDS from a National Dental Commission (NDC), formerly the Dental Council of India recognised institution + completed 1-year compulsory rotational internship before 31st March of the admission year + permanent State Dental Council registration + valid NEET-MDS 2026 score.',
+      'BDS from a National Dental Commission (NDC), formerly the Dental Council of India recognised institution + completed 1-year compulsory rotational internship before 31st March of the admission year + permanent State Dental Council registration + valid NEET-MDS 2027 score.',
   },
   {
     question: 'How many MDS Conservative Dentistry seats are at JKKN Dental College?',
@@ -45,7 +45,7 @@ const faqs = [
       'JKKN Dental College & Hospital is permitted by the NDC to admit 5 MDS students a year (2026-27) in Conservative Dentistry and Endodontics. Admission is through Tamil Nadu state PG dental counselling based on NEET-MDS All-India ranks, across Government, Management and NRI Quotas.',
   },
   {
-    question: 'What is the career scope after MDS Endodontics in 2026?',
+    question: 'What is the career scope after MDS Endodontics in 2027?',
     answer:
       'Endodontics has the highest case volume among all dental specialisations — every general practice and corporate chain needs an endodontist for complex root canals and re-treatment cases. Options include: endodontic specialist practice, microscope-based endodontics, aesthetic restorative practice, full-mouth reconstruction collaboration, corporate dental chain consultant, dental college faculty, and overseas practice. Starting salaries: ₹70,000–₹1.2L/month; experienced microendodontists earn ₹2L–5L+ per month.',
   },
@@ -66,7 +66,7 @@ const articleSchema = generateArticleSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   authorName: 'JKKN Dental Admissions Team',
   authorJobTitle: 'PG Admissions & Academics',
   authorCredentials:
@@ -79,7 +79,7 @@ const speakableSchema = generateSpeakableWebPageSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   speakableCssSelectors: ['h1', '.hero-description', 'main p'],
 });
 
@@ -90,7 +90,7 @@ export default function MdsEndodonticsBlogPage() {
         items={[
           { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
           { name: 'Blog', url: 'https://dental.jkkn.ac.in/blog/' },
-          { name: 'MDS Conservative Dentistry & Endodontics Guide 2026', url: PAGE_URL },
+          { name: 'MDS Conservative Dentistry & Endodontics Guide 2027', url: PAGE_URL },
         ]}
       />
       <StructuredData data={articleSchema} />

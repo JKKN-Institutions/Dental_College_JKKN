@@ -9,9 +9,9 @@ import {
 } from '@/lib/metadata';
 
 const PAGE_URL = 'https://dental.jkkn.ac.in/blog/bds-course-complete-guide-2026/';
-const TITLE = 'BDS Course 2026: Eligibility, Fees, Syllabus & Career — Complete Guide';
+const TITLE = 'BDS Course 2027: Eligibility, Fees, Syllabus & Career — Complete Guide';
 const DESCRIPTION =
-  'BDS course complete guide 2026 — eligibility, NEET cutoff, 5-year syllabus, fees, scholarships, internship and career scope. JKKN Dental College, Tamil Nadu.';
+  'BDS course complete guide 2027 — eligibility, NEET cutoff, 5-year syllabus, fees, scholarships, internship and career scope. JKKN Dental College, Tamil Nadu.';
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question: 'What is the eligibility for BDS admission in 2026?',
+    question: 'What is the eligibility for BDS admission in 2027?',
     answer:
-      'Candidates must have passed 10+2 (or equivalent) with Physics, Chemistry, Biology/Biotechnology and English with a minimum 50% aggregate in PCB (40% for SC/ST/OBC). A valid NEET-UG 2026 score is mandatory. Minimum age is 17 years as on 31st December of the admission year.',
+      'Candidates must have passed 10+2 (or equivalent) with Physics, Chemistry, Biology/Biotechnology and English with a minimum 50% aggregate in PCB (40% for SC/ST/OBC). A valid NEET-UG 2027 score is mandatory. Minimum age is 17 years as on 31st December of the admission year.',
   },
   {
     question: 'How long is the BDS course at JKKN Dental College?',
@@ -44,12 +44,12 @@ const faqs = [
       'BDS is a 5-year program — 4 years of academic study (8 semesters) followed by a mandatory 1-year rotational paid internship in the JKKN Dental Hospital, where students gain hands-on clinical experience with real patients across all 9 dental specialty departments.',
   },
   {
-    question: 'What is the BDS fee structure at JKKN Dental College for 2026?',
+    question: 'What is the BDS fee structure at JKKN Dental College?',
     answer:
       'The BDS Government Quota fee at JKKN Dental College is As Per Government Norm. Management Quota and NRI Quota fees are higher and revised annually. The official fee structure is published at dental.jkkn.ac.in/fee-structure and covers tuition, lab fee and university charges.',
   },
   {
-    question: 'Is BDS a good career choice in 2026?',
+    question: 'Is BDS a good career choice in 2027?',
     answer:
       'Yes. India has only 1 dentist per 5,000 people in rural areas (WHO recommends 1 per 7,500), creating strong long-term demand. BDS graduates can work as clinical dentists, open private clinics, pursue MDS specialisation, join hospitals, defence, public health, dental insurance, research or Ed-Tech. Government-employed BDS dentists earn ₹55,000–₹85,000/month starting; experienced private practitioners earn ₹1–5 lakh/month.',
   },
@@ -70,7 +70,7 @@ const articleSchema = generateArticleSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   authorName: 'JKKN Dental Admissions Team',
   authorJobTitle: 'Admissions & Academics',
   authorCredentials:
@@ -84,7 +84,7 @@ const speakableSchema = generateSpeakableWebPageSchema({
   description: DESCRIPTION,
   url: PAGE_URL,
   datePublished: '2026-05-16',
-  dateModified: '2026-05-16',
+  dateModified: '2026-12-23',
   speakableCssSelectors: ['h1', '.hero-description', 'article p'],
 });
 
@@ -95,7 +95,7 @@ export default function BdsBlogPage() {
         items={[
           { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
           { name: 'Blog', url: 'https://dental.jkkn.ac.in/blog/' },
-          { name: 'BDS Course Complete Guide 2026', url: PAGE_URL },
+          { name: 'BDS Course Complete Guide 2027', url: PAGE_URL },
         ]}
       />
       <StructuredData data={articleSchema} />

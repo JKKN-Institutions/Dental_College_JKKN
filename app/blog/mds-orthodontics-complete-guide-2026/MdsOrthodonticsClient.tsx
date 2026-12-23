@@ -17,7 +17,7 @@ import {
 const tocItems = [
   { id: 'what-is-mds-ortho', label: 'What is MDS Orthodontics?' },
   { id: 'eligibility', label: 'Eligibility & NEET-MDS Cutoff' },
-  { id: 'admission-process', label: 'Admission Process 2026' },
+  { id: 'admission-process', label: 'Admission Process 2027-28' },
   { id: 'duration-structure', label: 'Duration & Course Structure' },
   { id: 'syllabus', label: 'MDS Orthodontics Syllabus' },
   { id: 'fees', label: 'Fee Structure & Scholarships' },
@@ -29,12 +29,12 @@ const tocItems = [
 const popularPosts = [
   {
     category: 'BDS',
-    title: 'BDS Course 2026: Eligibility, Fees, Syllabus & Career — Complete Guide',
+    title: 'BDS Course 2027: Eligibility, Fees, Syllabus & Career — Complete Guide',
     date: 'May 16, 2026',
   },
   {
     category: 'MDS',
-    title: 'NEET-MDS 2026: Tamil Nadu Counselling Process Explained',
+    title: 'NEET-MDS: Tamil Nadu Counselling Process Explained',
     date: 'May 02, 2026',
   },
   {
@@ -145,7 +145,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
         </div>
 
         <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
-          MDS Orthodontics 2026: Eligibility, Fees, Syllabus &amp; Career Guide
+          MDS Orthodontics 2027: Eligibility, Fees, Syllabus &amp; Career Guide
         </h1>
 
         <p className="hero-description text-lg text-gray-600 leading-relaxed mb-6 max-w-4xl">
@@ -163,7 +163,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
           <div>
             <p className="font-semibold text-gray-800 text-sm">By JKKN Dental Admissions Team</p>
             <p className="text-gray-400 text-xs">
-              Published May 16, 2026 &bull; Updated May 16, 2026
+              Published May 16, 2026 &bull; Updated December 23, 2026
             </p>
           </div>
         </div>
@@ -198,7 +198,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                 College offers <strong>5 NDC-permitted MDS Ortho seats</strong> a year (2026-27), affiliated
                 to <strong>TN Dr. MGR Medical University</strong>. Among all dental
                 specialisations, MDS Ortho is consistently the highest-paying and most-in-demand
-                career in 2026.
+                career.
               </p>
             </div>
 
@@ -225,8 +225,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                 With rising awareness of facial aesthetics, social-media-driven demand for
                 &ldquo;smile makeovers&rdquo;, and a fast-growing adult-orthodontics market (clear
                 aligners alone are projected to be a multi-thousand-crore segment in India by 2030),
-                MDS Orthodontics is widely considered the most lucrative dental specialisation in
-                2026.
+                MDS Orthodontics is widely considered the most lucrative dental specialisation.
               </p>
             </section>
 
@@ -235,7 +234,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
 
             <section id="eligibility" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                Eligibility &amp; NEET-MDS Cutoff 2026
+                Eligibility &amp; NEET-MDS 2027 Qualifying Percentile
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5">
                 MDS admission across India is conducted entirely through <strong>NEET-MDS</strong>,
@@ -254,9 +253,9 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                   <tbody>
                     {[
                       ['Qualifying degree', 'BDS from a NDC-recognised institution'],
-                      ['Internship', '1-year compulsory rotational internship completed before 31 Mar 2026'],
+                      ['Internship', '1-year compulsory rotational internship completed before 31 March of the admission year'],
                       ['Dental Council registration', 'Permanent registration with State Dental Council mandatory at admission'],
-                      ['Entrance test', 'Valid NEET-MDS 2026 score (NBE-conducted)'],
+                      ['Entrance test', 'Valid NEET-MDS 2027 score (NBE-conducted)'],
                       ['Qualifying percentile', '50th — General/EWS; 40th — SC/ST/OBC; 45th — PwD (General)'],
                       ['Nationality', 'Indian / NRI / OCI as per category'],
                     ].map(([k, v], i) => (
@@ -282,7 +281,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
 
             <section id="admission-process" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                MDS Orthodontics Admission Process 2026
+                MDS Orthodontics Admission Process 2027-28
               </h2>
               <p className="text-gray-600 leading-relaxed mb-5">
                 Admission for the 4 MDS Ortho seats at JKKN is conducted through Tamil Nadu PG
@@ -290,7 +289,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               </p>
               <div className="space-y-5 mb-5">
                 {[
-                  { num: 1, title: 'Appear for NEET-MDS 2026', desc: 'Apply on the NBE portal and attempt NEET-MDS. The result publishes the percentile and All India Rank used for state allotment.' },
+                  { num: 1, title: 'Appear for NEET-MDS 2027', desc: 'Apply on the NBE portal and attempt NEET-MDS. The result publishes the percentile and All India Rank used for state allotment.' },
                   { num: 2, title: 'Register for TN PG Counselling', desc: 'Register on tnmedicalselection.net within the announced window. Upload BDS marksheet, internship completion certificate, NDC registration, NEET-MDS scorecard, ID, community and nativity proofs.' },
                   { num: 3, title: 'Choice Filling — Lock JKKN MDS Orthodontics', desc: 'Add JKKN Dental College & Hospital under MDS Orthodontics & Dentofacial Orthopedics in your preference order. Lock choices before the deadline.' },
                   { num: 4, title: 'Allotment Rounds', desc: 'Round 1, Round 2, Mop-up and Stray Vacancy. Allotment is purely rank-cum-preference. Allotment order downloaded online.' },
@@ -421,7 +420,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
 
             <section id="career" className="mb-12 scroll-mt-20">
               <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
-                Career &amp; Salary After MDS Orthodontics 2026
+                Career &amp; Salary After MDS Orthodontics
               </h2>
               <p className="text-gray-600 leading-relaxed mb-4">
                 Orthodontics is widely regarded as the most lucrative dental specialisation. A
@@ -514,7 +513,7 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                 <div className="absolute top-3 right-6 w-20 h-20 rounded-full bg-white/10 pointer-events-none" />
                 <div className="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-white/10 pointer-events-none" />
                 <h3 className="text-xl font-bold text-white mb-2 relative z-10">
-                  Apply for MDS Orthodontics 2026
+                  Enquire for MDS Orthodontics 2027-28
                 </h3>
                 <p className="text-white/80 text-sm mb-6 relative z-10">
                   5 NDC-permitted seats (2026-27). NEET-MDS based through TN Selection Committee. Speak to our
@@ -625,9 +624,9 @@ export default function MdsOrthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               <div className="bg-[#FBFBEE] border border-[#0f8f56]/40 rounded-xl p-5">
                 <div className="flex items-center gap-1.5 mb-2">
                   <span className="w-2 h-2 rounded-full bg-[#0f8f56]" />
-                  <span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Open</span>
+                  <span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Enquiry open</span>
                 </div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">MDS Orthodontics 2026</h4>
+                <h4 className="font-bold text-gray-900 text-sm mb-1">MDS Orthodontics 2027-28</h4>
                 <p className="text-gray-500 text-xs mb-4">5 NDC-permitted PG seats — TN Govt. norm fees at JKKN Dental College</p>
                 <a href="/admissions/mds/" className="block w-full bg-[#0b6d41] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#085032] transition-colors text-center">
                   Apply / Enquire →
