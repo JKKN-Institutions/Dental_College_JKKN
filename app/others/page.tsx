@@ -11,9 +11,8 @@ type HubLink = { label: string; href: string; description: string; external?: bo
 const otherLinks: HubLink[] = [
   {
     label: 'Careers',
-    href: 'https://jobs.cvviz.com/jkkn_institutions',
-    description: 'Current openings across JKKN Institutions.',
-    external: true,
+    href: '/careers/',
+    description: 'Current openings at JKKN Dental College & Hospital.',
   },
   {
     label: 'Patient Safety Manual',
