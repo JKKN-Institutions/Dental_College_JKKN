@@ -5,6 +5,7 @@ import Image from 'next/image';
 import { Trophy } from 'lucide-react';
 import EnquiryButton from '@/components/lead/EnquiryButton';
 import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
+import HomeCoursePicker from '@/components/HomeCoursePicker';
 
 // Fix D2 of the 2026-10-12 homepage form audit: an action inside the first screen.
 // Phones: the photo moves below the text, so heading + the call button sit in the first screen
@@ -38,6 +39,9 @@ export default function Hero() {
               <span className="text-[#ffde59]">93 of 99 BDS graduates placed or in higher studies</span>
               <span className="block text-sm sm:text-base lg:text-lg font-semibold text-gray-200 mt-2">2024-25 batch, from JKKN&apos;s NIRF 2026 filing</span>
             </h1>
+
+            {/* Course buttons, 2026-12-26: straight under the H1 so BDS / MDS sit in the first phone screen */}
+            <HomeCoursePicker />
 
             {/* Description */}
             <p className="hero-description text-gray-200 text-sm sm:text-base md:text-lg leading-relaxed">
@@ -124,7 +128,7 @@ export default function Hero() {
           </div>
           {/* White card, mockup #7 (user's pick 2026-10-22): the form's own 3-step strip replaces the
               old sub-line, so the heading sits straight above it. */}
-          <div className="hidden md:block rounded-[20px] bg-white shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-6 lg:p-7">
+          <div className="hidden md:block md:self-start rounded-[20px] bg-white shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-6 lg:p-7">
             <h2 className="mb-4 text-xl lg:text-2xl font-bold text-[#032816] leading-snug">Get BDS / MDS fee and admission details</h2>
             <DentalEnquiryForm sourcePage="home-hero" compact bare />
           </div>
