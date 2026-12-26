@@ -5,9 +5,9 @@
 // 375 px phone the first course link here sat 5.3 screens down. Both target pages carry the enquiry form
 // within the first 3 phone screens (measured live 2026-12-26: BDS 2.8, MDS 2.4).
 
-export type HomeCourse = { label: string; hint: string; href: string }
+export type HomeCourse = { label: string; hint: string; href: string; icon: 'tooth' | 'cap' }
 
 export const HOME_COURSES: ReadonlyArray<HomeCourse> = [
-  { label: 'BDS', hint: 'After 12th', href: '/academics/details-of-academic-programs/bds/' },
-  { label: 'MDS', hint: 'After BDS', href: '/academics/details-of-academic-programs/mds/' },
+  { label: 'BDS', hint: 'After 12th', href: '/academics/details-of-academic-programs/bds/', icon: 'tooth' },
+  { label: 'MDS', hint: 'After BDS', href: '/academics/details-of-academic-programs/mds/', icon: 'cap' },
 ]
