@@ -95,7 +95,7 @@ export default function AdmissionsSection() {
           {/* Right - Admission Process + Table */}
           <div className="flex flex-col gap-5 lg:contents">
             <div className="bg-white rounded-[20px] border border-[#d9e4dc] p-5 sm:p-6 md:p-8 lg:col-span-2 lg:row-start-4 lg:mt-5">
-              <h3 className="text-[22px] leading-[1.3] tracking-[-0.01em] font-bold text-[#0b6d41] mb-4">Admission Process</h3>
+              <h3 className="text-xl leading-[1.3] font-bold text-[#0b6d41] mb-4">Admission Process</h3>
 
               <ol className="grid gap-4 sm:gap-5 list-none p-0 m-0 lg:grid-cols-5">
                 <li className="flex gap-3 sm:gap-4 lg:flex-col lg:gap-3.5">
@@ -162,35 +162,35 @@ export default function AdmissionsSection() {
 
             {/* Eligibility Comparison Table */}
             <div className="lg:col-start-1 lg:row-start-7 lg:row-span-2">
-              <h3 className="text-[22px] leading-[1.3] tracking-[-0.01em] font-bold text-[#0b6d41] mb-4">Eligibility Criteria at a Glance</h3>
-              <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden text-sm tracking-[-0.01em] sm:tracking-normal max-[350px]:hyphens-auto">
+              <h3 className="text-xl leading-[1.3] font-bold text-[#0b6d41] mb-4">Eligibility Criteria at a Glance</h3>
+              <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden text-sm max-[350px]:hyphens-auto">
                 <thead>
                   <tr className="bg-[#e4f3ea] text-[#032816]">
-                    <th className="w-[34%] pl-2.5 pr-1 py-3 sm:px-1.5 lg:px-3 text-left text-[12.5px] sm:text-sm font-semibold">Criteria</th>
-                    <th className="px-1 py-3 sm:px-1.5 lg:px-3 text-left text-[12.5px] sm:text-sm font-semibold">BDS</th>
-                    <th className="px-1 py-3 sm:px-1.5 lg:px-3 text-left text-[12.5px] sm:text-sm font-semibold">MDS</th>
+                    <th className="w-[34%] pl-2.5 pr-1 py-3 sm:px-1.5 lg:px-3 text-left text-xs sm:text-sm font-semibold">Criteria</th>
+                    <th className="px-1 py-3 sm:px-1.5 lg:px-3 text-left text-xs sm:text-sm font-semibold">BDS</th>
+                    <th className="px-1 py-3 sm:px-1.5 lg:px-3 text-left text-xs sm:text-sm font-semibold">MDS</th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d] font-medium">Qualification</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">10+2 with PCB</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">BDS from NDC-recognized college</td>
+                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d] font-medium">Qualification</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">10+2 with PCB</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">BDS from NDC-recognized college</td>
                   </tr>
                   <tr>
-                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d] font-medium">Min. Marks</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">50% (40% reserved)</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">Pass in BDS</td>
+                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d] font-medium">Min. Marks</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">50% (40% reserved)</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">Pass in BDS</td>
                   </tr>
                   <tr>
-                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d] font-medium">Entrance Exam</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">NEET-UG</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">NEET-MDS</td>
+                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d] font-medium">Entrance Exam</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">NEET-UG</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">NEET-MDS</td>
                   </tr>
                   <tr>
-                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d] font-medium">Internship Required</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">Not required</td>
-                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-[12.5px] sm:text-[13px] lg:text-sm text-[#46564d]">Compulsory rotating internship</td>
+                    <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d] font-medium">Internship Required</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">Not required</td>
+                    <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-1.5 sm:py-2.5 lg:px-3 text-xs lg:text-sm text-[#46564d]">Compulsory rotating internship</td>
                   </tr>
                 </tbody>
               </table>

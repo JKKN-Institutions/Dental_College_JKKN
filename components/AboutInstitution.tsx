@@ -98,7 +98,7 @@ export default function AboutInstitution() {
 
             {/* AI Overview Content Block — Key Facts for citation optimization */}
             <div className="ai-citation-block bg-white border border-[#d9e4dc] rounded-[14px] p-4 sm:p-6">
-              <h3 className="text-[22px] leading-[1.3] tracking-[-0.01em] font-bold text-[#0b6d41] mb-4">JKKN Dental College — Key Facts</h3>
+              <h3 className="text-xl leading-[1.3] font-bold text-[#0b6d41] mb-4">JKKN Dental College — Key Facts</h3>
               <div className="grid grid-cols-1 xs:grid-cols-2 gap-2 sm:gap-3 text-sm sm:text-base">
                 <div className="text-[#46564d]"><strong className="text-[#0b6d41]">Established:</strong> 1987</div>
                 <div className="text-[#46564d]"><strong className="text-[#0b6d41]">Affiliation:</strong> TN Dr. M.G.R. Medical University</div>

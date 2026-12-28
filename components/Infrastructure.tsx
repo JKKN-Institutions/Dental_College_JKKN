@@ -57,7 +57,7 @@ export default function Infrastructure() {
           <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4">
             State-of-the-Art Facilities
           </h2>
-          <p className="text-[#46564d] text-base lg:text-[17px] leading-[1.65] max-w-[680px] text-pretty">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
             Experience dental education with cutting-edge technology and comprehensive clinical infrastructure.
           </p>
         </div>

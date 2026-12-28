@@ -12,7 +12,7 @@ export default function AcademicPrograms() {
           <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
             Comprehensive Dental Education Programs
           </h2>
-          <p className="text-[#46564d] text-base lg:text-[17px] leading-[1.65] max-w-[680px] text-pretty">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
             Choose from our undergraduate and postgraduate dental programmes, approved by the National Dental Commission (NDC), designed to shape competent, compassionate dental professionals.
           </p>
         </div>
@@ -26,8 +26,8 @@ export default function AcademicPrograms() {
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#0b6d41] rounded-xl flex items-center justify-center mb-3 sm:mb-4">
                 <ToothIcon className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
               </div>
-              <h3 className="text-2xl font-semibold tracking-[-0.015em] mb-2">Bachelor of Dental Surgery (BDS)</h3>
-              <p className="text-[#46564d] text-[15px]">5 Years (incl. 1-year internship)</p>
+              <h3 className="text-2xl font-bold mb-2">Bachelor of Dental Surgery (BDS)</h3>
+              <p className="text-[#46564d] text-sm lg:text-base">5 Years (incl. 1-year internship)</p>
             </div>
 
             {/* Card Body */}
@@ -80,8 +80,8 @@ export default function AcademicPrograms() {
               <div className="w-10 h-10 sm:w-12 sm:h-12 bg-[#0b6d41] rounded-xl flex items-center justify-center mb-3 sm:mb-4">
                 <GraduationCap className="w-6 h-6 sm:w-7 sm:h-7 text-white" />
               </div>
-              <h3 className="text-2xl font-semibold tracking-[-0.015em] mb-2">Master of Dental Surgery (MDS)</h3>
-              <p className="text-[#46564d] text-[15px]">3 Years Postgraduate</p>
+              <h3 className="text-2xl font-bold mb-2">Master of Dental Surgery (MDS)</h3>
+              <p className="text-[#46564d] text-sm lg:text-base">3 Years Postgraduate</p>
             </div>
 
             {/* Card Body */}
@@ -135,46 +135,46 @@ export default function AcademicPrograms() {
 
         {/* BDS vs MDS Program Comparison Table */}
         <div className="mb-14">
-          <h2 className="text-[22px] lg:text-[26px] leading-[1.3] tracking-[-0.01em] font-semibold text-[#032816] mb-4">BDS vs MDS – Program Comparison</h2>
+          <h2 className="text-xl lg:text-2xl leading-[1.3] font-bold text-[#032816] mb-4">BDS vs MDS – Program Comparison</h2>
           <p className="text-[#46564d] text-sm sm:text-base mb-6 max-w-2xl text-pretty">BDS is a 5-year undergraduate dental program with 100 seats, while MDS is a 3-year postgraduate specialization with 18 seats across 5 branches at JKKN Dental College.</p>
-          <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden tracking-[-0.01em] sm:tracking-normal max-[350px]:hyphens-auto">
+          <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden max-[350px]:hyphens-auto">
             <thead>
               <tr className="bg-[#e4f3ea] text-[#032816]">
-                <th className="w-[34%] sm:w-[24%] pl-2.5 pr-1 py-3 sm:px-4 text-left text-[12.5px] sm:text-base font-semibold">Criteria</th>
-                <th className="px-1 py-3 sm:px-4 text-left text-[12.5px] sm:text-base font-semibold">BDS</th>
-                <th className="px-1 py-3 sm:px-4 text-left text-[12.5px] sm:text-base font-semibold">MDS</th>
+                <th className="w-[34%] sm:w-[24%] pl-2.5 pr-1 py-3 sm:px-4 text-left text-xs sm:text-base font-semibold">Criteria</th>
+                <th className="px-1 py-3 sm:px-4 text-left text-xs sm:text-base font-semibold">BDS</th>
+                <th className="px-1 py-3 sm:px-4 text-left text-xs sm:text-base font-semibold">MDS</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d] font-medium">Duration</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">5 years (incl. 1-year internship)</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">3 years</td>
+                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d] font-medium">Duration</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">5 years (incl. 1-year internship)</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">3 years</td>
               </tr>
               <tr>
-                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d] font-medium">Eligibility</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">10+2 with PCB, NEET-UG</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">BDS degree, NEET-MDS</td>
+                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d] font-medium">Eligibility</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">10+2 with PCB, NEET-UG</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">BDS degree, NEET-MDS</td>
               </tr>
               <tr>
-                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d] font-medium">Seat Intake</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">100 seats</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">18 seats</td>
+                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d] font-medium">Seat Intake</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">100 seats</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">18 seats</td>
               </tr>
               <tr>
-                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d] font-medium">Specializations</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">General Dentistry</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">5 specializations available</td>
+                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d] font-medium">Specializations</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">General Dentistry</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">5 specializations available</td>
               </tr>
               <tr>
-                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d] font-medium">Degree Awarded</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">BDS (Tamil Nadu Dr. MGR Medical University)</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">MDS (Tamil Nadu Dr. MGR Medical University)</td>
+                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d] font-medium">Degree Awarded</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">BDS (Tamil Nadu Dr. MGR Medical University)</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">MDS (Tamil Nadu Dr. MGR Medical University)</td>
               </tr>
               <tr>
-                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d] font-medium">Admission</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">State counseling + management quota</td>
-                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-[12.5px] sm:text-sm text-[#46564d]">State counseling + management quota</td>
+                <td className="border-t border-[#d9e4dc] pl-2.5 pr-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d] font-medium">Admission</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">State counseling + management quota</td>
+                <td className="border-t border-[#d9e4dc] px-1 py-3 sm:px-4 text-xs sm:text-sm text-[#46564d]">State counseling + management quota</td>
               </tr>
             </tbody>
           </table>
@@ -182,7 +182,7 @@ export default function AcademicPrograms() {
 
         {/* MDS Specializations Section */}
         <div>
-          <h3 className="text-[22px] lg:text-[26px] leading-[1.3] tracking-[-0.01em] font-semibold text-[#032816] mb-4">MDS Specializations Offered</h3>
+          <h3 className="text-xl lg:text-2xl leading-[1.3] font-bold text-[#032816] mb-4">MDS Specializations Offered</h3>
 
           <div className="grid grid-cols-1 gap-4 sm:max-xl:grid-cols-6 sm:max-xl:[&>*]:col-span-2 sm:max-xl:[&>*:nth-child(n+4)]:col-span-3 xl:grid-cols-5">
             {/* Periodontics */}
@@ -192,7 +192,7 @@ export default function AcademicPrograms() {
                   <Leaf className="w-5 h-5 sm:w-6 sm:h-6 text-[#0b6d41]" />
                 </div>
                 <div>
-                  <h4 className="text-base sm:text-[15px] xl:text-lg font-bold text-[#0b6d41] mb-1">Periodontics</h4>
+                  <h4 className="text-base xl:text-lg font-bold text-[#0b6d41] mb-1">Periodontics</h4>
                   <p className="text-xs sm:text-sm text-[#46564d]">Gum disease treatment</p>
                 </div>
               </div>
@@ -205,7 +205,7 @@ export default function AcademicPrograms() {
                   <ToothIcon className="w-5 h-5 sm:w-6 sm:h-6 text-[#0b6d41]" />
                 </div>
                 <div>
-                  <h4 className="text-base sm:text-[15px] xl:text-lg font-bold text-[#0b6d41] mb-1">Orthodontics</h4>
+                  <h4 className="text-base xl:text-lg font-bold text-[#0b6d41] mb-1">Orthodontics</h4>
                   <p className="text-xs sm:text-sm text-[#46564d]">Teeth alignment & braces</p>
                 </div>
               </div>
@@ -218,7 +218,7 @@ export default function AcademicPrograms() {
                   <Wrench className="w-5 h-5 sm:w-6 sm:h-6 text-[#0b6d41]" />
                 </div>
                 <div>
-                  <h4 className="text-base sm:text-[15px] xl:text-lg font-bold text-[#0b6d41] mb-1">Prosthodontics</h4>
+                  <h4 className="text-base xl:text-lg font-bold text-[#0b6d41] mb-1">Prosthodontics</h4>
                   <p className="text-xs sm:text-sm text-[#46564d]">Implants & dentures</p>
                 </div>
               </div>
@@ -231,7 +231,7 @@ export default function AcademicPrograms() {
                   <Pill className="w-5 h-5 sm:w-6 sm:h-6 text-[#0b6d41]" />
                 </div>
                 <div>
-                  <h4 className="text-base sm:text-[15px] xl:text-lg font-bold text-[#0b6d41] mb-1">Endodontics</h4>
+                  <h4 className="text-base xl:text-lg font-bold text-[#0b6d41] mb-1">Endodontics</h4>
                   <p className="text-xs sm:text-sm text-[#46564d]">Root canal therapy</p>
                 </div>
               </div>
@@ -244,7 +244,7 @@ export default function AcademicPrograms() {
                   <Microscope className="w-5 h-5 sm:w-6 sm:h-6 text-[#0b6d41]" />
                 </div>
                 <div>
-                  <h4 className="text-base sm:text-[15px] xl:text-lg font-bold text-[#0b6d41] mb-1">Oral Medicine</h4>
+                  <h4 className="text-base xl:text-lg font-bold text-[#0b6d41] mb-1">Oral Medicine</h4>
                   <p className="text-xs sm:text-sm text-[#46564d]">Diagnosis & imaging</p>
                 </div>
               </div>

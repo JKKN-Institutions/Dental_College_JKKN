@@ -8,7 +8,7 @@ export default function WhyChooseJKKN() {
           <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
             Why Students Choose JKKN Dental College in Tamil Nadu
           </h2>
-          <p className="text-[#46564d] text-base lg:text-[17px] leading-[1.65] max-w-[680px] text-pretty">JKKN Dental College stands out with 39+ years of excellence, 500+ daily patients for clinical exposure, AI-integrated campus technology, and 93.9% placed or in higher studies (2024-25 batch) backed by JKKN Institutions since 1952.</p>
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">JKKN Dental College stands out with 39+ years of excellence, 500+ daily patients for clinical exposure, AI-integrated campus technology, and 93.9% placed or in higher studies (2024-25 batch) backed by JKKN Institutions since 1952.</p>
         </div>
 
         {/* Middle: two lists in one grid (md:contents), so 01 / 03 and 02 / 04 start on the same line */}
@@ -16,12 +16,12 @@ export default function WhyChooseJKKN() {
           <ol className="grid gap-6 list-none p-0 m-0 md:contents">
             <li className="flex gap-3 sm:gap-4">
               <div className="flex-shrink-0">
-                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-[15px] text-[#0b6d41]">
+                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-sm text-[#0b6d41]">
                   01
                 </div>
               </div>
               <div>
-                <h4 className="text-lg sm:text-xl font-semibold text-[#032816] mb-1 sm:mb-2">JKKN Group: 74+ Years of Educational Legacy</h4>
+                <h4 className="text-base lg:text-lg font-semibold text-[#032816] mb-1 sm:mb-2">JKKN Group: 74+ Years of Educational Legacy</h4>
                 <p className="text-[#46564d] leading-relaxed text-sm sm:text-base">
                   Part of JKKN Institutions, founded in 1952 with seventy-four years of educational heritage across seven colleges and two schools. JKKN Dental College runs its own dental hospital with 200+ chairs and 100+ beds.
                 </p>
@@ -30,12 +30,12 @@ export default function WhyChooseJKKN() {
 
             <li className="flex gap-3 sm:gap-4">
               <div className="flex-shrink-0">
-                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-[15px] text-[#0b6d41]">
+                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-sm text-[#0b6d41]">
                   02
                 </div>
               </div>
               <div>
-                <h4 className="text-lg sm:text-xl font-semibold text-[#032816] mb-1 sm:mb-2">Clinical Training in Our Own Hospital</h4>
+                <h4 className="text-base lg:text-lg font-semibold text-[#032816] mb-1 sm:mb-2">Clinical Training in Our Own Hospital</h4>
                 <p className="text-[#46564d] leading-relaxed text-sm sm:text-base">
                   Over five hundred patients visit daily across nine clinical departments, giving learners hands-on clinical training in every dental specialty.
                 </p>
@@ -46,12 +46,12 @@ export default function WhyChooseJKKN() {
           <ol className="grid gap-6 list-none p-0 m-0 md:contents">
             <li className="flex gap-3 sm:gap-4">
               <div className="flex-shrink-0">
-                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-[15px] text-[#0b6d41]">
+                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-sm text-[#0b6d41]">
                   03
                 </div>
               </div>
               <div>
-                <h4 className="text-lg sm:text-xl font-semibold text-[#032816] mb-1 sm:mb-2">Distinguished Learning Facilitators</h4>
+                <h4 className="text-base lg:text-lg font-semibold text-[#032816] mb-1 sm:mb-2">Distinguished Learning Facilitators</h4>
                 <p className="text-[#46564d] leading-relaxed text-sm sm:text-base">
                   Experienced specialists with national and international recognition in their fields.
                 </p>
@@ -60,12 +60,12 @@ export default function WhyChooseJKKN() {
 
             <li className="flex gap-3 sm:gap-4">
               <div className="flex-shrink-0">
-                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-[15px] text-[#0b6d41]">
+                <div className="w-11 h-11 rounded-full border-[1.5px] border-[#0b6d41] flex items-center justify-center font-bold text-sm text-[#0b6d41]">
                   04
                 </div>
               </div>
               <div>
-                <h4 className="text-lg sm:text-xl font-semibold text-[#032816] mb-1 sm:mb-2">93.9% Placed or in Higher Studies (2024-25)</h4>
+                <h4 className="text-base lg:text-lg font-semibold text-[#032816] mb-1 sm:mb-2">93.9% Placed or in Higher Studies (2024-25)</h4>
                 <p className="text-[#46564d] leading-relaxed text-sm sm:text-base">
                   Of 99 BDS graduates in 2024-25, 75 were placed and 18 went on to higher studies; median salary ₹3.6 lakh. MDS: 7 of 7 placed, median ₹6.0 lakh. Source: JKKN&apos;s NIRF 2026 filing.
                 </p>

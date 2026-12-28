@@ -42,7 +42,7 @@ export default function Hero() {
             <h1 className="text-[#032816] text-[clamp(24px,7vw,32px)] md:text-[34px] lg:text-[46px] font-semibold leading-[1.2] tracking-[-0.02em] text-pretty md:col-start-1 md:row-start-2">
               JKKN Dental College & Hospital, Tamil Nadu —{' '}
               <span className="text-[#0b6d41]">93 of 99 BDS graduates placed or in higher studies</span>
-              <span className="block text-[15px] font-medium leading-[1.4] tracking-normal text-[#46564d] mt-2.5">2024-25 batch, from JKKN&apos;s NIRF 2026 filing</span>
+              <span className="block text-sm font-medium leading-[1.4] tracking-normal text-[#46564d] mt-2.5">2024-25 batch, from JKKN&apos;s NIRF 2026 filing</span>
             </h1>
 
             {/* Course buttons, 2026-12-26: straight under the H1 so BDS / MDS sit in the first phone screen */}
@@ -58,15 +58,15 @@ export default function Hero() {
             {/* Stats */}
             <div className="order-1 mt-2 grid grid-cols-3 divide-x divide-[#d9e4dc] rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] md:col-start-1 md:row-start-6 md:mt-0 md:self-stretch">
               <div className="flex flex-col justify-center px-2 py-[18px] text-center">
-                <div className="text-[30px] lg:text-[42px] font-semibold leading-[1.1] tracking-[-0.02em] text-[#0b6d41]">500+</div>
+                <div className="text-[28px] lg:text-[42px] font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41]">500+</div>
                 <div className="text-xs text-[#46564d] uppercase mt-1.5">Learners</div>
               </div>
               <div className="flex flex-col justify-center px-2 py-[18px] text-center">
-                <div className="text-[30px] lg:text-[42px] font-semibold leading-[1.1] tracking-[-0.02em] text-[#0b6d41]">200+</div>
+                <div className="text-[28px] lg:text-[42px] font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41]">200+</div>
                 <div className="text-xs text-[#46564d] uppercase mt-1.5">Dental Chairs</div>
               </div>
               <div className="flex flex-col justify-center px-2 py-[18px] text-center">
-                <div className="text-[30px] lg:text-[42px] font-semibold leading-[1.1] tracking-[-0.02em] text-[#0b6d41]">500+</div>
+                <div className="text-[28px] lg:text-[42px] font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41]">500+</div>
                 <div className="text-xs text-[#46564d] uppercase mt-1.5">Patients a Day</div>
               </div>
             </div>

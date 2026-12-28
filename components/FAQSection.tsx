@@ -26,7 +26,7 @@ export default function FAQSection() {
           <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
             Frequently Asked Questions
           </h2>
-          <p className="text-[#46564d] text-base lg:text-[17px] leading-[1.65] max-w-[680px] text-pretty">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
             Find answers to common questions about admissions, programs, and campus life.
           </p>
         </div>
