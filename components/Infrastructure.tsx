@@ -5,84 +5,75 @@ export default function Infrastructure() {
     icon: LucideIcon;
     title: string;
     description: string;
-    bgColor: string;
   }> = [
     {
       icon: Building2,
       title: '200+ Dental Chairs & 100+ Hospital Beds',
-      description: 'Treating 500+ patients daily',
-      bgColor: 'bg-[#d4f1e4]'
+      description: 'Treating 500+ patients daily'
     },
     {
       icon: Laptop,
       title: 'Simulation Learning Labs',
-      description: 'Pre-clinical training',
-      bgColor: 'bg-[#d4f1e4]'
+      description: 'Pre-clinical training'
     },
     {
       icon: Microscope,
       title: 'Advanced Imaging',
-      description: 'CBCT, OPG, RVG systems',
-      bgColor: 'bg-[#d4f1e4]'
+      description: 'CBCT, OPG, RVG systems'
     },
     {
       icon: Cog,
       title: 'CAD/CAM Learning Lab',
-      description: 'Digital prosthetics',
-      bgColor: 'bg-[#d4f1e4]'
+      description: 'Digital prosthetics'
     },
     {
       icon: BookOpen,
       title: 'Digital Learning Commons',
-      description: '10,000+ resources',
-      bgColor: 'bg-[#d4f1e4]'
+      description: '10,000+ resources'
     },
     {
       icon: Microscope,
       title: 'Research Learning Labs',
-      description: 'Dedicated research facilities',
-      bgColor: 'bg-yellow-100'
+      description: 'Dedicated research facilities'
     },
     {
       icon: Home,
       title: 'Hostels',
-      description: 'Separate for men & women',
-      bgColor: 'bg-[#d4f1e4]'
+      description: 'Separate for men & women'
     },
     {
       icon: Activity,
       title: 'Sports Complex',
-      description: 'Indoor & outdoor facilities',
-      bgColor: 'bg-[#d4f1e4]'
+      description: 'Indoor & outdoor facilities'
     }
   ];
 
   return (
-    <section className="py-12 sm:py-16 md:py-20 lg:py-24 px-4 sm:px-6 bg-[#FBFBEE]">
+    <section className="px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#f3f9f5]">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
-        <div className="text-center mb-10 sm:mb-12 md:mb-16">
-          <h3 className="text-[#0b6d41] text-xs sm:text-sm md:text-base font-bold uppercase tracking-wider mb-3 sm:mb-4">Infrastructure</h3>
-          <h2 className="text-2xl xs:text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0b6d41] mb-4 sm:mb-6 leading-tight">
+        <div className="mb-8 lg:mb-12">
+          <h3 className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Infrastructure</h3>
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4">
             State-of-the-Art Facilities
           </h2>
-          <p className="text-gray-600 text-sm sm:text-base md:text-lg max-w-3xl mx-auto leading-relaxed">
+          <p className="text-[#46564d] text-base lg:text-[17px] leading-[1.65] max-w-[680px] text-pretty">
             Experience dental education with cutting-edge technology and comprehensive clinical infrastructure.
           </p>
         </div>
 
         {/* Facilities Grid */}
-        <ul className="grid grid-cols-1 xs:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-5 md:gap-6 list-none p-0 m-0">
+        <ul className="grid grid-cols-2 lg:grid-cols-4 list-none p-0 m-0 overflow-hidden rounded-[20px] border border-[#d9e4dc] bg-white">
           {facilities.map((facility, index) => (
             <li
               key={index}
-              className="bg-white rounded-xl sm:rounded-2xl p-5 sm:p-6 shadow-md hover:shadow-xl transition-all duration-300 border border-gray-100 text-center"
+              className="-mb-px -mr-px border-b border-r border-[#d9e4dc] px-4 py-5 lg:p-7"
             >
-              <div className={`w-14 h-14 sm:w-16 sm:h-16 ${facility.bgColor} rounded-xl sm:rounded-2xl flex items-center justify-center mx-auto mb-3 sm:mb-4`}>
-                <facility.icon className="w-7 h-7 sm:w-8 sm:h-8" />
+              <div className="mb-3.5 flex h-11 w-11 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <facility.icon className="h-[22px] w-[22px]" />
               </div>
-              <h4 className="text-base sm:text-lg font-bold text-[#0b6d41] mb-1 sm:mb-2">{facility.title}</h4>
-              <p className="text-xs sm:text-sm text-gray-600">{facility.description}</p>
+              <h4 className="text-base lg:text-lg leading-[1.35] font-semibold text-[#032816] mb-1 sm:mb-2">{facility.title}</h4>
+              <p className="text-xs sm:text-sm text-[#46564d]">{facility.description}</p>
             </li>
           ))}
         </ul>
