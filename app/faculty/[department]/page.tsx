@@ -65,7 +65,7 @@ export default async function FacultyDepartmentPage({ params }: FacultyDepartmen
   };
 
   return (
-    <main className="bg-[#FBFBEE]">
+    <main className="bg-[#f3f9f5]">
       <BreadcrumbSchema
         items={[
           { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
@@ -76,12 +76,12 @@ export default async function FacultyDepartmentPage({ params }: FacultyDepartmen
       <StructuredData data={listSchema} />
       <Header />
 
-      <section className="bg-[#006837] px-4 py-12">
-        <div className="mx-auto max-w-6xl">
-          <nav aria-label="Breadcrumb" className="mb-4 text-xs text-white/80 sm:text-sm">
+      <section className="bg-white border-b border-[#d9e4dc] px-4 sm:px-6 pt-6 pb-10 md:pt-8 lg:pb-14">
+        <div className="mx-auto max-w-7xl">
+          <nav aria-label="Breadcrumb" className="mb-3 text-xs text-[#46564d] sm:text-sm">
             <ol className="flex flex-wrap items-center gap-2">
               <li>
-                <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-white hover:underline">
+                <Link href="/" className="inline-flex min-h-[44px] items-center hover:text-[#0b6d41] hover:underline">
                   Home
                 </Link>
               </li>
@@ -95,26 +95,26 @@ export default async function FacultyDepartmentPage({ params }: FacultyDepartmen
               </li>
             </ol>
           </nav>
-          <h1 className="text-2xl font-bold uppercase text-white sm:text-3xl">Department of {dept.name}</h1>
-          <p className="hero-description mt-2 text-sm font-semibold tracking-widest text-white/90 sm:text-base">
+          <h1 className="text-[#032816] text-2xl sm:text-[28px] md:text-[34px] lg:text-[40px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance uppercase">Department of {dept.name}</h1>
+          <p className="hero-description mt-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
             FACULTY LIST
           </p>
         </div>
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 py-10">
+      <section className="mx-auto max-w-7xl px-4 py-10 sm:px-6 lg:py-14 xl:px-0">
         <FacultyTable departmentName={dept.name} members={dept.members} />
       </section>
 
-      <section className="mx-auto max-w-6xl px-4 pb-14" aria-labelledby="other-departments">
-        <h2 id="other-departments" className="text-lg font-bold text-[#006837]">
+      <section className="mx-auto max-w-7xl px-4 pb-14 sm:px-6 lg:pb-20 xl:px-0" aria-labelledby="other-departments">
+        <h2 id="other-departments" className="text-xl font-semibold text-[#032816] sm:text-2xl">
           Other departments
         </h2>
         <ul className="mt-4 flex list-none flex-wrap gap-3 p-0">
           <li>
             <Link
               href="/faculty/"
-              className="inline-flex min-h-[44px] items-center rounded border border-[#006837] bg-[#006837] px-4 text-sm font-semibold text-white hover:bg-[#002309]"
+              className="inline-flex min-h-[44px] items-center rounded-[10px] border border-[#0b6d41] bg-[#0b6d41] px-4 text-sm font-semibold text-white transition-colors hover:bg-[#085032]"
             >
               All departments
             </Link>
@@ -123,7 +123,7 @@ export default async function FacultyDepartmentPage({ params }: FacultyDepartmen
             <li key={d.slug}>
               <Link
                 href={`/faculty/${d.slug}/`}
-                className="inline-flex min-h-[44px] items-center rounded border border-[#006837]/30 bg-white px-4 text-sm font-medium text-[#006837] hover:border-[#006837]"
+                className="inline-flex min-h-[44px] items-center rounded-[10px] border border-[#d9e4dc] bg-white px-4 text-sm font-medium text-[#0b6d41] transition-colors hover:border-[#0b6d41]"
               >
                 {d.name}
               </Link>

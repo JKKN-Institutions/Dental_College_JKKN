@@ -111,9 +111,9 @@ export default async function Gallery() {
       <StructuredData data={speakableSchema} />
       <Header />
 
-      <div className="bg-[#fbfbee] py-8 sm:py-10 md:py-12 lg:py-16 px-4 sm:px-6">
+      <div className="bg-white px-4 sm:px-6 pt-8 pb-14 md:pt-12 lg:pb-24">
         <div className="max-w-7xl mx-auto">
-          <h1 className="text-2xl xs:text-3xl sm:text-4xl md:text-5xl font-bold text-[#0b6d41] mb-8 sm:mb-10 md:mb-12">
+          <h1 className="text-[#032816] text-[clamp(24px,7vw,32px)] md:text-[34px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-8 sm:mb-10 lg:text-[46px]">
             GALLERY
           </h1>
 

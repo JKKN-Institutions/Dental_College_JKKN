@@ -40,12 +40,12 @@ export default function MdsSpecialityNav({ current }: Props) {
   const total = SPECIALITIES.reduce((n, s) => n + s.seats, 0);
 
   return (
-    <section className="py-12 sm:py-16 px-4 sm:px-6 bg-[#FBFBEE]">
-      <div className="max-w-6xl mx-auto">
-        <h2 className="text-2xl sm:text-3xl font-bold text-[#0b6d41] mb-2">
+    <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+      <div className="max-w-7xl mx-auto">
+        <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
           The other MDS specialities at JKKN
         </h2>
-        <p className="text-sm sm:text-base text-gray-700 mb-8 max-w-3xl">
+        <p className="text-base lg:text-lg leading-[1.65] text-[#46564d] mb-8 max-w-[680px]">
           JKKN Dental College is sanctioned {total} MDS seats across {SPECIALITIES.length}{' '}
           specialities permitted by the National Dental Commission (NDC), each a three-year full-time programme affiliated to The Tamil
           Nadu Dr. M.G.R. Medical University.
@@ -56,12 +56,12 @@ export default function MdsSpecialityNav({ current }: Props) {
             <Link
               key={s.slug}
               href={`${MDS_HUB}${s.slug}/`}
-              className="block rounded-xl border border-gray-200 bg-white p-5 hover:border-[#0b6d41] hover:shadow-sm transition-all"
+              className="block rounded-[14px] border border-[#d9e4dc] bg-white p-5 hover:border-[#0b6d41] transition-colors"
             >
               <span className="block font-semibold text-[#0b6d41] text-sm sm:text-base leading-snug">
                 {s.name}
               </span>
-              <span className="block mt-2 text-xs sm:text-sm text-gray-600">
+              <span className="block mt-2 text-xs sm:text-sm text-[#46564d]">
                 {s.seats} {s.seats === 1 ? 'seat' : 'seats'} &middot; 3 years
               </span>
             </Link>
@@ -69,18 +69,18 @@ export default function MdsSpecialityNav({ current }: Props) {
         </div>
 
         <div className="mt-6 flex flex-wrap gap-x-6 gap-y-2 text-sm sm:text-base">
-          <Link href={MDS_HUB} className="text-[#0b6d41] font-semibold hover:underline">
+          <Link href={MDS_HUB} className="text-[#0b6d41] font-semibold hover:underline inline-flex items-center min-h-[44px] sm:min-h-0">
             All MDS programmes, seats and fees &rarr;
           </Link>
           <Link
             href={`${MDS_HUB}colleges-in-tamil-nadu/`}
-            className="text-[#0b6d41] font-semibold hover:underline"
+            className="text-[#0b6d41] font-semibold hover:underline inline-flex items-center min-h-[44px] sm:min-h-0"
           >
             Every MDS college in Tamil Nadu &rarr;
           </Link>
           <Link
             href={`${MDS_HUB}seats-in-tamil-nadu/`}
-            className="text-[#0b6d41] font-semibold hover:underline"
+            className="text-[#0b6d41] font-semibold hover:underline inline-flex items-center min-h-[44px] sm:min-h-0"
           >
             MDS seats in Tamil Nadu &rarr;
           </Link>

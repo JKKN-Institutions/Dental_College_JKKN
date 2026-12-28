@@ -21,36 +21,36 @@ interface FacultyTableProps {
 
 export default function FacultyTable({ departmentName, members }: FacultyTableProps) {
   return (
-    <div className="overflow-x-auto rounded-lg border border-[#006837]/20 bg-white">
-      <table className="w-full min-w-[600px] border-collapse text-sm text-[#002309] sm:text-base">
+    <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
+      <table className="w-full border-collapse text-xs leading-snug text-[#032816] sm:text-base">
         <caption className="sr-only">Faculty list of the Department of {departmentName}</caption>
         <thead>
-          <tr className="bg-[#006837] text-white">
-            <th scope="col" className="w-16 border border-[#006837]/30 px-3 py-3 text-center font-semibold">
+          <tr className="bg-[#e4f3ea] text-[#032816]">
+            <th scope="col" className="w-10 border-b border-[#d9e4dc] sm:w-16 px-1.5 py-3 sm:px-5 text-center font-semibold">
               S.No.
             </th>
             {SHOW_PHOTO_COLUMN && (
-              <th scope="col" className="w-24 border border-[#006837]/30 px-3 py-3 text-center font-semibold sm:w-28">
+              <th scope="col" className="w-24 border-b border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-center font-semibold sm:w-28">
                 Photo
               </th>
             )}
-            <th scope="col" className="border border-[#006837]/30 px-3 py-3 text-left font-semibold">
+            <th scope="col" className="border-b border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-left font-semibold">
               Name
             </th>
-            <th scope="col" className="border border-[#006837]/30 px-3 py-3 text-left font-semibold">
+            <th scope="col" className="border-b border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-left font-semibold">
               Designation
             </th>
-            <th scope="col" className="border border-[#006837]/30 px-3 py-3 text-left font-semibold">
+            <th scope="col" className="border-b border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-left font-semibold">
               Qualification
             </th>
           </tr>
         </thead>
         <tbody>
           {members.map((member, index) => (
-            <tr key={`${member.name}-${index}`} className={index % 2 === 1 ? 'bg-[#FBFBEE]' : 'bg-white'}>
-              <td className="border border-[#006837]/20 px-3 py-3 text-center align-middle">{index + 1}</td>
+            <tr key={`${member.name}-${index}`} className={index % 2 === 1 ? 'bg-[#f3f9f5]' : 'bg-white'}>
+              <td className="border-t border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-center align-middle">{index + 1}</td>
               {SHOW_PHOTO_COLUMN && (
-                <td className="border border-[#006837]/20 px-3 py-3 text-center align-middle">
+                <td className="border-t border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-center align-middle">
                   {member.photo ? (
                     <Image
                       src={member.photo}
@@ -70,11 +70,11 @@ export default function FacultyTable({ departmentName, members }: FacultyTablePr
                   )}
                 </td>
               )}
-              <th scope="row" className="border border-[#006837]/20 px-3 py-3 text-left align-middle font-semibold">
+              <th scope="row" className="border-t border-[#d9e4dc] px-1.5 py-3 sm:px-5 text-left align-middle font-semibold">
                 {member.name}
               </th>
-              <td className="border border-[#006837]/20 px-3 py-3 align-middle">{member.designation}</td>
-              <td className="border border-[#006837]/20 px-3 py-3 align-middle">
+              <td className="border-t border-[#d9e4dc] px-1.5 py-3 sm:px-5 align-middle">{member.designation}</td>
+              <td className="border-t border-[#d9e4dc] px-1.5 py-3 sm:px-5 align-middle">
                 {member.qualification.map((degree) => (
                   <span key={degree} className="block">
                     {degree}

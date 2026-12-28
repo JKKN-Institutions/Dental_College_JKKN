@@ -432,26 +432,26 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  HERO SECTION                                                */}
       {/* ============================================================ */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16 sm:py-20 lg:py-24 px-4">
-        <div className="max-w-7xl mx-auto text-center">
+      <section className="relative px-4 sm:px-6 pt-8 pb-12 md:pt-12 lg:pb-16 bg-white">
+        <div className="max-w-7xl mx-auto lg:grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-x-14 lg:[&>*]:col-start-1">
           {/* AI Campus + Year Badges */}
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-6">
-            <span className="inline-flex items-center gap-2 bg-[#0f8f56]/20 backdrop-blur-sm text-[#ffde59] px-4 py-2 rounded-full text-sm font-bold border border-[#0f8f56]/30">
+          <div className="flex flex-col sm:flex-row gap-3 mb-6 items-start sm:flex-wrap">
+            <span className="inline-flex items-center gap-2 bg-[#e4f3ea] text-[#0b6d41] px-4 py-2 rounded-full text-sm font-bold border border-[#d9e4dc]">
               <Cpu className="w-4 h-4" />
               AI-Integrated Dental Campus
             </span>
-            <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-[#e4f3ea] text-[#032816]">
               <GraduationCap className="w-4 h-4" />
               Academic Year {collegeFacts.currentAdmissionYear}
             </span>
           </div>
 
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight">
+          <h1 className="text-[#032816] text-[clamp(24px,7vw,32px)] md:text-[34px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4 lg:text-[46px]">
             Admissions for{' '}
-            <span className="text-[#ffde59]">BDS & MDS</span>
+            <span className="text-[#0b6d41]">BDS & MDS</span>
           </h1>
 
-          <p className="hero-description text-lg md:text-xl text-gray-200 max-w-3xl mx-auto mb-8">
+          <p className="hero-description text-lg md:text-xl text-[#46564d] max-w-3xl mb-8">
             Begin your dental career at JKKN Dental College & Hospital — NDC
             approved, NAAC A grade accredited, with {collegeFacts.bdsSeatCount} BDS seats and
             {' '}{collegeFacts.mdsSeatCount} MDS seats in {collegeFacts.mdsSpecialisations} specialities. NEET-based admission
@@ -459,29 +459,29 @@ export default function AdmissionPage() {
           </p>
 
           {/* Hero Stats */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-2xl mx-auto mb-10">
+          <div className="grid grid-cols-2 sm:grid-cols-4 mb-10 gap-3 sm:gap-4 lg:!col-start-2 lg:[grid-row:1/span_8] lg:self-center lg:grid-cols-2 lg:mb-0 lg:p-6 lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5]">
             {[
               { number: `${collegeFacts.bdsSeatCount}`, label: 'BDS Seats' },
               { number: `${collegeFacts.mdsSeatCount}`, label: 'MDS Seats' },
               { number: `${collegeFacts.mdsSpecialisations}`, label: 'PG Specializations' },
               { number: `${collegeFacts.collegeAge}+`, label: 'Years of Excellence' },
             ].map((stat) => (
-              <div key={stat.label} className="text-center">
-                <div className="text-3xl sm:text-4xl font-bold text-[#ffde59]">
+              <div className="p-4 lg:p-6 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] lg:bg-white" key={stat.label}>
+                <div className="text-[#0b6d41] text-2xl sm:text-3xl lg:text-[36px] font-semibold leading-[1.1] tracking-[-0.018em]">
                   {stat.number}
                 </div>
-                <div className="text-sm text-gray-200 mt-1">{stat.label}</div>
+                <div className="text-sm text-[#46564d] mt-1">{stat.label}</div>
               </div>
             ))}
           </div>
 
           {/* Hero Dual CTA */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4">
             <EnquiryButton
               sourcePage="admissions-hero-btn"
               fallbackHref="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=admissions"
               fallbackLabel="Apply Now"
-              className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold py-3.5 px-8 rounded-full transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2 hover:scale-105 active:scale-95 text-lg"
+              className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] py-3.5 px-6 sm:px-8 rounded-[10px] transition-colors min-h-[44px] flex items-center justify-center gap-2 active:scale-95 text-base font-bold"
             >
               Get Fee &amp; Admission Details <ArrowRight className="w-5 h-5" />
             </EnquiryButton>
@@ -492,22 +492,22 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  TRUST BADGES                                                */}
       {/* ============================================================ */}
-      <section className="py-6 px-4 bg-white border-b border-gray-100">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <section className="px-4 sm:px-6 py-6 sm:py-8 bg-white border-y border-[#d9e4dc]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
             {trustBadges.map((badge) => (
               <div
                 key={badge.label}
-                className="flex items-center gap-3 bg-[#FBFBEE] rounded-xl px-4 py-3 border border-gray-100"
+                className="flex items-center gap-2.5 px-2.5 py-3 sm:gap-3 sm:px-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]"
               >
-                <div className="bg-[#0b6d41] text-white w-10 h-10 rounded-lg flex items-center justify-center shrink-0">
-                  <badge.icon className="w-5 h-5" />
+                <div className="shrink-0 flex h-9 w-9 flex-none sm:h-12 sm:w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                  <badge.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-[#0b6d41] leading-tight">
+                  <p className="text-xs sm:text-sm font-bold text-[#0b6d41] leading-tight">
                     {badge.label}
                   </p>
-                  <p className="text-xs text-gray-500 leading-tight truncate">
+                  <p className="text-xs text-[#46564d] leading-tight">
                     {badge.sublabel}
                   </p>
                 </div>
@@ -520,53 +520,53 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  PROGRAMS OVERVIEW                                           */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-white">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Programs Offered
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               NDC-approved undergraduate and postgraduate dental programs
               affiliated to The Tamil Nadu Dr. M.G.R. Medical University
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-8">
             {programHighlights.map((prog) => (
               <div
                 key={prog.program}
-                className="bg-[#FBFBEE] rounded-2xl p-8 border border-gray-100 hover:shadow-xl transition-shadow duration-300"
+                className="p-5 sm:p-7 transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
               >
                 <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-[#0b6d41] text-white w-14 h-14 rounded-xl flex items-center justify-center">
-                    <prog.icon className="w-7 h-7" />
+                  <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                    <prog.icon className="w-6 h-6 text-[#0b6d41]" />
                   </div>
                   <div>
                     <h3 className="text-2xl font-bold text-[#0b6d41]">
                       {prog.program}
                     </h3>
-                    <p className="text-gray-600 text-sm">{prog.fullName}</p>
+                    <p className="text-[#46564d] text-sm">{prog.fullName}</p>
                   </div>
                 </div>
 
                 <div className="space-y-3">
-                  <div className="flex items-center gap-3 text-gray-700">
+                  <div className="flex items-center gap-3 text-[#46564d]">
                     <Clock className="w-5 h-5 text-[#0b6d41] shrink-0" />
                     <span>Duration: {prog.duration}</span>
                   </div>
-                  <div className="flex items-center gap-3 text-gray-700">
+                  <div className="flex items-center gap-3 text-[#46564d]">
                     <Users className="w-5 h-5 text-[#0b6d41] shrink-0" />
                     <span>Seats: {prog.seats}</span>
                   </div>
-                  <div className="flex items-center gap-3 text-gray-700">
+                  <div className="flex items-center gap-3 text-[#46564d]">
                     <ClipboardList className="w-5 h-5 text-[#0b6d41] shrink-0" />
                     <span>Eligibility: {prog.eligibility}</span>
                   </div>
                 </div>
 
                 {prog.program === 'MDS' && (
-                  <div className="mt-6 pt-6 border-t border-gray-200">
+                  <div className="mt-6 pt-6 border-t border-[#d9e4dc]">
                     <p className="text-sm font-semibold text-[#0b6d41] mb-3">
                       Specializations:
                     </p>
@@ -574,7 +574,7 @@ export default function AdmissionPage() {
                       {collegeFacts.mdsSpecialisationsList.map((spec) => (
                         <span
                           key={spec.name}
-                          className="bg-[#0f8f56]/15 text-[#0b6d41] px-3 py-1 rounded-full text-xs font-medium"
+                          className="bg-[#e4f3ea] text-[#0b6d41] px-3 py-1 rounded-full text-xs font-medium"
                         >
                           {spec.name} ({spec.seats})
                         </span>
@@ -591,13 +591,13 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  CLINICAL EXPOSURE STATS                                     */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-gradient-to-br from-[#0b6d41] to-[#032816]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Clinical Training in Our Own Hospital
             </h2>
-            <p className="text-gray-200 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Train in our attached dental hospital with real patient exposure
               across all nine departments.
             </p>
@@ -607,18 +607,18 @@ export default function AdmissionPage() {
             {clinicalStats.map((stat) => (
               <div
                 key={stat.label}
-                className="bg-white/10 backdrop-blur-sm rounded-2xl p-6 text-center border border-white/10"
+                className="p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]"
               >
-                <stat.icon className="w-8 h-8 text-[#ffde59] mx-auto mb-3" />
-                <div className="text-3xl sm:text-4xl font-bold text-white mb-1">
+                <stat.icon className="w-8 h-8 text-[#0b6d41] mb-3" />
+                <div className="text-3xl sm:text-4xl font-bold text-[#032816] mb-1">
                   {stat.number}
                 </div>
-                <div className="text-sm text-gray-300">{stat.label}</div>
+                <div className="text-sm text-[#46564d]">{stat.label}</div>
               </div>
             ))}
           </div>
 
-          <div className="grid sm:grid-cols-3 gap-4 max-w-4xl mx-auto">
+          <div className="grid sm:grid-cols-3 gap-4">
             {[
               'Hands-on clinical training in the college hospital',
               'Exposure to all dental specialties including oral surgery',
@@ -626,10 +626,10 @@ export default function AdmissionPage() {
             ].map((point) => (
               <div
                 key={point}
-                className="flex items-start gap-3 bg-white/5 rounded-xl p-4 border border-white/10"
+                className="flex items-start gap-3 p-4 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]"
               >
-                <CheckCircle className="w-5 h-5 text-[#ffde59] mt-0.5 shrink-0" />
-                <p className="text-sm text-gray-200">{point}</p>
+                <CheckCircle className="w-5 h-5 text-[#0b6d41] mt-0.5 shrink-0" />
+                <p className="text-sm text-[#46564d]">{point}</p>
               </div>
             ))}
           </div>
@@ -639,29 +639,29 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  ADMISSION PROCESS STEPS                                     */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Admission Process
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Simple, transparent NEET-based admission in five steps
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {admissionSteps.map((item) => (
-              <div key={item.step} className="relative text-center">
-                <div className="bg-white rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 h-full">
-                  <div className="bg-[#0b6d41] text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-lg font-bold">
+              <div key={item.step} className="relative">
+                <div className="p-6 transition-shadow duration-300 h-full bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+                  <div className="w-12 h-12 rounded-full flex items-center justify-center mb-4 text-lg font-bold bg-[#0b6d41] text-white">
                     {item.step}
                   </div>
-                  <item.icon className="w-8 h-8 text-[#0b6d41] mx-auto mb-3" />
+                  <item.icon className="w-8 h-8 text-[#0b6d41] mb-3" />
                   <h3 className="text-base font-bold text-[#0b6d41] mb-2">
                     {item.title}
                   </h3>
-                  <p className="text-gray-600 text-sm">{item.description}</p>
+                  <p className="text-[#46564d] text-sm">{item.description}</p>
                 </div>
               </div>
             ))}
@@ -672,19 +672,19 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  ADMISSION RESOURCES (Sub-page links)                        */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-white">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Admission Resources
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Everything you need to know — eligibility, fees, scholarships, and
               more
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div className="grid md:grid-cols-2 gap-6 lg:grid-cols-6 lg:[&>*]:col-span-2 lg:[&>*:nth-child(n+4)]:col-span-3 md:max-lg:[&>*:last-child]:col-span-2">
             {admissionPages.map((page) => (
               page.href.endsWith('.pdf') ? (
                 <a
@@ -692,18 +692,18 @@ export default function AdmissionPage() {
                   href={page.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="group bg-[#FBFBEE] rounded-2xl p-6 hover:shadow-xl hover:border-[#0f8f56] border border-transparent transition-all duration-300"
+                  className="group p-6 hover:border-[#d9e4dc] border-transparent transition-all duration-300 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
                 >
                   <div className="flex items-center gap-4 mb-4">
-                    <div className="bg-[#ffde59] text-[#032816] w-12 h-12 rounded-xl flex items-center justify-center group-hover:bg-[#0b6d41] transition-colors duration-300">
-                      <page.icon className="w-6 h-6" />
+                    <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                      <page.icon className="w-6 h-6 text-[#0b6d41]" />
                     </div>
                     <h3 className="text-lg font-bold text-[#0b6d41]">
                       {page.title}
                     </h3>
                   </div>
-                  <p className="text-gray-600 text-sm mb-4">{page.description}</p>
-                  <span className="text-[#0b6d41] text-sm font-semibold inline-flex items-center gap-1 group-hover:translate-x-2 transition-transform duration-300">
+                  <p className="text-[#46564d] text-sm mb-4">{page.description}</p>
+                  <span className="text-[#0b6d41] text-sm font-semibold inline-flex items-center gap-1 transition-transform duration-300">
                     Learn More <ArrowRight className="w-4 h-4" />
                   </span>
                 </a>
@@ -711,18 +711,18 @@ export default function AdmissionPage() {
               <Link
                 key={page.href}
                 href={page.href}
-                className="group bg-[#FBFBEE] rounded-2xl p-6 hover:shadow-xl hover:border-[#0f8f56] border border-transparent transition-all duration-300"
+                className="group p-6 hover:border-[#d9e4dc] border-transparent transition-all duration-300 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
               >
                 <div className="flex items-center gap-4 mb-4">
-                  <div className="bg-[#ffde59] text-[#032816] w-12 h-12 rounded-xl flex items-center justify-center group-hover:bg-[#0b6d41] transition-colors duration-300">
-                    <page.icon className="w-6 h-6" />
+                  <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                    <page.icon className="w-6 h-6 text-[#0b6d41]" />
                   </div>
                   <h3 className="text-lg font-bold text-[#0b6d41]">
                     {page.title}
                   </h3>
                 </div>
-                <p className="text-gray-600 text-sm mb-4">{page.description}</p>
-                <span className="text-[#0b6d41] text-sm font-semibold inline-flex items-center gap-1 group-hover:translate-x-2 transition-transform duration-300">
+                <p className="text-[#46564d] text-sm mb-4">{page.description}</p>
+                <span className="text-[#0b6d41] text-sm font-semibold inline-flex items-center gap-1 transition-transform duration-300">
                   Learn More <ArrowRight className="w-4 h-4" />
                 </span>
               </Link>
@@ -734,31 +734,31 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  CAREER OUTCOMES AFTER BDS                                   */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Career Paths After BDS & MDS
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               A dental degree opens doors to diverse career opportunities — from
               private practice to international healthcare
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-6xl mx-auto">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {careerOutcomes.map((career) => (
               <div
                 key={career.title}
-                className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100"
+                className="p-6 transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
               >
-                <div className="bg-[#0f8f56]/15 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+                <div className="bg-[#e4f3ea] w-12 h-12 rounded-xl flex items-center justify-center mb-4">
                   <career.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
                 <h3 className="text-lg font-bold text-[#0b6d41] mb-2">
                   {career.title}
                 </h3>
-                <p className="text-gray-600 text-sm">{career.description}</p>
+                <p className="text-[#46564d] text-sm">{career.description}</p>
               </div>
             ))}
           </div>
@@ -768,22 +768,22 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  WHY CHOOSE JKKN                                             */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-white">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Why Choose JKKN Dental College?
             </h2>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {whyChooseReasons.map((reason) => (
               <div
                 key={reason.text}
-                className="bg-[#FBFBEE] rounded-xl p-6 flex items-start gap-4 shadow-sm hover:shadow-md transition-shadow duration-300"
+                className="p-6 flex items-start gap-4 transition-shadow duration-300 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
               >
                 <reason.icon className="w-6 h-6 text-[#0b6d41] mt-0.5 shrink-0" />
-                <p className="text-gray-700 font-medium">{reason.text}</p>
+                <p className="text-[#46564d] font-medium">{reason.text}</p>
               </div>
             ))}
           </div>
@@ -793,54 +793,54 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  CTA SECTION — Apply Now + WhatsApp                         */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#e4f3ea]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Start Your Dental Career?
           </h2>
-          <p className="text-lg text-gray-200 mb-8 max-w-2xl mx-auto">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Join the {collegeFacts.bdsSeatCount} BDS and {collegeFacts.mdsSeatCount} MDS learners admitted every year at a National Dental Commission
             approved dental college in Tamil Nadu. Apply now or reach out to
             our admission team for guidance.
           </p>
 
-          <div className="flex flex-col sm:flex-row gap-4 justify-center mb-10">
+          <div className="flex flex-col sm:flex-row gap-4 mb-10">
             <a
               href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=admissions"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#0b6d41] font-bold px-8 py-4 rounded-full transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2 hover:scale-105 active:scale-95 text-lg"
+              className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors min-h-[44px] flex items-center justify-center gap-2 active:scale-95 text-base font-bold"
             >
               Apply Now <ArrowRight className="w-5 h-5" />
             </a>
             <a
               href="tel:+919345855001"
-              className="border-2 border-white hover:bg-white hover:text-[#0b6d41] text-white font-bold px-8 py-4 rounded-full transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2"
+              className="font-bold px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors min-h-[44px] flex items-center justify-center gap-2 border-[1.5px] border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white"
             >
               <Phone className="w-5 h-5" /> Call Us
             </a>
           </div>
 
           {/* Contact Info */}
-          <div className="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto text-white/90">
-            <div className="flex flex-col items-center gap-2">
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-x-10 gap-y-1 text-[#032816]">
+            <div className="flex items-center gap-2 min-h-[44px]">
               <Phone className="w-5 h-5" />
-              <a href="tel:+919345855001" className="hover:text-white text-sm">
+              <a href="tel:+919345855001" className="hover:text-[#032816] text-sm inline-flex items-center min-h-[44px]">
                 {collegeFacts.phone}
               </a>
             </div>
-            <div className="flex flex-col items-center gap-2">
+            <div className="flex items-center gap-2 min-h-[44px]">
               <Mail className="w-5 h-5" />
               <a
                 href="mailto:dental@jkkn.ac.in"
-                className="hover:text-white text-sm"
+                className="hover:text-[#032816] text-sm inline-flex items-center min-h-[44px]"
               >
                 {collegeFacts.email}
               </a>
             </div>
-            <div className="flex flex-col items-center gap-2">
+            <div className="flex items-center gap-2 min-h-[44px]">
               <MapPin className="w-5 h-5" />
-              <span className="text-sm text-center">
+              <span className="text-sm">
                 {collegeFacts.address.shortAddress}
               </span>
             </div>
@@ -851,13 +851,13 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       {/*  FAQ SECTION (matches schema)                                */}
       {/* ============================================================ */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] text-center mb-12">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions
           </h2>
 
-          <div className="space-y-6">
+          <div className="grid gap-3 lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:[&>*:last-child:nth-child(odd)]:col-span-2">
             {[
               {
                 q: 'What are the eligibility criteria for BDS admission?',
@@ -882,16 +882,16 @@ export default function AdmissionPage() {
             ].map((faq) => (
               <details
                 key={faq.q}
-                className="group bg-white rounded-xl overflow-hidden shadow-sm"
+                className="group overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]"
               >
-                <summary className="flex items-center justify-between p-6 cursor-pointer hover:bg-gray-50 transition-colors duration-200">
-                  <h3 className="text-base md:text-lg font-semibold text-[#0b6d41] pr-4">
+                <summary className="flex items-center justify-between cursor-pointer hover:bg-[#f3f9f5] transition-colors duration-200 px-5 py-4 min-h-[56px]">
+                  <h3 className="text-base font-semibold pr-4 text-[#032816]">
                     {faq.q}
                   </h3>
                   <ArrowRight className="w-5 h-5 text-[#0b6d41] shrink-0 transition-transform duration-300 group-open:rotate-90" />
                 </summary>
                 <div className="px-6 pb-6">
-                  <p className="text-gray-700 leading-relaxed">{faq.a}</p>
+                  <p className="text-[#46564d] leading-relaxed">{faq.a}</p>
                 </div>
               </details>
             ))}
@@ -900,15 +900,17 @@ export default function AdmissionPage() {
       </section>
 
       {/* Enquiry form (marketing audit L3, 2026-10-21): the admissions hub had none. */}
-      <section className="bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16">
-        <div className="max-w-3xl mx-auto px-4">
-          <h2 className="text-white text-2xl md:text-3xl font-bold text-center mb-2">Get BDS / MDS Fee &amp; Admission Details</h2>
-          <p className="text-white/80 text-center text-sm mb-8">Fill your details, then call or WhatsApp our admission team right away.</p>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto rounded-[20px] bg-[#0b6d41] p-4 sm:p-8 lg:p-12 lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14">
+          <div>
+<h2 className="text-white font-semibold text-2xl lg:text-[38px] leading-[1.18] tracking-[-0.018em] text-balance mb-2 lg:mb-4">Get BDS / MDS Fee &amp; Admission Details</h2>
+          <p className="text-white/80 text-sm sm:text-base lg:text-lg leading-[1.65] text-pretty mb-6 lg:mb-0">Fill your details, then call or WhatsApp our admission team right away.</p>
+</div>
           <DentalEnquiryForm sourcePage="admissions" />
         </div>
       </section>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

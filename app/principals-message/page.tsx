@@ -35,47 +35,26 @@ export default function PrincipalsMessage() {
     <main className="overflow-x-hidden w-full">
       <Header />
 
-      {/* Hero Section */}
-      <div className="bg-[#0b6d41] pt-16 overflow-hidden">
-        <div className="max-w-4xl mx-auto px-4 py-10 flex flex-col items-center gap-6">
-          <div className="flex items-center gap-4">
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-            <div className="w-2 h-2 rounded-full bg-[#ffde59]" />
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-          </div>
-          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white text-center tracking-wide">
+      {/* Page title */}
+      <div className="bg-white px-4 sm:px-6 pt-8 pb-8 md:pt-12 lg:pb-10">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] text-[clamp(24px,7vw,32px)] md:text-[34px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
             PRINCIPAL&apos;S MESSAGE
           </h2>
-          <div className="flex items-center gap-4">
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-            <div className="w-2 h-2 rounded-full bg-[#ffde59]" />
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-          </div>
-        </div>
-        <div className="overflow-hidden leading-none">
-          <svg
-            viewBox="0 0 1440 60"
-            preserveAspectRatio="none"
-            className="w-full h-12 md:h-16 block"
-            fill="#FBFBEE"
-          >
-            <path d="M0,30 C480,0 960,60 1440,30 L1440,60 L0,60 Z" />
-          </svg>
         </div>
       </div>
 
+
       {/* Principal Profile Card */}
-      <section className="bg-[#FBFBEE] pt-2 pb-8 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto">
-          <div className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
-            <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-            <div className="flex flex-col md:flex-row items-center gap-8 p-8">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-8 sm:py-10">
+        <div className="max-w-7xl mx-auto">
+          <div className="bg-white rounded-[20px] overflow-hidden border border-[#d9e4dc]">
+            <div className="flex flex-col md:flex-row items-start md:items-center gap-6 md:gap-8 p-5 sm:p-8">
 
               {/* Photo */}
               <div className="flex-shrink-0">
                 <div className="relative">
-                  <div className="absolute -inset-2 rounded-2xl border border-[#0f8f56] opacity-40" />
-                  <div className="w-[200px] rounded-xl overflow-hidden border-2 border-[#0f8f56] shadow-md">
+                  <div className="w-[200px] rounded-[14px] overflow-hidden border border-[#d9e4dc]">
                     <img
                       src="/images/dental-principal-message.webp"
                       alt="Dr. Dhanasekar Balakrishnan"
@@ -86,14 +65,14 @@ export default function PrincipalsMessage() {
               </div>
 
               {/* Info */}
-              <div className="flex flex-col items-center md:items-start text-center md:text-left gap-3">
-                <h1 className="text-2xl md:text-3xl font-bold text-[#0b6d41]">
+              <div className="flex flex-col items-start gap-3">
+                <h1 className="text-2xl lg:text-[28px] font-semibold tracking-[-0.01em] text-[#032816]">
                   Dr. Dhanasekar Balakrishnan
                 </h1>
-                <p className="text-sm md:text-base font-semibold text-[#0b6d41] leading-relaxed">
+                <p className="text-sm md:text-base text-[#46564d] leading-relaxed">
                   BDS, MDS, FDS RCS (England), MDTFEd (Edinburgh), MFDS RCPS (Glasgow), MFDS RCS (Edinburgh)
                 </p>
-                <span className="inline-block bg-[#0b6d41] text-white text-sm font-medium px-5 py-1.5 rounded-full">
+                <span className="inline-block bg-[#e4f3ea] text-[#0b6d41] text-sm font-semibold px-3.5 py-1.5 rounded-full">
                   Principal- JKKN Dental College &amp; Hospital
                 </span>
               </div>
@@ -104,17 +83,11 @@ export default function PrincipalsMessage() {
       </section>
 
       {/* Message Content */}
-      <section className="bg-[#FBFBEE] pb-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto">
+      <section className="bg-white px-4 sm:px-6 py-10 sm:py-14 lg:py-16">
+        <div className="max-w-7xl mx-auto">
 
-          {/* Section accent bar */}
-          <div className="flex items-center gap-2 mb-8">
-            <div className="w-1 h-8 bg-[#0b6d41] rounded-full" />
-            <div className="w-1 h-5 bg-[#ffde59] rounded-full" />
-          </div>
-
-          <div className="space-y-6 text-gray-700 text-justify leading-relaxed">
-            <p className="font-semibold text-center">
+          <div className="space-y-5 text-[#46564d] text-base leading-[1.7] max-w-[860px] lg:max-w-none lg:columns-2 lg:gap-x-14 lg:[&>*]:break-inside-avoid">
+            <p className="font-semibold text-[#032816]">
               Greetings to all learners, learning partners, Senior Learners, and stakeholders,
             </p>
 
@@ -142,9 +115,9 @@ export default function PrincipalsMessage() {
               I extend my heartfelt gratitude to our learners, senior learners, learning partners, and stakeholders for their trust and unwavering support on our journey. Together, let us continue to transform education and healthcare, upholding the legacy of JKKN as a hub of excellence and a catalyst for societal impact.
             </p>
 
-            <div className="text-center mt-8 pt-6 border-t border-gray-200">
+            <div className="mt-8 pt-6 border-t border-[#d9e4dc]">
               <p className="font-semibold">Warm regards,</p>
-              <p className="font-bold mt-2">Dhanasekar Balakrishnan</p>
+              <p className="font-bold text-[#032816] mt-2">Dhanasekar Balakrishnan</p>
               <p className="text-sm">
                 BDS, MDS, FDS RCS (England), MDTFEd (Edinburgh), MFDS RCPS (Glasgow), MFDS RCS (Edinburgh)
               </p>

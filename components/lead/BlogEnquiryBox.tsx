@@ -69,7 +69,7 @@ export default function BlogEnquiryBox({ sourcePage, variant = "neet-bds", progr
   return (
     <aside
       aria-label={copy.label}
-      className={`${flush ? "w-full" : "my-10"} max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7`}
+      className={`${flush ? "w-full border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)]" : "my-10 border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)]"} max-w-xl mx-auto rounded-[20px] bg-white border p-5 sm:p-6 lg:p-7`}
     >
       <div className="mb-4">
         <div className="text-xl lg:text-2xl font-bold text-[#032816] leading-snug">{copy.title}</div>

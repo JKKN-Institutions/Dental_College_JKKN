@@ -168,23 +168,24 @@ export default function FeesStructure() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#032816] py-16 px-4">
+      <div className="bg-white lg:mx-auto lg:grid lg:max-w-[1328px] lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:items-center lg:gap-x-8">
+<section className="relative px-4 sm:px-6 pt-8 pb-12 md:pt-12 lg:pb-16 bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center">
-            <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6">
-              <svg className="w-5 h-5 text-[#ffde59]" fill="currentColor" viewBox="0 0 20 20">
+          <div>
+            <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 mb-6 bg-[#e4f3ea] text-[#032816]">
+              <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                 <path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z" />
                 <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z" clipRule="evenodd" />
               </svg>
-              <span className="text-[#ffde59] font-semibold text-sm">Academic Year 2026-27</span>
+              <span className="text-[#0b6d41] font-semibold text-sm">Academic Year 2026-27</span>
             </div>
 
             {/* 2026-12-09 (GL6-406): the H1 was two words. "dental college fees structure" (9 mobile impr @ 3.11),
                 "dental college fees" (5 @ 2.6) - Part1 report, Next List; the college name and year now in it. */}
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-              JKKN Dental College Fee <span className="text-[#ffde59]">Structure</span> 2026-27
+            <h1 className="text-[#032816] text-[clamp(24px,7vw,32px)] md:text-[34px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4 lg:text-[46px]">
+              JKKN Dental College Fee <span className="text-[#0b6d41]">Structure</span> 2026-27
             </h1>
-            <p className="text-lg text-gray-100 max-w-3xl mx-auto leading-relaxed">
+            <p className="text-lg text-[#46564d] max-w-3xl leading-relaxed">
               Transparent and comprehensive fee breakdown for BDS and MDS programs. All fees are subject to regulatory approvals.
             </p>
           </div>
@@ -192,17 +193,17 @@ export default function FeesStructure() {
       </section>
 
       {/* Important Notice */}
-      <section className="py-6 px-4 bg-yellow-50 border-l-4 border-yellow-400">
-        <div className="max-w-6xl mx-auto">
+      <section className="px-4 sm:px-6 py-6 sm:py-8 bg-white border-[#d9e4dc] border-y lg:border-0 lg:pb-16 lg:pt-12 lg:pl-0">
+        <div className="max-w-7xl mx-auto lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5] lg:p-7">
           <div className="flex items-start gap-4">
             <svg className="w-6 h-6 text-yellow-600 flex-shrink-0 mt-1" fill="currentColor" viewBox="0 0 20 20">
               <path fillRule="evenodd" d="M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z" clipRule="evenodd" />
             </svg>
             <div>
-              <p className="text-sm md:text-base text-gray-800 font-semibold mb-1">
+              <p className="text-sm md:text-base text-[#032816] font-semibold mb-1">
                 <AlertTriangle className="w-5 h-5 inline-block mr-2" /> Before you pay
               </p>
-              <p className="text-sm text-gray-700">
+              <p className="text-sm text-[#46564d]">
                 These are the 2026-27 fees published by JKKN Dental College. Government-quota fees: As Per Government Norm.{' '}
                 {collegeFacts.nextYearFeeNote}{' '}
                 Confirm the final amount with the admissions office at <a href="tel:+919345855001" className="text-[#0b6d41] font-semibold hover:underline">+91 93458 55001</a> or
@@ -212,47 +213,48 @@ export default function FeesStructure() {
           </div>
         </div>
       </section>
+</div>
 
       {/* BDS Fee Structure */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               BDS Fee Structure
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Bachelor of Dental Surgery (BDS) - 4 Years + 1 Year Internship
             </p>
           </div>
 
           {/* BDS Fee Table */}
-          <div className="overflow-x-auto bg-[#FBFBEE] rounded-xl shadow-lg">
-            <table className="w-full">
-              <thead className="bg-[#0b6d41] text-white">
+          <div className="overflow-x-auto bg-white rounded-[14px] border border-[#d9e4dc]">
+            <table className="w-full text-xs sm:text-base">
+              <thead className="bg-[#e4f3ea] text-[#032816]">
                 <tr>
-                  <th className="px-6 py-4 text-left font-bold">Program</th>
-                  <th className="px-6 py-4 text-left font-bold">GQ</th>
-                  <th className="px-6 py-4 text-right font-bold">MQ (&#8377;)</th>
-                  <th className="px-6 py-4 text-left font-bold">Remarks</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-left font-bold">Program</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-left font-bold">GQ</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-right font-bold">MQ (&#8377;)</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-left font-bold">Remarks</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-gray-300">
+              <tbody className="divide-y divide-[#d9e4dc]">
                 <tr className="hover:bg-white transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">BDS</td>
-                  <td className="px-6 py-4 text-left text-gray-600">As Per Government Norm*</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;5,50,000</td>
-                  <td className="px-6 py-4 text-gray-600">With Hostel &amp; Instruments</td>
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">BDS</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d]">As Per Government Norm*</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;5,50,000</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#46564d]">With Hostel &amp; Instruments</td>
                 </tr>
                 <tr className="hover:bg-white transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">BDS</td>
-                  <td className="px-6 py-4 text-left text-gray-600">As Per Government Norm*</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;4,50,000</td>
-                  <td className="px-6 py-4 text-gray-600">Dayscholar with Instruments</td>
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">BDS</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d]">As Per Government Norm*</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;4,50,000</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#46564d]">Dayscholar with Instruments</td>
                 </tr>
               </tbody>
             </table>
-            <p className="text-xs text-gray-500 px-6 py-3">* Fees are per year. GQ = Government Quota &nbsp;|&nbsp; MQ = Management Quota</p>
-            <p className="text-xs text-gray-600 px-6 pb-4 leading-relaxed">
+            <p className="text-xs text-[#46564d] px-6 py-3">* Fees are per year. GQ = Government Quota &nbsp;|&nbsp; MQ = Management Quota</p>
+            <p className="text-xs text-[#46564d] px-6 pb-4 leading-relaxed">
               * Government Quota: As Per Government Norm. The Tamil Nadu Fee Committee fixes this fee for every
               self-financing dental college, and it is confirmed at counselling. JKKN is a minority institution, so
               its BDS seats are split {TN_BDS_FEES.seatSplit.minority} between Government Quota and Management Quota
@@ -270,20 +272,21 @@ export default function FeesStructure() {
               first, then the form. Measured live before: the only form sat 5.4 phone screens down, and 87% of
               this page's Google clicks are phones (GSC 2026-08-01..10-30). Same white card + compact form as
               the homepage hero; the full form below the MDS table stays, tagged "fees-structure". */}
-          <div className="mt-8 max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7">
-            <h2 className="mb-4 text-xl lg:text-2xl font-bold text-[#032816] leading-snug">Want the full BDS / MDS cost for your quota?</h2>
+          <div className="lg:mt-8 lg:grid lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-x-8 lg:items-start">
+<div className="mt-8 max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] p-5 sm:p-6 lg:p-7 border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)] lg:mx-0 lg:mt-0 lg:max-w-none">
+            <h2 className="mb-4 text-xl font-bold text-[#032816] leading-snug">Want the full BDS / MDS cost for your quota?</h2>
             <DentalEnquiryForm sourcePage="fees-top" compact bare />
           </div>
 
           {/* BDS Additional Information */}
-          <div className="mt-8 bg-[#fbfbee] border-l-4 border-[#0f8f56] p-6 rounded-r-lg">
-            <h3 className="font-bold text-gray-800 mb-3 flex items-center gap-2">
+          <div className="mt-8 border-[#d9e4dc] p-6 border rounded-[14px] sm:p-7 bg-white lg:mt-0">
+            <h3 className="font-bold text-[#032816] mb-3 flex items-center gap-2">
               <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clipRule="evenodd" />
               </svg>
               Additional Notes for BDS:
             </h3>
-            <ul className="space-y-2 text-sm text-gray-700 ml-7 list-disc">
+            <ul className="space-y-2 text-sm text-[#46564d] ml-7 list-disc lg:space-y-3 lg:text-base">
               <li>Duration: 4 years academic program + 1 year compulsory rotating internship</li>
               <li>Total Seats: 100 seats per year (subject to National Dental Commission (NDC) approval)</li>
               <li>Admission: Through NEET-UG and state counseling</li>
@@ -293,92 +296,93 @@ export default function FeesStructure() {
               <li>Scholarships available for eligible students (merit-based and need-based)</li>
             </ul>
           </div>
+</div>
         </div>
       </section>
 
       {/* MDS Fee Structure */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               MDS Fee Structure
             </h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Master of Dental Surgery (MDS) - 3 Years Postgraduate Programs
             </p>
           </div>
 
           {/* MDS Fee Table */}
-          <div className="overflow-x-auto bg-white rounded-xl shadow-lg">
-            <table className="w-full">
-              <thead className="bg-[#0b6d41] text-white">
+          <div className="overflow-x-auto bg-white rounded-[14px] border border-[#d9e4dc]">
+            <table className="w-full text-xs sm:text-base">
+              <thead className="bg-[#e4f3ea] text-[#032816]">
                 <tr>
-                  <th className="px-6 py-4 text-left font-bold">Specialization</th>
-                  <th className="px-6 py-4 text-center font-bold">Seats</th>
-                  <th className="px-6 py-4 text-left font-bold">GQ</th>
-                  <th className="px-6 py-4 text-right font-bold">MQ (&#8377;)</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-left font-bold">Specialization</th>
+                  <th className="px-2.5 sm:px-6 py-4 font-bold">Seats</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-left font-bold">GQ</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-right font-bold">MQ (&#8377;)</th>
                 </tr>
               </thead>
-              <tbody className="divide-y divide-gray-300">
-                <tr className="hover:bg-[#FBFBEE] transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">Orthodontics</td>
-                  <td className="px-6 py-4 text-center text-gray-800">5</td>
-                  <td className="px-6 py-4 text-left text-gray-600 italic">As Per Government Norm</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;8,50,000</td>
+              <tbody className="divide-y divide-[#d9e4dc]">
+                <tr className="hover:bg-[#f3f9f5] transition-colors">
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Orthodontics</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">5</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
-                <tr className="hover:bg-[#FBFBEE] transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">Endodontics</td>
-                  <td className="px-6 py-4 text-center text-gray-800">5</td>
-                  <td className="px-6 py-4 text-left text-gray-600 italic">As Per Government Norm</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;8,50,000</td>
+                <tr className="hover:bg-[#f3f9f5] transition-colors">
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Endodontics</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">5</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
-                <tr className="hover:bg-[#FBFBEE] transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">Prosthodontics</td>
-                  <td className="px-6 py-4 text-center text-gray-800">3</td>
-                  <td className="px-6 py-4 text-left text-gray-600 italic">As Per Government Norm</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;8,50,000</td>
+                <tr className="hover:bg-[#f3f9f5] transition-colors">
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Prosthodontics</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">3</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
-                <tr className="hover:bg-[#FBFBEE] transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">Periodontics</td>
-                  <td className="px-6 py-4 text-center text-gray-800">2</td>
-                  <td className="px-6 py-4 text-left text-gray-600 italic">As Per Government Norm</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;8,50,000</td>
+                <tr className="hover:bg-[#f3f9f5] transition-colors">
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Periodontics</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">2</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
-                <tr className="hover:bg-[#FBFBEE] transition-colors">
-                  <td className="px-6 py-4 font-semibold text-gray-800">Oral Medicine</td>
-                  <td className="px-6 py-4 text-center text-gray-800">3</td>
-                  <td className="px-6 py-4 text-left text-gray-600 italic">As Per Government Norm</td>
-                  <td className="px-6 py-4 text-right text-gray-800">&#8377;8,50,000</td>
+                <tr className="hover:bg-[#f3f9f5] transition-colors">
+                  <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Oral Medicine</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">3</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
-                <tr className="bg-[#0b6d41] text-white font-bold">
-                  <td className="px-6 py-4">Total MDS Seats</td>
-                  <td className="px-6 py-4 text-center">18</td>
-                  <td className="px-6 py-4 text-right">—</td>
-                  <td className="px-6 py-4 text-right">—</td>
+                <tr className="font-bold bg-[#e4f3ea] text-[#032816]">
+                  <td className="px-2.5 sm:px-6 py-4">Total MDS Seats</td>
+                  <td className="px-2.5 sm:px-6 py-4">18</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right">—</td>
+                  <td className="px-2.5 sm:px-6 py-4 text-right">—</td>
                 </tr>
               </tbody>
             </table>
-            <p className="text-xs text-gray-500 px-6 py-3">* Fees are per year. GQ = Government Quota &nbsp;|&nbsp; MQ = Management Quota</p>
+            <p className="text-xs text-[#46564d] px-6 py-3">* Fees are per year. GQ = Government Quota &nbsp;|&nbsp; MQ = Management Quota</p>
             {/* Three-year total (marketing audit T8, 2026-10-21): 3 x the published MQ tuition. */}
-            <p className="text-sm text-gray-800 font-semibold px-6 pb-4">MQ tuition for the full 3 years: &#8377;25,50,000 for every specialisation (tuition only; hostel room ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year are extra, and university fees are confirmed in writing by the admission office).</p>
+            <p className="text-sm text-[#032816] font-semibold px-6 pb-4">MQ tuition for the full 3 years: &#8377;25,50,000 for every specialisation (tuition only; hostel room ₹27,500 to ₹72,500 a year by room type and mess ₹42,500 or ₹62,500 a year are extra, and university fees are confirmed in writing by the admission office).</p>
           </div>
 
           {/* Other charges (user's choice 2026-11-13, perception audit): the old list named fees
               with no amounts; one clear line instead. */}
-          <div className="mt-8 bg-white rounded-xl p-6 shadow-md">
+          <div className="mt-8 p-6 bg-white rounded-[14px] border border-[#d9e4dc]">
             <h3 className="text-xl font-bold text-[#0b6d41] mb-2">Other charges (MDS)</h3>
-            <p className="text-sm text-gray-700">University registration and examination fees are as per The Tamil Nadu Dr. M.G.R. Medical University norms. Hostel and mess are optional and charged separately. The admission office gives every other charge in writing before you pay.</p>
+            <p className="text-sm text-[#46564d]">University registration and examination fees are as per The Tamil Nadu Dr. M.G.R. Medical University norms. Hostel and mess are optional and charged separately. The admission office gives every other charge in writing before you pay.</p>
           </div>
 
           {/* MDS Additional Information */}
-          <div className="mt-8 bg-green-50 border-l-4 border-[#0f8f56] p-6 rounded-r-lg">
-            <h3 className="font-bold text-gray-800 mb-3 flex items-center gap-2">
+          <div className="mt-8 bg-[#f3f9f5] border-[#d9e4dc] p-6 border rounded-[14px] sm:p-7">
+            <h3 className="font-bold text-[#032816] mb-3 flex items-center gap-2">
               <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clipRule="evenodd" />
               </svg>
               Additional Notes for MDS:
             </h3>
-            <ul className="space-y-2 text-sm text-gray-700 ml-7 list-disc">
+            <ul className="space-y-2 text-sm text-[#46564d] ml-7 list-disc">
               <li>Duration: 3 years full-time postgraduate program</li>
               <li>Admission: Through NEET-MDS and state counseling</li>
               <li>Eligibility: BDS degree + 1 year internship completion required</li>
@@ -394,31 +398,33 @@ export default function FeesStructure() {
       {/* Moved up 2026-10-21 (marketing audit L4): the form sits right under the fee tables. */}
       {/* DEP-34 - enquiry form. Posts to the CRM from the server; a browser cannot POST there */}
       {/* directly - the endpoint sends no Access-Control-Allow-Origin header. */}
-      <section className="bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16">
-          <div className="max-w-3xl mx-auto px-4">
-              <h2 className="text-white text-2xl md:text-3xl font-bold text-center mb-2">Want the full cost for your quota?</h2>
-              <p className="text-white/80 text-center text-sm mb-8">Leave your number, then call or WhatsApp our admission team for the year-by-year cost.</p>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+          <div className="max-w-7xl mx-auto rounded-[20px] bg-[#0b6d41] p-4 sm:p-8 lg:p-12 lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14">
+              <div>
+<h2 className="text-white font-semibold text-2xl lg:text-[38px] leading-[1.18] tracking-[-0.018em] text-balance mb-2 lg:mb-4">Want the full cost for your quota?</h2>
+              <p className="text-white/80 text-sm sm:text-base lg:text-lg leading-[1.65] text-pretty mb-6 lg:mb-0">Leave your number, then call or WhatsApp our admission team for the year-by-year cost.</p>
+</div>
               <DentalEnquiryForm sourcePage="fees-structure" />
           </div>
       </section>
 
       {/* Payment Information */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-8 text-center">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Payment Information
           </h2>
 
           <div className="grid md:grid-cols-2 gap-8">
             {/* Payment Modes */}
-            <div className="bg-[#FBFBEE] rounded-xl p-8">
+            <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <h3 className="text-xl font-bold text-[#0b6d41] mb-4 flex items-center gap-2">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
                 </svg>
                 Accepted Payment Modes
               </h3>
-              <ul className="space-y-3 text-gray-700">
+              <ul className="space-y-3 text-[#46564d]">
                 <li className="flex items-start gap-3">
                   <svg className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
@@ -447,17 +453,17 @@ export default function FeesStructure() {
             </div>
 
             {/* Installment Options */}
-            <div className="bg-[#FBFBEE] rounded-xl p-8">
+            <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <h3 className="text-xl font-bold text-[#0b6d41] mb-4 flex items-center gap-2">
                 <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                 </svg>
                 Installment Facility
               </h3>
-              <p className="text-gray-700 mb-4">
+              <p className="text-[#46564d] mb-4">
                 Fee payment can be made in installments. Contact the admission office for available installment plans:
               </p>
-              <ul className="space-y-3 text-gray-700">
+              <ul className="space-y-3 text-[#46564d]">
                 <li className="flex items-start gap-3">
                   <svg className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
@@ -487,12 +493,12 @@ export default function FeesStructure() {
           which Google's FAQPage guidelines do not allow. The block below RENDERS faqSchema
           itself rather than a copy of it, so the markup and what a reader sees are the same
           strings by construction and cannot drift. */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-3 text-center">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Fee questions parents ask
           </h2>
-          <p className="text-gray-600 text-center mb-10">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Answered with the 2026&ndash;27 fees. {collegeFacts.nextYearFeeNote} For a figure specific
             to your quota and course, call the admissions office.
           </p>
@@ -500,12 +506,12 @@ export default function FeesStructure() {
             {faqSchema.mainEntity.map((f) => (
               <div
                 key={f.name}
-                className="rounded-xl border border-gray-200 bg-[#FBFBEE] p-5 sm:p-6"
+                className="p-5 sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc]"
               >
-                <h3 className="font-semibold text-gray-900 text-base sm:text-lg mb-2">
+                <h3 className="font-semibold text-[#032816] text-base sm:text-lg mb-2">
                   {f.name}
                 </h3>
-                <p className="faq-answer text-gray-700 text-sm sm:text-base leading-relaxed">
+                <p className="faq-answer text-[#46564d] text-sm sm:text-base leading-relaxed">
                   {f.acceptedAnswer.text}
                 </p>
               </div>
@@ -515,47 +521,47 @@ export default function FeesStructure() {
       </section>
 
       {/* Contact for Fee Queries */}
-      <section className="py-16 px-4 bg-gradient-to-br from-[#0b6d41] to-[#032816]">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Have Questions About Fees?
           </h2>
-          <p className="text-lg text-gray-100 mb-10">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Our admission office is here to provide accurate fee information and answer all your queries.
           </p>
 
           <div className="grid md:grid-cols-3 gap-6 mb-10">
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
-              <svg className="w-10 h-10 text-[#ffde59] mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]">
+              <svg className="w-10 h-10 text-[#0b6d41] mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
               </svg>
-              <h3 className="text-white font-bold mb-2">Call Us</h3>
-              <p className="text-gray-100">+91 93458 55001</p>
+              <h3 className="text-[#032816] font-bold mb-2">Call Us</h3>
+              <p className="text-[#46564d]">+91 93458 55001</p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
-              <svg className="w-10 h-10 text-[#ffde59] mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]">
+              <svg className="w-10 h-10 text-[#0b6d41] mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
-              <h3 className="text-white font-bold mb-2">Email Us</h3>
-              <p className="text-gray-100">dental@jkkn.ac.in</p>
+              <h3 className="text-[#032816] font-bold mb-2">Email Us</h3>
+              <p className="text-[#46564d]">dental@jkkn.ac.in</p>
             </div>
 
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
-              <svg className="w-10 h-10 text-[#ffde59] mx-auto mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <div className="p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]">
+              <svg className="w-10 h-10 text-[#0b6d41] mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
               </svg>
-              <h3 className="text-white font-bold mb-2">Visit Us</h3>
-              <p className="text-gray-100">Komarapalayam, Tamil Nadu</p>
+              <h3 className="text-[#032816] font-bold mb-2">Visit Us</h3>
+              <p className="text-[#46564d]">Komarapalayam, Tamil Nadu</p>
             </div>
           </div>
 
-          <div className="flex flex-wrap justify-center gap-4">
-            <Link href="/admission-process" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-10 py-4 rounded-lg text-lg transition-all duration-300 shadow-lg inline-block">
+          <div className="flex flex-wrap gap-4">
+            <Link href="/admission-process" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] px-6 sm:px-8 py-3.5 rounded-[10px] text-base transition-colors inline-block text-center font-bold">
               View Admission Process
             </Link>
-            <Link href="/contact" className="bg-transparent border-2 border-white text-white hover:bg-white hover:text-[#0b6d41] font-bold px-10 py-4 rounded-lg text-lg transition-all duration-300 inline-block">
+            <Link href="/contact" className="font-bold px-6 sm:px-8 py-3.5 rounded-[10px] text-base transition-colors inline-block text-center border-[1.5px] border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white">
               Contact Admission Office
             </Link>
           </div>
