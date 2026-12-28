@@ -17,7 +17,7 @@ export default function FAQSection() {
   };
 
   return (
-    <section className="px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#f3f9f5]">
+    <section className="[content-visibility:auto] [contain-intrinsic-height:auto_1578px] md:[contain-intrinsic-height:auto_1457px] lg:[contain-intrinsic-height:auto_910px] px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#f3f9f5]">
 
       <div className="max-w-7xl mx-auto">
         {/* Header */}

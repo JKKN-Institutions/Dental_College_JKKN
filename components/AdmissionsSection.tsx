@@ -6,7 +6,7 @@ import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
 // tablets the order is the HTML order, as before.
 export default function AdmissionsSection() {
   return (
-    <section className="admission-cta px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 border-t border-[#d9e4dc] bg-white">
+    <section className="[content-visibility:auto] [contain-intrinsic-height:auto_2279px] md:[contain-intrinsic-height:auto_1732px] lg:[contain-intrinsic-height:auto_1254px] admission-cta px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 border-t border-[#d9e4dc] bg-white">
       <div className="max-w-7xl mx-auto">
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,0.92fr)] lg:grid-rows-[auto_auto_auto_auto_auto_auto_1fr_auto] lg:items-start lg:gap-x-8 lg:gap-y-6">
           {/* Left - Eligibility */}

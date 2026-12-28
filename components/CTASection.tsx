@@ -3,7 +3,7 @@ import EnquiryButton from '@/components/lead/EnquiryButton';
 
 export default function CTASection() {
   return (
-    <section className="px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#e4f3ea]">
+    <section className="[content-visibility:auto] [contain-intrinsic-height:auto_402px] md:[contain-intrinsic-height:auto_278px] lg:[contain-intrinsic-height:auto_260px] px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#e4f3ea]">
       <div className="max-w-7xl mx-auto">
         {/* Heading */}
         <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">

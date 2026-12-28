@@ -1,5 +1,8 @@
 import { Building2, Laptop, Microscope, Cog, BookOpen, Home, Activity, LucideIcon } from 'lucide-react';
 
+// content-visibility (2026-12-28, speed): this section and the four below it are laid out only when the
+// visitor scrolls near them. The three heights are the measured phone / tablet / laptop heights without
+// padding; update them if a section grows, or the scroll bar jumps.
 export default function Infrastructure() {
   const facilities: Array<{
     icon: LucideIcon;
@@ -49,7 +52,7 @@ export default function Infrastructure() {
   ];
 
   return (
-    <section className="px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#f3f9f5]">
+    <section className="[content-visibility:auto] [contain-intrinsic-height:auto_934px] md:[contain-intrinsic-height:auto_763px] lg:[contain-intrinsic-height:auto_570px] px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-[#f3f9f5]">
       <div className="max-w-7xl mx-auto">
         {/* Header */}
         <div className="mb-8 lg:mb-12">

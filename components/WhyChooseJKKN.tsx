@@ -1,6 +1,6 @@
 export default function WhyChooseJKKN() {
   return (
-    <section className="institution-highlights px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-white text-[#10231a]">
+    <section className="[content-visibility:auto] [contain-intrinsic-height:auto_1262px] md:[contain-intrinsic-height:auto_950px] lg:[contain-intrinsic-height:auto_708px] institution-highlights px-4 sm:px-6 py-14 sm:py-[72px] lg:py-24 bg-white text-[#10231a]">
       <div className="max-w-7xl mx-auto">
         {/* Top: heading */}
         <div className="mb-8 lg:mb-12">
