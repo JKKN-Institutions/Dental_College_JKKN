@@ -175,7 +175,7 @@ export default function BDSProgram() {
       {/* ============================== */}
       {/* SECTION 1: HERO               */}
       {/* ============================== */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#032816] py-16 px-4 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#032816] pt-8 pb-14 md:pt-14 md:pb-16 px-4 overflow-hidden">
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0" style={{
@@ -185,7 +185,7 @@ export default function BDSProgram() {
         </div>
 
         <div className="max-w-7xl mx-auto relative z-10">
-          <div className="grid md:grid-cols-2 gap-8 items-center">
+          <div className="grid lg:grid-cols-2 gap-5 lg:gap-8 items-start">
             {/* Left Content */}
             <div>
               {/* Badges Row */}
@@ -202,9 +202,6 @@ export default function BDSProgram() {
                   </svg>
                   <span className="text-[#ffde59] font-semibold text-sm">NAAC Accredited (A)</span>
                 </div>
-                <div className="inline-flex items-center gap-2 bg-[#0f8f56]/20 backdrop-blur-sm border border-[#0f8f56]/40 rounded-full px-4 py-2">
-                  <span className="text-white font-semibold text-sm">BDS Admission Enquiry</span>
-                </div>
               </div>
 
               {/* H1 — Gap #3 Fixed: Keyword-rich H1 */}
@@ -213,6 +210,24 @@ export default function BDSProgram() {
                 <span className="text-[#ffde59]">— Admission 2027-28 in Tamil Nadu</span>
               </h1>
 
+              {/* The fee first (2026-12-28, user's OK): "jkkn dental college fees structure" is this page's most
+                  clicked search (GSC 2026-05-01..08-31). Same figures as the fee table below and
+                  /fees-structure/; change all of them together. */}
+              <div className="rounded-xl border border-white/20 bg-white/10 p-4 sm:p-5 text-sm sm:text-base text-gray-100">
+                <p>
+                  <strong className="text-[#ffde59]">Management quota 2026-27:</strong> Rs 4,50,000 a year (day scholar) or
+                  Rs 5,50,000 a year (with hostel), both with instruments. Government quota: As Per Government Norm.
+                </p>
+              </div>
+            </div>
+
+            {/* Enquiry form beside the fee (below it on phones), moved up from 2.8 phone screens on 2026-12-28.
+                The subtitle, paragraph, numbers, buttons and photo follow in the row below. */}
+            <BlogEnquiryBox sourcePage="bds-top" variant="bds" programmeKey="bds" flush />
+          </div>
+
+          <div className="mt-10 md:mt-12 grid md:grid-cols-2 gap-8 items-center">
+            <div>
               {/* Subtitle with schema keywords */}
               <p className="text-lg md:text-xl text-[#ffde59] font-semibold mb-4">
                 Bachelor of Dental Surgery (BDS) Program | NDC Approved | NAAC Accredited (A)
@@ -305,12 +320,6 @@ export default function BDSProgram() {
             </p>
           </div>
         </div>
-      </section>
-
-      {/* Lead option 1 (2026-11-05): the enquiry form near the top. Before this the only form on the
-          page sat at the very bottom, 33.8 phone screens down (live 375 px scan, 2026-11-05). */}
-      <section className="px-4 bg-[#FBFBEE]">
-        <BlogEnquiryBox sourcePage="bds-top" variant="bds" programmeKey="bds" />
       </section>
 
       {/* ============================== */}

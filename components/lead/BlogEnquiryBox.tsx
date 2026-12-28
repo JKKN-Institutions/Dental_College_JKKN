@@ -59,15 +59,17 @@ type Props = {
   variant?: BoxVariant
   /** Key of DEFAULT_PROGRAMME_BY_PAGE; null = no course pre-selected. Default: BDS. */
   programmeKey?: string | null
+  /** true = no outer margins, for a page that places the box in its own grid (BDS hero). */
+  flush?: boolean
 }
 
-export default function BlogEnquiryBox({ sourcePage, variant = "neet-bds", programmeKey = "bds" }: Props) {
+export default function BlogEnquiryBox({ sourcePage, variant = "neet-bds", programmeKey = "bds", flush = false }: Props) {
   const copy = COPY[variant]
   const programmeId = programmeKey ? DEFAULT_PROGRAMME_BY_PAGE[programmeKey] : undefined
   return (
     <aside
       aria-label={copy.label}
-      className="my-10 max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7"
+      className={`${flush ? "w-full" : "my-10"} max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7`}
     >
       <div className="mb-4">
         <div className="text-xl lg:text-2xl font-bold text-[#032816] leading-snug">{copy.title}</div>

@@ -53,6 +53,7 @@ export default function MdsSeatsInTamilNadu() {
       intro="The table below is the university's own sanctioned-intake matrix, reproduced in full. It shows every affiliated college, where it is, whether it is government or self-financing, and how its seats split across the nine MDS specialities. Sort it by seat count or by name, or filter it to government colleges only."
       faqs={faqs}
       showSpecialities
+      topEnquiry
     >
       <div className="mt-10">
         <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-4">

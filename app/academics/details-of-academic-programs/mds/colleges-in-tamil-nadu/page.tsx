@@ -61,6 +61,7 @@ export default function MdsCollegesInTamilNadu() {
       intro="This is the complete affiliated list, not a shortlist. Each row shows where the college is, whether it is government or self-financing, and how many seats it holds in each of the nine MDS specialities — so a candidate can see at a glance which colleges actually run the branch they want. MDS colleges in Tamil Nadu, MDS colleges in Tamilnadu (the spelling most searches use) and dental colleges in Tamilnadu for MDS are the same list."
       faqs={faqs}
       showSpecialities
+      topEnquiry
     >
       <div className="mt-10">
         <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-4">

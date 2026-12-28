@@ -9,6 +9,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import TnMdsSeatMatrixTable from '@/components/mds/TnMdsSeatMatrixTable';
 import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
+import ListEnquiryLine from '@/components/lead/ListEnquiryLine';
 import { generateFAQSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import { TN_MDS_SOURCE, TN_MDS_TOTALS } from '@/data/tnMdsSeatMatrix';
 
@@ -38,6 +39,8 @@ export interface MdsClusterPageProps {
   intro: string;
   faqs: MdsFaq[];
   showSpecialities?: boolean;
+  /** One line + enquiry button under the answer (seats and colleges pages, 2026-12-28). */
+  topEnquiry?: boolean;
   children?: React.ReactNode;
 }
 
@@ -76,6 +79,7 @@ export default function MdsClusterPage({
   intro,
   faqs,
   showSpecialities = true,
+  topEnquiry = false,
   children,
 }: MdsClusterPageProps) {
   const url = `https://dental.jkkn.ac.in/academics/details-of-academic-programs/mds/${slug}/`;
@@ -131,6 +135,13 @@ export default function MdsClusterPage({
           <p className="answer-capsule hero-description mt-5 max-w-3xl text-base sm:text-lg text-gray-100 leading-relaxed">
             {answer}
           </p>
+          {topEnquiry && (
+            <ListEnquiryLine
+              sourcePage={`mds-${slug}-hero-btn`}
+              text="JKKN Dental: 18 MDS seats, 5 specialities"
+              label="Get MDS Fee & Seat Details"
+            />
+          )}
           <p className="mt-4 text-xs sm:text-sm text-[#d4f1e4]">
             Figures on this page are read from {TN_MDS_SOURCE.authority}&rsquo;s own sanctioned-intake
             document, retrieved {TN_MDS_SOURCE.retrieved}. {TN_MDS_SOURCE.scopeNote}

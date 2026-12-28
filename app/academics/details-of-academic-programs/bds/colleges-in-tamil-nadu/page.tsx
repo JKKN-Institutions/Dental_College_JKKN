@@ -9,6 +9,8 @@ import StructuredData from '@/components/StructuredData';
 import Breadcrumb from '@/components/Breadcrumb';
 import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
+import ListEnquiryLine from '@/components/lead/ListEnquiryLine';
+import { DEFAULT_PROGRAMME_BY_PAGE } from '@/lib/dental-programmes';
 import { generateFAQSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import {
   TN_BDS_COLLEGES,
@@ -220,6 +222,12 @@ export default function DentalCollegesInTamilNadu() {
           <p className="answer-capsule hero-description mt-5 max-w-3xl text-base sm:text-lg text-gray-100 leading-relaxed">
             {answer}
           </p>
+          <ListEnquiryLine
+            sourcePage="bds-colleges-in-tamil-nadu-hero-btn"
+            text="JKKN Dental: 100 BDS seats"
+            label="Get BDS Fee & Admission Details"
+            programmeId={DEFAULT_PROGRAMME_BY_PAGE['bds']}
+          />
           <p className="mt-4 text-xs sm:text-sm text-[#d4f1e4]">
             Every figure here is read from {TN_BDS_SOURCE.authority}&rsquo;s own sanctioned-intake
             document, retrieved {TN_BDS_SOURCE.retrieved}. {TN_BDS_SOURCE.scopeNote}

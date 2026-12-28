@@ -181,7 +181,7 @@ export default function MDSProgram() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-20 px-4 overflow-hidden">
+      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] pt-8 pb-14 md:pt-14 md:pb-20 px-4 overflow-hidden">
         {/* Background Pattern */}
         <div className="absolute inset-0 opacity-10">
           <div className="absolute inset-0" style={{
@@ -191,7 +191,7 @@ export default function MDSProgram() {
         </div>
 
         <div className="max-w-7xl mx-auto relative z-10">
-          <div className="grid lg:grid-cols-2 gap-12 items-center">
+          <div className="grid lg:grid-cols-2 gap-5 lg:gap-12 items-start">
             {/* Left Content */}
             <div>
               {/* NDC Badge */}
@@ -205,7 +205,7 @@ export default function MDSProgram() {
               {/* Heading — user's choice 2026-10-21: JKKN first, the fees keyword kept. The old H1
                   ("MDS Fees in Private Colleges ... and the three-year total") read as a general
                   article and promised a total the page never showed; the total is now right below. */}
-              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight md:leading-tight lg:leading-tight">
+              <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-4 leading-tight md:leading-tight lg:leading-tight">
                 MDS at JKKN Dental College,{' '}
                 <span className="text-[#ffde59]">Tamil Nadu 2026-27</span>
                 <span className="sr-only"> — </span>
@@ -214,6 +214,35 @@ export default function MDSProgram() {
                 </span>
               </h1>
 
+              {/* MDS proof + the three-year total (marketing audit M2 / M3, 2026-10-21). Tuition is the
+                  site's own published management-quota fee, Rs 8,50,000 a year for every speciality
+                  (/fees-structure/); 3 x 8,50,000 = 25,50,000. Placement: JKKN's NIRF 2026 filing. */}
+              <div className="rounded-xl border border-white/20 bg-white/10 p-4 sm:p-5 text-sm sm:text-base text-gray-100 space-y-2">
+                <p>
+                  <strong className="text-[#ffde59]">Management quota tuition 2026-27:</strong> Rs 8,50,000 a year, the same for
+                  all 5 specialities &mdash; Rs 25,50,000 for the full 3 years (tuition only; hostel, mess and
+                  university fees are separate). Government quota: As Per Government Norm.
+                </p>
+                <p>
+                  <strong className="text-[#ffde59]">7 of 7 MDS graduates placed</strong> in each of the last three
+                  years, median salary Rs 6.0 lakh (JKKN&apos;s NIRF 2026 filing).
+                </p>
+              </div>
+            </div>
+
+            {/* Enquiry form beside the fee (below it on phones). 2026-12-28, user's OK: the fee is what this page's
+                visitors search for (GSC 2026-11-13..12-24: "mds fees in private colleges in tamilnadu"), but it
+                sat under a ten-line paragraph and the form 2.4 phone screens down. Nothing was removed: the
+                paragraph, the button, the numbers and the picture box follow in the row below. No speciality is
+                pre-selected (5 to pick from). The full form near the bottom stays, tagged "mds". */}
+            <div className="w-full max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7">
+              <h2 className="mb-4 text-xl lg:text-2xl font-bold text-[#032816] leading-snug">Get the MDS fee and seat details</h2>
+              <DentalEnquiryForm sourcePage="mds-top" compact bare />
+            </div>
+          </div>
+
+          <div className="mt-10 md:mt-12 grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
+            <div>
               {/* Description */}
               <p className="hero-description text-lg text-gray-200 mb-8 leading-relaxed">
                 JKKN Dental College &amp; Hospital, Komarapalayam, is one of the
@@ -223,21 +252,6 @@ export default function MDSProgram() {
                 program combines rigorous academics with clinical exposure
                 across 200+ dental chairs and 500+ daily patients.
               </p>
-
-              {/* MDS proof + the three-year total (marketing audit M2 / M3, 2026-10-21). Tuition is the
-                  site's own published management-quota fee, Rs 8,50,000 a year for every speciality
-                  (/fees-structure/); 3 x 8,50,000 = 25,50,000. Placement: JKKN's NIRF 2026 filing. */}
-              <div className="mb-8 rounded-xl border border-white/20 bg-white/10 p-4 sm:p-5 text-sm sm:text-base text-gray-100 space-y-2">
-                <p>
-                  <strong className="text-[#ffde59]">7 of 7 MDS graduates placed</strong> in each of the last three
-                  years, median salary Rs 6.0 lakh (JKKN&apos;s NIRF 2026 filing).
-                </p>
-                <p>
-                  <strong className="text-[#ffde59]">Management quota tuition:</strong> Rs 8,50,000 a year, the same for
-                  all 5 specialities &mdash; Rs 25,50,000 for the full 3 years (tuition only; hostel, mess and
-                  university fees are separate). Government quota: As Per Government Norm.
-                </p>
-              </div>
 
               <div className="mb-8">
                 <EnquiryButton
@@ -290,18 +304,6 @@ export default function MDSProgram() {
               </div>
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* Short form right after the hero and its fee block (Dental Step 4 of the 10,300-lead plan,
-          2026-11-02). Measured live before: the fee block sat 1.2 phone screens down but the only inline
-          form was at 20.5 of 25.4, and 89% of this page's Google clicks are phones (GSC 2026-08-01..10-30).
-          Same white card + compact form as the contact / fee pages; no speciality pre-selected (5 to pick
-          from). The full form near the bottom stays, tagged "mds". */}
-      <section className="bg-[#fbfbee] py-10 px-4">
-        <div className="max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] shadow-[0_18px_40px_rgba(3,40,22,0.35)] p-5 sm:p-6 lg:p-7">
-          <h2 className="mb-4 text-xl lg:text-2xl font-bold text-[#032816] leading-snug">Get the MDS fee and seat details</h2>
-          <DentalEnquiryForm sourcePage="mds-top" compact bare />
         </div>
       </section>
 
