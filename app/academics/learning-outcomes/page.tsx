@@ -1710,9 +1710,9 @@ export default function LearningOutcomes() {
                     { label: "Theory IA", value: "10 Marks" },
                     { label: "Practical IA", value: "10 Marks" },
                   ].map((stat, i) => (
-                    <div key={i} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-3 sm:p-5">
-                      <p className="text-lg font-semibold leading-tight text-[#0b6d41] sm:text-2xl">{stat.value}</p>
-                      <p className="mt-1 text-[13px] leading-snug text-[#46564d] sm:text-sm">{stat.label}</p>
+                    <div key={i} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-3 max-[359px]:p-2 sm:p-5">
+                      <p className="text-lg font-semibold leading-tight text-[#0b6d41] max-[359px]:text-base sm:text-2xl">{stat.value}</p>
+                      <p className="mt-1 text-[13px] leading-snug text-[#46564d] max-[359px]:text-xs sm:text-sm">{stat.label}</p>
                     </div>
                   ))}
                 </div>

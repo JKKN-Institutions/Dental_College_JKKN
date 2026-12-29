@@ -125,7 +125,7 @@ export default function PlacementsPage() {
             <span className="flex items-center gap-1.5 bg-[#f3f9f5] border border-[#d9e4dc] text-[#0b6d41] text-sm font-semibold px-3 py-1.5 rounded-full">{'\u2713'} NDC</span>
             <span className="flex items-center gap-1.5 bg-[#f3f9f5] border border-[#d9e4dc] text-[#0b6d41] text-sm font-semibold px-3 py-1.5 rounded-full">{'\u2713'} NAAC</span>
           </div>
-          <span className="hidden text-[#b9c9bf] sm:block">|</span>
+          <span className="hidden text-[#46564d] sm:block">|</span>
           <p className="text-[15px] leading-snug text-[#46564d]">Affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai</p>
         </div>
       </div>

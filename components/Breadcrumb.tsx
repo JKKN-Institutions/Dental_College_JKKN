@@ -56,7 +56,7 @@ export default function Breadcrumb({ items, variant = 'default' }: BreadcrumbPro
                   href={item.url}
                   className={
                     onLight
-                      ? 'text-[#0b6d41] hover:underline transition-colors'
+                      ? '-my-3 inline-block py-3 text-[#0b6d41] hover:underline transition-colors'
                       : 'text-primary-600 hover:text-primary-800 hover:underline transition-colors'
                   }
                 >

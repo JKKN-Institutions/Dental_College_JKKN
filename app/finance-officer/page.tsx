@@ -90,22 +90,22 @@ export default function FinanceOfficer() {
             {/* Contact Card */}
             <div className="mt-8 overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
               
-              <div className="p-6">
+              <div className="p-5 sm:p-6">
                 <p className="mb-4 text-lg font-semibold text-[#032816]">
                   For any financial queries or assistance, please contact:
                 </p>
-                <div className="space-y-3">
-                  <div className="flex items-center gap-3">
+                <div className="space-y-1">
+                  <div className="flex flex-wrap items-center gap-x-3">
                     <Phone className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
                     <span className="font-semibold text-[#46564d]">Mobile:</span>
-                    <a href="tel:+919788285818" className="text-[#46564d] hover:text-[#0b6d41] transition-colors">
+                    <a href="tel:+919788285818" className="inline-flex min-h-[44px] items-center text-[#46564d] transition-colors hover:text-[#0b6d41] [overflow-wrap:anywhere]">
                       +91 97882 85818
                     </a>
                   </div>
-                  <div className="flex items-center gap-3">
+                  <div className="flex flex-wrap items-center gap-x-3">
                     <Mail className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
                     <span className="font-semibold text-[#46564d]">Email:</span>
-                    <a href="mailto:velayutham.k@jkkn.ac.in" className="text-[#46564d] hover:text-[#0b6d41] transition-colors">
+                    <a href="mailto:velayutham.k@jkkn.ac.in" className="inline-flex min-h-[44px] items-center text-[#46564d] transition-colors hover:text-[#0b6d41] [overflow-wrap:anywhere]">
                       velayutham.k@jkkn.ac.in
                     </a>
                   </div>

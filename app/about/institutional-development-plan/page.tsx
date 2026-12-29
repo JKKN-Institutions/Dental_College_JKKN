@@ -34,6 +34,19 @@ export default function InstitutionalDevelopmentPlan() {
       <StructuredData data={speakableSchema} />
       <Header />
 
+      {/* Breadcrumb strip */}
+      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 py-3 sm:px-6">
+        <div className="max-w-7xl mx-auto">
+          <ol className="flex items-center gap-2 text-sm">
+            <li><a href="/" className="text-[#46564d] hover:text-[#0b6d41] transition-colors">Home</a></li>
+            <li className="text-[#46564d] select-none">/</li>
+            <li><span className="text-[#46564d]">About</span></li>
+            <li className="text-[#46564d] select-none">/</li>
+            <li className="font-medium text-[#032816]" aria-current="page">Institutional Development Plan</li>
+          </ol>
+        </div>
+      </nav>
+
       {/* Hero Banner */}
       <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
         <div className="mx-auto max-w-7xl">
@@ -43,19 +56,6 @@ export default function InstitutionalDevelopmentPlan() {
           
         </div>
       </section>
-
-      {/* Breadcrumb strip */}
-      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 py-3 sm:px-6">
-        <div className="max-w-7xl mx-auto">
-          <ol className="flex items-center gap-2 text-sm">
-            <li><a href="/" className="text-[#46564d] hover:text-[#0b6d41] transition-colors">Home</a></li>
-            <li className="text-[#46564d] select-none">/</li>
-            <li><span className="text-[#46564d]">About</span></li>
-            <li className="text-[#46564d] select-none">/</li>
-            <li className="text-[#0b6d41] font-medium" aria-current="page">Institutional Development Plan</li>
-          </ol>
-        </div>
-      </nav>
 
       {/* Content Section */}
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">

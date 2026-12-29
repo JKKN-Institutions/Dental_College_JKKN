@@ -139,7 +139,7 @@ export default function GoverningBody() {
                           <td className="phone-title px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">
                             {row.designation}
                           </td>
-                          <td data-label="NAME OF THE MEMBER" className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">
+                          <td data-label="NAME OF THE MEMBER" className="[overflow-wrap:anywhere] px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">
                             {row.name}
                           </td>
                         </tr>

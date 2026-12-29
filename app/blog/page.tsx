@@ -210,7 +210,7 @@ export default async function BlogPage() {
                         {/* Author */}
                         <div className="flex flex-shrink-0 items-center gap-1.5">
                           <div className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#d4e9dd]">
-                            <span className="text-[11px] font-bold text-[#0b6d41]">{authorInitials}</span>
+                            <span className="text-xs font-bold text-[#0b6d41]">{authorInitials}</span>
                           </div>
                           <span>{authorShort}</span>
                         </div>

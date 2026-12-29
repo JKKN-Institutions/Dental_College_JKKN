@@ -535,11 +535,11 @@ export default function MDSAdmissionPage() {
           <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-6">
             {trustBadges.map((badge) => (
               <div key={badge.label} className="flex items-center gap-2.5 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] px-2.5 py-3 sm:gap-3 sm:px-4">
-                <div className="flex h-9 w-9 flex-none items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41] sm:h-12 sm:w-12">
+                <div className="flex h-9 w-9 flex-none items-center justify-center rounded-[10px] max-[359px]:h-7 max-[359px]:w-7 bg-[#e4f3ea] text-[#0b6d41] sm:h-12 sm:w-12">
                   <badge.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-[13px] font-bold leading-tight text-[#0b6d41] sm:text-sm">{badge.label}</p>
+                  <p className="text-xs font-bold leading-tight text-[#0b6d41] sm:text-sm">{badge.label}</p>
                   <p className="mt-0.5 text-xs leading-snug text-[#46564d]">{badge.sublabel}</p>
                 </div>
               </div>
@@ -730,7 +730,7 @@ export default function MDSAdmissionPage() {
                   </div>
                   <item.icon className="mb-3 h-7 w-7 text-[#0b6d41]" />
                   <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{item.title}</h3>
-                  <p className="text-[15px] leading-[1.6] text-[#46564d]">{item.description}</p>
+                  <p className="text-[15px] leading-[1.6] text-[#46564d] [overflow-wrap:anywhere]">{item.description}</p>
                 </div>
               </div>
             ))}

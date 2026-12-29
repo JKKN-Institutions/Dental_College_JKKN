@@ -244,7 +244,7 @@ export default function SEDGCell() {
             <p className="text-[#032816] text-base mb-1">
               Phone: <span className="font-bold text-[#032816]">+91 93458 55001</span>
             </p>
-            <p className="text-[#032816] text-base">
+            <p className="text-[#032816] text-base [overflow-wrap:anywhere]">
               Website: https://dental.jkkn.ac.in/sedg-cell/
             </p>
           </div>

@@ -39,7 +39,7 @@ export default function WebinarConferencesAttended() {
         <div className="max-w-7xl mx-auto">
           {/* Title */}
           <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
-            WEBINAR/CONFERENCES ATTENDED
+            WEBINAR/<wbr />CONFERENCES ATTENDED
           </h1>
 
           {/* View Document Button */}
