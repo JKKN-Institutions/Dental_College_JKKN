@@ -1,6 +1,7 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { ScrollToTop } from '@/components/ScrollToTop';
@@ -8,7 +9,7 @@ import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
 import {
   Clock,
   GraduationCap,
-  ChevronUp,
+  ChevronDown,
   Mail,
   TrendingUp,
   AlignLeft,
@@ -131,24 +132,26 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
       <Header />
 
       {/* Article Header */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
-        <div className="flex flex-wrap items-center gap-3 mb-5">
-          <span className="bg-[#FBFBEE] text-[#0b6d41] text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wide">
+      <div className="border-b border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6">
+      <div className="mx-auto grid max-w-7xl items-center gap-8 py-9 sm:py-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14 lg:py-16">
+      <div>
+        <div className="flex flex-wrap items-center gap-3 mb-4">
+          <span className="rounded-full border border-[#bfd9ca] bg-white px-3 py-1.5 text-[13px] font-bold uppercase tracking-[0.04em] text-[#0b6d41]">
             BDS Admission
           </span>
-          <div className="flex items-center gap-1.5 text-gray-400 text-sm">
+          <div className="flex items-center gap-1.5 text-[#5f6b66] text-sm">
             <Clock className="w-4 h-4" />
             <span>9 min read</span>
           </div>
-          <span className="text-gray-300">|</span>
-          <span className="text-gray-400 text-sm">1,800 words</span>
+          <span className="text-[#bfd9ca]">|</span>
+          <span className="text-[#5f6b66] text-sm">1,800 words</span>
         </div>
 
-        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+        <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5">
           BDS Course 2027: Eligibility, Fees, Syllabus &amp; Career — A Complete Guide
         </h1>
 
-        <p className="hero-description text-lg text-gray-600 leading-relaxed mb-6 max-w-4xl">
+        <p className="hero-description text-base sm:text-lg text-[#46564d] leading-[1.65] mb-6 max-w-[680px]">
           Everything a NEET-UG aspirant and parent needs to know about the Bachelor of Dental
           Surgery (BDS) program in 2027 — eligibility, NEET cutoff, 5-year course breakdown, fee
           structure, scholarships, internship, career options and what makes JKKN Dental College
@@ -156,12 +159,12 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
         </p>
 
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-[#FBFBEE] flex items-center justify-center flex-shrink-0">
+          <div className="w-10 h-10 rounded-full bg-[#d4e9dd] flex items-center justify-center flex-shrink-0">
             <span className="text-[#0b6d41] font-bold text-sm">JD</span>
           </div>
           <div>
-            <p className="font-semibold text-gray-800 text-sm">By JKKN Dental Admissions Team</p>
-            <p className="text-gray-400 text-xs">
+            <p className="font-semibold text-[#032816] text-[15px]">By JKKN Dental Admissions Team</p>
+            <p className="text-[#5f6b66] text-[13px]">
               Published May 16, 2026 &bull; Updated December 23, 2026
             </p>
           </div>
@@ -169,30 +172,45 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
       </div>
 
       {/* Featured Banner */}
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
-        <div className="w-full rounded-2xl bg-gradient-to-br from-[#0f8f56] to-[#032816] flex flex-col items-center justify-center py-16 sm:py-20 gap-3">
-          <GraduationCap className="w-12 h-12 text-white" strokeWidth={1.5} />
-          <p className="text-white font-semibold text-lg">BDS Course Complete Guide 2027</p>
-          <p className="text-white/70 text-sm">JKKN Dental College &amp; Hospital</p>
+      <figure className="overflow-hidden rounded-[20px] border border-[#d9e4dc] bg-white">
+        <div className="relative aspect-[16/9] bg-[#e4f3ea]">
+          <Image
+            src="/images/lab-1.webp"
+            alt="BDS students working in the preclinical lab at JKKN Dental College"
+            fill
+            sizes="(max-width: 1023px) 100vw, 500px"
+            className="object-cover"
+          />
         </div>
+        <figcaption className="flex items-center gap-3 px-4 py-3.5 sm:px-5">
+          <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+            <GraduationCap className="h-6 w-6 text-[#0b6d41]" strokeWidth={1.75} aria-hidden="true" />
+          </span>
+          <div>
+            <p className="text-base font-semibold leading-snug text-[#032816]">BDS Course Complete Guide 2027</p>
+            <p className="text-sm text-[#46564d]">JKKN Dental College &amp; Hospital</p>
+          </div>
+        </figcaption>
+      </figure>
+      </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-10 relative" ref={gridRef}>
+      <div className="px-4 pb-12 pt-9 sm:px-6 sm:pb-16 sm:pt-12 lg:pt-14">
+        <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[minmax(0,800px)_320px] lg:justify-between" ref={gridRef}>
 
           <main className="min-w-0">
 
             {/* Quick Answer */}
-            <div className="bg-[#FBFBEE] border-l-4 border-[#0b6d41] rounded-r-xl p-5 mb-10">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6 mb-10">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-5 h-5 rounded-full border-2 border-[#0b6d41] flex items-center justify-center flex-shrink-0">
-                  <span className="text-[#0b6d41] font-bold text-[10px] leading-none">i</span>
+                  <span className="text-[#0b6d41] font-bold text-[11px] leading-none">i</span>
                 </div>
-                <span className="text-[#0b6d41] font-bold text-xs uppercase tracking-wider">
+                <span className="text-[#0b6d41] font-bold text-[13px] uppercase tracking-[0.08em]">
                   Quick Answer
                 </span>
               </div>
-              <p className="text-gray-700 text-sm leading-relaxed">
+              <p className="text-[#46564d] text-base leading-[1.65]">
                 <strong>BDS (Bachelor of Dental Surgery)</strong> is a 5-year undergraduate dental
                 program — 4 years of academic study + 1 year of mandatory rotational internship —
                 approved by the <strong>National Dental Commission (NDC), formerly the Dental Council of India</strong>. Eligibility: 10+2
@@ -206,17 +224,17 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </div>
 
             {/* Section 1: What is BDS */}
-            <section id="what-is-bds" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="what-is-bds" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 What is BDS? Course Overview
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 <strong>Bachelor of Dental Surgery (BDS)</strong> is the only academic dental degree
                 recognised across India for clinical dental practice. It is the dentistry equivalent
                 of MBBS — graduates earn the title <strong>&ldquo;Doctor&rdquo;</strong> and are
                 licensed dental surgeons under the <strong>National Dental Commission (NDC)</strong>.
               </p>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 The BDS curriculum covers the entire spectrum of oral and dental healthcare —
                 anatomy, physiology, dental materials, oral pathology, conservative dentistry,
                 endodontics, orthodontics, periodontics, prosthodontics, oral &amp; maxillofacial
@@ -224,7 +242,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                 dentistry. Students learn to diagnose, treat and prevent diseases of the teeth,
                 gums, jaws and oral cavity.
               </p>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-base text-[#46564d] leading-[1.7]">
                 In India, BDS is regulated by the NDC under the <strong>BDS Course Regulations,
                 2007</strong> (with amendments). Across the country there are over 320 NDC-approved
                 dental colleges offering approximately 27,000 BDS seats annually — Tamil Nadu being
@@ -236,23 +254,23 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             {/* Lead option 2 (2026-11-05): enquiry box after the first answer section. */}
             <BlogEnquiryBox sourcePage="blog-bds-guide" variant="bds" programmeKey="bds" />
 
-            <section id="eligibility" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="eligibility" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Eligibility &amp; NEET-UG 2027 Qualifying Percentile
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-5">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 BDS admission in India is entirely <strong>NEET-UG based</strong>. There is no
                 separate entrance exam. To be eligible for BDS admission in 2027, a candidate must
                 satisfy the following:
               </p>
-              <div className="overflow-x-auto mb-5">
-                <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
+                <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
                   <thead>
-                    <tr className="bg-gray-50 text-left">
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200 w-44">
+                    <tr className="bg-[#e4f3ea] text-left">
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc] w-[38%] sm:w-52">
                         Criterion
                       </th>
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">
                         Requirement
                       </th>
                     </tr>
@@ -266,15 +284,15 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                       ['Nationality', 'Indian citizen / OCI / PIO / NRI as per category'],
                       ['Domicile (TN seats)', 'Tamil Nadu domicile required for State Quota seats'],
                     ].map(([k, v], i) => (
-                      <tr key={i} className="border-b border-gray-100 last:border-0">
-                        <td className="px-4 py-3 text-gray-700 font-medium">{k}</td>
-                        <td className="px-4 py-3 text-gray-600">{v}</td>
+                      <tr key={i} className="[&>td]:border-b [&>td]:border-[#e3ece6] [&>td]:last:border-b-0">
+                        <td className="px-4 py-3 text-[#032816] font-semibold">{k}</td>
+                        <td className="px-4 py-3 text-[#46564d]">{v}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
-              <p className="text-gray-600 leading-relaxed mb-3">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-3">
                 <strong>NEET-UG qualifying percentile (indicative for BDS):</strong>
               </p>
               <ul className="space-y-2.5 mb-4">
@@ -283,15 +301,15 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   ['SC / ST / OBC:', '40th percentile'],
                   ['PwD (General):', '45th percentile'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
-              <div className="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-4">
-                <p className="text-sm text-gray-700">
-                  <strong className="text-amber-700">Note:</strong> Actual closing ranks vary every
+              <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5">
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">
+                  <strong className="text-[#032816]">Note:</strong> Actual closing ranks vary every
                   year and by category. In recent Tamil Nadu counselling rounds, private dental
                   college closing NEET ranks for Government Quota typically fell in the 4–7 lakh
                   rank range for General category. Always refer to TN Selection Committee&apos;s
@@ -301,11 +319,11 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Section 3: Admission Process */}
-            <section id="admission-process" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="admission-process" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Admission Process 2027-28 — Step-by-Step
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-5">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 Admission to BDS at JKKN Dental College is conducted through the Tamil Nadu state
                 counselling process by the <strong>Selection Committee, Directorate of Medical
                 Education (DME), Government of Tamil Nadu</strong>. Here is the full pathway:
@@ -320,18 +338,18 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   { num: 6, title: 'Admission Confirmation', desc: 'On successful verification and fee payment, your BDS admission is confirmed. Orientation, ID card issue and class commencement follow as per the academic calendar.' },
                 ].map(({ num, title, desc }) => (
                   <div key={num} className="flex gap-4">
-                    <span className="w-8 h-8 rounded-full bg-[#0b6d41] text-white font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">
+                    <span className="w-9 h-9 rounded-full bg-[#0b6d41] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">
                       {num}
                     </span>
                     <div>
-                      <h3 className="font-bold text-gray-900 mb-1">{title}</h3>
-                      <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+                      <h3 className="text-[17px] sm:text-lg font-semibold leading-snug text-[#032816] mb-1">{title}</h3>
+                      <p className="text-[#46564d] text-[15px] sm:text-base leading-[1.6]">{desc}</p>
                     </div>
                   </div>
                 ))}
               </div>
-              <div className="bg-[#FBFBEE] border-l-4 border-[#0b6d41] rounded-r-xl p-4">
-                <p className="text-sm text-gray-700">
+              <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5">
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">
                   Apart from State Quota, JKKN also has Management Quota and NRI Quota seats. These
                   are also allotted through the Tamil Nadu Selection Committee counselling. Parents are
                   encouraged to call the admissions office at <strong>+91 93458 55001</strong> for
@@ -341,17 +359,17 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Section 4: Duration & Internship */}
-            <section id="duration-internship" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="duration-internship" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 Course Duration &amp; Rotational Internship
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 BDS is a <strong>5-year program</strong> structured as 4 academic years (8 semesters,
                 4 university examinations) followed by a mandatory <strong>1-year rotational paid
                 internship</strong>. The internship is a non-negotiable NDC requirement and the
                 degree is awarded only after its successful completion.
               </p>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 During internship at the JKKN Dental Hospital, students rotate through all 9
                 clinical departments — Conservative Dentistry &amp; Endodontics, Prosthodontics,
                 Periodontics, Orthodontics, Oral &amp; Maxillofacial Surgery, Oral Medicine &amp;
@@ -359,7 +377,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                 direct faculty supervision, treating real patients across the 200+ dental chair
                 facility that records 500+ daily outpatient visits.
               </p>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-base text-[#46564d] leading-[1.7]">
                 Internship also includes outreach camps in rural Namakkal, Erode and Salem
                 districts, hospital posting, and case-presentation seminars. A monthly stipend is
                 paid throughout the internship year.
@@ -367,21 +385,21 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Section 5: Syllabus */}
-            <section id="syllabus" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="syllabus" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Syllabus — Year-Wise Subjects
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-5">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 The BDS syllabus is set by the National Dental Commission and the affiliating
                 university — <strong>The Tamil Nadu Dr. M.G.R. Medical University</strong>. Here is
                 the year-wise subject structure:
               </p>
-              <div className="overflow-x-auto mb-5">
-                <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
+                <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
                   <thead>
-                    <tr className="bg-gray-50 text-left">
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200 w-32">Year</th>
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Subjects</th>
+                    <tr className="bg-[#e4f3ea] text-left">
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc] w-28 sm:w-40">Year</th>
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Subjects</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -392,15 +410,15 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                       ['IV BDS', 'Orthodontics & Dentofacial Orthopedics, Oral Medicine & Radiology, Paediatric & Preventive Dentistry, Periodontology, Oral & Maxillofacial Surgery, Conservative Dentistry & Endodontics, Prosthodontics & Crown & Bridge'],
                       ['V (Internship)', 'Rotational clinical postings across all 9 departments + outreach community service'],
                     ].map(([y, s], i) => (
-                      <tr key={i} className="border-b border-gray-100 last:border-0">
-                        <td className="px-4 py-3 text-gray-700 font-medium">{y}</td>
-                        <td className="px-4 py-3 text-gray-600">{s}</td>
+                      <tr key={i} className="[&>td]:border-b [&>td]:border-[#e3ece6] [&>td]:last:border-b-0">
+                        <td className="px-4 py-3 text-[#032816] font-semibold">{y}</td>
+                        <td className="px-4 py-3 text-[#46564d]">{s}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
-              <p className="text-gray-600 leading-relaxed text-sm">
+              <p className="text-[15px] text-[#46564d] leading-[1.7]">
                 The complete subject-wise syllabus, internal assessment scheme and examination
                 pattern is published on the JKKN academics portal under{' '}
                 <em>BDS Syllabus &mdash; Statutes Pertaining to Academic Departments</em>.
@@ -408,11 +426,11 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Section 6: Fees */}
-            <section id="fees" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="fees" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Fee Structure &amp; Scholarships at JKKN
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 JKKN Dental College charges BDS fees as per <strong>Government of Tamil Nadu
                 norms</strong> (revised annually). Fees are categorised under three quotas:
               </p>
@@ -422,19 +440,19 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   ['Management Quota:', 'Self-financing seats with fee fixed by the institution under regulatory cap'],
                   ['NRI Quota:', 'For Non-Resident Indian candidates as per NDC/state norms'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 The fee covers tuition, university registration, laboratory charges and hospital
                 clinical exposure. Hostel, mess, transport and books are charged separately. The
                 exact, current-year fee table is published on the official{' '}
-                <a href="/fees-structure/" className="text-[#0b6d41] font-semibold hover:underline">JKKN BDS Fee Structure page</a>.
+                <a href="/fees-structure/" className="text-[#0b6d41] font-semibold underline underline-offset-[3px]">JKKN BDS Fee Structure page</a>.
               </p>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 <strong>Scholarships &amp; financial support:</strong>
               </p>
               <ul className="space-y-2.5">
@@ -445,8 +463,8 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   ['First-Graduate Concession:', 'tuition-fee concession under Tamil Nadu First Graduate Scheme (subject to eligibility)'],
                   ['Education loans:', 'tie-ups with nationalised banks for hassle-free education loan processing'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
@@ -454,17 +472,17 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Section 7: Career */}
-            <section id="career" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="career" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 Career &amp; Salary After BDS
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 A BDS degree opens up clinical, academic, public health and research career
                 pathways — both in India and abroad. The dentist-to-population ratio in India is
                 still uneven, with rural areas dramatically underserved, making BDS a long-term,
                 stable career bet.
               </p>
-              <p className="text-gray-600 leading-relaxed mb-5">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 Career options after BDS:
               </p>
               <ul className="space-y-2.5 mb-5">
@@ -478,19 +496,19 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   ['Dental Industry & Insurance:', 'product specialists, clinical advisors, insurance claims processing, Ed-Tech'],
                   ['Higher Studies Abroad:', 'INBDE / NDEB / ADC pathways for USA, Canada and Australia practice'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
-              <div className="overflow-x-auto mb-5">
-                <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
+                <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
                   <thead>
-                    <tr className="bg-gray-50 text-left">
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Career Path</th>
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Starting Income</th>
-                      <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Experienced (5+ yrs)</th>
+                    <tr className="bg-[#e4f3ea] text-left">
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Career Path</th>
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Starting Income</th>
+                      <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Experienced (5+ yrs)</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -501,18 +519,18 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                       ['MDS + Specialist Practice', 'Post-MDS: ₹60k – ₹1L', '₹2L – ₹6L+ / month'],
                       ['Dental Industry / Corporate', '₹35,000 – ₹55,000 / month', '₹70,000 – ₹1.5L'],
                     ].map(([c, s, e], i) => (
-                      <tr key={i} className="border-b border-gray-100 last:border-0">
-                        <td className="px-4 py-3 text-gray-700 font-medium">{c}</td>
-                        <td className="px-4 py-3 text-gray-600">{s}</td>
-                        <td className="px-4 py-3 text-gray-600">{e}</td>
+                      <tr key={i} className="[&>td]:border-b [&>td]:border-[#e3ece6] [&>td]:last:border-b-0">
+                        <td className="px-4 py-3 text-[#032816] font-semibold">{c}</td>
+                        <td data-label="Starting Income" className="px-4 py-3 text-[#46564d]">{s}</td>
+                        <td data-label="Experienced (5+ yrs)" className="px-4 py-3 text-[#46564d]">{e}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
-              <div className="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-4">
-                <p className="text-sm text-gray-700">
-                  <strong className="text-amber-700">Note:</strong> Salary figures are realistic
+              <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5">
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">
+                  <strong className="text-[#032816]">Note:</strong> Salary figures are realistic
                   Indian-market estimates for 2026 and vary by city, clinic reputation and clinical
                   skill. Private-practice income depends heavily on location, marketing and
                   service mix (cosmetic, implants, ortho all command premium fees).
@@ -521,11 +539,11 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Section 8: Why JKKN + CTA */}
-            <section id="why-jkkn" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">
+            <section id="why-jkkn" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 Why Choose JKKN Dental College &amp; Hospital
               </h2>
-              <p className="text-gray-600 leading-relaxed mb-5">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 JKKN Dental College &amp; Hospital, established in 1987, is one of the most
                 established private dental colleges in western Tamil Nadu. Here is what students and
                 parents look at when comparing options:
@@ -541,28 +559,26 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   ['Placement support:', '~93.9% placed or in higher studies (2024-25 batch) across clinics, hospitals and Indian dental chains'],
                   ['39+ years of legacy:', 'BDS since 1987 (Dental Council of India permission, 27 May 1987); 354 BDS graduates in the last four batches, 2021-22 to 2024-25 (NIRF)'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
 
-              <div className="relative rounded-2xl bg-gradient-to-br from-[#0f8f56] to-[#032816] p-8 text-center overflow-hidden mt-4">
-                <div className="absolute top-3 right-6 w-20 h-20 rounded-full bg-white/10 pointer-events-none" />
-                <div className="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-white/10 pointer-events-none" />
-                <h3 className="text-xl font-bold text-white mb-2 relative z-10">
+              <div className="rounded-[20px] bg-[#0b6d41] p-6 sm:p-8 mt-6">
+                <h3 className="text-[22px] sm:text-2xl font-semibold leading-snug text-white mb-2">
                   Planning BDS for 2027-28?
                 </h3>
-                <p className="text-white/80 text-sm mb-6 relative z-10">
+                <p className="text-white text-base leading-[1.6] mb-6">
                   100 NDC-recognised BDS seats. Govt. norm fees. NEET-UG ranks accepted through Tamil
                   Nadu state counselling. Speak to our admissions team for personalised guidance.
                 </p>
-                <div className="flex flex-col sm:flex-row gap-3 justify-center relative z-10">
-                  <a href="/admissions/bds/" className="bg-white text-[#0b6d41] font-semibold px-6 py-2.5 rounded-lg text-sm hover:bg-gray-100 transition-colors">
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <a href="/admissions/bds/" className="inline-flex min-h-[48px] items-center justify-center rounded-[10px] bg-[#ffde59] hover:bg-[#e6c64d] px-6 py-2.5 text-center text-base font-bold text-[#032816] transition-colors">
                     BDS Admission Page →
                   </a>
-                  <a href="tel:+919345855001" className="border border-white/50 text-white font-semibold px-6 py-2.5 rounded-lg text-sm hover:bg-white/10 transition-colors">
+                  <a href="tel:+919345855001" className="inline-flex min-h-[48px] items-center justify-center rounded-[10px] border-[1.5px] border-white px-6 py-2.5 text-center text-base font-semibold text-white hover:bg-white hover:text-[#0b6d41] transition-colors">
                     Call +91 93458 55001
                   </a>
                 </div>
@@ -570,27 +586,23 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* FAQs */}
-            <section id="faq" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">
+            <section id="faq" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">
                 Frequently Asked Questions
               </h2>
               <div className="space-y-3">
                 {faqs.map((faq, i) => (
-                  <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
+                  <div key={i} className="border border-[#d9e4dc] rounded-[14px] bg-white overflow-hidden">
                     <button
+                      type="button"
+                      aria-expanded={openFaq === i}
                       onClick={() => setOpenFaq(openFaq === i ? null : i)}
-                      className="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-gray-50 transition-colors"
+                      className="w-full flex items-center justify-between min-h-[56px] px-5 py-4 text-left hover:bg-[#f3f9f5] transition-colors"
                     >
-                      <span className="font-semibold text-gray-800 text-sm pr-4">{faq.question}</span>
-                      <div className="w-6 h-6 rounded-full bg-[#FBFBEE] flex items-center justify-center flex-shrink-0">
-                        {openFaq === i ? (
-                          <ChevronUp className="w-3.5 h-3.5 text-[#0b6d41]" />
-                        ) : (
-                          <span className="text-[#0b6d41] text-base font-bold leading-none">&times;</span>
-                        )}
-                      </div>
+                      <span className="font-semibold text-[#032816] text-base leading-snug pr-4">{faq.question}</span>
+                      <ChevronDown className={`h-5 w-5 flex-shrink-0 text-[#0b6d41] transition-transform duration-300 ${openFaq === i ? "rotate-180" : ""}`} aria-hidden="true" />
                     </button>
-                    <div className={`px-5 pb-4 pt-3 text-sm text-gray-600 leading-relaxed border-t border-gray-100 faq-answer${openFaq === i ? "" : " hidden"}`}>
+                    <div className={`px-5 pb-5 pt-3 text-[15px] sm:text-base text-[#46564d] leading-[1.65] border-t border-[#e3ece6] faq-answer${openFaq === i ? "" : " hidden"}`}>
                         {faq.answer}
                       </div>
                   </div>
@@ -599,15 +611,15 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             {/* Author */}
-            <div className="border border-gray-200 rounded-2xl p-6 mb-8">
-              <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">Written By</p>
+            <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5 sm:p-6 mb-8">
+              <p className="text-[13px] font-bold text-[#0b6d41] uppercase tracking-[0.08em] mb-4">Written By</p>
               <div className="flex gap-4">
-                <div className="w-16 h-16 rounded-xl bg-[#FBFBEE] flex items-center justify-center flex-shrink-0">
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-[10px] bg-[#e4f3ea] flex items-center justify-center flex-shrink-0">
                   <span className="text-[#0b6d41] font-bold text-lg">JD</span>
                 </div>
                 <div>
-                  <h4 className="font-bold text-gray-900 mb-1">JKKN Dental Admissions Team</h4>
-                  <p className="text-gray-500 text-sm leading-relaxed">
+                  <h4 className="text-[17px] sm:text-lg font-semibold leading-snug text-[#032816] mb-1">JKKN Dental Admissions Team</h4>
+                  <p className="text-[#46564d] text-[15px] leading-[1.6]">
                     The admissions and academic-advisory team at JKKN Dental College &amp;
                     Hospital, Komarapalayam — NDC-approved and affiliated to The Tamil Nadu Dr.
                     M.G.R. Medical University, Chennai. We publish evidence-based admission and
@@ -617,11 +629,11 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-10 border-b border-gray-100">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-gray-500 text-sm font-medium">Tags:</span>
+                <span className="text-[#5f6b66] text-sm font-medium">Tags:</span>
                 {['BDS', 'Dental Admission', 'NEET-UG 2027', 'Tamil Nadu', 'JKKN Dental'].map((tag) => (
-                  <span key={tag} className="bg-gray-100 text-gray-600 text-xs font-medium px-3 py-1 rounded-full">
+                  <span key={tag} className="rounded-full border border-[#d9e4dc] bg-[#f3f9f5] px-3 py-1 text-[13px] font-medium text-[#46564d]">
                     {tag}
                   </span>
                 ))}
@@ -642,18 +654,18 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                   : {}
               }
             >
-              <div className="border border-gray-200 rounded-xl p-5">
+              <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5">
                 <div className="flex items-center gap-2 mb-4">
                   <AlignLeft className="w-4 h-4 text-[#0b6d41]" />
-                  <span className="font-bold text-gray-800 text-xs uppercase tracking-wider">Table of Contents</span>
+                  <span className="font-bold text-[#032816] text-[13px] uppercase tracking-[0.06em]">Table of Contents</span>
                 </div>
                 <nav className="space-y-0.5">
                   {tocItems.map((item, i) => (
                     <button
                       key={item.id}
                       onClick={() => scrollToSection(item.id)}
-                      className={`w-full text-left px-2 py-1.5 rounded text-sm transition-colors ${
-                        activeSection === item.id ? 'text-[#0b6d41] font-semibold' : 'text-gray-500 hover:text-gray-800'
+                      className={`w-full text-left px-2.5 py-1.5 rounded-[8px] text-sm transition-colors ${
+                        activeSection === item.id ? 'bg-[#e4f3ea] text-[#0b6d41] font-semibold' : 'text-[#46564d] hover:text-[#0b6d41]'
                       }`}
                     >
                       {i + 1}. {item.label}
@@ -662,40 +674,40 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
                 </nav>
               </div>
 
-              <div className="bg-[#FBFBEE] border border-[#0f8f56]/40 rounded-xl p-5">
+              <div className="rounded-[14px] border border-[#bfd9ca] bg-[#e4f3ea] p-5">
                 <div className="flex items-center gap-1.5 mb-2">
-                  <span className="w-2 h-2 rounded-full bg-[#0f8f56]" />
-                  <span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Enquiry open</span>
+                  <span className="w-2 h-2 rounded-full bg-[#0b6d41]" />
+                  <span className="text-[#0b6d41] text-[13px] font-bold uppercase tracking-[0.04em]">Enquiry open</span>
                 </div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">BDS Admission 2027-28</h4>
-                <p className="text-gray-500 text-xs mb-4">100 NDC-recognised Seats — Govt. norm fees at JKKN Dental College, Komarapalayam</p>
-                <a href="/admissions/bds/" className="block w-full bg-[#0b6d41] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#085032] transition-colors text-center">
+                <h4 className="font-semibold text-[#032816] text-base leading-snug mb-1">BDS Admission 2027-28</h4>
+                <p className="text-[#46564d] text-sm leading-snug mb-4">100 NDC-recognised Seats — Govt. norm fees at JKKN Dental College, Komarapalayam</p>
+                <a href="/admissions/bds/" className="block w-full rounded-[10px] bg-[#ffde59] hover:bg-[#e6c64d] py-3 text-center text-[15px] font-bold text-[#032816] transition-colors">
                   Apply / Enquire →
                 </a>
-                <a href="tel:+919345855001" className="block text-center text-[#0b6d41] text-xs font-medium mt-3">+91 93458 55001</a>
+                <a href="tel:+919345855001" className="block text-center text-[#0b6d41] text-sm font-semibold mt-3">+91 93458 55001</a>
               </div>
 
-              <div className="border border-gray-200 rounded-xl p-5">
+              <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5">
                 <div className="flex items-center gap-2 mb-1">
                   <Mail className="w-4 h-4 text-[#0b6d41]" />
-                  <span className="font-bold text-gray-800 text-sm">Admission Alerts</span>
+                  <span className="font-semibold text-[#032816] text-base">Admission Alerts</span>
                 </div>
-                <p className="text-gray-400 text-xs mb-4">NEET cutoffs, counselling dates &amp; fee updates delivered to your inbox.</p>
-                <input type="email" placeholder="Enter your email" className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm mb-2 focus:outline-none focus:border-[#0b6d41] transition-colors" />
-                <button className="w-full bg-gray-900 text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-gray-700 transition-colors">Subscribe</button>
+                <p className="text-[#46564d] text-sm leading-snug mb-4">NEET cutoffs, counselling dates &amp; fee updates delivered to your inbox.</p>
+                <input type="email" placeholder="Enter your email" className="w-full rounded-[10px] border border-[#9db3a6] px-3 py-2.5 text-[15px] placeholder:text-[#5f6b66] mb-2 focus:outline-none focus:border-[#0b6d41] transition-colors" />
+                <button className="w-full rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white py-2.5 text-[15px] font-semibold text-[#0b6d41] hover:bg-[#e4f3ea] transition-colors">Subscribe</button>
               </div>
 
-              <div className="border border-gray-200 rounded-xl p-5">
+              <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5">
                 <div className="flex items-center gap-2 mb-4">
                   <TrendingUp className="w-4 h-4 text-[#0b6d41]" />
-                  <span className="font-bold text-gray-800 text-xs uppercase tracking-wider">Popular Posts</span>
+                  <span className="font-bold text-[#032816] text-[13px] uppercase tracking-[0.06em]">Popular Posts</span>
                 </div>
                 <div className="space-y-4">
                   {popularPosts.map((post, i) => (
-                    <div key={i} className="group cursor-pointer">
-                      <span className="bg-[#FBFBEE] text-[#0b6d41] text-xs font-bold px-2 py-0.5 rounded-full">{post.category}</span>
-                      <p className="text-sm font-semibold text-gray-800 mt-1.5 mb-0.5 group-hover:text-[#0b6d41] transition-colors leading-snug">{post.title}</p>
-                      <p className="text-xs text-gray-400">{post.date}</p>
+                    <div key={i}>
+                      <span className="rounded-full bg-[#e4f3ea] px-2.5 py-0.5 text-[13px] font-semibold text-[#0b6d41]">{post.category}</span>
+                      <p className="text-[15px] font-semibold text-[#032816] mt-1.5 mb-0.5 leading-snug">{post.title}</p>
+                      <p className="text-[13px] text-[#5f6b66]">{post.date}</p>
                     </div>
                   ))}
                 </div>

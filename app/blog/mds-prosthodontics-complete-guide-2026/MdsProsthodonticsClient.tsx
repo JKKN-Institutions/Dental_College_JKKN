@@ -1,11 +1,12 @@
 'use client';
 
 import { useState, useEffect, useRef } from 'react';
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
-import { Clock, Wrench, ChevronUp, Mail, TrendingUp, AlignLeft } from 'lucide-react';
+import { Clock, Wrench, ChevronDown, Mail, TrendingUp, AlignLeft } from 'lucide-react';
 
 const tocItems = [
   { id: 'what-is-prostho', label: 'What is MDS Prosthodontics?' },
@@ -88,52 +89,69 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
     <div className="min-h-screen bg-white">
       <Header />
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-6">
-        <div className="flex flex-wrap items-center gap-3 mb-5">
-          <span className="bg-[#FBFBEE] text-[#0b6d41] text-xs font-bold px-3 py-1.5 rounded-full uppercase tracking-wide">MDS Specialisation</span>
-          <div className="flex items-center gap-1.5 text-gray-400 text-sm"><Clock className="w-4 h-4" /><span>9 min read</span></div>
-          <span className="text-gray-300">|</span>
-          <span className="text-gray-400 text-sm">1,800 words</span>
+      <div className="border-b border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6">
+      <div className="mx-auto grid max-w-7xl items-center gap-8 py-9 sm:py-12 lg:grid-cols-[1.2fr_0.8fr] lg:gap-14 lg:py-16">
+      <div>
+        <div className="flex flex-wrap items-center gap-3 mb-4">
+          <span className="rounded-full border border-[#bfd9ca] bg-white px-3 py-1.5 text-[13px] font-bold uppercase tracking-[0.04em] text-[#0b6d41]">MDS Specialisation</span>
+          <div className="flex items-center gap-1.5 text-[#5f6b66] text-sm"><Clock className="w-4 h-4" /><span>9 min read</span></div>
+          <span className="text-[#bfd9ca]">|</span>
+          <span className="text-[#5f6b66] text-sm">1,800 words</span>
         </div>
-        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-gray-900 leading-tight mb-6">
+        <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5">
           MDS Prosthodontics 2027: Eligibility, Fees &amp; Career Guide
         </h1>
-        <p className="hero-description text-lg text-gray-600 leading-relaxed mb-6 max-w-4xl">
+        <p className="hero-description text-base sm:text-lg text-[#46564d] leading-[1.65] mb-6 max-w-[680px]">
           A complete guide to MDS Prosthodontics &amp; Crown and Bridge — for BDS graduates planning
           a high-impact PG specialisation. Eligibility, NEET-MDS cutoff, 3-year syllabus, fees,
           implant &amp; smile-design career scope, salary and JKKN-specific details.
         </p>
         <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-full bg-[#FBFBEE] flex items-center justify-center flex-shrink-0">
+          <div className="w-10 h-10 rounded-full bg-[#d4e9dd] flex items-center justify-center flex-shrink-0">
             <span className="text-[#0b6d41] font-bold text-sm">JD</span>
           </div>
           <div>
-            <p className="font-semibold text-gray-800 text-sm">By JKKN Dental Admissions Team</p>
-            <p className="text-gray-400 text-xs">Published May 16, 2026 &bull; Updated December 23, 2026</p>
+            <p className="font-semibold text-[#032816] text-[15px]">By JKKN Dental Admissions Team</p>
+            <p className="text-[#5f6b66] text-[13px]">Published May 16, 2026 &bull; Updated December 23, 2026</p>
           </div>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mb-10">
-        <div className="w-full rounded-2xl bg-gradient-to-br from-[#0f8f56] to-[#032816] flex flex-col items-center justify-center py-16 sm:py-20 gap-3">
-          <Wrench className="w-12 h-12 text-white" strokeWidth={1.5} />
-          <p className="text-white font-semibold text-lg">MDS Prosthodontics &amp; Crown and Bridge</p>
-          <p className="text-white/70 text-sm">JKKN Dental College &amp; Hospital — 4 PG Seats</p>
+      <figure className="overflow-hidden rounded-[20px] border border-[#d9e4dc] bg-white">
+        <div className="relative aspect-[16/9] bg-[#e4f3ea]">
+          <Image
+            src="/images/Prosthodontist-Day-gallery.webp"
+            alt="Prosthodontist Day at JKKN Dental College and Hospital"
+            fill
+            sizes="(max-width: 1023px) 100vw, 500px"
+            className="object-cover"
+          />
         </div>
+        <figcaption className="flex items-center gap-3 px-4 py-3.5 sm:px-5">
+          <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+            <Wrench className="h-6 w-6 text-[#0b6d41]" strokeWidth={1.75} aria-hidden="true" />
+          </span>
+          <div>
+            <p className="text-base font-semibold leading-snug text-[#032816]">MDS Prosthodontics &amp; Crown and Bridge</p>
+            <p className="text-sm text-[#46564d]">JKKN Dental College &amp; Hospital — 4 PG Seats</p>
+          </div>
+        </figcaption>
+      </figure>
+      </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pb-16">
-        <div className="grid grid-cols-1 lg:grid-cols-[1fr_320px] gap-10 relative" ref={gridRef}>
+      <div className="px-4 pb-12 pt-9 sm:px-6 sm:pb-16 sm:pt-12 lg:pt-14">
+        <div className="relative mx-auto grid max-w-7xl grid-cols-1 gap-10 lg:grid-cols-[minmax(0,800px)_320px] lg:justify-between" ref={gridRef}>
           <main className="min-w-0">
 
-            <div className="bg-[#FBFBEE] border-l-4 border-[#0b6d41] rounded-r-xl p-5 mb-10">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6 mb-10">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-5 h-5 rounded-full border-2 border-[#0b6d41] flex items-center justify-center flex-shrink-0">
-                  <span className="text-[#0b6d41] font-bold text-[10px] leading-none">i</span>
+                  <span className="text-[#0b6d41] font-bold text-[11px] leading-none">i</span>
                 </div>
-                <span className="text-[#0b6d41] font-bold text-xs uppercase tracking-wider">Quick Answer</span>
+                <span className="text-[#0b6d41] font-bold text-[13px] uppercase tracking-[0.08em]">Quick Answer</span>
               </div>
-              <p className="text-gray-700 text-sm leading-relaxed">
+              <p className="text-[#46564d] text-base leading-[1.65]">
                 <strong>MDS Prosthodontics &amp; Crown and Bridge</strong> is a 3-year PG dental
                 specialisation focused on replacement and restoration of missing teeth using
                 crowns, bridges, dentures, implants and maxillofacial prostheses. Eligibility: BDS
@@ -144,16 +162,16 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               </p>
             </div>
 
-            <section id="what-is-prostho" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">What is MDS Prosthodontics &amp; Crown and Bridge?</h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+            <section id="what-is-prostho" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">What is MDS Prosthodontics &amp; Crown and Bridge?</h2>
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 <strong>Prosthodontics</strong> is the dental specialisation that focuses on
                 diagnosis, treatment planning, rehabilitation and maintenance of oral function,
                 comfort, appearance and health of patients with clinical conditions associated with
                 missing or deficient teeth and/or oral &amp; maxillofacial tissues — using
                 biocompatible prosthetic substitutes.
               </p>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 A practising prosthodontist works with: <strong>fixed prostheses</strong> (crowns,
                 bridges, veneers, inlays/onlays), <strong>removable prostheses</strong> (partial
                 dentures, complete dentures, overdentures), <strong>implant-supported
@@ -163,7 +181,7 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                 <strong>CAD/CAM digital workflows</strong>, intraoral scanners, milling machines
                 and 3D-printed restorations.
               </p>
-              <p className="text-gray-600 leading-relaxed">
+              <p className="text-base text-[#46564d] leading-[1.7]">
                 With India&apos;s ageing population and the explosive growth of dental implants and
                 aesthetic dentistry, prosthodontics is consistently ranked among the
                 <strong> highest-earning dental specialisations</strong>.
@@ -173,18 +191,18 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
             {/* Lead option 2 (2026-11-05): enquiry box after the first answer section. */}
             <BlogEnquiryBox sourcePage="blog-mds-prostho-guide" variant="mds" programmeKey="mds-prosthodontics" />
 
-            <section id="eligibility" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
-              <p className="text-gray-600 leading-relaxed mb-5">
+            <section id="eligibility" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 MDS admission across India is conducted entirely through <strong>NEET-MDS</strong>.
                 JKKN follows the eligibility framework set by NDC and the Selection Committee,
                 Directorate of Medical Education, Tamil Nadu.
               </p>
-              <div className="overflow-x-auto mb-5">
-                <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
-                  <thead><tr className="bg-gray-50 text-left">
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200 w-44">Criterion</th>
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Requirement</th>
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
+                <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
+                  <thead><tr className="bg-[#e4f3ea] text-left">
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc] w-[38%] sm:w-52">Criterion</th>
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Requirement</th>
                   </tr></thead>
                   <tbody>
                     {[
@@ -195,17 +213,17 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                       ['Qualifying percentile', '50th — General/EWS; 40th — SC/ST/OBC; 45th — PwD'],
                       ['Nationality', 'Indian / NRI / OCI as per category'],
                     ].map(([k, v], i) => (
-                      <tr key={i} className="border-b border-gray-100 last:border-0">
-                        <td className="px-4 py-3 text-gray-700 font-medium">{k}</td>
-                        <td className="px-4 py-3 text-gray-600">{v}</td>
+                      <tr key={i} className="[&>td]:border-b [&>td]:border-[#e3ece6] [&>td]:last:border-b-0">
+                        <td className="px-4 py-3 text-[#032816] font-semibold">{k}</td>
+                        <td className="px-4 py-3 text-[#46564d]">{v}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
-              <div className="bg-amber-50 border-l-4 border-amber-400 rounded-r-xl p-4">
-                <p className="text-sm text-gray-700">
-                  <strong className="text-amber-700">Note:</strong> Prosthodontics is among the
+              <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5">
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">
+                  <strong className="text-[#032816]">Note:</strong> Prosthodontics is among the
                   most sought-after MDS branches in Tamil Nadu — closing Government Quota ranks
                   typically fall in the top 6,000–10,000 NEET-MDS All-India ranks. Management and
                   NRI seats accept higher ranks. Always refer to <em>tnmedicalselection.net</em>{' '}
@@ -214,9 +232,9 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               </div>
             </section>
 
-            <section id="admission-process" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Admission Process 2027-28 — Step-by-Step</h2>
-              <p className="text-gray-600 leading-relaxed mb-5">
+            <section id="admission-process" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Admission Process 2027-28 — Step-by-Step</h2>
+              <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 Admission to the 4 MDS Prosthodontics seats at JKKN is conducted through Tamil Nadu
                 PG dental counselling:
               </p>
@@ -230,19 +248,19 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                   { num: 6, title: 'Admission Confirmation', desc: 'Verification + fee acknowledgement confirms PG admission. Department orientation begins.' },
                 ].map(({ num, title, desc }) => (
                   <div key={num} className="flex gap-4">
-                    <span className="w-8 h-8 rounded-full bg-[#0b6d41] text-white font-bold text-sm flex items-center justify-center flex-shrink-0 mt-0.5">{num}</span>
+                    <span className="w-9 h-9 rounded-full bg-[#0b6d41] text-white font-bold text-sm flex items-center justify-center flex-shrink-0">{num}</span>
                     <div>
-                      <h3 className="font-bold text-gray-900 mb-1">{title}</h3>
-                      <p className="text-gray-600 text-sm leading-relaxed">{desc}</p>
+                      <h3 className="text-[17px] sm:text-lg font-semibold leading-snug text-[#032816] mb-1">{title}</h3>
+                      <p className="text-[#46564d] text-[15px] sm:text-base leading-[1.6]">{desc}</p>
                     </div>
                   </div>
                 ))}
               </div>
             </section>
 
-            <section id="duration-structure" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Course Duration &amp; Structure</h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+            <section id="duration-structure" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Course Duration &amp; Structure</h2>
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 MDS Prosthodontics is a <strong>3-year full-time program</strong> governed by NDC
                 PG Regulations and the TNMGRMU syllabus.
               </p>
@@ -252,21 +270,21 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                   ['Year 2 — Clinical practice & dissertation:', 'complete denture, crown & bridge, RPD, implant prosthodontics, library + clinical dissertation initiation'],
                   ['Year 3 — Advanced cases & exit exam:', 'full-mouth rehabilitation, all-on-4, maxillofacial prosthetics, dissertation defence, final MDS exam'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
             </section>
 
-            <section id="syllabus" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Syllabus — Core Topics</h2>
-              <div className="overflow-x-auto mb-5">
-                <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
-                  <thead><tr className="bg-gray-50 text-left">
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200 w-32">Paper</th>
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Major Topics</th>
+            <section id="syllabus" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Syllabus — Core Topics</h2>
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
+                <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
+                  <thead><tr className="bg-[#e4f3ea] text-left">
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc] w-28 sm:w-40">Paper</th>
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Major Topics</th>
                   </tr></thead>
                   <tbody>
                     {[
@@ -276,9 +294,9 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                       ['Paper IV (Essay)', 'Recent advances: implant prosthodontics, CAD/CAM, digital workflow, all-on-4/6, 3D printing in dentistry, AI in smile design'],
                       ['Practical & Clinical', 'Tooth preparation, impression techniques, model analysis, clinical case presentation, dissertation defence, viva'],
                     ].map(([p, t], i) => (
-                      <tr key={i} className="border-b border-gray-100 last:border-0">
-                        <td className="px-4 py-3 text-gray-700 font-medium">{p}</td>
-                        <td className="px-4 py-3 text-gray-600">{t}</td>
+                      <tr key={i} className="[&>td]:border-b [&>td]:border-[#e3ece6] [&>td]:last:border-b-0">
+                        <td className="px-4 py-3 text-[#032816] font-semibold">{p}</td>
+                        <td className="px-4 py-3 text-[#46564d]">{t}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -286,9 +304,9 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               </div>
             </section>
 
-            <section id="fees" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Fee Structure &amp; Stipend</h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+            <section id="fees" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Fee Structure &amp; Stipend</h2>
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 MDS Prosthodontics fees at JKKN are levied as per <strong>Government of Tamil Nadu
                 norms</strong>, revised annually. Three quotas:
               </p>
@@ -298,24 +316,24 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                   ['Management Quota:', 'self-financing seats under regulatory cap'],
                   ['NRI Quota:', 'Non-Resident Indian seats — separate category'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
-              <p className="text-gray-600 leading-relaxed mb-4">
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 Current exact fees published at{' '}
-                <a href="/fees-structure/" className="text-[#0b6d41] font-semibold hover:underline">JKKN Fee Structure page</a>.
+                <a href="/fees-structure/" className="text-[#0b6d41] font-semibold underline underline-offset-[3px]">JKKN Fee Structure page</a>.
                 PG students receive a <strong>Tamil Nadu government stipend</strong> (revised
                 periodically) and are eligible for SC/ST/OBC scholarship schemes plus education
                 loans through bank tie-ups.
               </p>
             </section>
 
-            <section id="career" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Career &amp; Salary After MDS Prosthodontics</h2>
-              <p className="text-gray-600 leading-relaxed mb-4">
+            <section id="career" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Career &amp; Salary After MDS Prosthodontics</h2>
+              <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 Prosthodontists are in high demand — driven by India&apos;s ageing population,
                 rising disposable income, dental tourism and rapid implant adoption (estimated 30%+
                 annual growth in implant procedures across urban and Tier-2 India).
@@ -331,18 +349,18 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                   ['Dental Industry:', 'product specialists at implant companies (Nobel Biocare, Straumann, Adin, Osstem), clinical advisors'],
                   ['Overseas Practice:', 'after credential exams — Middle East (DHA/MOH/HAAD), UK (ORE), Australia (ADC)'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
-              <div className="overflow-x-auto mb-5">
-                <table className="w-full text-sm border border-gray-200 rounded-xl overflow-hidden">
-                  <thead><tr className="bg-gray-50 text-left">
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Role</th>
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Starting Income</th>
-                    <th className="px-4 py-3 text-gray-500 font-semibold text-xs uppercase tracking-wide border-b border-gray-200">Experienced (5+ yrs)</th>
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
+                <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
+                  <thead><tr className="bg-[#e4f3ea] text-left">
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Role</th>
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Starting Income</th>
+                    <th className="px-4 py-3 text-[#032816] font-semibold text-sm border-b border-[#d9e4dc]">Experienced (5+ yrs)</th>
                   </tr></thead>
                   <tbody>
                     {[
@@ -353,10 +371,10 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                       ['Dental College Faculty (Sr. Lecturer)', '₹57,700 – ₹75,000 + DA/HRA', '₹1.5L – ₹2.5L'],
                       ['Implant Industry Consultant', '₹80,000 – ₹1.3L', '₹2L – ₹4L'],
                     ].map(([r, s, e], i) => (
-                      <tr key={i} className="border-b border-gray-100 last:border-0">
-                        <td className="px-4 py-3 text-gray-700 font-medium">{r}</td>
-                        <td className="px-4 py-3 text-gray-600">{s}</td>
-                        <td className="px-4 py-3 text-gray-600">{e}</td>
+                      <tr key={i} className="[&>td]:border-b [&>td]:border-[#e3ece6] [&>td]:last:border-b-0">
+                        <td className="px-4 py-3 text-[#032816] font-semibold">{r}</td>
+                        <td data-label="Starting Income" className="px-4 py-3 text-[#46564d]">{s}</td>
+                        <td data-label="Experienced (5+ yrs)" className="px-4 py-3 text-[#46564d]">{e}</td>
                       </tr>
                     ))}
                   </tbody>
@@ -364,8 +382,8 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               </div>
             </section>
 
-            <section id="why-jkkn" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4">Why Choose JKKN for MDS Prosthodontics</h2>
+            <section id="why-jkkn" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for MDS Prosthodontics</h2>
               <ul className="space-y-2.5 mb-6">
                 {[
                   ['NDC-permitted 3 PG seats (2026-27):', 'in Prosthodontics, Crown and Bridge — affiliated to TN Dr. MGR Medical University'],
@@ -376,57 +394,53 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
                   ['Research support:', 'institutional ethics committee, dissertation mentorship, publication support'],
                   ['Strategic location:', 'NH-544 corridor — patients from Erode, Salem, Namakkal, Tiruppur, Coimbatore'],
                 ].map(([k, v]) => (
-                  <li key={k as string} className="flex items-start gap-2.5 text-gray-600 text-sm">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
+                  <li key={k as string} className="flex items-start gap-3 text-[#46564d] text-[15px] sm:text-base leading-[1.6]">
+                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] mt-2 flex-shrink-0" />
                     <span><strong>{k}</strong> {v}</span>
                   </li>
                 ))}
               </ul>
-              <div className="relative rounded-2xl bg-gradient-to-br from-[#0f8f56] to-[#032816] p-8 text-center overflow-hidden mt-4">
-                <div className="absolute top-3 right-6 w-20 h-20 rounded-full bg-white/10 pointer-events-none" />
-                <div className="absolute bottom-3 left-4 w-12 h-12 rounded-full bg-white/10 pointer-events-none" />
-                <h3 className="text-xl font-bold text-white mb-2 relative z-10">Enquire for MDS Prosthodontics 2027-28</h3>
-                <p className="text-white/80 text-sm mb-6 relative z-10">3 NDC-permitted seats (2026-27). NEET-MDS through TN counselling. Talk to our PG admissions team.</p>
-                <div className="flex flex-col sm:flex-row gap-3 justify-center relative z-10">
-                  <a href="/admissions/mds/" className="bg-white text-[#0b6d41] font-semibold px-6 py-2.5 rounded-lg text-sm hover:bg-gray-100 transition-colors">MDS Admission Page →</a>
-                  <a href="tel:+919345855001" className="border border-white/50 text-white font-semibold px-6 py-2.5 rounded-lg text-sm hover:bg-white/10 transition-colors">Call +91 93458 55001</a>
+              <div className="rounded-[20px] bg-[#0b6d41] p-6 sm:p-8 mt-6">
+                <h3 className="text-[22px] sm:text-2xl font-semibold leading-snug text-white mb-2">Enquire for MDS Prosthodontics 2027-28</h3>
+                <p className="text-white text-base leading-[1.6] mb-6">3 NDC-permitted seats (2026-27). NEET-MDS through TN counselling. Talk to our PG admissions team.</p>
+                <div className="flex flex-col sm:flex-row gap-3">
+                  <a href="/admissions/mds/" className="inline-flex min-h-[48px] items-center justify-center rounded-[10px] bg-[#ffde59] hover:bg-[#e6c64d] px-6 py-2.5 text-center text-base font-bold text-[#032816] transition-colors">MDS Admission Page →</a>
+                  <a href="tel:+919345855001" className="inline-flex min-h-[48px] items-center justify-center rounded-[10px] border-[1.5px] border-white px-6 py-2.5 text-center text-base font-semibold text-white hover:bg-white hover:text-[#0b6d41] transition-colors">Call +91 93458 55001</a>
                 </div>
               </div>
             </section>
 
-            <section id="faq" className="mb-12 scroll-mt-20">
-              <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 mb-6">Frequently Asked Questions</h2>
+            <section id="faq" className="mb-10 sm:mb-14 scroll-mt-24">
+              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">Frequently Asked Questions</h2>
               <div className="space-y-3">
                 {faqs.map((faq, i) => (
-                  <div key={i} className="border border-gray-200 rounded-xl overflow-hidden">
-                    <button onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between px-5 py-4 text-left hover:bg-gray-50 transition-colors">
-                      <span className="font-semibold text-gray-800 text-sm pr-4">{faq.question}</span>
-                      <div className="w-6 h-6 rounded-full bg-[#FBFBEE] flex items-center justify-center flex-shrink-0">
-                        {openFaq === i ? <ChevronUp className="w-3.5 h-3.5 text-[#0b6d41]" /> : <span className="text-[#0b6d41] text-base font-bold leading-none">&times;</span>}
-                      </div>
+                  <div key={i} className="border border-[#d9e4dc] rounded-[14px] bg-white overflow-hidden">
+                    <button type="button" aria-expanded={openFaq === i} onClick={() => setOpenFaq(openFaq === i ? null : i)} className="w-full flex items-center justify-between min-h-[56px] px-5 py-4 text-left hover:bg-[#f3f9f5] transition-colors">
+                      <span className="font-semibold text-[#032816] text-base leading-snug pr-4">{faq.question}</span>
+                      <ChevronDown className={`h-5 w-5 flex-shrink-0 text-[#0b6d41] transition-transform duration-300 ${openFaq === i ? "rotate-180" : ""}`} aria-hidden="true" />
                     </button>
-                    <div className={`px-5 pb-4 pt-3 text-sm text-gray-600 leading-relaxed border-t border-gray-100 faq-answer${openFaq === i ? "" : " hidden"}`}>{faq.answer}</div>
+                    <div className={`px-5 pb-5 pt-3 text-[15px] sm:text-base text-[#46564d] leading-[1.65] border-t border-[#e3ece6] faq-answer${openFaq === i ? "" : " hidden"}`}>{faq.answer}</div>
                   </div>
                 ))}
               </div>
             </section>
 
-            <div className="border border-gray-200 rounded-2xl p-6 mb-8">
-              <p className="text-xs font-bold text-gray-400 uppercase tracking-widest mb-4">Written By</p>
+            <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5 sm:p-6 mb-8">
+              <p className="text-[13px] font-bold text-[#0b6d41] uppercase tracking-[0.08em] mb-4">Written By</p>
               <div className="flex gap-4">
-                <div className="w-16 h-16 rounded-xl bg-[#FBFBEE] flex items-center justify-center flex-shrink-0"><span className="text-[#0b6d41] font-bold text-lg">JD</span></div>
+                <div className="w-12 h-12 sm:w-14 sm:h-14 rounded-[10px] bg-[#e4f3ea] flex items-center justify-center flex-shrink-0"><span className="text-[#0b6d41] font-bold text-lg">JD</span></div>
                 <div>
-                  <h4 className="font-bold text-gray-900 mb-1">JKKN Dental Admissions Team</h4>
-                  <p className="text-gray-500 text-sm leading-relaxed">PG admissions and academic-advisory team at JKKN Dental College &amp; Hospital, Komarapalayam — NDC-approved, affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai.</p>
+                  <h4 className="text-[17px] sm:text-lg font-semibold leading-snug text-[#032816] mb-1">JKKN Dental Admissions Team</h4>
+                  <p className="text-[#46564d] text-[15px] leading-[1.6]">PG admissions and academic-advisory team at JKKN Dental College &amp; Hospital, Komarapalayam — NDC-approved, affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai.</p>
                 </div>
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 pb-10 border-b border-gray-100">
+            <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
               <div className="flex flex-wrap items-center gap-2">
-                <span className="text-gray-500 text-sm font-medium">Tags:</span>
+                <span className="text-[#5f6b66] text-sm font-medium">Tags:</span>
                 {['MDS', 'Prosthodontics', 'NEET-MDS', 'Implant Dentistry', 'JKKN Dental'].map((tag) => (
-                  <span key={tag} className="bg-gray-100 text-gray-600 text-xs font-medium px-3 py-1 rounded-full">{tag}</span>
+                  <span key={tag} className="rounded-full border border-[#d9e4dc] bg-[#f3f9f5] px-3 py-1 text-[13px] font-medium text-[#46564d]">{tag}</span>
                 ))}
               </div>
             </div>
@@ -437,37 +451,37 @@ export default function MdsProsthodonticsClient({ faqs }: { faqs: FAQ[] }) {
               sidebarState === 'fixed' ? { position: 'fixed', top: FIXED_TOP, left: fixedLeft, width: fixedWidth, zIndex: 10 }
               : sidebarState === 'bottom' ? { position: 'absolute', bottom: 0, right: 0, width: fixedWidth } : {}
             }>
-              <div className="border border-gray-200 rounded-xl p-5">
-                <div className="flex items-center gap-2 mb-4"><AlignLeft className="w-4 h-4 text-[#0b6d41]" /><span className="font-bold text-gray-800 text-xs uppercase tracking-wider">Table of Contents</span></div>
+              <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5">
+                <div className="flex items-center gap-2 mb-4"><AlignLeft className="w-4 h-4 text-[#0b6d41]" /><span className="font-bold text-[#032816] text-[13px] uppercase tracking-[0.06em]">Table of Contents</span></div>
                 <nav className="space-y-0.5">
                   {tocItems.map((item, i) => (
-                    <button key={item.id} onClick={() => scrollToSection(item.id)} className={`w-full text-left px-2 py-1.5 rounded text-sm transition-colors ${activeSection === item.id ? 'text-[#0b6d41] font-semibold' : 'text-gray-500 hover:text-gray-800'}`}>
+                    <button key={item.id} onClick={() => scrollToSection(item.id)} className={`w-full text-left px-2.5 py-1.5 rounded-[8px] text-sm transition-colors ${activeSection === item.id ? 'bg-[#e4f3ea] text-[#0b6d41] font-semibold' : 'text-[#46564d] hover:text-[#0b6d41]'}`}>
                       {i + 1}. {item.label}
                     </button>
                   ))}
                 </nav>
               </div>
-              <div className="bg-[#FBFBEE] border border-[#0f8f56]/40 rounded-xl p-5">
-                <div className="flex items-center gap-1.5 mb-2"><span className="w-2 h-2 rounded-full bg-[#0f8f56]" /><span className="text-[#0b6d41] text-xs font-bold uppercase tracking-wide">Enquiry open</span></div>
-                <h4 className="font-bold text-gray-900 text-sm mb-1">MDS Prosthodontics 2027-28</h4>
-                <p className="text-gray-500 text-xs mb-4">3 NDC-permitted PG seats at JKKN Dental College, Komarapalayam</p>
-                <a href="/admissions/mds/" className="block w-full bg-[#0b6d41] text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-[#085032] transition-colors text-center">Apply / Enquire →</a>
-                <a href="tel:+919345855001" className="block text-center text-[#0b6d41] text-xs font-medium mt-3">+91 93458 55001</a>
+              <div className="rounded-[14px] border border-[#bfd9ca] bg-[#e4f3ea] p-5">
+                <div className="flex items-center gap-1.5 mb-2"><span className="w-2 h-2 rounded-full bg-[#0b6d41]" /><span className="text-[#0b6d41] text-[13px] font-bold uppercase tracking-[0.04em]">Enquiry open</span></div>
+                <h4 className="font-semibold text-[#032816] text-base leading-snug mb-1">MDS Prosthodontics 2027-28</h4>
+                <p className="text-[#46564d] text-sm leading-snug mb-4">3 NDC-permitted PG seats at JKKN Dental College, Komarapalayam</p>
+                <a href="/admissions/mds/" className="block w-full rounded-[10px] bg-[#ffde59] hover:bg-[#e6c64d] py-3 text-center text-[15px] font-bold text-[#032816] transition-colors">Apply / Enquire →</a>
+                <a href="tel:+919345855001" className="block text-center text-[#0b6d41] text-sm font-semibold mt-3">+91 93458 55001</a>
               </div>
-              <div className="border border-gray-200 rounded-xl p-5">
-                <div className="flex items-center gap-2 mb-1"><Mail className="w-4 h-4 text-[#0b6d41]" /><span className="font-bold text-gray-800 text-sm">PG Admission Alerts</span></div>
-                <p className="text-gray-400 text-xs mb-4">NEET-MDS cutoffs, counselling dates &amp; PG fee updates.</p>
-                <input type="email" placeholder="Enter your email" className="w-full border border-gray-200 rounded-lg px-3 py-2 text-sm mb-2 focus:outline-none focus:border-[#0b6d41] transition-colors" />
-                <button className="w-full bg-gray-900 text-white font-semibold text-sm py-2.5 rounded-lg hover:bg-gray-700 transition-colors">Subscribe</button>
+              <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5">
+                <div className="flex items-center gap-2 mb-1"><Mail className="w-4 h-4 text-[#0b6d41]" /><span className="font-semibold text-[#032816] text-base">PG Admission Alerts</span></div>
+                <p className="text-[#46564d] text-sm leading-snug mb-4">NEET-MDS cutoffs, counselling dates &amp; PG fee updates.</p>
+                <input type="email" placeholder="Enter your email" className="w-full rounded-[10px] border border-[#9db3a6] px-3 py-2.5 text-[15px] placeholder:text-[#5f6b66] mb-2 focus:outline-none focus:border-[#0b6d41] transition-colors" />
+                <button className="w-full rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white py-2.5 text-[15px] font-semibold text-[#0b6d41] hover:bg-[#e4f3ea] transition-colors">Subscribe</button>
               </div>
-              <div className="border border-gray-200 rounded-xl p-5">
-                <div className="flex items-center gap-2 mb-4"><TrendingUp className="w-4 h-4 text-[#0b6d41]" /><span className="font-bold text-gray-800 text-xs uppercase tracking-wider">Popular Posts</span></div>
+              <div className="border border-[#d9e4dc] rounded-[14px] bg-white p-5">
+                <div className="flex items-center gap-2 mb-4"><TrendingUp className="w-4 h-4 text-[#0b6d41]" /><span className="font-bold text-[#032816] text-[13px] uppercase tracking-[0.06em]">Popular Posts</span></div>
                 <div className="space-y-4">
                   {popularPosts.map((post, i) => (
-                    <div key={i} className="group cursor-pointer">
-                      <span className="bg-[#FBFBEE] text-[#0b6d41] text-xs font-bold px-2 py-0.5 rounded-full">{post.category}</span>
-                      <p className="text-sm font-semibold text-gray-800 mt-1.5 mb-0.5 group-hover:text-[#0b6d41] transition-colors leading-snug">{post.title}</p>
-                      <p className="text-xs text-gray-400">{post.date}</p>
+                    <div key={i}>
+                      <span className="rounded-full bg-[#e4f3ea] px-2.5 py-0.5 text-[13px] font-semibold text-[#0b6d41]">{post.category}</span>
+                      <p className="text-[15px] font-semibold text-[#032816] mt-1.5 mb-0.5 leading-snug">{post.title}</p>
+                      <p className="text-[13px] text-[#5f6b66]">{post.date}</p>
                     </div>
                   ))}
                 </div>

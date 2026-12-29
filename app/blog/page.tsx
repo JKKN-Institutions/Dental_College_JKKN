@@ -1,9 +1,11 @@
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { Calendar, Clock } from 'lucide-react';
 import { createClient } from '@/lib/supabase/server';
 import { Metadata } from 'next';
 import StructuredData from '@/components/StructuredData';
+import KeepTogether from '@/components/KeepTogether';
 import { generateWebPageSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import { blogFromMyJkkn, listAllPosts } from '@/lib/blog/myjkkn';
 
@@ -100,35 +102,46 @@ export default async function BlogPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#FBFBEE]">
+    <div className="min-h-screen bg-white">
       <StructuredData data={blogBreadcrumbSchema} />
       <StructuredData data={blogWebPageSchema} />
       <StructuredData data={blogSpeakableSchema} />
       <Header />
 
-      {/* Hero */}
-      <section className="bg-[#0b6d41] py-12 px-4">
-        <div className="max-w-6xl mx-auto text-center">
-          <p className="text-[#ffde59] text-xs font-semibold tracking-widest uppercase mb-2">
-            JKKN Dental College &amp; Hospital
-          </p>
-          <h1 className="text-3xl sm:text-4xl font-bold text-white">Our Blog</h1>
-          <p className="text-[#d4f1e4] mt-3 text-sm sm:text-base max-w-xl mx-auto">
-            Latest articles, insights and updates on dental education, campus life, and careers.
-          </p>
+      {/* Hero. The photo is for tablets and laptops only: on a phone the articles come first. */}
+      <section className="bg-white px-4 py-9 sm:px-6 sm:py-12 lg:py-16">
+        <div className="mx-auto grid max-w-7xl items-center gap-8 md:grid-cols-[1.2fr_0.8fr] lg:grid-cols-[1.1fr_0.9fr] lg:gap-14">
+          <div>
+            <p className="mb-3 text-[13px] font-bold uppercase leading-[1.4] tracking-[0.08em] text-[#0b6d41]">
+              JKKN Dental College &amp; Hospital
+            </p>
+            <h1 className="text-[clamp(32px,9vw,40px)] font-semibold leading-[1.14] tracking-[-0.018em] text-[#032816] text-balance lg:text-[52px]">Our Blog</h1>
+            <p className="mt-4 max-w-xl text-base leading-[1.6] text-[#46564d] sm:text-lg">
+              Latest articles, insights and updates on dental education, campus life, and careers.
+            </p>
+          </div>
+          <div className="relative hidden aspect-[16/9] overflow-hidden rounded-[20px] bg-[#e4f3ea] md:block">
+            <Image
+              src="/images/library-2.webp"
+              alt="Dental students reading in the library at JKKN Dental College"
+              fill
+              sizes="(max-width: 1023px) 40vw, 560px"
+              className="object-cover"
+            />
+          </div>
         </div>
       </section>
 
       {/* ── Coming Soon — shown when no posts exist ── */}
       {!hasCampusPosts && (
-        <section className="flex flex-col items-center justify-center min-h-[60vh] px-4 text-center">
-          <div className="w-16 h-16 rounded-full bg-[#e8f0ec] flex items-center justify-center mb-6">
-            <svg xmlns="http://www.w3.org/2000/svg" className="w-8 h-8 text-[#0b6d41]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5}>
+        <section className="flex min-h-[60vh] flex-col items-center justify-center border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 text-center">
+          <div className="mb-6 flex h-16 w-16 items-center justify-center rounded-[14px] bg-[#d4e9dd]">
+            <svg xmlns="http://www.w3.org/2000/svg" className="h-8 w-8 text-[#0b6d41]" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={1.5} aria-hidden="true">
               <path strokeLinecap="round" strokeLinejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
             </svg>
           </div>
-          <h1 className="text-3xl sm:text-4xl font-bold text-[#0b6d41] mb-3">Blog Coming Soon</h1>
-          <p className="text-gray-500 text-base max-w-md">
+          <h1 className="mb-3 text-[28px] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:text-[34px]">Blog Coming Soon</h1>
+          <p className="max-w-md text-base leading-[1.6] text-[#46564d]">
             We&apos;re working on articles and insights about dental education, campus life, and careers. Check back soon!
           </p>
         </section>
@@ -136,21 +149,20 @@ export default async function BlogPage() {
 
       {/* ── Campus News (Admin Posts) Section — shown only when posts exist ── */}
       {hasCampusPosts && (
-        <section className="bg-[#FBFBEE] border-b border-gray-100 px-4 sm:px-6 lg:px-8 py-10">
-          <div className="max-w-7xl mx-auto">
-            <div className="mb-10">
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold text-[#032816]">
+        <section className="border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 py-10 sm:px-6 sm:py-14 lg:py-[72px]">
+          <div className="mx-auto max-w-7xl">
+            <div className="mb-6 sm:mb-10">
+              <h2 className="text-[28px] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:text-[34px] lg:text-[42px]">
                 Latest Articles
               </h2>
-              <p className="text-gray-500 text-sm mt-1.5">
+              <p className="mt-2 text-base leading-[1.6] text-[#46564d]">
                 Expert insights on dental education and careers
               </p>
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3 lg:gap-6">
               {campusPosts.map((post) => {
                 const cat = post.category || 'General';
-                const firstLetter = post.title?.[0]?.toUpperCase() ?? 'B';
                 const authorInitials = (post.author_name ?? 'JE').split(' ').map((w: string) => w[0]).join('').slice(0, 2).toUpperCase();
                 const authorShort = post.author_name
                   ? post.author_name.length > 10
@@ -165,64 +177,54 @@ export default async function BlogPage() {
                   <a
                     key={post.id}
                     href={`/blog/campus/${post.slug}`}
-                    className="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 flex flex-col hover:shadow-md transition-shadow"
+                    className="group flex flex-col overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white transition-colors hover:border-[#0b6d41]"
                   >
-                    {/* Cover image / placeholder */}
-                    <div className="relative" style={{ height: '13rem' }}>
-                      {post.cover_image_url ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img
-                          src={post.cover_image_url}
-                          alt={post.title}
-                          className="w-full h-full object-cover"
-                        />
-                      ) : (
-                        <div className="w-full h-full bg-[#e8f0ec] flex items-center justify-center">
-                          <span
-                            className="font-black select-none"
-                            style={{ fontSize: '7rem', color: '#c5d9cc', lineHeight: 1 }}
-                          >
-                            {firstLetter}
-                          </span>
-                        </div>
-                      )}
-                      {/* Category badge */}
-                      <span className="absolute top-3 left-3 bg-[#0b6d41] text-white text-xs font-semibold px-3 py-1 rounded-full">
-                        {cat}
-                      </span>
-                    </div>
+                    {/* Only a real cover image takes room; a post without one starts with its title. */}
+                    {post.cover_image_url && (
+                      // eslint-disable-next-line @next/next/no-img-element
+                      <img
+                        src={post.cover_image_url}
+                        alt={post.title}
+                        loading="lazy"
+                        className="aspect-[16/9] w-full object-cover"
+                      />
+                    )}
 
                     {/* Card body */}
-                    <div className="p-5 flex flex-col flex-1">
-                      <h3 className="font-bold text-gray-900 text-[0.95rem] leading-snug mb-2 line-clamp-3">
-                        {post.title}
+                    <div className="flex flex-1 flex-col p-5 lg:p-6">
+                      {/* Category badge */}
+                      <span className="mb-3 self-start rounded-full bg-[#e4f3ea] px-3 py-1 text-[13px] font-semibold text-[#0b6d41]">
+                        {cat}
+                      </span>
+                      <h3 className="mb-2 text-[18px] font-semibold leading-[1.35] text-[#032816] transition-colors group-hover:text-[#0b6d41] lg:text-[19px]">
+                        <KeepTogether text={post.title} />
                       </h3>
                       {post.excerpt && (
-                        <p className="text-gray-500 text-sm leading-relaxed line-clamp-2 mb-4 flex-1">
+                        <p className="mb-5 text-[15px] leading-[1.6] text-[#46564d] line-clamp-2">
                           {post.excerpt}
                         </p>
                       )}
 
                       {/* Footer */}
-                      <div className="flex items-center gap-3 mt-auto flex-wrap">
+                      <div className="mt-auto flex flex-wrap items-center gap-x-3 gap-y-2 border-t border-[#e3ece6] pt-4 text-[13px] text-[#5f6b66]">
                         {/* Author */}
-                        <div className="flex items-center gap-1.5 flex-shrink-0">
-                          <div className="w-7 h-7 rounded-full bg-[#d1e8da] flex items-center justify-center flex-shrink-0">
-                            <span className="text-[10px] font-bold text-[#0b6d41]">{authorInitials}</span>
+                        <div className="flex flex-shrink-0 items-center gap-1.5">
+                          <div className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#d4e9dd]">
+                            <span className="text-[11px] font-bold text-[#0b6d41]">{authorInitials}</span>
                           </div>
-                          <span className="text-xs text-gray-600">{authorShort}</span>
+                          <span>{authorShort}</span>
                         </div>
 
                         {/* Date */}
-                        <div className="flex items-center gap-1 text-gray-500 flex-shrink-0">
-                          <Calendar className="w-3.5 h-3.5" />
-                          <span className="text-xs">{formatDate(post.published_at ?? post.created_at)}</span>
+                        <div className="flex flex-shrink-0 items-center gap-1">
+                          <Calendar className="h-3.5 w-3.5 text-[#0b6d41]" aria-hidden="true" />
+                          <span>{formatDate(post.published_at ?? post.created_at)}</span>
                         </div>
 
                         {/* Read time */}
-                        <div className="flex items-center gap-1 text-gray-500 flex-shrink-0">
-                          <Clock className="w-3.5 h-3.5" />
-                          <span className="text-xs">{readMins} min</span>
+                        <div className="flex flex-shrink-0 items-center gap-1">
+                          <Clock className="h-3.5 w-3.5 text-[#0b6d41]" aria-hidden="true" />
+                          <span>{readMins} min</span>
                         </div>
                       </div>
                     </div>

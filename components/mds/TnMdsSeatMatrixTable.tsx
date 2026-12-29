@@ -23,6 +23,15 @@ import {
 
 type SortKey = 'total' | 'name';
 
+/** Names on the phone cards. The first word alone, as in the laptop heading, would read "Oral" three times. */
+const PHONE_NAME: Record<string, string> = {
+  omfs: 'Oral Surgery',
+  oralPathology: 'Oral Pathology',
+  publicHealth: 'Public Health',
+  oralMedicine: 'Oral Medicine',
+};
+const phoneName = (s: { key: string; label: string }) => PHONE_NAME[s.key] ?? s.label.split(' ')[0];
+
 export default function TnMdsSeatMatrixTable({
   compact = false,
   showSpecialities = true,
@@ -45,7 +54,7 @@ export default function TnMdsSeatMatrixTable({
   return (
     <div className="w-full">
       <div className="flex flex-wrap items-center gap-2 mb-4">
-        <span className="text-xs font-semibold uppercase tracking-wide text-gray-500">
+        <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[#5f6b66]">
           Filter
         </span>
         {(['all', 'Government', 'Self-financing'] as const).map((k) => (
@@ -53,42 +62,42 @@ export default function TnMdsSeatMatrixTable({
             key={k}
             type="button"
             onClick={() => setOnlyGovt(k)}
-            className={`text-xs sm:text-sm px-3 py-1.5 rounded-full border transition-colors ${
+            className={`min-h-[44px] rounded-[10px] border px-4 text-sm font-semibold transition-colors ${
               onlyGovt === k
                 ? 'bg-[#0b6d41] text-white border-[#0b6d41]'
-                : 'bg-white text-[#0b6d41] border-[#0b6d41]/30 hover:border-[#0b6d41]'
+                : 'bg-white text-[#0b6d41] border-[#9fc4b0] hover:border-[#0b6d41]'
             }`}
           >
             {k === 'all' ? 'All colleges' : k}
           </button>
         ))}
-        <span className="ml-auto text-xs font-semibold uppercase tracking-wide text-gray-500">
+        <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[#5f6b66] sm:ml-auto">
           Sort
         </span>
         <button
           type="button"
           onClick={() => setSort(sort === 'total' ? 'name' : 'total')}
-          className="text-xs sm:text-sm px-3 py-1.5 rounded-full border border-[#0b6d41]/30 text-[#0b6d41] hover:border-[#0b6d41]"
+          className="min-h-[44px] rounded-[10px] border px-4 text-sm font-semibold transition-colors border-[#9fc4b0] bg-white text-[#0b6d41] hover:border-[#0b6d41]"
         >
           {sort === 'total' ? 'By seats' : 'By name'}
         </button>
       </div>
 
-      <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
-        <table className="min-w-full text-sm">
+      <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
+        <table className="seat-cards w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
           <caption className="sr-only">
             Sanctioned MDS intake for the academic year {TN_MDS_SOURCE.academicYear} in dental
             colleges affiliated to {TN_MDS_SOURCE.authority}
           </caption>
           <thead>
-            <tr className="bg-[#0b6d41] text-white text-left">
-              <th scope="col" className="px-3 py-3 font-semibold whitespace-nowrap">
+            <tr className="bg-[#e4f3ea] text-left text-[#032816]">
+              <th scope="col" className="min-w-[180px] px-3 py-3 font-semibold whitespace-nowrap first:pl-4">
                 College
               </th>
-              <th scope="col" className="px-3 py-3 font-semibold whitespace-nowrap">
+              <th scope="col" className="px-3 py-3 font-semibold whitespace-nowrap first:pl-4">
                 Location
               </th>
-              <th scope="col" className="px-3 py-3 font-semibold whitespace-nowrap">
+              <th scope="col" className="px-3 py-3 font-semibold whitespace-nowrap first:pl-4">
                 Type
               </th>
               {showSpecialities &&
@@ -96,13 +105,13 @@ export default function TnMdsSeatMatrixTable({
                   <th
                     key={s.key}
                     scope="col"
-                    className="px-2 py-3 font-semibold text-center whitespace-nowrap"
+                    className="px-1.5 py-3 text-center text-[13px] font-semibold whitespace-nowrap max-xl:[writing-mode:vertical-rl] max-xl:rotate-180 max-xl:py-2 max-xl:text-left"
                     title={s.label}
                   >
                     {s.label.split(' ')[0]}
                   </th>
                 ))}
-              <th scope="col" className="px-3 py-3 font-semibold text-right whitespace-nowrap">
+              <th scope="col" className="py-3 pl-3 pr-4 text-right font-semibold whitespace-nowrap">
                 Total
               </th>
             </tr>
@@ -115,24 +124,30 @@ export default function TnMdsSeatMatrixTable({
                   key={c.code}
                   className={
                     isJkkn
-                      ? 'bg-[#d4f1e4] font-semibold'
-                      : 'odd:bg-white even:bg-gray-50 hover:bg-[#FBFBEE]'
+                      ? 'bg-[#e4f3ea] font-semibold'
+                      : 'bg-white hover:bg-[#f3f9f5]'
                   }
                 >
-                  <th scope="row" className="px-3 py-2.5 text-left font-medium text-gray-900">
+                  <th scope="row" className="py-3 pl-4 pr-3 text-left font-semibold text-[#032816]">
                     {c.name}
                   </th>
-                  <td className="px-3 py-2.5 text-gray-600 whitespace-nowrap">
+                  <td className="px-3 py-3 text-[#46564d]">
                     {c.location || '—'}
                   </td>
-                  <td className="px-3 py-2.5 text-gray-600 whitespace-nowrap">{c.kind}</td>
+                  <td className="px-3 py-3 text-[#46564d] xl:whitespace-nowrap">{c.kind}</td>
                   {showSpecialities &&
                     TN_MDS_SPECIALITIES.map((s) => (
-                      <td key={s.key} className="px-2 py-2.5 text-center tabular-nums text-gray-700">
+                      <td
+                        key={s.key}
+                        data-label={phoneName(s)}
+                        className={`seat-count px-2 py-3 text-center tabular-nums text-[#46564d] ${
+                          c.seats[s.key as keyof typeof c.seats] ? '' : 'seat-none'
+                        }`}
+                      >
                         {c.seats[s.key as keyof typeof c.seats]}
                       </td>
                     ))}
-                  <td className="px-3 py-2.5 text-right tabular-nums font-bold text-[#0b6d41]">
+                  <td data-label="Total" className="seat-total py-3 pl-3 pr-4 text-right tabular-nums font-bold text-[#0b6d41]">
                     {c.total}
                   </td>
                 </tr>
@@ -140,22 +155,22 @@ export default function TnMdsSeatMatrixTable({
             })}
           </tbody>
           <tfoot>
-            <tr className="bg-[#FBFBEE] font-bold border-t-2 border-[#0b6d41]">
-              <th scope="row" className="px-3 py-3 text-left">
+            <tr className="bg-[#f3f9f5] font-bold text-[#032816] [&>*]:border-t-2 [&>*]:border-[#0b6d41]">
+              <th scope="row" className="py-3 pl-4 pr-3 text-left">
                 Tamil Nadu total
               </th>
               <td className="px-3 py-3" />
-              <td className="px-3 py-3 text-gray-600">
+              <td className="px-3 py-3 font-semibold text-[#46564d]">
                 {TN_MDS_TOTALS.governmentColleges} government + {TN_MDS_TOTALS.selfFinancingColleges}{' '}
                 self-financing
               </td>
               {showSpecialities &&
                 TN_MDS_SPECIALITIES.map((s) => (
-                  <td key={s.key} className="px-2 py-3 text-center tabular-nums">
+                  <td key={s.key} data-label={phoneName(s)} className="seat-count px-2 py-3 text-center tabular-nums">
                     {s.seats}
                   </td>
                 ))}
-              <td className="px-3 py-3 text-right tabular-nums text-[#0b6d41]">
+              <td data-label="Total" className="seat-total py-3 pl-3 pr-4 text-right tabular-nums text-[#0b6d41]">
                 {TN_MDS_TOTALS.seats}
               </td>
             </tr>
@@ -163,13 +178,13 @@ export default function TnMdsSeatMatrixTable({
         </table>
       </div>
 
-      <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+      <p className="mt-3 text-sm text-[#5f6b66] leading-relaxed">
         <strong>Source:</strong> {TN_MDS_SOURCE.authority} —{' '}
         <a
           href={TN_MDS_SOURCE.url}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-[#0b6d41] underline hover:no-underline"
+          className="text-[#0b6d41] underline underline-offset-[3px] hover:no-underline"
         >
           {TN_MDS_SOURCE.document}
         </a>

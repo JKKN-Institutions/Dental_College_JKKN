@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
@@ -9,6 +10,7 @@ import Breadcrumb from '@/components/Breadcrumb';
 import TnMdsSeatMatrixTable from '@/components/mds/TnMdsSeatMatrixTable';
 import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
+import KeepTogether from '@/components/KeepTogether';
 import ListEnquiryLine from '@/components/lead/ListEnquiryLine';
 import { generateFAQSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import { TN_MDS_SOURCE, TN_MDS_TOTALS } from '@/data/tnMdsSeatMatrix';
@@ -71,6 +73,22 @@ const SIBLINGS = [
   },
 ];
 
+/** Real photographs of the JKKN dental hospital, beside the opening answer on laptops only. */
+const DEFAULT_PHOTO = {
+  src: '/images/JKKN-Dental-Clinical-Training.webp',
+  alt: 'Clinical training in the JKKN dental hospital, Komarapalayam',
+};
+const PHOTOS: Record<string, { src: string; alt: string }> = {
+  'colleges-in-tamil-nadu': {
+    src: '/images/JKKN-Dental-College-Building.webp',
+    alt: 'JKKN Dental College building, Komarapalayam',
+  },
+  'specialities-in-tamil-nadu': {
+    src: '/images/MDS-Periodontics-dept.webp',
+    alt: 'Faculty teaching students at the dental chair, JKKN dental hospital',
+  },
+};
+
 export default function MdsClusterPage({
   slug,
   h1,
@@ -105,17 +123,19 @@ export default function MdsClusterPage({
   };
 
   const others = SIBLINGS.filter((s) => s.slug !== slug);
+  const photo = PHOTOS[slug] ?? DEFAULT_PHOTO;
 
   return (
-    <main className="overflow-x-hidden bg-[#FBFBEE]">
+    <main className="overflow-x-hidden bg-white">
       <StructuredData data={speakable} />
       <StructuredData data={generateFAQSchema(faqs)} />
       <StructuredData data={datasetSchema} />
       <Header />
 
-      <section className="bg-[#0b6d41] text-white pt-10 pb-12 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <Breadcrumb variant="onDark"
+      <section className="border-b border-[#d9e4dc] bg-[#f3f9f5] px-4 py-8 sm:px-6 sm:py-12 lg:py-14">
+        <div className="mx-auto grid max-w-7xl items-center gap-12 lg:grid-cols-[minmax(0,1fr)_440px] xl:gap-16">
+          <div>
+          <Breadcrumb variant="onLight"
             items={[
               { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
               { name: 'Academics', url: 'https://dental.jkkn.ac.in/academics/' },
@@ -126,13 +146,13 @@ export default function MdsClusterPage({
               { name: kicker, url },
             ]}
           />
-          <p className="mt-6 text-[#d4f1e4] font-semibold uppercase tracking-wider text-xs sm:text-sm">
+          <p className="text-[13px] font-bold uppercase leading-[1.4] tracking-[0.08em] text-[#0b6d41]">
             {kicker} &middot; Academic year {TN_MDS_SOURCE.academicYear}
           </p>
-          <h1 className="mt-2 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-            {h1}
+          <h1 className="mt-3 text-[clamp(26px,7.2vw,34px)] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] text-balance md:text-[36px] lg:text-[42px]">
+            <KeepTogether text={h1} />
           </h1>
-          <p className="answer-capsule hero-description mt-5 max-w-3xl text-base sm:text-lg text-gray-100 leading-relaxed">
+          <p className="answer-capsule hero-description mt-5 max-w-3xl text-base sm:text-lg text-[#46564d] leading-[1.65]">
             {answer}
           </p>
           {topEnquiry && (
@@ -142,16 +162,20 @@ export default function MdsClusterPage({
               label="Get MDS Fee & Seat Details"
             />
           )}
-          <p className="mt-4 text-xs sm:text-sm text-[#d4f1e4]">
+          <p className="mt-6 max-w-3xl text-sm leading-relaxed text-[#5f6b66]">
             Figures on this page are read from {TN_MDS_SOURCE.authority}&rsquo;s own sanctioned-intake
             document, retrieved {TN_MDS_SOURCE.retrieved}. {TN_MDS_SOURCE.scopeNote}
           </p>
+          </div>
+          <div className="relative hidden aspect-[4/3] overflow-hidden rounded-[20px] bg-[#e4f3ea] lg:block">
+            <Image src={photo.src} alt={photo.alt} fill sizes="480px" className="object-cover" />
+          </div>
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-gray-700 text-sm sm:text-base leading-relaxed max-w-3xl mb-8">
+      <section className="px-4 sm:px-6 py-10 sm:py-14 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <p className="mb-8 max-w-3xl text-base text-[#46564d] leading-[1.65]">
             {intro}
           </p>
 
@@ -162,21 +186,21 @@ export default function MdsClusterPage({
               specialities, the parent picks. */}
           <BlogEnquiryBox sourcePage={`mds-${slug || 'fees'}-table`} variant="counselling" programmeKey={null} />
 
-          <div className="mt-8 rounded-xl border border-[#0b6d41]/20 bg-white p-5 sm:p-6">
-            <h2 className="text-lg sm:text-xl font-bold text-[#0b6d41] mb-2">
+          <div className="mt-8 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-7">
+            <h2 className="mb-2 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">
               Download the full seat matrix
             </h2>
-            <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+            <p className="mb-5 max-w-3xl text-base text-[#46564d] leading-[1.65]">
               The same {TN_MDS_TOTALS.colleges}-college table as a single PDF, with the source
               document and retrieval date printed on it, so it can be checked against the
               university&rsquo;s own copy.
             </p>
             <a
               href="/pdf/TN-MDS-Seat-Matrix-2025-26.pdf"
-              className="inline-flex items-center gap-2 bg-[#0b6d41] hover:bg-[#085032] text-white font-semibold px-5 py-3 rounded-full text-sm sm:text-base transition-colors"
+              className="inline-block min-h-[48px] rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-5 py-2.5 text-[15px] font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white sm:text-base"
               download
             >
-              Tamil Nadu MDS seat matrix 2025-26 (PDF)
+              <KeepTogether text="Tamil Nadu MDS seat matrix 2025-26 (PDF)" />
             </a>
           </div>
 
@@ -184,18 +208,18 @@ export default function MdsClusterPage({
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-6">
+      <section className="border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6 py-10 sm:py-14 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="mb-6 sm:mb-10 text-[26px] sm:text-[32px] lg:text-[36px] font-semibold text-[#032816] leading-[1.18] tracking-[-0.018em] text-balance">
             Questions parents and NEET MDS candidates ask
           </h2>
-          <div className="space-y-5">
+          <div className="grid gap-x-12 gap-y-6 lg:grid-cols-2 lg:gap-y-8">
             {faqs.map((f) => (
-              <div key={f.question} className="border-l-4 border-[#0f8f56] pl-4">
-                <h3 className="font-semibold text-gray-900 text-base sm:text-lg mb-1.5">
+              <div key={f.question} className="border-t border-[#d9e4dc] pt-5">
+                <h3 className="mb-2 text-[17px] font-semibold leading-snug text-[#032816] sm:text-lg">
                   {f.question}
                 </h3>
-                <p className="faq-answer text-gray-700 text-sm sm:text-base leading-relaxed">
+                <p className="faq-answer text-[15px] text-[#46564d] sm:text-base leading-[1.65]">
                   {f.answer}
                 </p>
               </div>
@@ -204,9 +228,9 @@ export default function MdsClusterPage({
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-6">
+      <section className="border-t border-[#d9e4dc] px-4 sm:px-6 py-10 sm:py-14 lg:py-[72px] lg:!pb-0">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="mb-6 sm:mb-8 text-[26px] sm:text-[32px] lg:text-[36px] font-semibold text-[#032816] leading-[1.18] tracking-[-0.018em] text-balance">
             More on MDS in Tamil Nadu
           </h2>
           <div className="grid sm:grid-cols-3 gap-4">
@@ -214,12 +238,12 @@ export default function MdsClusterPage({
               <Link
                 key={s.href}
                 href={s.href}
-                className="block rounded-xl border border-gray-200 bg-white p-5 hover:border-[#0b6d41] hover:shadow-sm transition-all"
+                className="block rounded-[14px] border border-[#d9e4dc] bg-white p-5 transition-colors hover:border-[#0b6d41]"
               >
-                <span className="font-semibold text-[#0b6d41] text-sm sm:text-base">
+                <span className="text-[17px] font-semibold leading-snug text-[#0b6d41]">
                   {s.label}
                 </span>
-                <span className="block mt-1.5 text-xs sm:text-sm text-gray-600 leading-relaxed">
+                <span className="mt-1.5 block text-[15px] leading-[1.55] text-[#46564d]">
                   {s.blurb}
                 </span>
               </Link>
@@ -228,17 +252,19 @@ export default function MdsClusterPage({
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6 bg-[#d4f1e4]">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
+      <section className="px-4 sm:px-6 py-10 sm:py-14 lg:py-[72px] bg-white">
+        <div className="mx-auto max-w-7xl rounded-[20px] bg-[#0b6d41] p-4 sm:p-8 lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14 lg:p-12">
+          <div>
+          <h2 className="mb-2 text-2xl font-semibold leading-[1.18] tracking-[-0.018em] text-white text-balance lg:mb-4 lg:text-[38px]">
             MDS admission 2027-28 at JKKN Dental College
           </h2>
-          <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
+          <p className="mb-6 text-base leading-[1.65] text-white lg:mb-0 lg:text-lg">
             JKKN holds 18 of the {TN_MDS_TOTALS.seats} sanctioned MDS seats in the university&rsquo;s
             matrix, across five specialities, at Komarapalayam in Namakkal district. Send an
             enquiry, then call or WhatsApp the admissions office for the current fee structure and
             counselling dates.
           </p>
+          </div>
           <DentalEnquiryForm sourcePage={`mds-${slug || 'fees'}`} />
         </div>
       </section>

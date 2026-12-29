@@ -64,18 +64,18 @@ export default function MdsCollegesInTamilNadu() {
       topEnquiry
     >
       <div className="mt-10">
-        <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-4">
+        <h2 className="mb-4 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">
           Where the {TN_MDS_TOTALS.seats} seats sit
         </h2>
-        <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-4 max-w-3xl">
+        <p className="mb-5 max-w-3xl text-base text-[#46564d] leading-[1.65]">
           Grouped by the city or district printed in the university&rsquo;s document. One college
           in the matrix carries no address in the source, so it is left out of this grouping
           rather than being placed by guesswork.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm bg-white">
-          <table className="min-w-full text-sm">
+        <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+          <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
             <thead>
-              <tr className="bg-[#0b6d41] text-white text-left">
+              <tr className="bg-[#e4f3ea] text-left text-[#032816]">
                 <th scope="col" className="px-4 py-3 font-semibold">
                   Area
                 </th>
@@ -86,11 +86,11 @@ export default function MdsCollegesInTamilNadu() {
             </thead>
             <tbody>
               {areas.map(([area, seats]) => (
-                <tr key={area} className="odd:bg-white even:bg-gray-50">
-                  <th scope="row" className="px-4 py-2.5 text-left font-medium text-gray-900">
+                <tr key={area} className="bg-white hover:bg-[#f3f9f5]">
+                  <th scope="row" className="px-4 py-3 text-left font-semibold text-[#032816]">
                     {area}
                   </th>
-                  <td className="px-4 py-2.5 text-right tabular-nums font-semibold text-[#0b6d41]">
+                  <td className="px-4 py-3 text-right tabular-nums font-semibold text-[#0b6d41]">
                     {seats}
                   </td>
                 </tr>
@@ -100,11 +100,11 @@ export default function MdsCollegesInTamilNadu() {
         </div>
       </div>
 
-      <div id="nirf" className="mt-10 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
-        <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
+      <div id="nirf" className="mt-10 scroll-mt-24 rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
+        <h2 className="mb-3 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">
           Best MDS colleges in Tamil Nadu &mdash; what the NIRF 2025 ranking says
         </h2>
-        <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+        <p className="answer-capsule mb-5 max-w-4xl text-base text-[#46564d] leading-[1.65]">
           No published source ranks MDS programmes. NIRF, the Ministry of Education&rsquo;s national
           framework, ranks the dental institution as a whole and only those that take part in it.
           Its 2025 dental ranking places {NIRF_2025_DENTAL_TN.length} Tamil Nadu institutions in the
@@ -113,10 +113,10 @@ export default function MdsCollegesInTamilNadu() {
           and JKKN is not in the 2025 list. For an MDS candidate the comparable figures are the ones
           above: seats in the speciality you want, government or self-financing, and location.
         </p>
-        <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm bg-white">
-          <table className="min-w-full text-sm">
+        <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+          <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
             <thead>
-              <tr className="bg-[#0b6d41] text-white text-left">
+              <tr className="bg-[#e4f3ea] text-left text-[#032816]">
                 <th scope="col" className="px-4 py-3 font-semibold">
                   NIRF 2025 rank
                 </th>
@@ -133,13 +133,13 @@ export default function MdsCollegesInTamilNadu() {
             </thead>
             <tbody>
               {NIRF_2025_DENTAL_TN.map((r) => (
-                <tr key={r.rank} className="odd:bg-white even:bg-gray-50">
-                  <th scope="row" className="px-4 py-2.5 text-left font-semibold text-[#0b6d41]">
+                <tr key={r.rank} className="bg-white hover:bg-[#f3f9f5]">
+                  <th scope="row" className="phone-num px-4 py-3 text-left font-semibold text-[#0b6d41]">
                     #{r.rank}
                   </th>
-                  <td className="px-4 py-2.5 text-gray-900">{r.name}</td>
-                  <td className="px-4 py-2.5 text-gray-700">{r.city}</td>
-                  <td className="px-4 py-2.5 text-right tabular-nums text-gray-700">
+                  <td className="phone-title px-4 py-3 font-semibold text-[#032816]">{r.name}</td>
+                  <td data-label="City" className="phone-line px-4 py-3 text-[#46564d]">{r.city}</td>
+                  <td data-label="Score" className="phone-line px-4 py-3 text-right tabular-nums text-[#46564d]">
                     {r.score.toFixed(2)}
                   </td>
                 </tr>
@@ -147,13 +147,13 @@ export default function MdsCollegesInTamilNadu() {
             </tbody>
           </table>
         </div>
-        <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+        <p className="mt-3 text-sm text-[#5f6b66] leading-relaxed">
           Source:{' '}
           <a
             href={NIRF_2025_DENTAL_SOURCE.url}
             target="_blank"
             rel="noopener noreferrer"
-            className="text-[#0b6d41] underline hover:no-underline"
+            className="text-[#0b6d41] underline underline-offset-[3px] hover:no-underline"
           >
             {NIRF_2025_DENTAL_SOURCE.name}
           </a>

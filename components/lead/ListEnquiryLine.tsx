@@ -21,14 +21,14 @@ type Props = {
 
 export default function ListEnquiryLine({ sourcePage, text, label, programmeId }: Props) {
   return (
-    <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2.5">
-      <p className="text-[15px] font-semibold text-white">{text}</p>
+    <div className="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+      <p className="text-base font-semibold text-[#032816]">{text}</p>
       <EnquiryButton
         sourcePage={sourcePage}
         programmeId={programmeId}
         fallbackHref={`https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=${sourcePage}`}
         fallbackLabel="Apply Now"
-        className="inline-flex min-h-[44px] items-center rounded-lg bg-[#ffde59] px-6 py-2.5 font-semibold text-[#032816] transition-colors duration-300 hover:bg-[#e6c64d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+        className="inline-flex min-h-[48px] items-center rounded-[10px] bg-[#ffde59] px-6 py-3 font-bold text-[#032816] transition-colors duration-300 hover:bg-[#e6c64d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b6d41]"
       >
         {label}
       </EnquiryButton>

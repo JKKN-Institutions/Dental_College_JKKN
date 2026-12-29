@@ -74,13 +74,13 @@ export default function MdsSpecialitiesInTamilNadu() {
       showSpecialities={false}
     >
       <div className="mt-10">
-        <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-4">
+        <h2 className="mb-4 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">
           The nine specialities, by seat count
         </h2>
-        <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm bg-white">
-          <table className="min-w-full text-sm">
+        <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+          <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
             <thead>
-              <tr className="bg-[#0b6d41] text-white text-left">
+              <tr className="bg-[#e4f3ea] text-left text-[#032816]">
                 <th scope="col" className="px-4 py-3 font-semibold">
                   Speciality
                 </th>
@@ -97,40 +97,40 @@ export default function MdsSpecialitiesInTamilNadu() {
             </thead>
             <tbody>
               {rows.map((r) => (
-                <tr key={r.key} className="odd:bg-white even:bg-gray-50">
-                  <th scope="row" className="px-4 py-2.5 text-left font-medium text-gray-900">
+                <tr key={r.key} className="bg-white hover:bg-[#f3f9f5]">
+                  <th scope="row" className="px-4 py-3 text-left font-semibold text-[#032816]">
                     {r.href ? (
-                      <Link href={r.href} className="text-[#0b6d41] underline hover:no-underline">
+                      <Link href={r.href} className="text-[#0b6d41] underline underline-offset-[3px] hover:no-underline">
                         {r.label}
                       </Link>
                     ) : (
                       r.label
                     )}
                   </th>
-                  <td className="px-4 py-2.5 text-right tabular-nums font-semibold text-[#0b6d41]">
+                  <td data-label="Seats in Tamil Nadu" className="phone-line px-4 py-3 text-right tabular-nums font-semibold text-[#0b6d41]">
                     {r.seats}
                   </td>
-                  <td className="px-4 py-2.5 text-right tabular-nums text-gray-600">
+                  <td data-label="Colleges running it" className="phone-line px-4 py-3 text-right tabular-nums text-[#46564d]">
                     {r.collegesRunning} of {TN_MDS_TOTALS.colleges}
                   </td>
-                  <td className="px-4 py-2.5 text-right tabular-nums text-gray-700">
+                  <td data-label="At JKKN" className="phone-line px-4 py-3 text-right tabular-nums text-[#46564d]">
                     {r.jkknSeats > 0 ? r.jkknSeats : '—'}
                   </td>
                 </tr>
               ))}
             </tbody>
             <tfoot>
-              <tr className="bg-[#FBFBEE] font-bold border-t-2 border-[#0b6d41]">
+              <tr className="bg-[#f3f9f5] font-bold text-[#032816] [&>*]:border-t-2 [&>*]:border-[#0b6d41]">
                 <th scope="row" className="px-4 py-3 text-left">
                   All nine specialities
                 </th>
-                <td className="px-4 py-3 text-right tabular-nums text-[#0b6d41]">
+                <td data-label="Seats in Tamil Nadu" className="phone-line px-4 py-3 text-right tabular-nums text-[#0b6d41]">
                   {TN_MDS_TOTALS.seats}
                 </td>
-                <td className="px-4 py-3 text-right tabular-nums text-gray-600">
+                <td data-label="Colleges running it" className="phone-line px-4 py-3 text-right tabular-nums text-[#46564d]">
                   {TN_MDS_TOTALS.colleges} colleges
                 </td>
-                <td className="px-4 py-3 text-right tabular-nums text-[#0b6d41]">{jkkn.total}</td>
+                <td data-label="At JKKN" className="phone-line px-4 py-3 text-right tabular-nums text-[#0b6d41]">{jkkn.total}</td>
               </tr>
             </tfoot>
           </table>

@@ -4,6 +4,7 @@ import { useState } from 'react';
 import { Clock, Calendar, Tag, MessageSquare, Send, Check, Loader2, ChevronUp, ChevronDown } from 'lucide-react';
 import { createClient } from '@/lib/supabase/client';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
+import KeepTogether from '@/components/KeepTogether';
 import type { InlineCta } from '@/lib/blog-inline-cta';
 import { quickAnswerFor } from '@/lib/blog/campus-quick-answer';
 
@@ -94,7 +95,6 @@ export default function CampusBlogContent({
   commentsVia,
   commentFormOpen = true,
 }: Props) {
-  const supabase = createClient();
   const [comments] = useState<CommentItem[]>(initialComments);
   const [commentsOpen, setCommentsOpen] = useState(true);
   const [authorName, setAuthorName] = useState('');
@@ -140,7 +140,8 @@ export default function CampusBlogContent({
         return;
       }
     } else {
-      await supabase.from('blog_comments').insert({
+      // Only this path needs the site's own database, so the page itself never waits for it.
+      await createClient().from('blog_comments').insert({
         blog_id: post.id,
         author_name: authorName.trim(),
         author_email: authorEmail.trim(),
@@ -157,44 +158,53 @@ export default function CampusBlogContent({
   }
 
   return (
-    <div className="min-h-screen bg-[#FBFBEE]">
-      <main className="max-w-5xl mx-auto px-4 sm:px-6 py-10 lg:py-14">
+    <div className="min-h-screen bg-white">
+      <main>
+        {/* Title, writer and date on the pale green band */}
+        <div className="border-b border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6">
+        <div className="mx-auto max-w-[800px] py-9 sm:py-12 lg:py-14">
 
         {/* Category badge */}
         {post.category && (
-          <span className="inline-block text-xs font-semibold text-[#0b6d41] bg-green-50 border border-[#d4f1e4] px-3 py-1 rounded-full mb-5">
+          <span className="mb-4 inline-block rounded-full border border-[#bfd9ca] bg-white px-3 py-1 text-[13px] font-semibold text-[#0b6d41]">
             {post.category}
           </span>
         )}
 
         {/* Title */}
-        <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 leading-tight mb-6">
-          {post.title}
+        <h1 className="text-[clamp(26px,7.2vw,34px)] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] text-balance lg:text-[42px] lg:leading-[1.16]">
+          <KeepTogether text={post.title} />
         </h1>
 
         {/* Meta row */}
-        <div className="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-gray-500 mb-8 pb-8 border-b border-gray-200">
+        <div className="mt-5 flex flex-wrap items-center gap-x-5 gap-y-2 text-sm text-[#46564d]">
           <div className="flex items-center gap-2">
-            <div className="w-8 h-8 rounded-full bg-[#d1e8da] flex items-center justify-center flex-shrink-0">
-              <span className="text-[11px] font-bold text-[#0b6d41]">
+            <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-full bg-[#d4e9dd]">
+              <span className="text-xs font-bold text-[#0b6d41]">
                 {getInitials(post.author_name)}
               </span>
             </div>
-            <span className="font-medium text-gray-700">{post.author_name ?? 'JKKN Team'}</span>
+            <span className="font-semibold text-[#032816]">{post.author_name ?? 'JKKN Team'}</span>
           </div>
           <div className="flex items-center gap-1.5">
-            <Calendar className="w-3.5 h-3.5" />
+            <Calendar className="h-4 w-4 text-[#0b6d41]" aria-hidden="true" />
             <span>{date}</span>
           </div>
           <div className="flex items-center gap-1.5">
-            <Clock className="w-3.5 h-3.5" />
+            <Clock className="h-4 w-4 text-[#0b6d41]" aria-hidden="true" />
             <span>{readMins} min read</span>
           </div>
         </div>
 
+        </div>
+        </div>
+
+        <div className="px-4 sm:px-6">
+        <div className="mx-auto max-w-[800px] pb-12 pt-8 sm:pb-16 sm:pt-10">
+
         {/* Cover image */}
         {post.cover_image_url && (
-          <div className="mb-10 rounded-2xl overflow-hidden shadow-sm w-[600px] h-[420px] max-w-full mx-auto">
+          <div className="mb-8 aspect-[16/9] w-full overflow-hidden rounded-[14px] bg-[#e4f3ea] sm:mb-10">
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={post.cover_image_url}
@@ -206,14 +216,14 @@ export default function CampusBlogContent({
 
         {/* Excerpt / Quick Answer */}
         {post.excerpt && (
-          <div className="bg-white border-l-4 border-[#0b6d41] rounded-r-xl p-5 mb-10 shadow-sm">
-            <p className="text-[#0b6d41] text-xs font-bold uppercase tracking-wider mb-2">Quick Answer</p>
+          <div className="mb-8 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:mb-10 sm:p-6">
+            <p className="mb-2 text-[13px] font-bold uppercase leading-[1.4] tracking-[0.08em] text-[#0b6d41]">Quick Answer</p>
             {quickAnswer && (
-              <h2 className="text-[#032816] text-base font-semibold mb-2">{quickAnswer.question}</h2>
+              <h2 className="mb-2 text-[17px] font-semibold leading-snug text-[#032816] sm:text-lg">{quickAnswer.question}</h2>
             )}
-            <p className="text-gray-700 text-sm leading-relaxed">{post.excerpt}</p>
+            <p className="text-base leading-[1.65] text-[#46564d]">{post.excerpt}</p>
             {quickAnswer && (
-              <p className="text-gray-500 text-xs italic mt-2">Also asked: {quickAnswer.voiceTanglish}</p>
+              <p className="mt-2 text-sm italic text-[#5f6b66]">Also asked: {quickAnswer.voiceTanglish}</p>
             )}
           </div>
         )}
@@ -224,19 +234,19 @@ export default function CampusBlogContent({
         {processedContent && inlineCta?.before && inlineCta.after ? (
           <>
             <div
-              className="blog-content [&_table]:block [&_table]:overflow-x-auto"
+              className="blog-content"
               dangerouslySetInnerHTML={{ __html: inlineCta.before }}
             />
             <BlogEnquiryBox sourcePage={inlineCta.sourcePage} variant={inlineCta.variant} programmeKey={inlineCta.programmeKey} />
             <div
-              className="blog-content mb-12 [&_table]:block [&_table]:overflow-x-auto"
+              className="blog-content mb-12"
               dangerouslySetInnerHTML={{ __html: inlineCta.after }}
             />
           </>
         ) : (
           processedContent && (
             <div
-              className="blog-content mb-12 [&_table]:block [&_table]:overflow-x-auto"
+              className="blog-content mb-12"
               dangerouslySetInnerHTML={{ __html: processedContent }}
             />
           )
@@ -247,10 +257,10 @@ export default function CampusBlogContent({
 
         {/* Tags */}
         {tags.length > 0 && (
-          <div className="flex flex-wrap items-center gap-2 mb-12 pt-6 border-t border-gray-200">
-            <Tag className="w-4 h-4 text-gray-400 flex-shrink-0" />
+          <div className="mb-12 flex flex-wrap items-center gap-2 border-t border-[#d9e4dc] pt-6">
+            <Tag className="h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
             {tags.map((tag) => (
-              <span key={tag} className="text-xs bg-gray-100 text-gray-600 px-3 py-1 rounded-full">
+              <span key={tag} className="rounded-full border border-[#d9e4dc] bg-[#f3f9f5] px-3 py-1 text-[13px] text-[#46564d]">
                 {tag}
               </span>
             ))}
@@ -263,18 +273,19 @@ export default function CampusBlogContent({
           <button
             type="button"
             onClick={() => setCommentsOpen((o) => !o)}
-            className="w-full bg-white rounded-2xl border border-gray-200 shadow-sm px-5 py-4 flex items-center gap-3 hover:bg-gray-50 transition mb-3"
+            aria-expanded={commentsOpen}
+            className="mb-3 flex w-full items-center gap-3 rounded-[14px] border border-[#d9e4dc] bg-white px-4 py-3.5 transition-colors hover:border-[#0b6d41] sm:px-5"
           >
-            <div className="w-10 h-10 rounded-full bg-[#d4f1e4] flex items-center justify-center flex-shrink-0">
-              <MessageSquare className="w-5 h-5 text-[#0b6d41]" />
+            <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <MessageSquare className="h-5 w-5 text-[#0b6d41]" aria-hidden="true" />
             </div>
-            <span className="font-bold text-[#032816] text-base flex-1 text-left">Comments</span>
-            <span className="text-xs font-bold bg-[#d4f1e4] text-[#0b6d41] px-2.5 py-1 rounded-full mr-1">
+            <span className="flex-1 text-left text-lg font-semibold text-[#032816]">Comments</span>
+            <span className="mr-1 rounded-full bg-[#e4f3ea] px-2.5 py-1 text-[13px] font-bold text-[#0b6d41]">
               {comments.length}
             </span>
             {commentsOpen
-              ? <ChevronUp className="w-4 h-4 text-gray-400 flex-shrink-0" />
-              : <ChevronDown className="w-4 h-4 text-gray-400 flex-shrink-0" />
+              ? <ChevronUp className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
+              : <ChevronDown className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
             }
           </button>
 
@@ -282,24 +293,24 @@ export default function CampusBlogContent({
           {commentsOpen && (
             <>
               {comments.length === 0 ? (
-                <div className="bg-white rounded-2xl border border-gray-200 shadow-sm px-6 py-8 text-center mb-3">
-                  <p className="text-[#0b6d41] text-sm">No comments yet. Be the first to share your thoughts!</p>
+                <div className="mb-3 rounded-[14px] bg-[#f3f9f5] px-5 py-6">
+                  <p className="text-[15px] text-[#46564d]">No comments yet. Be the first to share your thoughts!</p>
                 </div>
               ) : (
                 <div className="space-y-3 mb-3">
                   {comments.map((c) => (
-                    <div key={c.id} className="bg-white rounded-2xl border border-gray-200 shadow-sm px-5 py-4 flex gap-3">
-                      <div className="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center flex-shrink-0">
-                        <span className="text-xs font-bold text-gray-500">
+                    <div key={c.id} className="flex gap-3 rounded-[14px] border border-[#d9e4dc] bg-white px-4 py-4 sm:px-5">
+                      <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#d4e9dd]">
+                        <span className="text-xs font-bold text-[#0b6d41]">
                           {c.author_name.slice(0, 2).toUpperCase()}
                         </span>
                       </div>
                       <div className="flex-1 min-w-0">
                         <div className="flex items-center gap-2 mb-1">
-                          <span className="text-sm font-semibold text-gray-800">{c.author_name}</span>
-                          <span className="text-xs text-gray-400">{formatDate(c.created_at)}</span>
+                          <span className="text-sm font-semibold text-[#032816]">{c.author_name}</span>
+                          <span className="text-[13px] text-[#5f6b66]">{formatDate(c.created_at)}</span>
                         </div>
-                        <p className="text-sm text-gray-700 leading-relaxed">{c.content}</p>
+                        <p className="text-[15px] leading-relaxed text-[#46564d]">{c.content}</p>
                       </div>
                     </div>
                   ))}
@@ -311,28 +322,27 @@ export default function CampusBlogContent({
 
         {/* ── Leave a Comment ───────────────────────────────────────────── */}
         {!commentFormOpen ? null : submitted ? (
-          <div className="flex items-center gap-3 bg-green-50 border border-[#d4f1e4] rounded-2xl px-5 py-4 text-sm text-[#0b6d41] font-medium mb-14">
-            <Check className="w-4 h-4 flex-shrink-0" />
+          <div role="status" className="flex items-center gap-3 rounded-[14px] border border-[#bfd9ca] bg-[#e4f3ea] px-5 py-4 text-[15px] font-medium text-[#0b6d41]">
+            <Check className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
             Your comment is awaiting moderation. Thank you!
           </div>
         ) : (
-          <div className="bg-white rounded-2xl border border-gray-200 shadow-sm overflow-hidden mb-14">
-            {/* Card header with gradient */}
-            <div className="bg-gradient-to-r from-green-50 via-[#f0f7f2] to-white px-6 py-5 flex items-center gap-4">
-              <div className="w-10 h-10 rounded-full bg-[#d4f1e4] flex items-center justify-center flex-shrink-0">
-                <MessageSquare className="w-5 h-5 text-[#0b6d41]" />
+          <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#f3f9f5] px-4 py-4 sm:gap-4 sm:px-6">
+              <div className="flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <MessageSquare className="h-5 w-5 text-[#0b6d41]" aria-hidden="true" />
               </div>
               <div>
-                <h3 className="text-xl font-bold text-[#032816]">Leave a Comment</h3>
-                <p className="text-sm text-[#0b6d41]">Share your thoughts on this post</p>
+                <h3 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Leave a Comment</h3>
+                <p className="text-sm text-[#46564d]">Share your thoughts on this post</p>
               </div>
             </div>
 
             {/* Form */}
-            <form onSubmit={handleCommentSubmit} className="px-6 py-6 bg-gray-50 space-y-5">
+            <form onSubmit={handleCommentSubmit} className="space-y-5 px-4 py-5 sm:px-6 sm:py-6">
               <div>
-                <label className="block text-sm font-semibold text-[#032816] mb-1.5">
-                  Name <span className="text-red-400">*</span>
+                <label className="mb-1.5 block text-[15px] font-semibold text-[#032816]">
+                  Name <span className="text-red-700">*</span>
                 </label>
                 <input
                   type="text"
@@ -340,13 +350,13 @@ export default function CampusBlogContent({
                   onChange={(e) => setAuthorName(e.target.value)}
                   placeholder="Your name"
                   required
-                  className="w-full px-4 py-3 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0b6d41]/20 focus:border-[#0b6d41] bg-white"
+                  className="w-full rounded-[10px] border border-[#9db3a6] bg-white px-4 py-3 text-base text-[#032816] placeholder:text-[#5f6b66] focus:border-[#0b6d41] focus:outline-none focus:ring-2 focus:ring-[#0b6d41]/25"
                 />
               </div>
 
               <div>
-                <label className="block text-sm font-semibold text-[#032816] mb-1.5">
-                  Email <span className="text-red-400">*</span>
+                <label className="mb-1.5 block text-[15px] font-semibold text-[#032816]">
+                  Email <span className="text-red-700">*</span>
                 </label>
                 <input
                   type="email"
@@ -354,14 +364,14 @@ export default function CampusBlogContent({
                   onChange={(e) => setAuthorEmail(e.target.value)}
                   placeholder="your.email@example.com"
                   required
-                  className="w-full px-4 py-3 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0b6d41]/20 focus:border-[#0b6d41] bg-white"
+                  className="w-full rounded-[10px] border border-[#9db3a6] bg-white px-4 py-3 text-base text-[#032816] placeholder:text-[#5f6b66] focus:border-[#0b6d41] focus:outline-none focus:ring-2 focus:ring-[#0b6d41]/25"
                 />
-                <p className="text-xs text-[#0b6d41] mt-1.5">Your email will not be published.</p>
+                <p className="mt-1.5 text-[13px] text-[#5f6b66]">Your email will not be published.</p>
               </div>
 
               <div>
-                <label className="block text-sm font-semibold text-[#032816] mb-1.5">
-                  Comment <span className="text-red-400">*</span>
+                <label className="mb-1.5 block text-[15px] font-semibold text-[#032816]">
+                  Comment <span className="text-red-700">*</span>
                 </label>
                 <textarea
                   value={commentText}
@@ -369,7 +379,7 @@ export default function CampusBlogContent({
                   placeholder="Write your comment here..."
                   rows={5}
                   required
-                  className="w-full px-4 py-3 text-sm border border-gray-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-[#0b6d41]/20 focus:border-[#0b6d41] bg-white resize-y"
+                  className="w-full resize-y rounded-[10px] border border-[#9db3a6] bg-white px-4 py-3 text-base text-[#032816] placeholder:text-[#5f6b66] focus:border-[#0b6d41] focus:outline-none focus:ring-2 focus:ring-[#0b6d41]/25"
                 />
               </div>
 
@@ -377,49 +387,51 @@ export default function CampusBlogContent({
                 <button
                   type="submit"
                   disabled={submitting}
-                  className="flex items-center gap-2 bg-[#0b6d41] hover:bg-[#085032] text-white text-sm font-bold px-6 py-3 rounded-xl transition disabled:opacity-50"
+                  className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#e4f3ea] disabled:opacity-50"
                 >
                   {submitting ? <Loader2 className="w-4 h-4 animate-spin" /> : <Send className="w-4 h-4" />}
                   Post Comment
                 </button>
                 {commentError && (
-                  <p role="alert" className="text-xs text-red-600 mt-2.5">{commentError}</p>
+                  <p role="alert" className="mt-2.5 text-sm text-red-700">{commentError}</p>
                 )}
-                <p className="text-xs text-[#0b6d41] mt-2.5">All comments are moderated and will appear after approval.</p>
+                <p className="mt-2.5 text-[13px] text-[#5f6b66]">All comments are moderated and will appear after approval.</p>
               </div>
             </form>
           </div>
         )}
 
+        </div>
+        </div>
+
         {/* ── Related Posts ─────────────────────────────────────────────── */}
         {relatedPosts.length > 0 && (
-          <div>
-            <h2 className="text-xl font-bold text-[#032816] mb-5 pl-4 border-l-4 border-[#0b6d41]">
+          <div className="border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6">
+          <div className="mx-auto max-w-7xl py-12 sm:py-16">
+            <h2 className="mb-6 text-[26px] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:mb-8 sm:text-[32px]">
               Related Posts
             </h2>
-            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">
               {relatedPosts.map((rp) => (
                 <a
                   key={rp.id}
                   href={`/blog/campus/${rp.slug}`}
-                  className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-md transition-shadow"
+                  className="flex flex-col overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white transition-colors hover:border-[#0b6d41]"
                 >
-                  {rp.cover_image_url ? (
+                  {rp.cover_image_url && (
                     // eslint-disable-next-line @next/next/no-img-element
                     <img
                       src={rp.cover_image_url}
                       alt={rp.title}
-                      className="w-full h-44 object-cover"
+                      className="h-44 w-full object-cover"
                     />
-                  ) : (
-                    <div className="w-full h-44 bg-gradient-to-br from-[#d4f1e4] via-[#0f8f56] to-[#085032]" />
                   )}
-                  <div className="p-4">
+                  <div className="flex flex-1 flex-col p-5">
                     {rp.category && (
-                      <span className="text-xs font-semibold text-[#0b6d41] mb-1.5 block">{rp.category}</span>
+                      <span className="mb-2 block text-[13px] font-semibold text-[#0b6d41]">{rp.category}</span>
                     )}
-                    <p className="text-sm font-bold text-gray-800 leading-snug line-clamp-2">{rp.title}</p>
-                    <span className="text-xs text-gray-400 mt-2 block">
+                    <p className="text-[17px] font-semibold leading-snug text-[#032816] line-clamp-3">{rp.title}</p>
+                    <span className="mt-auto block pt-3 text-sm text-[#5f6b66]">
                       {formatDate(rp.published_at ?? rp.created_at)}
                     </span>
                   </div>
@@ -427,32 +439,59 @@ export default function CampusBlogContent({
               ))}
             </div>
           </div>
+          </div>
         )}
       </main>
 
       <style>{`
-        .blog-content h1 { font-size: 1.75rem; font-weight: 700; margin: 1.5rem 0 0.75rem; color: #111827; line-height: 1.3; }
-        .blog-content h2 { font-size: 1.4rem; font-weight: 700; margin: 1.75rem 0 0.6rem; color: #1f2937; line-height: 1.35; }
-        .blog-content h3 { font-size: 1.15rem; font-weight: 600; margin: 1.25rem 0 0.5rem; color: #374151; }
-        .blog-content p { margin: 0.75rem 0; line-height: 1.8; color: #374151; font-size: 1rem; }
-        .blog-content ul { list-style-type: disc; padding-left: 1.6rem; margin: 0.75rem 0; }
-        .blog-content ol { list-style-type: decimal; padding-left: 1.6rem; margin: 0.75rem 0; }
-        .blog-content li { margin: 0.35rem 0; line-height: 1.75; color: #374151; }
-        .blog-content blockquote { border-left: 3px solid #0b6d41; padding: 0.5rem 0 0.5rem 1rem; color: #6b7280; margin: 1.25rem 0; font-style: italic; background: #f9fafb; border-radius: 0 8px 8px 0; }
-        .blog-content code { background: #f3f4f6; border-radius: 4px; padding: 0.1em 0.4em; font-size: 0.875em; font-family: monospace; color: #1f2937; }
-        .blog-content pre { background: #1f2937; color: #f9fafb; border-radius: 10px; padding: 1.25rem; overflow-x: auto; margin: 1.25rem 0; }
+        .blog-content { color: #46564d; font-size: 1rem; line-height: 1.75; overflow-wrap: break-word; }
+        .blog-content > :first-child { margin-top: 0; }
+        .blog-content h1 { font-size: 1.625rem; font-weight: 600; margin: 2.5rem 0 0.75rem; color: #032816; line-height: 1.25; letter-spacing: -0.014em; text-wrap: balance; }
+        .blog-content h2 { font-size: 1.5rem; font-weight: 600; margin: 2.5rem 0 0.75rem; color: #032816; line-height: 1.28; letter-spacing: -0.014em; text-wrap: balance; }
+        .blog-content h3 { font-size: 1.1875rem; font-weight: 600; margin: 1.75rem 0 0.5rem; color: #032816; line-height: 1.4; }
+        .blog-content p { margin: 0.875rem 0; font-size: inherit; line-height: inherit; }
+        .blog-content ul { list-style-type: disc; padding-left: 1.375rem; margin: 0.875rem 0; }
+        .blog-content ol { list-style-type: decimal; padding-left: 1.375rem; margin: 0.875rem 0; }
+        .blog-content li { margin: 0.5rem 0; line-height: 1.7; }
+        .blog-content li::marker { color: #0b6d41; font-weight: 600; }
+        .blog-content li > p { margin: 0; }
+        .blog-content li > p + p { margin-top: 0.375rem; }
+        .blog-content blockquote { padding: 1rem 1.25rem; color: #46564d; margin: 1.5rem 0; font-style: italic; background: #f3f9f5; border: 1px solid #d9e4dc; border-radius: 14px; }
+        .blog-content blockquote > :first-child { margin-top: 0; }
+        .blog-content blockquote > :last-child { margin-bottom: 0; }
+        .blog-content code { background: #f3f9f5; border-radius: 4px; padding: 0.1em 0.4em; font-size: 0.9em; font-family: monospace; color: #032816; }
+        .blog-content pre { background: #032816; color: #f3f9f5; border-radius: 14px; padding: 1.25rem; overflow-x: auto; margin: 1.5rem 0; }
         .blog-content pre code { background: none; color: inherit; padding: 0; }
-        .blog-content hr { border: none; border-top: 1px solid #e5e7eb; margin: 2rem 0; }
-        .blog-content mark { background: #fef08a; border-radius: 2px; padding: 0 2px; }
-        .blog-content a { color: #0b6d41; text-decoration: underline; }
-        .blog-content a:hover { color: #085032; }
-        .blog-content img { max-width: 100%; height: auto; border-radius: 0.75rem; margin: 1.25rem 0; }
-        .blog-content strong { font-weight: 700; color: #111827; }
+        .blog-content hr { border: none; border-top: 1px solid #d9e4dc; margin: 2.25rem 0; }
+        .blog-content mark { background: #fff0a8; border-radius: 2px; padding: 0 2px; }
+        .blog-content a { color: #0b6d41; font-weight: 500; text-decoration: underline; text-underline-offset: 3px; }
+        .blog-content a:hover { color: #032816; }
+        .blog-content img { max-width: 100%; height: auto; border-radius: 14px; margin: 1.5rem 0; }
+        .blog-content strong { font-weight: 600; color: #032816; }
+        .blog-content a strong { color: inherit; }
         .blog-content em { font-style: italic; }
-        .blog-content table { width: 100%; border-collapse: collapse; margin: 1.25rem 0; font-size: 0.9rem; }
-        .blog-content th { background: #f3f4f6; text-align: left; padding: 0.6rem 0.9rem; font-weight: 600; border: 1px solid #e5e7eb; color: #374151; }
-        .blog-content td { padding: 0.6rem 0.9rem; border: 1px solid #e5e7eb; color: #374151; }
-        .blog-content tr:nth-child(even) td { background: #f9fafb; }
+        /* Tables: one rounded box each. Under 640px a wide one becomes cards (.phone-cards in globals.css). */
+        .blog-table { margin: 1.5rem 0; overflow-x: auto; background: #fff; border: 1px solid #d9e4dc; border-radius: 14px; }
+        .blog-table table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; line-height: 1.55; }
+        .blog-table th, .blog-table td { padding: 0.75rem 1rem; text-align: left; vertical-align: top; }
+        .blog-table thead th { background: #e4f3ea; font-size: 0.875rem; font-weight: 600; color: #032816; vertical-align: bottom; }
+        .blog-table tbody tr { border-top: 1px solid #d9e4dc; }
+        .blog-table tbody tr > :first-child { font-weight: 600; color: #032816; }
+        .blog-table p { margin: 0; font-size: inherit; line-height: inherit; }
+        .blog-table p + p { margin-top: 0.25rem; }
+        @media (max-width: 639.98px) {
+          .blog-table .phone-table { font-size: 0.875rem; }
+          .blog-table .phone-table > * > tr > * { padding: 0.625rem 0.75rem; }
+          .blog-table .phone-table > thead > tr > * { font-size: 0.8125rem; line-height: 1.4; }
+          .blog-table .phone-cards > tbody > tr:first-child { border-top: 0; }
+        }
+        @media (min-width: 1024px) {
+          .blog-content { font-size: 1.0625rem; }
+          .blog-content h1, .blog-content h2 { font-size: 1.875rem; margin-top: 3rem; }
+          .blog-content h3 { font-size: 1.3125rem; margin-top: 2rem; }
+          /* Six columns or more: wider than the text, so that nothing scrolls sideways. */
+          .blog-table-wide { width: min(100vw - 96px, 1120px); margin-left: 50%; transform: translateX(-50%); }
+        }
       `}</style>
     </div>
   );

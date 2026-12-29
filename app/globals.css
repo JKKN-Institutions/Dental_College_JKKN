@@ -380,7 +380,9 @@
 @media (max-width: 639.98px) {
   .phone-cards,
   .phone-cards > tbody,
-  .phone-cards > tbody > tr {
+  .phone-cards > tbody > tr,
+  .phone-split > tfoot,
+  .phone-split > tfoot > tr {
     display: block;
     width: 100%;
     min-width: 0;
@@ -407,6 +409,19 @@
     padding: 0 0 4px;
     font-size: 16px;
   }
+  /* A numbered list ("#", "S.No"): the number stands before the name, on the title line. */
+  .phone-cards > tbody > tr > .phone-num {
+    float: left;
+    min-width: 28px;
+    padding: 0 8px 0 0;
+    color: #0b6d41;
+  }
+  .phone-cards > tbody > tr > .phone-title {
+    padding: 0 0 4px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #032816;
+  }
   .phone-cards > tbody > tr > [data-label]::before {
     content: attr(data-label);
     float: left;
@@ -418,6 +433,29 @@
     line-height: 1.55;
     color: #5f6b66;
   }
+  /* Tables whose lines sit on the cells: on a card the line belongs between two cards, not inside one. */
+  .phone-split > * > tr > * {
+    border: 0;
+  }
+  /* The total row of such a table is a card as well. */
+  .phone-split > tfoot > tr {
+    padding: 14px 16px;
+  }
+  .phone-split > tfoot > tr > * {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 4px 0;
+  }
+  .phone-split > tfoot > tr > [data-label]::before {
+    content: attr(data-label);
+    font-weight: 400;
+    color: #46564d;
+  }
+  .phone-split > tbody > tr + tr,
+  .phone-split > tfoot > tr {
+    border-top: 1px solid #d9e4dc;
+  }
   /* A long text gets the full width, with its label on the line above. */
   .phone-cards > tbody > tr > .phone-wide {
     padding-left: 0;
@@ -427,6 +465,25 @@
     float: none;
     width: auto;
     margin-left: 0;
+  }
+  /* Short values (marks, seats, money): the name on the left, the value at the right edge. */
+  .phone-cards > tbody > tr > .phone-line {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding-left: 0;
+    font-weight: 600;
+    text-align: right;
+    color: #032816;
+  }
+  .phone-cards > tbody > tr > .phone-line::before {
+    float: none;
+    width: auto;
+    margin-left: 0;
+    font-size: 13.5px;
+    font-weight: 400;
+    text-align: left;
+    color: #46564d;
   }
   /* "-" in a total row says nothing on a card. */
   .phone-cards > tbody > tr > .phone-skip {
@@ -440,6 +497,92 @@
     color: #0b6d41;
   }
 }
+/* College lists (BDS and MDS seats in Tamil Nadu, up to 13 columns). On a phone a college is one compact
+   card: name and seats on top, place and type below, then the specialities it runs with their seats. */
+@media (max-width: 767.98px) {
+  .seat-cards,
+  .seat-cards > tbody,
+  .seat-cards > tfoot,
+  .seat-cards > * > tr {
+    display: block;
+    width: 100%;
+  }
+  .seat-cards > thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .seat-cards > * > tr {
+    position: relative;
+    padding: 14px 92px 14px 16px;
+  }
+  .seat-cards > * > tr > * {
+    display: inline;
+    padding: 0;
+    border: 0;
+    font-size: 14px;
+    line-height: 1.6;
+    white-space: nowrap;
+  }
+  .seat-cards > tbody > tr + tr {
+    border-top: 1px solid #d9e4dc;
+  }
+  .seat-cards > tfoot > tr {
+    border-top: 2px solid #0b6d41;
+  }
+  .seat-cards > * > tr > th {
+    display: block;
+    padding-bottom: 3px;
+    font-size: 16px;
+    line-height: 1.4;
+    white-space: normal;
+  }
+  .seat-cards > * > tr > td:not(:empty) + td:not(.seat-total, .seat-count)::before {
+    content: " \00b7  ";
+    white-space: normal;
+  }
+  .seat-cards > * > tr > .seat-count {
+    display: inline-block;
+    margin: 4px 14px 0 0;
+    font-weight: 600;
+    color: #032816;
+  }
+  .seat-cards > * > tr > .seat-count::before {
+    content: attr(data-label) " ";
+    font-weight: 400;
+    color: #46564d;
+  }
+  .seat-cards > * > tr:has(.seat-count) {
+    padding-right: 16px;
+  }
+  .seat-cards > * > tr:has(.seat-count) > th {
+    padding-right: 64px;
+  }
+  .seat-cards > * > tr:has(.seat-count) > td:nth-of-type(2)::after {
+    content: "\a";
+    white-space: pre;
+  }
+  .seat-cards > tbody > tr > .seat-none {
+    display: none;
+  }
+  .seat-cards > * > tr > .seat-total {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-size: 20px;
+    line-height: 1.3;
+  }
+  .seat-cards > * > tr > .seat-total::after {
+    content: attr(data-label);
+    display: block;
+    font-size: 12px;
+    font-weight: 500;
+    color: #5f6b66;
+  }
+}
 /* Phones held sideways: an ordinary table again, with tighter cells so the last column fits. */
 @media (min-width: 640px) and (max-width: 767.98px) {
   .phone-cards > thead > tr > *,
@@ -450,10 +593,10 @@
 }
 /* The narrowest phones: a smaller label column leaves room for the amount. */
 @media (max-width: 359.98px) {
-  .phone-cards > tbody > tr > :not(:first-child, .phone-wide) {
+  .phone-cards > tbody > tr > :not(:first-child, .phone-wide, .phone-line, .phone-title) {
     padding-left: 104px;
   }
-  .phone-cards > tbody > tr > [data-label]:not(.phone-wide)::before {
+  .phone-cards > tbody > tr > [data-label]:not(.phone-wide, .phone-line)::before {
     width: 96px;
     margin-left: -104px;
   }

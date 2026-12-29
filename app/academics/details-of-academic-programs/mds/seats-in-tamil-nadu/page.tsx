@@ -56,13 +56,13 @@ export default function MdsSeatsInTamilNadu() {
       topEnquiry
     >
       <div className="mt-10">
-        <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-4">
+        <h2 className="mb-4 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">
           How the 435 seats split across the nine specialities
         </h2>
-        <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm bg-white">
-          <table className="min-w-full text-sm">
+        <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+          <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
             <thead>
-              <tr className="bg-[#0b6d41] text-white text-left">
+              <tr className="bg-[#e4f3ea] text-left text-[#032816]">
                 <th scope="col" className="px-4 py-3 font-semibold">
                   Speciality
                 </th>
@@ -76,14 +76,14 @@ export default function MdsSeatsInTamilNadu() {
             </thead>
             <tbody>
               {top.map((s) => (
-                <tr key={s.key} className="odd:bg-white even:bg-gray-50">
-                  <th scope="row" className="px-4 py-2.5 text-left font-medium text-gray-900">
+                <tr key={s.key} className="bg-white hover:bg-[#f3f9f5]">
+                  <th scope="row" className="px-4 py-3 text-left font-semibold text-[#032816]">
                     {s.label}
                   </th>
-                  <td className="px-4 py-2.5 text-right tabular-nums font-semibold text-[#0b6d41]">
+                  <td className="px-4 py-3 text-right tabular-nums font-semibold text-[#0b6d41]">
                     {s.seats}
                   </td>
-                  <td className="px-4 py-2.5 text-right tabular-nums text-gray-600">
+                  <td className="px-4 py-3 text-right tabular-nums text-[#46564d]">
                     {((s.seats / TN_MDS_TOTALS.seats) * 100).toFixed(1)}%
                   </td>
                 </tr>
@@ -93,20 +93,20 @@ export default function MdsSeatsInTamilNadu() {
         </div>
       </div>
 
-      <div id="seat-matrix-2026-27" className="mt-10 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
-        <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
+      <div id="seat-matrix-2026-27" className="mt-10 scroll-mt-24 rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
+        <h2 className="mb-3 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">
           MDS seat matrix 2026-27 &mdash; what has been published
         </h2>
-        <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-3">
+        <p className="answer-capsule mb-3 max-w-4xl text-base text-[#46564d] leading-[1.65]">
           {MDS_2026_27_MATRIX_ANSWER}
         </p>
-        <ul className="list-disc pl-5 space-y-2 text-sm sm:text-base text-gray-700">
+        <ul className="list-disc space-y-1 pl-5 text-base text-[#46564d] marker:text-[#0b6d41]">
           <li>
             <a
               href={TN_MDS_MATRIX_STATUS.universityPage}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline hover:no-underline"
+              className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline underline-offset-[3px] hover:no-underline"
             >
               The Tamil Nadu Dr. M.G.R. Medical University &mdash; seat matrices (affiliated institutions)
             </a>
@@ -116,7 +116,7 @@ export default function MdsSeatsInTamilNadu() {
               href={TN_MDS_MATRIX_STATUS.firstVacancyList2026.url}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline hover:no-underline"
+              className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline underline-offset-[3px] hover:no-underline"
             >
               Selection Committee &mdash; {TN_MDS_MATRIX_STATUS.firstVacancyList2026.title} (PDF)
             </a>
@@ -126,13 +126,13 @@ export default function MdsSeatsInTamilNadu() {
               href={TN_MDS_MATRIX_STATUS.counsellingSite}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline hover:no-underline"
+              className="inline-flex min-h-[44px] items-center text-[#0b6d41] underline underline-offset-[3px] hover:no-underline"
             >
               Selection Committee website &mdash; later rounds&rsquo; vacancy lists
             </a>
           </li>
         </ul>
-        <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+        <p className="mt-3 text-sm text-[#5f6b66] leading-relaxed">
           Checked on {TN_MDS_MATRIX_STATUS.checkedOn}. The table on this page stays the university&rsquo;s{' '}
           {TN_MDS_MATRIX_STATUS.latestPublishedYear} sanctioned intake until a newer matrix is published.
         </p>
