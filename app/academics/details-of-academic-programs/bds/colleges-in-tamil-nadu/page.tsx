@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import Header from '@/components/Header';
@@ -7,9 +8,8 @@ import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import StructuredData from '@/components/StructuredData';
 import Breadcrumb from '@/components/Breadcrumb';
-import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
 import BlogEnquiryBox from '@/components/lead/BlogEnquiryBox';
-import ListEnquiryLine from '@/components/lead/ListEnquiryLine';
+import EnquiryButton from '@/components/lead/EnquiryButton';
 import { DEFAULT_PROGRAMME_BY_PAGE } from '@/lib/dental-programmes';
 import { generateFAQSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
 import {
@@ -41,14 +41,78 @@ import { TN_BDS_CUTOFF_2026_SOURCE, TN_BDS_GOVT_ROUND1_2026 } from '@/data/tnBds
  */
 
 type SortKey = 'intake' | 'name';
+type FilterKey = 'all' | 'Government' | 'Self-financing' | 'minority' | 'namakkal';
+
+// The colleges of Namakkal district in this list: JKKN (Komarapalayam), K.S.R. (Tiruchengode) and
+// Vivekanandha (Elayampalayam, Tiruchengode). Named by district, not "near Erode": the Erode college of
+// the PDF is left out of this list on purpose (see the note in data/tnBdsSeatMatrix.ts).
+const NAMAKKAL_CODES = [JKKN_BDS_CODE, '196', '265'];
+
+const FILTERS: [FilterKey, string][] = [
+  ['all', `All ${TN_BDS_TOTALS.colleges}`],
+  ['Government', 'Government'],
+  ['Self-financing', 'Private'],
+  ['minority', 'Minority'],
+  ['namakkal', 'Namakkal district'],
+];
+const PICKS: [FilterKey, string, number][] = [
+  ['all', 'All colleges in this list', TN_BDS_TOTALS.colleges],
+  ['Government', 'Government colleges', TN_BDS_TOTALS.governmentColleges],
+  ['Self-financing', 'Private colleges', TN_BDS_TOTALS.selfFinancingColleges],
+  ['namakkal', 'Colleges in Namakkal district', NAMAKKAL_CODES.length],
+];
+
+// Look of the page (2026-12-29): the homepage "Clean White" style - ink headings, green accents, white
+// and pale-mint sections in turn.
+const WHITE = 'bg-white px-4 py-10 sm:px-6 sm:py-14 lg:py-16';
+const MINT = 'bg-[#f3f9f5] px-4 py-9 sm:px-6 sm:py-12';
+const H2 =
+  'text-balance text-[26px] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:text-[32px] lg:text-[36px]';
+const TEXT = 'text-[15px] leading-[1.6] text-[#46564d] sm:text-base sm:leading-[1.65]';
+const SMALL = 'text-[13px] leading-relaxed text-[#46564d] sm:text-sm';
+const NOTE = `mt-3 ${SMALL}`;
+const LINK = 'text-[#0b6d41] underline underline-offset-[3px] hover:no-underline';
+const TWO = 'mx-auto grid max-w-7xl gap-x-16 gap-y-6 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] lg:items-start';
+const CARD =
+  'rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 max-sm:grid max-sm:grid-cols-[44px_minmax(0,1fr)] sm:p-6';
+const CARD_NUMBER = 'text-[28px] font-semibold leading-none max-sm:row-span-2 sm:text-[34px] tracking-[-0.018em] text-[#0b6d41]';
+const CARD_TITLE = 'text-base sm:mt-3 sm:text-[17px] font-semibold leading-snug text-[#032816]';
+const CARD_TEXT = 'mt-1 text-sm leading-[1.55] text-[#46564d] sm:mt-2 sm:text-[15px] sm:leading-[1.6]';
+const LINK_CARD =
+  'block rounded-[14px] border border-[#d9e4dc] bg-white transition-colors hover:border-[#0b6d41] max-sm:p-4 sm:p-6';
+const YELLOW_BUTTON =
+  'inline-flex min-h-[50px] items-center justify-center rounded-[10px] bg-[#ffde59] px-3 py-3 text-center font-bold sm:px-6 text-[#032816] transition-colors duration-300 hover:bg-[#e6c64d] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#0b6d41]';
+// One row of the college table: an ordinary row from 1024 px, a small card below that.
+const ROW =
+  'border-t border-[#d9e4dc] max-lg:relative max-lg:block max-lg:py-2 max-lg:pl-4 max-lg:pr-[62px] max-lg:first:border-t-0';
+const ROW_NAME =
+  'text-left font-semibold leading-snug text-[#032816] max-lg:block max-lg:text-[15px] lg:w-[36%] lg:py-2 lg:pl-5 lg:pr-3 xl:w-auto';
+const ROW_CELL = 'text-[#46564d] max-lg:inline max-lg:text-[13px] lg:px-3 lg:py-2 xl:whitespace-nowrap';
+// On the card: "Place · Private · Minority". The dot stands after a word, so a wrapped line never starts with one.
+const DOT = "max-lg:after:mx-1 max-lg:after:content-['·']";
+const WHOLE = 'max-lg:!inline-block max-lg:whitespace-nowrap';
+const ROW_SEATS =
+  'text-right font-semibold tabular-nums text-[#0b6d41] max-lg:absolute max-lg:right-4 max-lg:top-1/2 max-lg:-translate-y-1/2 max-lg:text-lg max-lg:leading-tight lg:py-2 lg:pl-3 lg:pr-5';
+
+function Chevron({ className = '' }: { className?: string }) {
+  return (
+    <svg className={`h-5 w-5 shrink-0 text-[#0b6d41] transition-transform duration-300 ${className}`} fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2} aria-hidden="true">
+      <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
+    </svg>
+  );
+}
 
 export default function DentalCollegesInTamilNadu() {
   const [sort, setSort] = useState<SortKey>('intake');
-  const [filter, setFilter] = useState<'all' | 'Government' | 'Self-financing' | 'minority'>('all');
+  const [filter, setFilter] = useState<FilterKey>('all');
+  const [showPrivate, setShowPrivate] = useState(false);
 
   const rows = useMemo(() => {
     const r = TN_BDS_COLLEGES.filter((c) =>
-      filter === 'all' ? true : filter === 'minority' ? c.minority : c.kind === filter,
+      filter === 'all' ? true
+        : filter === 'minority' ? c.minority
+        : filter === 'namakkal' ? NAMAKKAL_CODES.includes(c.code)
+        : c.kind === filter,
     );
     return [...r].sort((a, b) =>
       sort === 'intake' ? b.intake - a.intake || a.name.localeCompare(b.name)
@@ -87,11 +151,11 @@ export default function DentalCollegesInTamilNadu() {
     },
     {
       // 2026-12-09: "total bds seats in tamilnadu" (30 @ 4.43) - the answer now leads with the total and
-      // its split. TNMGRMU's seat-matrix pages still listed nothing newer than 2025-26 on 2026-12-09.
+      // its split. TNMGRMU's seat-matrix pages still listed nothing newer than 2025-26 on 2026-12-29.
       question: 'How many BDS seats are there in Tamil Nadu?',
       voice: 'Tamil Nadu-la motham evlo BDS seats?',
       answer:
-        `Tamil Nadu has a total of ${TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for 2025-26 in the ${TN_BDS_TOTALS.colleges} affiliated colleges listed on this page: ${TN_BDS_TOTALS.governmentSeats} in the ${TN_BDS_TOTALS.governmentColleges} government colleges and ${TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} in the ${TN_BDS_TOTALS.selfFinancingColleges} self-financing colleges. Most colleges are sanctioned 100 seats each; Government Dental College Pudukottai and Sree Mookambika Institute of Dental Sciences are sanctioned 50 each. The university had not published a 2026-27 BDS seat matrix when this page was last checked on 9 December 2026.`,
+        `Tamil Nadu has a total of ${TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for 2025-26 in the ${TN_BDS_TOTALS.colleges} affiliated colleges listed on this page: ${TN_BDS_TOTALS.governmentSeats} in the ${TN_BDS_TOTALS.governmentColleges} government colleges and ${TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} in the ${TN_BDS_TOTALS.selfFinancingColleges} self-financing colleges. Most colleges are sanctioned 100 seats each; Government Dental College Pudukottai and Sree Mookambika Institute of Dental Sciences are sanctioned 50 each. The university had not published a 2026-27 BDS seat matrix when this page was last checked on 29 December 2026.`,
     },
     {
       // 2026-12-09: "deemed dental colleges in tamilnadu" (37 @ 5.70) had no question of its own.
@@ -194,386 +258,261 @@ export default function DentalCollegesInTamilNadu() {
 
   const jkkn = TN_BDS_COLLEGES.find((c) => c.code === JKKN_BDS_CODE)!;
   const govtColleges = TN_BDS_COLLEGES.filter((c) => c.kind === 'Government');
+  const applyUrl = (campaign: string) =>
+    `https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=${campaign}`;
 
   return (
-    <main className="overflow-x-hidden bg-[#FBFBEE]">
+    <main className="overflow-x-hidden bg-white">
       <StructuredData data={speakable} />
       <StructuredData data={generateFAQSchema(faqs)} />
       <StructuredData data={itemListSchema} />
       <Header />
 
-      <section className="bg-[#0b6d41] text-white pt-10 pb-12 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <Breadcrumb variant="onDark"
-            items={[
-              { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
-              { name: 'Academics', url: 'https://dental.jkkn.ac.in/academics/' },
-              { name: 'BDS', url: 'https://dental.jkkn.ac.in/academics/details-of-academic-programs/bds/' },
-              { name: 'Colleges in Tamil Nadu', url },
-            ]}
-          />
-          <p className="mt-6 text-[#d4f1e4] font-semibold uppercase tracking-wider text-xs sm:text-sm">
-            Dental colleges &middot; Academic year {TN_BDS_SOURCE.academicYear}
-          </p>
-          <h1 className="mt-2 text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-bold leading-tight">
-            Dental Colleges in Tamil Nadu &mdash; All {TN_BDS_TOTALS.colleges} Affiliated Colleges
-            and {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} BDS Seats
-          </h1>
-          <p className="answer-capsule hero-description mt-5 max-w-3xl text-base sm:text-lg text-gray-100 leading-relaxed">
-            {answer}
-          </p>
-          <ListEnquiryLine
-            sourcePage="bds-colleges-in-tamil-nadu-hero-btn"
-            text="JKKN Dental: 100 BDS seats"
-            label="Get BDS Fee & Admission Details"
-            programmeId={DEFAULT_PROGRAMME_BY_PAGE['bds']}
-          />
-          <p className="mt-4 text-xs sm:text-sm text-[#d4f1e4]">
-            Every figure here is read from {TN_BDS_SOURCE.authority}&rsquo;s own sanctioned-intake
-            document, retrieved {TN_BDS_SOURCE.retrieved}. {TN_BDS_SOURCE.scopeNote}
-          </p>
+      {/* 1. Opening answer. On laptops the box on the right filters the list below; on phones only its
+          button shows here, because the same filters stand right above the list. */}
+      <section className="bg-white px-4 pb-8 pt-5 sm:px-6 sm:pb-12 sm:pt-8 lg:pb-14 lg:pt-10">
+        <div className="mx-auto grid max-w-7xl items-center gap-x-16 gap-y-5 lg:grid-cols-[minmax(0,1fr)_430px]">
+          <div>
+            <div className="[&>nav]:!mb-4 [&>nav]:!block [&>nav]:!p-0 [&>nav]:!text-xs sm:[&>nav]:!text-[13px] [&_[aria-hidden]]:!text-[#5f6b66] max-sm:[&_[aria-hidden]]:!ml-0 max-sm:[&_[aria-hidden]]:!mr-1">
+              <Breadcrumb
+                items={[
+                  { name: 'Home', url: 'https://dental.jkkn.ac.in/' },
+                  { name: 'Academics', url: 'https://dental.jkkn.ac.in/academics/' },
+                  { name: 'BDS', url: 'https://dental.jkkn.ac.in/academics/details-of-academic-programs/bds/' },
+                  { name: 'Colleges in Tamil Nadu', url },
+                ]}
+              />
+            </div>
+            <p className="mb-4 inline-block rounded-full bg-[#e4f3ea] px-4 py-1.5 text-sm font-semibold text-[#032816]">
+              Dental colleges &middot; Academic year {TN_BDS_SOURCE.academicYear}
+            </p>
+            <h1 className="text-balance text-[clamp(26px,7.4vw,32px)] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] md:text-[36px] lg:text-[44px]">
+              Dental Colleges in <span className="whitespace-nowrap">Tamil Nadu</span> &mdash;{' '}
+              <span className="text-[#0b6d41]">
+                All {TN_BDS_TOTALS.colleges} Affiliated Colleges and{' '}
+                {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} BDS Seats
+              </span>
+            </h1>
+            <p className="answer-capsule hero-description mt-3 max-w-3xl text-[15px] leading-[1.6] text-[#46564d] sm:mt-4 sm:text-base sm:leading-[1.65] lg:text-lg">
+              {answer}
+            </p>
+          </div>
+
+          <div className="lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-white lg:p-6 lg:shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)]">
+            <div className="hidden lg:block">
+              <p className="text-xl font-semibold leading-snug text-[#032816]">Which colleges do you want to see?</p>
+              <ul className="mb-5 mt-4 space-y-2">
+                {PICKS.map(([k, label, count]) => (
+                  <li key={k}>
+                    <a
+                      href="#list"
+                      onClick={() => setFilter(k)}
+                      className={`flex min-h-[48px] items-center justify-between gap-4 rounded-[10px] border px-4 font-semibold transition-colors ${
+                        filter === k
+                          ? 'border-[#0b6d41] bg-[#0b6d41] text-white'
+                          : 'border-[#d9e4dc] bg-white text-[#032816] hover:border-[#0b6d41]'
+                      }`}
+                    >
+                      {label}{' '}
+                      <span className={`text-lg tabular-nums ${filter === k ? 'text-white' : 'text-[#0b6d41]'}`}>{count}</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </div>
+            <p className="mb-2.5 text-base font-semibold text-[#032816]">JKKN Dental: {jkkn.intake} BDS seats</p>
+            <EnquiryButton
+              sourcePage="bds-colleges-in-tamil-nadu-hero-btn"
+              programmeId={DEFAULT_PROGRAMME_BY_PAGE['bds']}
+              fallbackHref={applyUrl('bds-colleges-in-tamil-nadu-hero-btn')}
+              fallbackLabel="Apply Now"
+              className={`${YELLOW_BUTTON} w-full sm:w-auto lg:w-full`}
+            >
+              Get BDS Fee &amp; Admission Details
+            </EnquiryButton>
+          </div>
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-gray-700 text-sm sm:text-base leading-relaxed max-w-3xl mb-8">
-            This is the complete affiliated list, not a shortlist and not a ranking. Sort it by
-            seat count or by name, or filter it to the three government colleges. Where a page
-            elsewhere quotes &ldquo;30+ dental colleges in Tamil Nadu&rdquo;, it is usually adding
-            the deemed universities to this list without saying so &mdash; both counts are below.
-          </p>
+      {/* 2. The list. A reader who searched for the list gets the list first (2026-11-06). */}
+      <section id="list" className={`${MINT} scroll-mt-16 lg:scroll-mt-24`}>
+        <div className="mx-auto max-w-7xl">
+          <h2 className={H2}>
+            {TN_BDS_TOTALS.colleges} dental colleges and their BDS seats
+          </h2>
 
-          <div className="flex flex-wrap items-center gap-2 mb-4">
-            <span className="text-xs font-semibold uppercase tracking-wide text-gray-500">
-              Filter
-            </span>
-            {([
-              ['all', 'All 22'],
-              ['Government', 'Government only'],
-              ['Self-financing', 'Self-financing'],
-              ['minority', 'Minority status'],
-            ] as const).map(([k, label]) => (
+          <div className="mt-5 flex flex-wrap gap-2" role="group" aria-label="Filter">
+            {FILTERS.map(([k, label]) => (
               <button
                 key={k}
                 type="button"
+                aria-pressed={filter === k}
                 onClick={() => setFilter(k)}
-                className={`text-xs sm:text-sm px-3 py-1.5 rounded-full border transition-colors ${
+                className={`min-h-[44px] rounded-full border px-4 text-sm font-semibold transition-colors ${
                   filter === k
-                    ? 'bg-[#0b6d41] text-white border-[#0b6d41]'
-                    : 'bg-white text-[#0b6d41] border-[#0b6d41]/30 hover:border-[#0b6d41]'
+                    ? 'border-[#0b6d41] bg-[#0b6d41] text-white'
+                    : 'border-[#9fc4b0] bg-white text-[#0b6d41] hover:border-[#0b6d41]'
                 }`}
               >
                 {label}
               </button>
             ))}
+          </div>
+          <div className="mb-2 mt-2 flex items-center justify-between gap-4">
+            <p aria-live="polite" className="text-sm text-[#46564d]">
+              Showing {rows.length} of {TN_BDS_TOTALS.colleges}
+            </p>
             <button
               type="button"
               onClick={() => setSort(sort === 'intake' ? 'name' : 'intake')}
-              className="ml-auto text-xs sm:text-sm px-3 py-1.5 rounded-full border border-[#0b6d41]/30 text-[#0b6d41] hover:border-[#0b6d41]"
+              className="min-h-[44px] text-sm font-semibold text-[#0b6d41] underline underline-offset-[3px] hover:no-underline"
             >
               {sort === 'intake' ? 'Sorted by seats' : 'Sorted by name'}
             </button>
           </div>
 
-          <div className="overflow-x-auto rounded-xl border border-gray-200 shadow-sm">
-            <table className="min-w-full text-sm">
+          {/* One table for every screen. Below 1024 px a row is a small card: the name and the seats on
+              top, place and type under the name. The cells and their words are the same. */}
+          <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+            <table className="w-full text-[15px] max-lg:block [&>*>tr>*]:max-lg:border-0">
               <caption className="sr-only">
                 Sanctioned BDS intake for {TN_BDS_SOURCE.academicYear} in dental colleges
                 affiliated to {TN_BDS_SOURCE.authority}
               </caption>
-              <thead>
-                <tr className="bg-[#0b6d41] text-white text-left">
-                  <th scope="col" className="px-3 py-3 font-semibold">College</th>
+              <thead className="max-lg:sr-only">
+                <tr className="bg-[#e4f3ea] text-left text-[#032816]">
+                  <th scope="col" className="py-3 pl-5 pr-3 font-semibold">College</th>
                   <th scope="col" className="px-3 py-3 font-semibold">Location</th>
                   <th scope="col" className="px-3 py-3 font-semibold">Type</th>
-                  <th scope="col" className="px-3 py-3 font-semibold">Minority status</th>
-                  <th scope="col" className="px-3 py-3 font-semibold text-right">BDS seats</th>
+                  <th scope="col" className="whitespace-nowrap px-3 py-3 font-semibold">Minority status</th>
+                  <th scope="col" className="whitespace-nowrap py-3 pl-3 pr-5 text-right font-semibold">BDS seats</th>
                 </tr>
               </thead>
-              <tbody>
-                {rows.map((c) => {
-                  const isJkkn = c.code === JKKN_BDS_CODE;
-                  return (
-                    <tr
-                      key={c.code}
-                      className={
-                        isJkkn
-                          ? 'bg-[#d4f1e4] font-semibold'
-                          : 'odd:bg-white even:bg-gray-50 hover:bg-[#FBFBEE]'
-                      }
-                    >
-                      <th scope="row" className="px-3 py-2.5 text-left font-medium text-gray-900">
-                        {c.name}
-                      </th>
-                      <td className="px-3 py-2.5 text-gray-600 whitespace-nowrap">{c.location}</td>
-                      <td className="px-3 py-2.5 text-gray-600 whitespace-nowrap">{c.kind}</td>
-                      <td className="px-3 py-2.5 text-gray-600 whitespace-nowrap">
-                        {c.minority ? 'Minority' : 'Non-minority'}
-                      </td>
-                      <td className="px-3 py-2.5 text-right tabular-nums font-bold text-[#0b6d41]">
-                        {c.intake}
-                      </td>
-                    </tr>
-                  );
-                })}
+              <tbody className="max-lg:block">
+                {rows.map((c) => (
+                  <tr key={c.code} className={`${ROW} ${c.code === JKKN_BDS_CODE ? 'bg-[#e4f3ea]' : 'bg-white lg:hover:bg-[#f3f9f5]'}`}>
+                    <th scope="row" className={ROW_NAME}>{c.name}</th>
+                    <td className={`${ROW_CELL} ${DOT}`}>{c.location}</td>
+                    <td className={`${ROW_CELL} ${WHOLE} ${c.minority ? DOT : ''}`}>
+                      {c.kind === 'Government' ? 'Government' : (
+                        <>Private<span className="max-xl:hidden"> (self-financing)</span></>
+                      )}
+                    </td>
+                    <td className={`${ROW_CELL} ${c.minority ? WHOLE : 'max-lg:hidden'}`}>
+                      {c.minority ? 'Minority' : 'Non-minority'}
+                    </td>
+                    <td className={ROW_SEATS}>
+                      {c.intake}{' '}
+                      <span aria-hidden="true" className="block text-xs font-medium text-[#5f6b66] lg:hidden">seats</span>
+                    </td>
+                  </tr>
+                ))}
               </tbody>
-              <tfoot>
-                <tr className="bg-[#FBFBEE] font-bold border-t-2 border-[#0b6d41]">
-                  <th scope="row" className="px-3 py-3 text-left">Tamil Nadu total</th>
-                  <td className="px-3 py-3" />
-                  <td className="px-3 py-3 text-gray-600">
+              <tfoot className="max-lg:block">
+                <tr className={`${ROW} !border-t-2 !border-t-[#0b6d41] bg-[#f3f9f5]`}>
+                  <th scope="row" className={ROW_NAME}>Tamil Nadu total</th>
+                  <td className="max-lg:hidden" />
+                  <td className={`${ROW_CELL} ${DOT}`}>
                     {TN_BDS_TOTALS.governmentColleges} government +{' '}
                     {TN_BDS_TOTALS.selfFinancingColleges} self-financing
                   </td>
-                  <td className="px-3 py-3 text-gray-600">
-                    {TN_BDS_TOTALS.minorityColleges} minority
-                  </td>
-                  <td className="px-3 py-3 text-right tabular-nums text-[#0b6d41]">
-                    {TN_BDS_TOTALS.seats.toLocaleString('en-IN')}
+                  <td className={`${ROW_CELL} ${WHOLE}`}>{TN_BDS_TOTALS.minorityColleges} minority</td>
+                  <td className={ROW_SEATS}>
+                    {TN_BDS_TOTALS.seats.toLocaleString('en-IN')}{' '}
+                    <span aria-hidden="true" className="block text-xs font-medium text-[#5f6b66] lg:hidden">seats</span>
                   </td>
                 </tr>
               </tfoot>
             </table>
           </div>
 
-          <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
-            <strong>Source:</strong> {TN_BDS_SOURCE.authority} &mdash;{' '}
-            <a
-              href={TN_BDS_SOURCE.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-[#0b6d41] underline hover:no-underline"
-            >
-              {TN_BDS_SOURCE.document}
-            </a>
-            . Retrieved {TN_BDS_SOURCE.retrieved}. {TN_BDS_SOURCE.scopeNote}
-          </p>
-
-          {/* Enquiry box right after the list (lead options round 2, 2026-11-06). Not above the table:
-              a parent who searched for the list gets the list first. Before this the page's only form
-              sat 12.8 phone screens down, after the FAQ. */}
-          <BlogEnquiryBox sourcePage="bds-colleges-in-tamil-nadu-table" variant="counselling" programmeKey="bds" />
-
-          {/* The deemed universities. They are NOT in the university's matrix, so no seat count
-              is published for them here - inventing one to look complete is the exact failure
-              this page exists to correct. */}
-          <div id="deemed" className="mt-10 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
-            {/* 2026-12-09: heading names the search ("deemed dental colleges in tamilnadu", 37 @ 5.70). */}
-            <h2 className="text-lg sm:text-xl font-bold text-[#0b6d41] mb-2">
-              Deemed dental colleges in Tamil Nadu, and why they are not in the table
-            </h2>
-            <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-3">
-              Several well-known Tamil Nadu dental institutions are deemed-to-be universities.
-              They award their own degrees rather than the university&rsquo;s, so they do not
-              appear in its sanctioned-intake document at all &mdash; among them Saveetha,
-              SRM, Sri Ramachandra, Meenakshi Ammal, Sathyabama, Bharath, Sree Balaji and
-              Vinayaka Mission&rsquo;s.
+          <div className="mt-4 grid gap-x-12 gap-y-2 lg:grid-cols-2">
+            <p className={SMALL}>
+              Every figure here is read from {TN_BDS_SOURCE.authority}&rsquo;s own sanctioned-intake
+              document. <strong>Source:</strong>{' '}
+              <a href={TN_BDS_SOURCE.url} target="_blank" rel="noopener noreferrer" className={LINK}>
+                {TN_BDS_SOURCE.document}
+              </a>
+              . Retrieved <span className="whitespace-nowrap">{TN_BDS_SOURCE.retrieved}</span>. {TN_BDS_SOURCE.scopeNote}
             </p>
-            <p className="text-sm sm:text-base text-gray-700 leading-relaxed">
-              <strong>No seat count is given for them on this page.</strong> The university
-              document does not carry one, and quoting an unsourced figure beside sourced ones
-              would make the whole table less trustworthy. That is also why the totals above say
-              &ldquo;affiliated&rdquo; rather than &ldquo;all of Tamil Nadu&rdquo; &mdash; a
-              distinction most pages on this query skip.
+            <p className={SMALL}>
+              This is the complete affiliated list, not a shortlist and not a ranking. Sort it by
+              seat count or by name, or filter it to the three government colleges. Where a page
+              elsewhere quotes &ldquo;30+ dental colleges in Tamil Nadu&rdquo;, it is usually adding
+              the deemed universities to this list without saying so &mdash; both counts are below.
             </p>
-          </div>
-
-          <div className="mt-8 grid sm:grid-cols-2 gap-4">
-            <Link
-              href="/academics/details-of-academic-programs/bds/"
-              className="block rounded-xl border border-gray-200 bg-white p-5 hover:border-[#0b6d41] hover:shadow-sm transition-all"
-            >
-              <span className="font-semibold text-[#0b6d41] text-sm sm:text-base">
-                BDS admission 2027-28 at JKKN
-              </span>
-              <span className="block mt-1.5 text-xs sm:text-sm text-gray-600 leading-relaxed">
-                Fees, seats, eligibility and the NEET counselling route for the {jkkn.intake}-seat
-                programme at Komarapalayam.
-              </span>
-            </Link>
-            <Link
-              href="/academics/details-of-academic-programs/mds/colleges-in-tamil-nadu/"
-              className="block rounded-xl border border-gray-200 bg-white p-5 hover:border-[#0b6d41] hover:shadow-sm transition-all"
-            >
-              <span className="font-semibold text-[#0b6d41] text-sm sm:text-base">
-                Looking for MDS instead?
-              </span>
-              <span className="block mt-1.5 text-xs sm:text-sm text-gray-600 leading-relaxed">
-                The postgraduate list is a separate matrix &mdash; 19 affiliated colleges and 435
-                MDS seats across nine specialities.
-              </span>
-            </Link>
           </div>
         </div>
       </section>
 
-      {/* A-05. The table above already answers "BDS colleges in Tamil Nadu" - it just never
-          used the words, which is why 215 mobile impressions for that query land on the homepage
-          and the /bds/ hub instead of here. This section says it plainly and splits the list the
-          three ways the measured query family actually asks for: government, private, and
-          "best". The last is answered by refusing to rank, because the university publishes no
-          merit order and inventing one would be the unsourced claim this page exists against. */}
-      <section className="py-10 sm:py-14 px-4 sm:px-6 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-3">
-            BDS Colleges in Tamil Nadu
-          </h2>
-          <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed max-w-3xl mb-6">
-            BDS colleges in Tamil Nadu and dental colleges in Tamil Nadu &mdash; spelt Tamilnadu in
-            most searches &mdash; are the same {TN_BDS_TOTALS.colleges} institutions. Bachelor of Dental Surgery is the only
-            undergraduate dental degree recognised in India, so every affiliated dental college
-            here is a BDS college. They hold{' '}
-            {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for{' '}
-            {TN_BDS_SOURCE.academicYear}, and the table above lists all of them with location,
-            type, minority status and intake. A BDS college is a dental college, not a medical
-            college: MBBS is taught in medical colleges and BDS in dental colleges, though both are
-            entered through NEET UG.
-          </p>
-
-          <div className="grid sm:grid-cols-3 gap-4">
-            <div className="rounded-xl border border-gray-200 bg-[#FBFBEE] p-5">
-              <p className="text-2xl font-bold text-[#0b6d41]">
-                {TN_BDS_TOTALS.governmentColleges}
-              </p>
-              <p className="mt-1 font-semibold text-gray-900 text-sm sm:text-base">
-                Government BDS colleges
-              </p>
-              <p className="mt-1.5 text-xs sm:text-sm text-gray-700 leading-relaxed">
-                Holding {TN_BDS_TOTALS.governmentSeats} of the{' '}
-                {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} seats. Filled through Tamil Nadu
-                state counselling on NEET rank, which is why their cutoffs run highest.
-              </p>
-            </div>
-            <div className="rounded-xl border border-gray-200 bg-[#FBFBEE] p-5">
-              <p className="text-2xl font-bold text-[#0b6d41]">
-                {TN_BDS_TOTALS.selfFinancingColleges}
-              </p>
-              <p className="mt-1 font-semibold text-gray-900 text-sm sm:text-base">
-                Private (self-financing) BDS colleges
-              </p>
-              <p className="mt-1.5 text-xs sm:text-sm text-gray-700 leading-relaxed">
-                Self-financing, holding{' '}
-                {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} seats between them
-                across government-quota and management-quota routes.
-              </p>
-            </div>
-            <div className="rounded-xl border border-gray-200 bg-[#FBFBEE] p-5">
-              <p className="text-2xl font-bold text-[#0b6d41]">
-                {TN_BDS_TOTALS.minorityColleges}
-              </p>
-              <p className="mt-1 font-semibold text-gray-900 text-sm sm:text-base">
-                Minority BDS colleges
-              </p>
-              <p className="mt-1.5 text-xs sm:text-sm text-gray-700 leading-relaxed">
-                Marked in the university document, JKKN among them. Minority status changes how
-                the management quota is filled, not the sanctioned intake or the NEET requirement.
-              </p>
-            </div>
-          </div>
-
-          {/* 2026-11-30 quick win: "government dental colleges in tamilnadu" sat at 8.08 (GSC mobile 90 days)
-              with no heading for it - the answer lived only in the FAQ and the filter. Seats from the
-              university matrix; closing marks from the Selection Committee's own Round 1 allotment list. */}
-          <div id="government" className="mt-8 rounded-xl border border-gray-200 bg-white p-5 sm:p-6">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
-              Government dental colleges in Tamil Nadu &mdash; {TN_BDS_TOTALS.governmentColleges} colleges,{' '}
-              {TN_BDS_TOTALS.governmentSeats} BDS seats
+      {/* 3. JKKN: the fee and the form, straight after the list (moved up from the foot of the page,
+          2026-12-29). Fee = the management-quota figures of /bds/ and /fees-structure/; change all of
+          them together. On phones the form follows the fee and the paragraph comes after it. */}
+      <section id="admission" className={`${WHITE} scroll-mt-16 lg:scroll-mt-24`}>
+        <div className="mx-auto grid max-w-7xl gap-x-16 gap-y-4 lg:grid-cols-[minmax(0,1fr)_440px] lg:items-start">
+          <div className="max-lg:contents">
+            <h2 className={H2}>
+              BDS admission <span className="whitespace-nowrap">2027-28</span> at JKKN Dental College
             </h2>
-            <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-              Tamil Nadu has {TN_BDS_TOTALS.governmentColleges} government dental colleges affiliated to{' '}
-              {TN_BDS_SOURCE.authority}:{' '}
-              {govtColleges.map((c) => `${c.name}, ${c.location} (${c.intake} seats)`).join('; ')}. Together
-              they hold {TN_BDS_TOTALS.governmentSeats} of the {TN_BDS_TOTALS.seats.toLocaleString('en-IN')}{' '}
-              sanctioned BDS seats for {TN_BDS_SOURCE.academicYear}. Their seats are filled through Tamil Nadu
-              state counselling on NEET marks.
+            <p className={`${TEXT} max-lg:order-3 lg:mt-4`}>
+              JKKN holds {jkkn.intake} of the {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned
+              BDS seats in the university&rsquo;s matrix, at Komarapalayam in Namakkal district. Send
+              an enquiry, then call or WhatsApp the admissions office for the current fee structure and
+              counselling dates.
             </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-xs sm:text-sm">
-                <caption className="text-left text-gray-700 font-semibold mb-2">
-                  BDS cut off 2026 for government colleges &mdash; Round 1 (allotted {TN_BDS_CUTOFF_2026_SOURCE.allottedOn})
-                </caption>
-                <thead>
-                  <tr className="bg-[#0b6d41] text-white text-left">
-                    <th className="px-3 py-2">Community</th>
-                    <th className="px-3 py-2">Lowest NEET mark allotted</th>
-                    <th className="px-3 py-2">BDS seats allotted</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {TN_BDS_GOVT_ROUND1_2026.map((r) => (
-                    <tr key={r.community} className="border-b border-gray-200">
-                      <td className="px-3 py-2 font-semibold text-gray-900">{r.community}</td>
-                      <td className="px-3 py-2 text-gray-900">{r.lowestMark}</td>
-                      <td className="px-3 py-2 text-gray-700">{r.allotted}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-            <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Government Quota (92.5%), by the candidate&rsquo;s community. The 7.5% government-school
-              reservation, special categories and the 15% All India Quota are allotted separately and are not
-              in this table; seats left after Round 1 went to lower marks in later rounds. Source:{' '}
-              <a
-                href={TN_BDS_CUTOFF_2026_SOURCE.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#0b6d41] underline hover:no-underline"
-              >
-                {TN_BDS_CUTOFF_2026_SOURCE.authority}, {TN_BDS_CUTOFF_2026_SOURCE.document}
-              </a>
-              . Read {TN_BDS_CUTOFF_2026_SOURCE.retrieved}.
-            </p>
-            <p className="mt-3 text-sm sm:text-base">
-              <Link
-                href="/blog/campus/neet-cutoff-for-bds-2026-category-wise-marks-college-list/"
-                className="font-semibold text-[#0b6d41] underline hover:no-underline"
-              >
-                BDS cut off 2026 for government and private colleges &rarr;
-              </Link>
-            </p>
-          </div>
-
-          {/* 2026-12-09 (Dental Medium top 30): "private dental colleges in tamilnadu" (39 mobile impr @ 12.13,
-              page 2) and "self financing dental colleges in tamilnadu" (27 @ 5.85) had no heading - the
-              answer sat in a stat card and an FAQ. Same shape as the government block above; names and
-              seats from the university matrix, no fee figure (fees: Fee Committee, see the FAQ). */}
-          <div id="self-financing" className="mt-8 rounded-xl border border-gray-200 bg-white p-5 sm:p-6">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
-              Private (self-financing) dental colleges in Tamil Nadu &mdash;{' '}
-              {TN_BDS_TOTALS.selfFinancingColleges} colleges,{' '}
-              {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} BDS seats
-            </h2>
-            <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
-              Tamil Nadu has {TN_BDS_TOTALS.selfFinancingColleges} self-financing dental colleges
-              affiliated to {TN_BDS_SOURCE.authority} &mdash; the colleges most people mean by private
-              dental colleges. Together they hold{' '}
-              {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} of the{' '}
-              {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for{' '}
-              {TN_BDS_SOURCE.academicYear}, split between government-quota and management-quota seats.
-              Deemed-to-be universities are private too, but they are not in this list.
-            </p>
-            <ul className="grid sm:grid-cols-2 gap-x-6 gap-y-1.5 text-sm text-gray-800">
-              {TN_BDS_COLLEGES.filter((c) => c.kind === 'Self-financing')
-                .sort((a, b) => a.name.localeCompare(b.name))
-                .map((c) => (
-                  <li key={c.code} className={c.code === JKKN_BDS_CODE ? 'font-semibold text-[#0b6d41]' : undefined}>
-                    {c.name}, {c.location} &mdash; {c.intake} seats{c.minority ? ' (minority)' : ''}
-                  </li>
+            <div className="lg:mt-6">
+              <dl className="grid grid-cols-2 gap-3">
+                {[
+                  ['Rs 4,50,000', 'a year, day scholar'],
+                  ['Rs 5,50,000', 'a year, with hostel'],
+                ].map(([amount, who]) => (
+                  <div key={who} className="flex flex-col-reverse justify-end rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] px-3.5 py-3 lg:px-5 lg:py-4">
+                    <dt className="text-[13px] text-[#46564d] sm:text-sm">{who}</dt>
+                    <dd className="whitespace-nowrap text-xl font-semibold tabular-nums text-[#0b6d41] lg:text-[28px] lg:leading-tight">{amount}</dd>
+                  </div>
                 ))}
+              </dl>
+              <p className={`mt-2 ${SMALL}`}>
+                BDS fee 2026-27, management quota, with instruments. Government quota: As Per Government Norm.
+              </p>
+            </div>
+            <ul className="space-y-2.5 text-base text-[#032816] max-lg:order-4 lg:mt-5">
+              {[
+                `${jkkn.intake} BDS seats at Komarapalayam, Namakkal district`,
+                "NAAC 'A' Grade, NDC (formerly DCI) Approved",
+                'Since 1987, with 200+ dental chairs',
+              ].map((t) => (
+                <li key={t} className="flex gap-3">
+                  <svg className="mt-1 h-5 w-5 shrink-0 text-[#0b6d41]" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2.4} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                    <path d="M4 12.5l5 5L20 6.5" />
+                  </svg>
+                  {t}
+                </li>
+              ))}
             </ul>
-            <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
-              Source: {TN_BDS_SOURCE.authority}, {TN_BDS_SOURCE.document}. Retrieved{' '}
-              {TN_BDS_SOURCE.retrieved}.
-            </p>
+            <div className="relative mt-7 hidden h-[250px] overflow-hidden rounded-[20px] bg-[#e4f3ea] lg:block">
+              <Image
+                src="/images/JKKN-Dental-Clinical-Training.webp"
+                alt="Clinical training in the JKKN dental hospital, Komarapalayam"
+                fill
+                sizes="(max-width: 1023px) 1px, 780px"
+                className="object-cover"
+              />
+            </div>
           </div>
+          <div className="max-lg:order-2 max-lg:mt-1">
+            <BlogEnquiryBox sourcePage="bds-colleges-in-tamil-nadu-table" variant="bds" programmeKey="bds" flush />
+          </div>
+        </div>
+      </section>
 
-          <div id="nirf" className="mt-8 rounded-xl border border-[#d4af37]/40 bg-white p-5 sm:p-6">
-            <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
-              Best dental colleges in Tamil Nadu &mdash; what the NIRF 2025 ranking says
-            </h2>
-            <p className="answer-capsule text-sm sm:text-base text-gray-700 leading-relaxed mb-4">
+      {/* 4. "best / top dental colleges in tamilnadu": the only published ranking. JKKN is not in it and
+          the text says so. Moved up from 10.8 phone screens (2026-12-29). */}
+      <section id="nirf" className={`${MINT} scroll-mt-16 lg:scroll-mt-24`}>
+        <div className={TWO}>
+          <div>
+            <h2 className={H2}>Best dental colleges in Tamil Nadu &mdash; what the NIRF 2025 ranking says</h2>
+            <p className={`answer-capsule mt-4 ${TEXT}`}>
               {TN_BDS_SOURCE.authority} publishes sanctioned intake, not a merit order, so the
               table above is a list and not a ranking. The only published ranking of dental
               institutions is NIRF, the Ministry of Education&rsquo;s national framework. Its 2025
@@ -585,39 +524,36 @@ export default function DentalCollegesInTamilNadu() {
               deemed-to-be universities, which is why they do not appear in the affiliated table
               above.
             </p>
-            <div className="overflow-x-auto">
-              <table className="w-full text-xs sm:text-sm">
-                <thead>
-                  <tr className="bg-[#0b6d41] text-white text-left">
-                    <th className="px-3 py-2">NIRF 2025 rank</th>
-                    <th className="px-3 py-2">Institution</th>
-                    <th className="px-3 py-2">City</th>
-                    <th className="px-3 py-2">Score</th>
+          </div>
+          <div>
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <table className="w-full text-[15px] max-sm:block">
+                <thead className="max-sm:sr-only">
+                  <tr className="bg-[#e4f3ea] text-left text-[#032816]">
+                    <th scope="col" className="whitespace-nowrap py-3 pl-5 pr-3 font-semibold">NIRF 2025 rank</th>
+                    <th scope="col" className="px-3 py-3 font-semibold">Institution</th>
+                    <th scope="col" className="px-3 py-3 font-semibold">City</th>
+                    <th scope="col" className="py-3 pl-3 pr-5 text-right font-semibold">Score</th>
                   </tr>
                 </thead>
-                <tbody>
+                <tbody className="max-sm:block">
                   {NIRF_2025_DENTAL_TN.map((r) => (
-                    <tr key={r.rank} className="border-b border-gray-200">
-                      <td className="px-3 py-2 font-semibold text-[#0b6d41]">#{r.rank}</td>
-                      <td className="px-3 py-2 text-gray-900">{r.name}</td>
-                      <td className="px-3 py-2 text-gray-700">{r.city}</td>
-                      <td className="px-3 py-2 text-gray-700">{r.score.toFixed(2)}</td>
+                    <tr key={r.rank} className="border-t border-[#d9e4dc] first:border-t-0 max-sm:grid max-sm:grid-cols-[44px_minmax(0,1fr)_auto] max-sm:gap-x-2 max-sm:px-4 max-sm:py-3 sm:first:border-t">
+                      <td className="font-semibold tabular-nums text-[#0b6d41] max-sm:row-span-2 sm:py-2.5 sm:pl-5 sm:pr-3">#{r.rank}</td>
+                      <td className="font-semibold leading-snug text-[#032816] sm:px-3 sm:py-2.5">{r.name}</td>
+                      <td className="text-[#46564d] max-sm:col-start-2 max-sm:row-start-2 max-sm:text-sm sm:px-3 sm:py-2.5">{r.city}</td>
+                      <td className="text-right font-semibold tabular-nums text-[#0b6d41] max-sm:col-start-3 max-sm:row-span-2 max-sm:row-start-1 sm:py-2.5 sm:pl-3 sm:pr-5">{r.score.toFixed(2)}</td>
                     </tr>
                   ))}
                 </tbody>
               </table>
             </div>
-            <p className="mt-3 text-xs sm:text-sm text-gray-600 leading-relaxed">
+            <p className={NOTE}>
               Source:{' '}
-              <a
-                href={NIRF_2025_DENTAL_SOURCE.url}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-[#0b6d41] underline hover:no-underline"
-              >
+              <a href={NIRF_2025_DENTAL_SOURCE.url} target="_blank" rel="noopener noreferrer" className={LINK}>
                 {NIRF_2025_DENTAL_SOURCE.name}
               </a>
-              , {NIRF_2025_DENTAL_SOURCE.publisher}. Retrieved {NIRF_2025_DENTAL_SOURCE.retrieved}.
+              , {NIRF_2025_DENTAL_SOURCE.publisher}. Retrieved <span className="whitespace-nowrap">{NIRF_2025_DENTAL_SOURCE.retrieved}</span>.
               The 2026 dental ranking had not been published on that date. For a candidate choosing
               on NEET rank, the four sourced columns in the table above &mdash; government or
               self-financing, sanctioned seats, location and minority status &mdash; decide more
@@ -627,41 +563,253 @@ export default function DentalCollegesInTamilNadu() {
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-6">
-            Questions parents and NEET candidates ask
+      {/* 5. 2026-11-30 quick win: "government dental colleges in tamilnadu" sat at 8.08 (GSC mobile 90 days)
+          with no heading for it. Seats from the university matrix; closing marks from the Selection
+          Committee's own Round 1 allotment list. */}
+      <section id="government" className={`${WHITE} scroll-mt-16 lg:scroll-mt-24`}>
+        <div className={TWO}>
+          <div>
+            <h2 className={H2}>
+              Government dental colleges in Tamil Nadu &mdash; {TN_BDS_TOTALS.governmentColleges} colleges,{' '}
+              {TN_BDS_TOTALS.governmentSeats} BDS seats
+            </h2>
+            <p className={`answer-capsule mt-4 ${TEXT}`}>
+              Tamil Nadu has {TN_BDS_TOTALS.governmentColleges} government dental colleges affiliated to{' '}
+              {TN_BDS_SOURCE.authority}:{' '}
+              {govtColleges.map((c) => `${c.name}, ${c.location} (${c.intake} seats)`).join('; ')}. Together
+              they hold {TN_BDS_TOTALS.governmentSeats} of the {TN_BDS_TOTALS.seats.toLocaleString('en-IN')}{' '}
+              sanctioned BDS seats for {TN_BDS_SOURCE.academicYear}. Their seats are filled through Tamil Nadu
+              state counselling on NEET marks.
+            </p>
+            <p className="mt-4 text-base">
+              <Link href="/blog/campus/neet-cutoff-for-bds-2026-category-wise-marks-college-list/" className={`font-semibold ${LINK}`}>
+                BDS cut off 2026 for government and private colleges &rarr;
+              </Link>
+            </p>
+          </div>
+          <div>
+            <p id="cutoff-title" className="mb-3 text-base font-semibold text-[#032816]">
+              BDS cut off 2026 for government colleges &mdash; Round 1 (allotted {TN_BDS_CUTOFF_2026_SOURCE.allottedOn})
+            </p>
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <table aria-labelledby="cutoff-title" className="w-full text-[15px]">
+                <thead>
+                  <tr className="bg-[#e4f3ea] text-left align-bottom text-[#032816]">
+                    <th scope="col" className="py-3 pl-4 pr-2 font-semibold sm:pl-5">Community</th>
+                    <th scope="col" className="px-2 py-3 text-right font-semibold">Lowest NEET mark allotted</th>
+                    <th scope="col" className="py-3 pl-2 pr-4 text-right font-semibold sm:pr-5">BDS seats allotted</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {TN_BDS_GOVT_ROUND1_2026.map((r) => (
+                    <tr key={r.community} className="border-t border-[#d9e4dc]">
+                      <td className="py-2.5 pl-4 pr-2 font-semibold text-[#032816] sm:pl-5">{r.community}</td>
+                      <td className="px-2 py-2.5 text-right font-semibold tabular-nums text-[#0b6d41]">{r.lowestMark}</td>
+                      <td className="py-2.5 pl-2 pr-4 text-right tabular-nums text-[#46564d] sm:pr-5">{r.allotted}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+            <p className={NOTE}>
+              Government Quota (92.5%), by the candidate&rsquo;s community. The 7.5% government-school
+              reservation, special categories and the 15% All India Quota are allotted separately and are not
+              in this table; seats left after Round 1 went to lower marks in later rounds. Source:{' '}
+              <a href={TN_BDS_CUTOFF_2026_SOURCE.url} target="_blank" rel="noopener noreferrer" className={LINK}>
+                {TN_BDS_CUTOFF_2026_SOURCE.authority}, {TN_BDS_CUTOFF_2026_SOURCE.document}
+              </a>
+              . Read <span className="whitespace-nowrap">{TN_BDS_CUTOFF_2026_SOURCE.retrieved}</span>.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* 6. 2026-12-09: "private dental colleges in tamilnadu" (39 mobile impr @ 12.13) and "self financing
+          dental colleges in tamilnadu" (27 @ 5.85) had no heading. The names repeat the table above, so
+          on phones they open with a tap; they are in the HTML either way. */}
+      <section id="self-financing" className={`${MINT} scroll-mt-16 lg:scroll-mt-24`}>
+        <div className="mx-auto max-w-7xl">
+          <h2 className={`${H2} max-w-4xl`}>
+            Private (self-financing) dental colleges in Tamil Nadu &mdash;{' '}
+            {TN_BDS_TOTALS.selfFinancingColleges} colleges,{' '}
+            {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} BDS seats
           </h2>
-          <div className="space-y-5">
+          <p className={`answer-capsule mt-4 max-w-4xl ${TEXT}`}>
+            Tamil Nadu has {TN_BDS_TOTALS.selfFinancingColleges} self-financing dental colleges
+            affiliated to {TN_BDS_SOURCE.authority} &mdash; the colleges most people mean by private
+            dental colleges. Together they hold{' '}
+            {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} of the{' '}
+            {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for{' '}
+            {TN_BDS_SOURCE.academicYear}, split between government-quota and management-quota seats.
+            Deemed-to-be universities are private too, but they are not in this list.
+          </p>
+          <button
+            type="button"
+            aria-expanded={showPrivate}
+            aria-controls="private-names"
+            onClick={() => setShowPrivate(!showPrivate)}
+            className="mt-5 flex min-h-[52px] w-full items-center justify-between gap-4 rounded-[10px] border border-[#9fc4b0] bg-white px-4 text-left text-base font-semibold text-[#0b6d41] sm:hidden"
+          >
+            {showPrivate ? 'Hide the names' : `See all ${TN_BDS_TOTALS.selfFinancingColleges} private colleges`}
+            <Chevron className={showPrivate ? 'rotate-180' : ''} />
+          </button>
+          <ul
+            id="private-names"
+            className={`${showPrivate ? 'max-sm:block' : 'max-sm:hidden'} mt-4 gap-x-10 text-[15px] leading-[1.55] text-[#46564d] sm:mt-6 sm:grid sm:grid-cols-2 lg:grid-cols-3 [&>li]:border-t [&>li]:border-[#d9e4dc] [&>li]:py-2.5`}
+          >
+            {TN_BDS_COLLEGES.filter((c) => c.kind === 'Self-financing')
+              .sort((a, b) => a.name.localeCompare(b.name))
+              .map((c) => (
+                <li key={c.code} className={c.code === JKKN_BDS_CODE ? 'font-semibold text-[#0b6d41]' : undefined}>
+                  {c.name}, {c.location} &mdash; {c.intake} seats{c.minority ? ' (minority)' : ''}
+                </li>
+              ))}
+          </ul>
+          <p className={NOTE}>
+            Source: {TN_BDS_SOURCE.authority}, {TN_BDS_SOURCE.document}. Retrieved{' '}
+            <span className="whitespace-nowrap">{TN_BDS_SOURCE.retrieved}</span>.
+          </p>
+        </div>
+      </section>
+
+      {/* 7. A-05: says "BDS colleges in Tamil Nadu" in words (215 mobile impressions for that query landed on
+          the homepage and /bds/ instead of here), and names the deemed universities. No seat count for
+          them: they are not in the university's matrix, and inventing one is the failure this page
+          exists to correct. Heading 2026-12-09: "deemed dental colleges in tamilnadu", 37 @ 5.70. */}
+      <section className={WHITE}>
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-x-16 gap-y-10 lg:grid-cols-2">
+            <div>
+              <h2 className={H2}>BDS Colleges in Tamil Nadu</h2>
+              <p className={`answer-capsule mt-4 ${TEXT}`}>
+                BDS colleges in Tamil Nadu and dental colleges in Tamil Nadu &mdash; spelt Tamilnadu in
+                most searches &mdash; are the same {TN_BDS_TOTALS.colleges} institutions. Bachelor of Dental Surgery is the only
+                undergraduate dental degree recognised in India, so every affiliated dental college
+                here is a BDS college. They hold{' '}
+                {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned BDS seats for{' '}
+                {TN_BDS_SOURCE.academicYear}, and the table above lists all of them with location,
+                type, minority status and intake. A BDS college is a dental college, not a medical
+                college: MBBS is taught in medical colleges and BDS in dental colleges, though both are
+                entered through NEET UG.
+              </p>
+            </div>
+            <div id="deemed" className="scroll-mt-16 lg:scroll-mt-24">
+              <h2 className={H2}>Deemed dental colleges in Tamil Nadu, and why they are not in the table</h2>
+              <p className={`mt-4 ${TEXT}`}>
+                Several well-known Tamil Nadu dental institutions are deemed-to-be universities.
+                They award their own degrees rather than the university&rsquo;s, so they do not
+                appear in its sanctioned-intake document at all &mdash; among them Saveetha,
+                SRM, Sri Ramachandra, Meenakshi Ammal, Sathyabama, Bharath, Sree Balaji and
+                Vinayaka Mission&rsquo;s.
+              </p>
+              <p className={`mt-3 ${TEXT}`}>
+                <strong>No seat count is given for them on this page.</strong> The university
+                document does not carry one, and quoting an unsourced figure beside sourced ones
+                would make the whole table less trustworthy. That is also why the totals above say
+                &ldquo;affiliated&rdquo; rather than &ldquo;all of Tamil Nadu&rdquo; &mdash; a
+                distinction most pages on this query skip.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-8 grid gap-3 sm:grid-cols-3 sm:gap-5 lg:mt-10">
+            <div className={CARD}>
+              <p className={CARD_NUMBER}>{TN_BDS_TOTALS.governmentColleges}</p>
+              <p className={CARD_TITLE}>Government BDS colleges</p>
+              <p className={CARD_TEXT}>
+                Holding {TN_BDS_TOTALS.governmentSeats} of the{' '}
+                {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} seats. Filled through Tamil Nadu
+                state counselling on NEET rank, which is why their cutoffs run highest.
+              </p>
+            </div>
+            <div className={CARD}>
+              <p className={CARD_NUMBER}>{TN_BDS_TOTALS.selfFinancingColleges}</p>
+              <p className={CARD_TITLE}>Private (self-financing) BDS colleges</p>
+              <p className={CARD_TEXT}>
+                Self-financing, holding{' '}
+                {TN_BDS_TOTALS.selfFinancingSeats.toLocaleString('en-IN')} seats between them
+                across government-quota and management-quota routes.
+              </p>
+            </div>
+            <div className={CARD}>
+              <p className={CARD_NUMBER}>{TN_BDS_TOTALS.minorityColleges}</p>
+              <p className={CARD_TITLE}>Minority BDS colleges</p>
+              <p className={CARD_TEXT}>
+                Marked in the university document, JKKN among them. Minority status changes how
+                the management quota is filled, not the sanctioned intake or the NEET requirement.
+              </p>
+            </div>
+          </div>
+
+          <div className="mt-3 grid gap-3 sm:mt-5 sm:grid-cols-2 sm:gap-5">
+            <Link href="/academics/details-of-academic-programs/bds/" className={LINK_CARD}>
+              <span className="text-[17px] font-semibold leading-snug text-[#0b6d41]">
+                BDS admission 2027-28 at JKKN
+              </span>
+              <span className="mt-1 block text-sm leading-[1.55] sm:mt-1.5 sm:text-[15px] text-[#46564d]">
+                Fees, seats, eligibility and the NEET counselling route for the {jkkn.intake}-seat
+                programme at Komarapalayam.
+              </span>
+            </Link>
+            <Link href="/academics/details-of-academic-programs/mds/colleges-in-tamil-nadu/" className={LINK_CARD}>
+              <span className="text-[17px] font-semibold leading-snug text-[#0b6d41]">
+                Looking for MDS instead?
+              </span>
+              <span className="mt-1 block text-sm leading-[1.55] sm:mt-1.5 sm:text-[15px] text-[#46564d]">
+                The postgraduate list is a separate matrix &mdash; 19 affiliated colleges and 435
+                MDS seats across nine specialities.
+              </span>
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* 8. Every answer stays in the HTML (<details>, no script needed); a tap opens it. */}
+      <section className={MINT}>
+        <div className="mx-auto max-w-7xl">
+          <h2 className={`${H2} mb-6 lg:mb-10`}>Questions parents and NEET candidates ask</h2>
+          <div className="grid max-sm:overflow-hidden max-sm:rounded-[14px] max-sm:border max-sm:border-[#d9e4dc] sm:gap-3 lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:[&>*:last-child:nth-child(odd)]:col-span-2">
             {faqs.map((f) => (
-              <div key={f.question} className="border-l-4 border-[#0f8f56] pl-4">
-                <h3 className="font-semibold text-gray-900 text-base sm:text-lg mb-1.5">
-                  {f.question}
-                </h3>
-                {f.voice ? (
-                  <p className="text-sm text-gray-500 mb-1.5">Also asked: {f.voice}</p>
-                ) : null}
-                <p className="faq-answer text-gray-700 text-sm sm:text-base leading-relaxed">
+              <details key={f.question} className="group overflow-hidden border-[#d9e4dc] bg-white max-sm:[&:not(:first-child)]:border-t sm:rounded-[14px] sm:border">
+                <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-4 py-3 transition-colors hover:bg-[#f3f9f5] sm:px-6 sm:py-4 [&::-webkit-details-marker]:hidden">
+                  <span>
+                    <h3 className="text-[15px] font-semibold leading-snug text-[#032816] sm:text-base">{f.question}</h3>
+                    {f.voice ? (
+                      <span className="mt-0.5 block text-[13px] leading-snug text-[#5f6b66] sm:mt-1 sm:text-sm">Also asked: {f.voice}</span>
+                    ) : null}
+                  </span>
+                  <Chevron className="group-open:rotate-180" />
+                </summary>
+                <p className="faq-answer border-t border-[#d9e4dc] px-4 pb-5 pt-4 text-[15px] leading-[1.65] text-[#46564d] sm:px-6 sm:text-base">
                   {f.answer}
                 </p>
-              </div>
+              </details>
             ))}
           </div>
         </div>
       </section>
 
-      <section className="py-10 sm:py-14 px-4 sm:px-6 bg-[#d4f1e4]">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-xl sm:text-2xl font-bold text-[#0b6d41] mb-2">
-            BDS admission 2027-28 at JKKN Dental College
-          </h2>
-          <p className="text-sm sm:text-base text-gray-700 leading-relaxed mb-6">
-            JKKN holds {jkkn.intake} of the {TN_BDS_TOTALS.seats.toLocaleString('en-IN')} sanctioned
-            BDS seats in the university&rsquo;s matrix, at Komarapalayam in Namakkal district. Send
-            an enquiry, then call or WhatsApp the admissions office for the current fee structure and
-            counselling dates.
-          </p>
-          <DentalEnquiryForm sourcePage="bds-colleges-in-tamil-nadu" />
+      {/* 9. The second form became this button (2026-12-29); it opens the site's enquiry form and keeps the
+          lead tag that form had. */}
+      <section className={WHITE}>
+        <div className="mx-auto grid max-w-7xl items-center gap-x-12 gap-y-5 rounded-[20px] bg-[#0b6d41] px-5 py-7 sm:p-10 lg:grid-cols-[minmax(0,1fr)_auto]">
+          <div>
+            <h2 className="text-balance text-2xl font-semibold leading-[1.2] tracking-[-0.018em] text-white lg:text-[34px]">
+              Want the BDS fee and counselling steps?
+            </h2>
+            <p className="mt-2 text-base leading-[1.65] text-white lg:text-lg">
+              Fill your details, then call or WhatsApp our admission team right away.
+            </p>
+          </div>
+          <EnquiryButton
+            sourcePage="bds-colleges-in-tamil-nadu"
+            programmeId={DEFAULT_PROGRAMME_BY_PAGE['bds']}
+            fallbackHref={applyUrl('bds-colleges-in-tamil-nadu')}
+            fallbackLabel="Apply Now"
+            className={`${YELLOW_BUTTON} w-full sm:w-auto sm:justify-self-start`}
+          >
+            Get BDS Fee &amp; Admission Details
+          </EnquiryButton>
         </div>
       </section>
 
