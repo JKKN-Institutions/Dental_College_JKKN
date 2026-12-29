@@ -62,7 +62,7 @@ export default function MDSComparisonTables() {
             to The Tamil Nadu Dr. M.G.R. Medical University.
           </p>
           <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
-            <table className="w-full text-left border-collapse bg-white text-xs sm:text-base">
+            <table className="phone-cards w-full text-left border-collapse bg-white text-xs sm:text-base">
               <thead className="bg-[#e4f3ea] text-[#032816]">
                 <tr>
                   <th className="p-4 font-bold">Specialization</th>
@@ -76,47 +76,47 @@ export default function MDSComparisonTables() {
                   <td className="p-4 font-semibold">
                     Conservative Dentistry &amp; Endodontics
                   </td>
-                  <td className="p-4">5</td>
-                  <td className="p-4">3 Years</td>
-                  <td className="p-4">MDS</td>
+                  <td data-label="Seats" className="p-4">5</td>
+                  <td data-label="Duration" className="p-4">3 Years</td>
+                  <td data-label="Degree Awarded" className="p-4">MDS</td>
                 </tr>
                 <tr className="border-b border-[#d9e4dc]">
                   <td className="p-4 font-semibold">
                     Prosthodontics, Crown &amp; Bridge
                   </td>
-                  <td className="p-4">3</td>
-                  <td className="p-4">3 Years</td>
-                  <td className="p-4">MDS</td>
+                  <td data-label="Seats" className="p-4">3</td>
+                  <td data-label="Duration" className="p-4">3 Years</td>
+                  <td data-label="Degree Awarded" className="p-4">MDS</td>
                 </tr>
                 <tr className="bg-[#f3f9f5] border-b border-[#d9e4dc]">
                   <td className="p-4 font-semibold">
                     Periodontics &amp; Oral Implantology
                   </td>
-                  <td className="p-4">2</td>
-                  <td className="p-4">3 Years</td>
-                  <td className="p-4">MDS</td>
+                  <td data-label="Seats" className="p-4">2</td>
+                  <td data-label="Duration" className="p-4">3 Years</td>
+                  <td data-label="Degree Awarded" className="p-4">MDS</td>
                 </tr>
                 <tr className="border-b border-[#d9e4dc]">
                   <td className="p-4 font-semibold">
                     Oral Medicine &amp; Radiology
                   </td>
-                  <td className="p-4">3</td>
-                  <td className="p-4">3 Years</td>
-                  <td className="p-4">MDS</td>
+                  <td data-label="Seats" className="p-4">3</td>
+                  <td data-label="Duration" className="p-4">3 Years</td>
+                  <td data-label="Degree Awarded" className="p-4">MDS</td>
                 </tr>
                 <tr className="bg-[#f3f9f5] border-b border-[#d9e4dc]">
                   <td className="p-4 font-semibold">
                     Orthodontics &amp; Dentofacial Orthopedics
                   </td>
-                  <td className="p-4">5</td>
-                  <td className="p-4">3 Years</td>
-                  <td className="p-4">MDS</td>
+                  <td data-label="Seats" className="p-4">5</td>
+                  <td data-label="Duration" className="p-4">3 Years</td>
+                  <td data-label="Degree Awarded" className="p-4">MDS</td>
                 </tr>
                 <tr className="font-bold bg-[#e4f3ea] text-[#032816]">
                   <td className="p-4">Total MDS Seats</td>
-                  <td className="p-4">18</td>
-                  <td className="p-4">—</td>
-                  <td className="p-4">—</td>
+                  <td data-label="Seats" className="p-4">18</td>
+                  <td data-label="Duration" className="phone-skip p-4">—</td>
+                  <td data-label="Degree Awarded" className="phone-skip p-4">—</td>
                 </tr>
               </tbody>
             </table>
@@ -142,7 +142,7 @@ export default function MDSComparisonTables() {
             .
           </p>
           <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
-            <table className="w-full text-left border-collapse bg-white text-xs sm:text-base">
+            <table className="phone-cards w-full text-left border-collapse bg-white text-xs sm:text-base">
               <thead className="bg-[#e4f3ea] text-[#032816]">
                 <tr>
                   <th className="p-4 font-bold">Seat Type</th>
@@ -165,7 +165,7 @@ export default function MDSComparisonTables() {
                         {r.seatCategory}
                       </span>
                     </td>
-                    <td className="p-4">
+                    <td data-label="Annual Tuition" className="p-4">
                       {r.tuitionIsOfficial ? (
                         <span className="font-semibold">{r.tuitionPerYear}</span>
                       ) : (
@@ -175,8 +175,8 @@ export default function MDSComparisonTables() {
                         {r.clause}
                       </span>
                     </td>
-                    <td className="p-4">{r.securityDeposit}</td>
-                    <td className="p-4">
+                    <td data-label="Security Deposit" className="p-4">{r.securityDeposit}</td>
+                    <td data-label="Application Fee" className="p-4">
                       {r.applicationFee}
                       {r.registrationFee && (
                         <span className="block mt-0.5 text-xs text-[#46564d]">

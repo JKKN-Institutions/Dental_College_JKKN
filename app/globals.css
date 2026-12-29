@@ -371,3 +371,90 @@
 .speakable-summary {
   display: block;
 }
+
+/* Phones (UI check 2026-12-29, #2 and #10): a table that is wider than the screen becomes one card
+   per row, so no column is cut off at the right edge. The grey label in front of a value is the
+   column heading, read from the cell's data-label; the words in the HTML stay the same. From 640 px
+   up it is an ordinary table again. The label floats inside a fixed left padding (not a grid), so a
+   cell that mixes text, a link and a small note still wraps as one paragraph. */
+@media (max-width: 639.98px) {
+  .phone-cards,
+  .phone-cards > tbody,
+  .phone-cards > tbody > tr {
+    display: block;
+    width: 100%;
+    min-width: 0;
+  }
+  .phone-cards > thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+  .phone-cards > tbody > tr {
+    padding: 14px 16px;
+  }
+  .phone-cards > tbody > tr > * {
+    display: flow-root;
+    padding: 4px 0 4px 132px;
+    font-size: 14px;
+    line-height: 1.55;
+    text-align: left;
+  }
+  .phone-cards > tbody > tr > :first-child {
+    padding: 0 0 4px;
+    font-size: 16px;
+  }
+  .phone-cards > tbody > tr > [data-label]::before {
+    content: attr(data-label);
+    float: left;
+    width: 120px;
+    margin-left: -132px;
+    font-size: 14px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 1.55;
+    color: #5f6b66;
+  }
+  /* A long text gets the full width, with its label on the line above. */
+  .phone-cards > tbody > tr > .phone-wide {
+    padding-left: 0;
+  }
+  .phone-cards > tbody > tr > .phone-wide::before {
+    display: block;
+    float: none;
+    width: auto;
+    margin-left: 0;
+  }
+  /* "-" in a total row says nothing on a card. */
+  .phone-cards > tbody > tr > .phone-skip {
+    display: none;
+  }
+  /* The fee itself is what people open the page for. */
+  .phone-cards > tbody > tr > .phone-amount {
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.35;
+    color: #0b6d41;
+  }
+}
+/* Phones held sideways: an ordinary table again, with tighter cells so the last column fits. */
+@media (min-width: 640px) and (max-width: 767.98px) {
+  .phone-cards > thead > tr > *,
+  .phone-cards > tbody > tr > * {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+}
+/* The narrowest phones: a smaller label column leaves room for the amount. */
+@media (max-width: 359.98px) {
+  .phone-cards > tbody > tr > :not(:first-child, .phone-wide) {
+    padding-left: 104px;
+  }
+  .phone-cards > tbody > tr > [data-label]:not(.phone-wide)::before {
+    width: 96px;
+    margin-left: -104px;
+  }
+}

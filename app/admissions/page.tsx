@@ -1,8 +1,10 @@
 import type { Metadata } from 'next';
+import Image from 'next/image';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FaqAccordion from '@/components/FaqAccordion';
+import { faqPageSchema, type FaqItem } from '@/lib/faq';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import DentalEnquiryForm from '@/components/lead/DentalEnquiryForm';
 import EnquiryButton from '@/components/lead/EnquiryButton';
@@ -79,52 +81,31 @@ export const metadata: Metadata = {
 /*  SCHEMAS                                                           */
 /* ------------------------------------------------------------------ */
 
-const faqSchema = {
-  '@context': 'https://schema.org',
-  '@type': 'FAQPage',
-  mainEntity: [
-    {
-      '@type': 'Question',
-      name: 'What are the eligibility criteria for BDS admission at JKKN Dental College?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Candidates must have passed twelve standard with Physics, Chemistry, and Biology with minimum fifty percent marks and a valid NEET UG score for BDS admission at JKKN Dental College.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'How many seats are available for BDS and MDS at JKKN Dental College?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'JKKN Dental College offers one hundred BDS seats and eighteen MDS seats across five postgraduate specializations permitted by the National Dental Commission (formerly Dental Council of India).',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What is the admission process for JKKN Dental College?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'Admission is based on NEET score through state counseling for government quota and management quota. Candidates must register online and complete document verification at the college.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'Are scholarships available at JKKN Dental College?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'JKKN Dental College offers merit-based scholarships, sports quota scholarships, single parent scholarships, and government scholarships: SC/SCA/ST/BC-CC — PMSS (GQ: As Per Government Norm, MQ: 6L/Yr), Maintenance Scholarship (5K–10K/Yr); BC/MBC/DNC/BCM — First Graduate (40K/Yr), Community Scholarship (5K–10K/Yr); All Community Tamil Medium — Naan Mudhalvan ₹1,000/month.',
-      },
-    },
-    {
-      '@type': 'Question',
-      name: 'What is the fee structure for BDS at JKKN Dental College?',
-      acceptedAnswer: {
-        '@type': 'Answer',
-        text: 'BDS tuition fee at JKKN Dental College is four lakh fifty thousand rupees per year (Dayscholar with Instruments) or five lakh fifty thousand rupees per year (With Hostel and Instruments) under Management Quota. Government Quota fee is As Per Government Norm. Installment payment options and scholarship fee reductions are available.',
-      },
-    },
-  ],
-};
+// One list, for the visitor and for the schema (UI check 2026-12-29, #18). The page used to print the same five
+// questions twice, once with figures and once with the numbers in words. Every fact of both lists is kept here.
+const faqs: FaqItem[] = [
+  {
+    q: 'What are the eligibility criteria for BDS admission at JKKN Dental College?',
+    a: 'Candidates must have passed 12th standard with Physics, Chemistry, and Biology with a minimum of 50% marks (40% for reserved categories) and a valid NEET-UG score.',
+  },
+  {
+    q: 'How many seats are available for BDS and MDS at JKKN Dental College?',
+    a: `JKKN Dental College offers ${collegeFacts.bdsSeatCount} BDS seats and ${collegeFacts.mdsSeatCount} MDS seats across ${collegeFacts.mdsSpecialisations} postgraduate specializations, all permitted by the National Dental Commission (formerly Dental Council of India).`,
+  },
+  {
+    q: 'What is the admission process for JKKN Dental College?',
+    a: 'Admission is NEET-based. Candidates can apply through state counseling (government quota) or management quota. Register online, attend counseling, complete document verification at the college, and pay fees to confirm admission.',
+  },
+  {
+    q: 'Are scholarships available at JKKN Dental College?',
+    a: 'Yes. JKKN offers merit-based scholarships, sports quota scholarships (wrestling, volleyball, basketball, etc.), single parent scholarships, and government scholarships: SC/SCA/ST/BC-CC — PMSS (GQ: As Per Government Norm, MQ: 6L/Yr), Maintenance Scholarship (5K–10K/Yr); BC/MBC/DNC/BCM — First Graduate (40K/Yr), Community Scholarship (5K–10K/Yr); All Community Tamil Medium — Naan Mudhalvan ₹1,000/month.',
+  },
+  {
+    q: 'What is the fee structure for BDS at JKKN Dental College?',
+    a: 'BDS tuition fee is ₹4,50,000/year (Dayscholar with Instruments) or ₹5,50,000/year (With Hostel & Instruments) under Management Quota. Government Quota fee is As Per Government Norm. Installment payment options and scholarship fee reductions are available. Visit the fee structure page for a complete breakdown.',
+  },
+];
+const faqSchema = faqPageSchema(faqs);
 
 const howToSchema = {
   '@context': 'https://schema.org',
@@ -494,7 +475,7 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       <section className="px-4 sm:px-6 py-6 sm:py-8 bg-white border-y border-[#d9e4dc]">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-6">
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
             {trustBadges.map((badge) => (
               <div
                 key={badge.label}
@@ -593,14 +574,25 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
-              Clinical Training in Our Own Hospital
-            </h2>
-            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
-              Train in our attached dental hospital with real patient exposure
-              across all nine departments.
-            </p>
+          <div className="mb-8 grid items-center gap-6 lg:mb-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
+            <div>
+              <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+                Clinical Training in Our Own Hospital
+              </h2>
+              <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
+                Train in our attached dental hospital with real patient exposure
+                across all nine departments.
+              </p>
+            </div>
+            <div className="relative aspect-[16/9] overflow-hidden rounded-[20px] bg-[#e4f3ea]">
+              <Image
+                src="/images/JKKN-Dental-Clinical-Training.webp"
+                alt="Clinical training in the JKKN dental hospital, Komarapalayam"
+                fill
+                sizes="(max-width: 1023px) 100vw, 670px"
+                className="object-cover"
+              />
+            </div>
           </div>
 
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-10">
@@ -848,57 +840,6 @@ export default function AdmissionPage() {
         </div>
       </section>
 
-      {/* ============================================================ */}
-      {/*  FAQ SECTION (matches schema)                                */}
-      {/* ============================================================ */}
-      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
-        <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
-            Frequently Asked Questions
-          </h2>
-
-          <div className="grid gap-3 lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:[&>*:last-child:nth-child(odd)]:col-span-2">
-            {[
-              {
-                q: 'What are the eligibility criteria for BDS admission?',
-                a: 'Candidates must have passed 12th standard with Physics, Chemistry, and Biology with a minimum of 50% marks (40% for reserved categories) and a valid NEET-UG score.',
-              },
-              {
-                q: 'How many seats are available for BDS and MDS?',
-                a: `JKKN Dental College offers ${collegeFacts.bdsSeatCount} BDS seats and ${collegeFacts.mdsSeatCount} MDS seats across ${collegeFacts.mdsSpecialisations} postgraduate specializations, all permitted by the National Dental Commission.`,
-              },
-              {
-                q: 'What is the admission process?',
-                a: 'Admission is NEET-based. Candidates can apply through state counseling (government quota) or management quota. Register online, attend counseling, complete document verification, and pay fees to confirm admission.',
-              },
-              {
-                q: 'Are scholarships available?',
-                a: 'Yes. JKKN offers merit-based scholarships, sports quota scholarships (wrestling, volleyball, basketball, etc.), single parent scholarships, and government scholarships: SC/SCA/ST/BC-CC — PMSS (GQ: As Per Government Norm, MQ: 6L/Yr), Maintenance Scholarship (5K–10K/Yr); BC/MBC/DNC/BCM — First Graduate (40K/Yr), Community Scholarship (5K–10K/Yr); All Community Tamil Medium — Naan Mudhalvan ₹1,000/month.',
-              },
-              {
-                q: 'What is the fee structure for BDS?',
-                a: `BDS tuition fee is ₹4,50,000/year (Dayscholar with Instruments) or ₹5,50,000/year (With Hostel & Instruments) under Management Quota. Government Quota fee is As Per Government Norm. Installment payment options are available. Visit the fee structure page for a complete breakdown.`,
-              },
-            ].map((faq) => (
-              <details
-                key={faq.q}
-                className="group overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]"
-              >
-                <summary className="flex items-center justify-between cursor-pointer hover:bg-[#f3f9f5] transition-colors duration-200 px-5 py-4 min-h-[56px]">
-                  <h3 className="text-base font-semibold pr-4 text-[#032816]">
-                    {faq.q}
-                  </h3>
-                  <ArrowRight className="w-5 h-5 text-[#0b6d41] shrink-0 transition-transform duration-300 group-open:rotate-90" />
-                </summary>
-                <div className="px-6 pb-6">
-                  <p className="text-[#46564d] leading-relaxed">{faq.a}</p>
-                </div>
-              </details>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* Enquiry form (marketing audit L3, 2026-10-21): the admissions hub had none. */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto rounded-[20px] bg-[#0b6d41] p-4 sm:p-8 lg:p-12 lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14">
@@ -910,7 +851,7 @@ export default function AdmissionPage() {
         </div>
       </section>
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean items={faqs} />
       <Footer />
       <FloatingWhatsApp />
     </main>

@@ -1,5 +1,6 @@
 'use client';
 
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
@@ -191,7 +192,7 @@ export default function MDSProgram() {
             <div>
               {/* NDC Badge */}
               <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 mb-6 bg-[#e4f3ea] text-[#032816]">
-                <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
                 <span className="text-[#0b6d41] font-semibold text-sm">NAAC Accredited (A) · NDC (formerly DCI) Approved</span>
@@ -263,19 +264,19 @@ export default function MDSProgram() {
               <div className="grid grid-cols-2 gap-2 sm:gap-4 mb-8 lg:mb-0 lg:grid-cols-4 lg:gap-3">
                 <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">5</div>
-                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-xs">Specializations</div>
+                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">Specializations</div>
                 </div>
                 <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">3</div>
-                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-xs">Years Duration</div>
+                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">Years Duration</div>
                 </div>
                 <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">18</div>
-                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-xs">Total Seats</div>
+                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">Total Seats</div>
                 </div>
                 <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">7 of 7</div>
-                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-xs">MDS placed (NIRF 2026)</div>
+                  <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">MDS placed (NIRF 2026)</div>
                 </div>
               </div>
             </div>
@@ -323,7 +324,7 @@ export default function MDSProgram() {
             by quota and by clinical or para-clinical speciality. {collegeFacts.nextYearFeeNote}
           </p>
           <div className="overflow-x-auto rounded-xl border border-[#d9e4dc]">
-            <table className="min-w-full text-xs sm:text-sm">
+            <table className="phone-cards min-w-full text-xs sm:text-sm">
               <caption className="sr-only">Who fixes the MDS fee in Tamil Nadu for 2026-27, and where it is published</caption>
               <thead>
                 <tr className="text-left bg-[#e4f3ea] text-[#032816]">
@@ -335,18 +336,18 @@ export default function MDSProgram() {
               <tbody>
                 <tr className="border-b border-[#d9e4dc]">
                   <th scope="row" className="px-3 py-2.5 text-left font-semibold text-[#032816]">Government dental colleges</th>
-                  <td className="px-3 py-2.5 text-[#46564d]">As Per Government Norm</td>
-                  <td className="px-3 py-2.5 text-[#46564d]">MDS prospectus 2026-27, government quota ({TN_MDS_FEE_SOURCE.gq.order.split(',')[0]})</td>
+                  <td data-label="MDS fee 2026-27" className="px-3 py-2.5 text-[#46564d]">As Per Government Norm</td>
+                  <td data-label="Where it is published" className="px-3 py-2.5 text-[#46564d]">MDS prospectus 2026-27, government quota ({TN_MDS_FEE_SOURCE.gq.order.split(',')[0]})</td>
                 </tr>
                 <tr className="border-b border-[#d9e4dc] bg-[#f3f9f5]">
                   <th scope="row" className="px-3 py-2.5 text-left font-semibold text-[#032816]">Self-financing colleges &mdash; government quota</th>
-                  <td className="px-3 py-2.5 text-[#46564d]">Fixed by the Fee Fixation Committee</td>
-                  <td className="px-3 py-2.5 text-[#46564d]">{TN_MDS_FEE_NOTICE.number}, {TN_MDS_FEE_NOTICE.dated}</td>
+                  <td data-label="MDS fee 2026-27" className="px-3 py-2.5 text-[#46564d]">Fixed by the Fee Fixation Committee</td>
+                  <td data-label="Where it is published" className="px-3 py-2.5 text-[#46564d]">{TN_MDS_FEE_NOTICE.number}, {TN_MDS_FEE_NOTICE.dated}</td>
                 </tr>
                 <tr>
                   <th scope="row" className="px-3 py-2.5 text-left font-semibold text-[#032816]">Self-financing colleges &mdash; management quota, incl. NRI</th>
-                  <td className="px-3 py-2.5 text-[#46564d]">Fixed by the Fee Fixation Committee</td>
-                  <td className="px-3 py-2.5 text-[#46564d]">{TN_MDS_FEE_NOTICE.number}, {TN_MDS_FEE_NOTICE.dated}</td>
+                  <td data-label="MDS fee 2026-27" className="px-3 py-2.5 text-[#46564d]">Fixed by the Fee Fixation Committee</td>
+                  <td data-label="Where it is published" className="px-3 py-2.5 text-[#46564d]">{TN_MDS_FEE_NOTICE.number}, {TN_MDS_FEE_NOTICE.dated}</td>
                 </tr>
               </tbody>
             </table>
@@ -376,25 +377,19 @@ export default function MDSProgram() {
         
 
         <div className="max-w-7xl mx-auto relative">
-          {/* Badge */}
-          <div>
-            <div className="mb-3">
-              <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">About MDS</span>
-            </div>
-          </div>
-
           <div className="grid items-stretch lg:grid-cols-[minmax(0,0.6fr)_minmax(0,1fr)] gap-8 lg:gap-12">
-            {/* Left — Visual Card */}
-            <div className="relative rounded-[14px] overflow-hidden flex flex-col justify-end bg-[#e4f3ea] min-h-[200px] sm:min-h-[260px]">
-              {/* Dot pattern overlay */}
-              
-              {/* Decorative ring */}
-              <div className="absolute top-8 right-8 w-32 h-32 rounded-full border-4 border-[#d9e4dc]" />
-              <div className="absolute top-14 right-14 w-20 h-20 rounded-full border-4 border-[#d9e4dc]" />
+            {/* Left — Visual Card: a real photo of the MDS clinic (UI check 2026-12-29, #7) */}
+            <div className="relative flex min-h-[260px] flex-col justify-end overflow-hidden rounded-[20px] bg-[#e4f3ea] sm:min-h-[340px]">
+              <Image
+                src="/images/MDS-Periodontics-dept.webp"
+                alt="Faculty teaching students at the dental chair, JKKN dental hospital"
+                fill
+                sizes="(max-width: 639px) 120vw, (max-width: 1023px) 100vw, 1040px"
+                className="object-cover lg:object-[66%_center]"
+              />
               {/* Text content */}
-              <div className="relative z-10 p-10">
-                
-                <h2 className="text-2xl sm:text-3xl lg:text-4xl font-semibold tracking-[-0.018em] text-[#032816] leading-tight">
+              <div className="relative z-10 p-4">
+                <h2 className="w-fit rounded-[14px] bg-[#0b6d41] px-5 py-3 text-xl font-semibold leading-tight tracking-[-0.018em] text-white lg:text-2xl">
                   Advanced Dental Education
                 </h2>
               </div>
@@ -404,6 +399,7 @@ export default function MDSProgram() {
             <div className="flex flex-col">
               {/* Heading with accent underline */}
               <div className="mb-6">
+                <span className="mb-3 block text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">About MDS</span>
                 <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
                   What is MDS (Master of Dental Surgery)?
                 </h2>
@@ -474,11 +470,11 @@ export default function MDSProgram() {
           <div className="grid md:grid-cols-2 gap-6 lg:grid-cols-6 lg:[&>*]:col-span-2 lg:[&>*:nth-child(n+4)]:col-span-3 md:max-lg:[&>*:last-child]:col-span-2">
             {/* Endodontics */}
             <div className="overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
-              <div className="p-6 sm:p-8 relative bg-[#e4f3ea]">
-                <div className="absolute top-4 left-4">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-[#e4f3ea] text-[#0b6d41]">Specialization</span>
+              <div className="p-6 relative bg-[#e4f3ea]">
+                <div className="absolute top-4 left-6">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-white text-[#0b6d41]">Specialization</span>
                 </div>
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-6">
                   <span className="bg-white text-[#0b6d41] text-xs font-bold px-3 py-1 rounded-full">5 Seats</span>
                 </div>
                 <h3 className="text-2xl font-bold text-[#032816] md:text-[32px] mt-10 leading-[1.18]">Endodontics</h3>
@@ -508,11 +504,11 @@ export default function MDSProgram() {
 
             {/* Prosthodontics */}
             <div className="overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
-              <div className="p-6 sm:p-8 relative bg-[#e4f3ea]">
-                <div className="absolute top-4 left-4">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-[#e4f3ea] text-[#0b6d41]">Specialization</span>
+              <div className="p-6 relative bg-[#e4f3ea]">
+                <div className="absolute top-4 left-6">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-white text-[#0b6d41]">Specialization</span>
                 </div>
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-6">
                   <span className="bg-white text-[#0b6d41] text-xs font-bold px-3 py-1 rounded-full">3 Seats</span>
                 </div>
                 <h3 className="text-2xl font-bold text-[#032816] md:text-[32px] mt-10 leading-[1.18]">Prosthodontics</h3>
@@ -542,11 +538,11 @@ export default function MDSProgram() {
 
             {/* Periodontics */}
             <div className="overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
-              <div className="p-6 sm:p-8 relative bg-[#e4f3ea]">
-                <div className="absolute top-4 left-4">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-[#e4f3ea] text-[#0b6d41]">Specialization</span>
+              <div className="p-6 relative bg-[#e4f3ea]">
+                <div className="absolute top-4 left-6">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-white text-[#0b6d41]">Specialization</span>
                 </div>
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-6">
                   <span className="bg-white text-[#0b6d41] text-xs font-bold px-3 py-1 rounded-full">2 Seats</span>
                 </div>
                 <h3 className="text-2xl font-bold text-[#032816] md:text-[32px] mt-10 leading-[1.18]">Periodontics</h3>
@@ -576,11 +572,11 @@ export default function MDSProgram() {
 
             {/* Oral Medicine */}
             <div className="overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
-              <div className="p-6 sm:p-8 relative bg-[#e4f3ea]">
-                <div className="absolute top-4 left-4">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-[#e4f3ea] text-[#0b6d41]">Specialization</span>
+              <div className="p-6 relative bg-[#e4f3ea]">
+                <div className="absolute top-4 left-6">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-white text-[#0b6d41]">Specialization</span>
                 </div>
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-6">
                   <span className="bg-white text-[#0b6d41] text-xs font-bold px-3 py-1 rounded-full">3 Seats</span>
                 </div>
                 <h3 className="text-2xl font-bold text-[#032816] md:text-[32px] mt-10 leading-[1.18]">Oral Medicine</h3>
@@ -610,11 +606,11 @@ export default function MDSProgram() {
 
             {/* Orthodontics */}
             <div className="overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
-              <div className="p-6 sm:p-8 relative bg-[#e4f3ea]">
-                <div className="absolute top-4 left-4">
-                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-[#e4f3ea] text-[#0b6d41]">Specialization</span>
+              <div className="p-6 relative bg-[#e4f3ea]">
+                <div className="absolute top-4 left-6">
+                  <span className="text-xs font-bold px-3 py-1 rounded-full uppercase bg-white text-[#0b6d41]">Specialization</span>
                 </div>
-                <div className="absolute top-4 right-4">
+                <div className="absolute top-4 right-6">
                   <span className="bg-white text-[#0b6d41] text-xs font-bold px-3 py-1 rounded-full">5 Seats</span>
                 </div>
                 <h3 className="text-2xl font-bold text-[#032816] md:text-[32px] mt-10 leading-[1.18]">Orthodontics</h3>
@@ -671,7 +667,7 @@ export default function MDSProgram() {
                   <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                 </svg>
               </div>
-              <div className="text-4xl md:text-5xl font-bold text-[#0b6d41] mb-3">46</div>
+              <div className="text-4xl md:text-5xl xl:text-[40px] xl:leading-[1.2] min-[1366px]:text-5xl font-bold text-[#0b6d41] mb-3">46</div>
               <div className="text-sm text-[#032816] uppercase">Faculty Members</div>
             </div>
 
@@ -682,7 +678,7 @@ export default function MDSProgram() {
                   <path fillRule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clipRule="evenodd" />
                 </svg>
               </div>
-              <div className="text-4xl md:text-5xl font-bold text-[#0b6d41] mb-3">200+</div>
+              <div className="text-4xl md:text-5xl xl:text-[40px] xl:leading-[1.2] min-[1366px]:text-5xl font-bold text-[#0b6d41] mb-3">200+</div>
               <div className="text-sm text-[#032816] uppercase">Dental Chairs</div>
             </div>
 
@@ -693,7 +689,7 @@ export default function MDSProgram() {
                   <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                 </svg>
               </div>
-              <div className="text-4xl md:text-5xl font-bold text-[#0b6d41] mb-3">500+</div>
+              <div className="text-4xl md:text-5xl xl:text-[40px] xl:leading-[1.2] min-[1366px]:text-5xl font-bold text-[#0b6d41] mb-3">500+</div>
               <div className="text-sm text-[#032816] uppercase">Daily Patients</div>
             </div>
 
@@ -704,7 +700,7 @@ export default function MDSProgram() {
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
               </div>
-              <div className="text-4xl md:text-5xl font-bold text-[#0b6d41] mb-3">NDC</div>
+              <div className="text-4xl md:text-5xl xl:text-[40px] xl:leading-[1.2] min-[1366px]:text-5xl font-bold text-[#0b6d41] mb-3">NDC</div>
               <div className="text-sm text-[#032816] uppercase">Approved</div>
             </div>
 
@@ -715,7 +711,7 @@ export default function MDSProgram() {
                   <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
                 </svg>
               </div>
-              <div className="text-4xl md:text-5xl font-bold text-[#0b6d41] mb-3">A</div>
+              <div className="text-4xl md:text-5xl xl:text-[40px] xl:leading-[1.2] min-[1366px]:text-5xl font-bold text-[#0b6d41] mb-3">A</div>
               <div className="text-sm text-[#032816] uppercase">NAAC Grade (CGPA 3.01)</div>
             </div>
 
@@ -726,7 +722,7 @@ export default function MDSProgram() {
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clipRule="evenodd" />
                 </svg>
               </div>
-              <div className="text-4xl md:text-5xl font-bold text-[#0b6d41] mb-3">7 of 7</div>
+              <div className="text-4xl md:text-5xl xl:text-[40px] xl:leading-[1.2] min-[1366px]:text-5xl font-bold text-[#0b6d41] mb-3">7 of 7</div>
               <div className="text-sm text-[#032816] uppercase">MDS Graduates Placed</div>
             </div>
           </div>
@@ -1007,7 +1003,7 @@ export default function MDSProgram() {
           </p>
 
           {/* Logos Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6">
+          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 sm:gap-6 max-md:[&>*:last-child]:col-span-2">
             {/* NDC */}
             <div className="p-4 sm:p-8 transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <div className="mb-4 flex items-center justify-center p-4 bg-[#e4f3ea] h-16 sm:h-20 rounded-[10px]">
@@ -1019,7 +1015,7 @@ export default function MDSProgram() {
             {/* TNMGRMU */}
             <div className="p-4 sm:p-8 transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <div className="mb-4 flex items-center justify-center p-4 bg-[#e4f3ea] h-16 sm:h-20 rounded-[10px]">
-                <h3 className="text-[#032816] leading-tight text-lg sm:text-xl font-semibold text-center">MGR<br className="sm:hidden text-lg sm:text-xl font-semibold text-center" />MU</h3>
+                <h3 className="text-[#032816] leading-tight text-lg sm:text-xl font-semibold text-center">MGRMU</h3>
               </div>
               <p className="text-xs sm:text-sm font-semibold text-[#46564d] uppercase">University Affiliated</p>
             </div>

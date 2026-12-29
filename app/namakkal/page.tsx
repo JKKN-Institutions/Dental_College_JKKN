@@ -1,7 +1,9 @@
 import Link from 'next/link';
 import EnquirySection from '@/components/lead/EnquirySection';
-import { Hospital, Stethoscope, Microscope, TrendingUp, Users, Bus, Route, Train, Plane, Home, MapPin, BookOpen, Award, Wifi, GraduationCap, Target, Sparkles, Shield, CheckCircle } from 'lucide-react';
+import { Hospital, Stethoscope, Microscope, TrendingUp, Users, Bus, Route, Train, Plane, MapPin, GraduationCap, Target, Shield, CheckCircle } from 'lucide-react';
 import { ScrollToTop } from '@/components/ScrollToTop';
+import CampusPhoto from '@/components/city/CampusPhoto';
+import FacilityPhotoCards from '@/components/city/FacilityPhotoCards';
 import { faqs } from './faqs';
 import { JKKN_BDS_CUTOFF_2026_ANSWER, TN_BDS_CUTOFF_2026_SOURCE } from '@/data/tnBdsCutoff2026';
 import { NEET_UG_2026_QUALIFYING, NEET_UG_2026_QUALIFYING_LINE } from '@/data/neetUg2026Qualifying';
@@ -41,23 +43,23 @@ export default function NamakkalPage() {
   ];
 
   const facilities = [
-    { icon: <Microscope className="w-6 h-6 text-[#0b6d41]" />, title: 'Modern Learning Labs', desc: 'State-of-the-art learning labs and smart learning studios' },
-    { icon: <BookOpen className="w-6 h-6 text-[#0b6d41]" />, title: 'Digital Learning Commons', desc: 'Well-stocked learning commons with digital access and journals' },
-    { icon: <Home className="w-6 h-6 text-[#0b6d41]" />, title: 'Hostel', desc: 'Separate hostels for boys and girls with mess facility' },
-    { icon: <Bus className="w-6 h-6 text-[#0b6d41]" />, title: 'Transport', desc: 'College buses connecting to Namakkal district areas and surrounding towns' },
-    { icon: <Award className="w-6 h-6 text-[#0b6d41]" />, title: 'Sports', desc: 'Playground, indoor games, gym, and annual sports events' },
-    { icon: <Wifi className="w-6 h-6 text-[#0b6d41]" />, title: 'WiFi Campus', desc: 'High-speed internet across the entire campus' },
+    { title: 'Modern Learning Labs', desc: 'State-of-the-art learning labs and smart learning studios' },
+    { title: 'Digital Learning Commons', desc: 'Well-stocked learning commons with digital access and journals' },
+    { title: 'Hostel', desc: 'Separate hostels for boys and girls with mess facility' },
+    { title: 'Transport', desc: 'College buses connecting to Namakkal district areas and surrounding towns' },
+    { title: 'Sports', desc: 'Playground, indoor games, gym, and annual sports events' },
+    { title: 'WiFi Campus', desc: 'High-speed internet across the entire campus' },
   ];
 
   const cities = [
-    { icon: <Bus className="w-6 h-6 text-[#0b6d41]" />, name: 'Salem', dist: '~60 km', href: '/salem/' },
-    { icon: <Route className="w-6 h-6 text-[#0b6d41]" />, name: 'Erode', dist: '~18 km', href: '/erode/' },
-    { icon: <Target className="w-6 h-6 text-[#0b6d41]" />, name: 'Tiruppur', dist: '~67 km', href: '/tiruppur/' },
-    { icon: <Sparkles className="w-6 h-6 text-[#0b6d41]" />, name: 'Coimbatore', dist: '~108 km', href: '/coimbatore/' },
-    { icon: <Train className="w-6 h-6 text-[#0b6d41]" />, name: 'Trichy', dist: '~145 km', href: '/trichy/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Salem', dist: '~60 km', href: '/salem/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Erode', dist: '~18 km', href: '/erode/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Tiruppur', dist: '~67 km', href: '/tiruppur/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Coimbatore', dist: '~108 km', href: '/coimbatore/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Trichy', dist: '~145 km', href: '/trichy/' },
     { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Madurai', dist: '~215 km', href: '/madurai/' },
-    { icon: <Plane className="w-6 h-6 text-[#0b6d41]" />, name: 'Chennai', dist: '~380 km', href: '/chennai/' },
-    { icon: <Wifi className="w-6 h-6 text-[#0b6d41]" />, name: 'Hosur', dist: '~245 km', href: '/hosur/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Chennai', dist: '~380 km', href: '/chennai/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Hosur', dist: '~245 km', href: '/hosur/' },
   ];
 
   const keyFacts = [
@@ -141,7 +143,7 @@ export default function NamakkalPage() {
             { value: '2', label: 'PROGRAMMES' },
           ].map((stat) => (
             <li key={stat.label} className="px-4 py-4 text-[#032816] bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:bg-white lg:p-6">
-              <div className="text-2xl font-semibold text-[#0b6d41] leading-[1.1] lg:text-[36px] lg:tracking-[-0.018em]">{stat.value}</div>
+              <div className="text-2xl font-semibold text-[#0b6d41] leading-[1.1] lg:text-[30px] lg:tracking-[-0.018em] xl:text-[36px]">{stat.value}</div>
               <div className="text-xs font-semibold text-[#46564d] tracking-wide mt-1 lg:mt-2">{stat.label}</div>
             </li>
           ))}
@@ -200,9 +202,11 @@ export default function NamakkalPage() {
       {/* ── District Location Card ── */}
       <section className="px-4 sm:px-6 bg-white py-8 lg:py-10">
         <div className="max-w-7xl mx-auto">
-          <div className="p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-6 justify-between bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+          <div className="flex flex-col overflow-hidden sm:flex-row sm:items-center bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+            <CampusPhoto />
+            <div className="flex w-full flex-col items-start justify-between gap-6 p-6 sm:p-8 lg:flex-row lg:items-center">
             <div className="flex items-start gap-5">
-              <div className="text-[#0b6d41] font-bold leading-none text-[28px] lg:text-[42px] leading-[1.1]">
+              <div className="shrink-0 text-[#0b6d41] font-bold leading-none text-[28px] lg:text-[42px] leading-[1.1]">
                 <MapPin className="w-12 h-12 text-[#0b6d41]" />
               </div>
               <div>
@@ -219,6 +223,7 @@ export default function NamakkalPage() {
               <MapPin className="w-5 h-5" />
               <span>View on Map</span>
             </a>
+            </div>
           </div>
         </div>
       </section>
@@ -270,8 +275,9 @@ export default function NamakkalPage() {
           </p>
 </div>
 </div>
-          <div className="overflow-x-auto mb-8">
-            <table className="w-full border-collapse bg-white rounded-xl overflow-hidden text-xs sm:text-sm text-left">
+          <div className="mb-8">
+          <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
+            <table className="phone-cards w-full border-collapse text-xs sm:text-sm text-left">
               <thead>
                 <tr className="bg-[#e4f3ea] text-[#032816]">
                   <th className="px-2.5 sm:px-4 py-3 font-semibold">College</th>
@@ -284,31 +290,32 @@ export default function NamakkalPage() {
               <tbody>
                 <tr className="border-b border-[#d9e4dc]">
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">JKKN Dental College &amp; Hospital</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Komarapalayam, NH-544 (~18 km from Erode, ~60 km from Salem)</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">1987</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">BDS (100 seats) + MDS (18 seats, 5 specialisations)</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Men and women</td>
+                  <td data-label="Where in Namakkal district" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Komarapalayam, NH-544 (~18 km from Erode, ~60 km from Salem)</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">1987</td>
+                  <td data-label="Courses" className="px-2.5 sm:px-4 py-3 text-[#46564d]">BDS (100 seats) + MDS (18 seats, 5 specialisations)</td>
+                  <td data-label="Admits" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Men and women</td>
                 </tr>
                 <tr className="border-b border-[#d9e4dc] bg-[#f3f9f5]">
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">KSR Institute of Dental Science and Research</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Tiruchengode</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">—</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">BDS + MDS</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Men and women</td>
+                  <td data-label="Where in Namakkal district" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Tiruchengode</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">—</td>
+                  <td data-label="Courses" className="px-2.5 sm:px-4 py-3 text-[#46564d]">BDS + MDS</td>
+                  <td data-label="Admits" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Men and women</td>
                 </tr>
                 <tr>
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">Vivekanandha Dental College for Women</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Elayampalayam, Tiruchengode</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">2007</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">BDS + MDS</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Women only</td>
+                  <td data-label="Where in Namakkal district" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Elayampalayam, Tiruchengode</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">2007</td>
+                  <td data-label="Courses" className="px-2.5 sm:px-4 py-3 text-[#46564d]">BDS + MDS</td>
+                  <td data-label="Admits" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Women only</td>
                 </tr>
               </tbody>
             </table>
+          </div>
             <p className="text-[#46564d] text-xs mt-2">All three are affiliated to The Tamil Nadu Dr. M.G.R. Medical University and admit through NEET counselling. Details for the other two colleges are from their own official websites (checked September 2026); JKKN figures are from this college's published records.</p>
           </div>
           <p className="text-[#46564d] max-w-3xl mb-8 leading-relaxed text-sm">
-            <strong className="text-[#032816]">E-E-A-T Note:</strong> JKKN Dental College &amp; Hospital is NDC approved (National Dental Commission), NAAC accredited with an A grade (National Assessment and Accreditation Council), and affiliated to Tamil Nadu Dr. M.G.R. Medical University, Chennai. All programmes are regulated by Tamil Nadu DME (Directorate of Medical Education). Clinical training is conducted at the on-campus 200-chair dental hospital under qualified senior learners; their papers are listed on the <Link href="/research/publication/" className="text-[#0b6d41] hover:underline font-medium">Research Publications</Link> page.
+            <strong className="text-[#032816]">Note:</strong> JKKN Dental College &amp; Hospital is NDC approved (National Dental Commission), NAAC accredited with an A grade (National Assessment and Accreditation Council), and affiliated to Tamil Nadu Dr. M.G.R. Medical University, Chennai. All programmes are regulated by Tamil Nadu DME (Directorate of Medical Education). Clinical training is conducted at the on-campus 200-chair dental hospital under qualified senior learners; their papers are listed on the <Link href="/research/publication/" className="text-[#0b6d41] hover:underline font-medium">Research Publications</Link> page.
           </p>
           
           <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 list-none">
@@ -374,7 +381,7 @@ export default function NamakkalPage() {
           <div className="mb-10">
             <h3 className="text-lg font-bold text-[#032816] mb-4">Fee Structure at JKKN Dental College, Namakkal District</h3>
             <div className="overflow-x-auto rounded-2xl border border-[#d9e4dc]">
-              <table className="w-full text-sm">
+              <table className="phone-cards w-full text-sm">
                 <thead>
                   <tr className="bg-[#e4f3ea] text-[#032816]">
                     <th className="px-2.5 sm:px-5 py-4 text-left font-semibold">Programme</th>
@@ -386,15 +393,15 @@ export default function NamakkalPage() {
                 <tbody>
                   <tr className="border-b border-[#d9e4dc] bg-white">
                     <td className="px-2.5 sm:px-5 py-4 font-semibold text-[#032816]">BDS</td>
-                    <td className="px-2.5 sm:px-5 py-4 text-[#46564d]">5 years (4 + 1 internship)</td>
-                    <td className="px-2.5 sm:px-5 py-4 text-[#46564d]">100</td>
-                    <td className="px-2.5 sm:px-5 py-4 text-[#46564d]">Management quota: Rs 4,50,000 a year (day scholar) or Rs 5,50,000 (with hostel), instruments included. Government quota: As Per Government Norm. <Link href="/fees-structure/" className="text-[#0b6d41] hover:underline font-medium">View official fee structure →</Link></td>
+                    <td data-label="Duration" className="px-2.5 sm:px-5 py-4 text-[#46564d]">5 years (4 + 1 internship)</td>
+                    <td data-label="Seats" className="px-2.5 sm:px-5 py-4 text-[#46564d]">100</td>
+                    <td data-label="Fee Details" className="phone-wide px-2.5 sm:px-5 py-4 text-[#46564d]">Management quota: Rs 4,50,000 a year (day scholar) or Rs 5,50,000 (with hostel), instruments included. Government quota: As Per Government Norm. <Link href="/fees-structure/" className="text-[#0b6d41] hover:underline font-medium">View official fee structure →</Link></td>
                   </tr>
                   <tr className="bg-[#f3f9f5]">
                     <td className="px-2.5 sm:px-5 py-4 font-semibold text-[#032816]">MDS</td>
-                    <td className="px-2.5 sm:px-5 py-4 text-[#46564d]">3 years</td>
-                    <td className="px-2.5 sm:px-5 py-4 text-[#46564d]">18</td>
-                    <td className="px-2.5 sm:px-5 py-4 text-[#46564d]">Management quota: Rs 8,50,000 a year. Government quota: As Per Government Norm. <Link href="/fees-structure/" className="text-[#0b6d41] hover:underline font-medium">View official fee structure →</Link></td>
+                    <td data-label="Duration" className="px-2.5 sm:px-5 py-4 text-[#46564d]">3 years</td>
+                    <td data-label="Seats" className="px-2.5 sm:px-5 py-4 text-[#46564d]">18</td>
+                    <td data-label="Fee Details" className="phone-wide px-2.5 sm:px-5 py-4 text-[#46564d]">Management quota: Rs 8,50,000 a year. Government quota: As Per Government Norm. <Link href="/fees-structure/" className="text-[#0b6d41] hover:underline font-medium">View official fee structure →</Link></td>
                   </tr>
                 </tbody>
               </table>
@@ -491,7 +498,7 @@ export default function NamakkalPage() {
           
           <div className="overflow-hidden text-left bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] lg:grid lg:grid-cols-2 lg:[&>*:first-child]:col-span-2 lg:[&>*:nth-child(even)]:border-r lg:[&>*:last-child]:col-span-2 lg:[&>*:last-child]:!border-r-0">
             <div className="text-[#032816] px-6 py-5 flex items-center gap-3 bg-[#e4f3ea]">
-              <MapPin className="w-6 h-6" />
+              <MapPin className="w-6 h-6 shrink-0" />
               <div>
                 <p className="font-bold text-lg">JKKN Dental Campus — Namakkal District</p>
                 <p className="text-[#46564d] text-sm">Komarapalayam, NH-544 • ~65 km from Namakkal town • ~1.5 hours</p>
@@ -518,17 +525,7 @@ export default function NamakkalPage() {
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Everything you need for a world-class dental education experience</p>
           
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none lg:grid-cols-3">
-            {facilities.map((item) => (
-              <li key={item.title} className="flex items-start gap-3 p-4 text-left bg-white rounded-[14px] border border-[#d9e4dc]">
-                <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">{item.icon}</div>
-                <div>
-                  <p className="font-bold text-[#032816] text-sm">{item.title}</p>
-                  <p className="text-[#46564d] text-xs mt-1 leading-relaxed">{item.desc}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <FacilityPhotoCards items={facilities} />
         </div>
       </section>
 

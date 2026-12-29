@@ -1,7 +1,9 @@
 import Link from 'next/link';
 import EnquirySection from '@/components/lead/EnquirySection';
-import { Hospital, Stethoscope, Microscope, TrendingUp, Users, Bus, Route, Train, Plane, Home, MapPin, BookOpen, Award, Wifi, GraduationCap, Target, Sparkles, Shield } from 'lucide-react';
+import { Hospital, Stethoscope, Microscope, TrendingUp, Users, Bus, Route, Train, Plane, Home, MapPin, GraduationCap, Target, Shield } from 'lucide-react';
 import { ScrollToTop } from '@/components/ScrollToTop';
+import CampusPhoto from '@/components/city/CampusPhoto';
+import FacilityPhotoCards from '@/components/city/FacilityPhotoCards';
 import { faqs } from './faqs';
 import { TN_BDS_SOURCE } from '@/data/tnBdsSeatMatrix';
 import { TN_MDS_SOURCE } from '@/data/tnMdsSeatMatrix';
@@ -40,23 +42,23 @@ export default function ErodePage() {
   ];
 
   const facilities = [
-    { icon: <Microscope className="w-6 h-6 text-[#0b6d41]" />, title: 'Modern Learning Labs', desc: 'State-of-the-art learning labs and smart learning studios' },
-    { icon: <BookOpen className="w-6 h-6 text-[#0b6d41]" />, title: 'Digital Learning Commons', desc: 'Well-stocked learning commons with digital access and journals' },
-    { icon: <Home className="w-6 h-6 text-[#0b6d41]" />, title: 'Hostel', desc: 'Separate hostels for boys and girls with mess facility' },
-    { icon: <Bus className="w-6 h-6 text-[#0b6d41]" />, title: 'Transport', desc: 'College buses connecting to Erode and surrounding areas' },
-    { icon: <Award className="w-6 h-6 text-[#0b6d41]" />, title: 'Sports', desc: 'Playground, indoor games, gym, and annual sports events' },
-    { icon: <Wifi className="w-6 h-6 text-[#0b6d41]" />, title: 'WiFi Campus', desc: 'High-speed internet across the entire campus' },
+    { title: 'Modern Learning Labs', desc: 'State-of-the-art learning labs and smart learning studios' },
+    { title: 'Digital Learning Commons', desc: 'Well-stocked learning commons with digital access and journals' },
+    { title: 'Hostel', desc: 'Separate hostels for boys and girls with mess facility' },
+    { title: 'Transport', desc: 'College buses connecting to Erode and surrounding areas' },
+    { title: 'Sports', desc: 'Playground, indoor games, gym, and annual sports events' },
+    { title: 'WiFi Campus', desc: 'High-speed internet across the entire campus' },
   ];
 
   const cities = [
-    { icon: <Home className="w-6 h-6 text-[#0b6d41]" />, name: 'Namakkal', dist: '~65 km', href: '/namakkal/' },
-    { icon: <Bus className="w-6 h-6 text-[#0b6d41]" />, name: 'Salem', dist: '~60 km', href: '/salem/' },
-    { icon: <Target className="w-6 h-6 text-[#0b6d41]" />, name: 'Tiruppur', dist: '~67 km', href: '/tiruppur/' },
-    { icon: <Sparkles className="w-6 h-6 text-[#0b6d41]" />, name: 'Coimbatore', dist: '~108 km', href: '/coimbatore/' },
-    { icon: <Train className="w-6 h-6 text-[#0b6d41]" />, name: 'Trichy', dist: '~145 km', href: '/trichy/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Namakkal', dist: '~65 km', href: '/namakkal/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Salem', dist: '~60 km', href: '/salem/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Tiruppur', dist: '~67 km', href: '/tiruppur/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Coimbatore', dist: '~108 km', href: '/coimbatore/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Trichy', dist: '~145 km', href: '/trichy/' },
     { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Madurai', dist: '~215 km', href: '/madurai/' },
-    { icon: <Plane className="w-6 h-6 text-[#0b6d41]" />, name: 'Chennai', dist: '~380 km', href: '/chennai/' },
-    { icon: <Wifi className="w-6 h-6 text-[#0b6d41]" />, name: 'Hosur', dist: '~245 km', href: '/hosur/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Chennai', dist: '~380 km', href: '/chennai/' },
+    { icon: <MapPin className="w-6 h-6 text-[#0b6d41]" />, name: 'Hosur', dist: '~245 km', href: '/hosur/' },
   ];
 
   return (
@@ -109,7 +111,7 @@ export default function ErodePage() {
             { value: '2', label: 'PROGRAMMES' },
           ].map((stat) => (
             <li key={stat.label} className="px-4 py-4 text-[#032816] bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:bg-white lg:p-6">
-              <div className="text-2xl font-semibold text-[#0b6d41] leading-[1.1] lg:text-[36px] lg:tracking-[-0.018em]">{stat.value}</div>
+              <div className="text-2xl font-semibold text-[#0b6d41] leading-[1.1] lg:text-[30px] lg:tracking-[-0.018em] xl:text-[36px]">{stat.value}</div>
               <div className="text-xs font-semibold text-[#46564d] tracking-wide mt-1 lg:mt-2">{stat.label}</div>
             </li>
           ))}
@@ -158,8 +160,8 @@ export default function ErodePage() {
           <p className="text-[#46564d] mb-4 max-w-[860px] text-sm sm:text-base">
             Four BDS colleges lie within about 30 km of Erode. <strong>JKKN Dental College &amp; Hospital</strong> at Komarapalayam, about 18 km from Erode on NH-544, is the longest-established of them (1987) and offers both BDS and MDS. KSR Institute of Dental Science and Research and Vivekanandha Dental College for Women (for women only) are at Tiruchengode in Namakkal district and also offer BDS and MDS. Erode district itself has one dental college, Nandha Dental College &amp; Hospital, which offers BDS only and was founded in 2021.
           </p>
-          <div className="overflow-x-auto mb-4">
-            <table className="w-full border-collapse bg-white rounded-xl overflow-hidden text-xs sm:text-sm">
+          <div className="overflow-x-auto mb-4 rounded-[14px] border border-[#d9e4dc] bg-white">
+            <table className="phone-cards w-full border-collapse text-xs sm:text-sm">
               <caption className="sr-only">BDS colleges in and around Erode, 2026</caption>
               <thead>
                 <tr className="bg-[#e4f3ea] text-[#032816]">
@@ -173,31 +175,31 @@ export default function ErodePage() {
               <tbody>
                 <tr className="border-b border-[#d9e4dc]">
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">JKKN Dental College &amp; Hospital</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Komarapalayam, Namakkal district — ~18 km from Erode via NH-544</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">1987</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Yes — 5 specialisations</td>
+                  <td data-label="Where" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Komarapalayam, Namakkal district — ~18 km from Erode via NH-544</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">1987</td>
+                  <td data-label="BDS seats" className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
+                  <td data-label="MDS" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Yes — 5 specialisations</td>
                 </tr>
                 <tr className="border-b border-[#d9e4dc] bg-[#f3f9f5]">
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">KSR Institute of Dental Science and Research</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Tiruchengode, Namakkal district</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">—</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Yes</td>
+                  <td data-label="Where" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Tiruchengode, Namakkal district</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">—</td>
+                  <td data-label="BDS seats" className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
+                  <td data-label="MDS" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Yes</td>
                 </tr>
                 <tr className="border-b border-[#d9e4dc]">
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">Vivekanandha Dental College for Women (women only)</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Elayampalayam, Tiruchengode, Namakkal district</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">2007</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Yes</td>
+                  <td data-label="Where" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Elayampalayam, Tiruchengode, Namakkal district</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">2007</td>
+                  <td data-label="BDS seats" className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
+                  <td data-label="MDS" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Yes</td>
                 </tr>
                 <tr className="bg-[#f3f9f5]">
                   <td className="px-2.5 sm:px-4 py-3 font-semibold text-[#032816]">Nandha Dental College &amp; Hospital</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">Erode–Perundurai Road, Erode district</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">2021</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
-                  <td className="px-2.5 sm:px-4 py-3 text-[#46564d]">No</td>
+                  <td data-label="Where" className="px-2.5 sm:px-4 py-3 text-[#46564d]">Erode–Perundurai Road, Erode district</td>
+                  <td data-label="Established" className="px-2.5 sm:px-4 py-3 text-[#46564d]">2021</td>
+                  <td data-label="BDS seats" className="px-2.5 sm:px-4 py-3 text-[#46564d]">100</td>
+                  <td data-label="MDS" className="px-2.5 sm:px-4 py-3 text-[#46564d]">No</td>
                 </tr>
               </tbody>
             </table>
@@ -209,9 +211,11 @@ export default function ErodePage() {
       {/* ── Distance Card ── */}
       <section className="px-4 sm:px-6 bg-white py-8 lg:py-10">
         <div className="max-w-7xl mx-auto">
-          <div className="p-6 sm:p-8 flex flex-col sm:flex-row items-start sm:items-center gap-6 justify-between bg-white rounded-[14px] border border-[#d9e4dc]">
+          <div className="flex flex-col overflow-hidden sm:flex-row sm:items-center bg-white rounded-[14px] border border-[#d9e4dc]">
+            <CampusPhoto />
+            <div className="flex w-full flex-col items-start justify-between gap-6 p-6 sm:p-8 lg:flex-row lg:items-center">
             <div className="flex items-start gap-5">
-              <div className="text-[#0b6d41] font-bold leading-none text-[28px] lg:text-[42px] leading-[1.1]">
+              <div className="shrink-0 text-[#0b6d41] font-bold leading-none text-[28px] lg:text-[42px] leading-[1.1]">
                 18<span className="text-xl sm:text-2xl font-bold">km</span>
               </div>
               <div>
@@ -227,6 +231,7 @@ export default function ErodePage() {
               <MapPin className="w-5 h-5" />
               <span>View on Map</span>
             </a>
+            </div>
           </div>
         </div>
       </section>
@@ -378,7 +383,7 @@ export default function ErodePage() {
           
           <div className="overflow-hidden text-left bg-white rounded-[14px] border border-[#d9e4dc]">
             <div className="text-[#032816] px-6 py-5 flex items-center gap-3 bg-[#e4f3ea]">
-              <MapPin className="w-6 h-6" />
+              <MapPin className="w-6 h-6 shrink-0" />
               <div>
                 <p className="font-bold text-lg">Erode → JKKN Dental Campus</p>
                 <p className="text-[#46564d] text-sm">~18 km • 35-40 minutes via NH-544</p>
@@ -407,17 +412,7 @@ export default function ErodePage() {
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Everything you need for a world-class education experience</p>
           
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0 m-0 lg:grid-cols-3">
-            {facilities.map((item) => (
-              <li key={item.title} className="flex items-start gap-3 p-4 text-left bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
-                <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">{item.icon}</div>
-                <div>
-                  <p className="font-bold text-[#032816] text-sm">{item.title}</p>
-                  <p className="text-[#46564d] text-xs mt-1 leading-relaxed">{item.desc}</p>
-                </div>
-              </li>
-            ))}
-          </ul>
+          <FacilityPhotoCards items={facilities} />
           <div className="mt-8">
             <Link href="/facilities/" className="text-[#0b6d41] hover:underline text-sm font-medium inline-flex items-center min-h-[44px] sm:min-h-0">
               Explore campus facilities and hostel at JKKN Dental College →

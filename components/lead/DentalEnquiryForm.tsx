@@ -16,7 +16,7 @@
 
 "use client"
 
-import { useActionState, useEffect, useId, useRef, useState, type FormEvent } from "react"
+import { useActionState, useEffect, useId, useLayoutEffect, useRef, useState, type FormEvent } from "react"
 import { CheckCircle2, ChevronDown } from "lucide-react"
 import { useCutSelectLabel } from "@/lib/use-cut-select-label"
 import { submitDentalEnquiry, type DentalEnquiryState } from "@/app/actions/dental-enquiry"
@@ -129,6 +129,23 @@ export default function DentalEnquiryForm({
   const chosen = useRef<GateIntent>(gate ?? "call")
   const eventFor = (intent: GateIntent) => (intent === "call" ? "gate_call" : "gate_wa")
 
+  // The card shrinks from about 600 px to 200 px when the form turns into "Opening WhatsApp...", and the
+  // page keeps its scroll position. On a phone the visitor was left looking at the footer and never saw
+  // "Tap Send to reach our admission team" (UI check 2026-12-29: hidden on 23 of 30 phone tries). Bring
+  // the card back before the browser paints. Instant, not smooth: the dialer or WhatsApp takes the
+  // screen a moment later. The popup is centred on the screen already, so it is left alone.
+  const resultCard = useRef<HTMLDivElement>(null)
+  const showsResult = gatePhase.step === "opened" || !!state?.success
+  useLayoutEffect(() => {
+    const card = resultCard.current
+    if (!showsResult || !card || card.closest("[role=dialog]")) return
+    const { top, bottom } = card.getBoundingClientRect()
+    const underHeader = document.querySelector("header")?.getBoundingClientRect().bottom ?? 0
+    if (top < underHeader + 12 || bottom > window.innerHeight - 120) {
+      card.scrollIntoView({ block: "center", behavior: "instant" })
+    }
+  }, [showsResult])
+
   // Opens the dialer / WhatsApp. Called inside the visitor's tap (the browser allows another app
   // only then), and again from the fallback button if the phone ignored the first try.
   const openApp = (programmeId: string, intent: GateIntent) => {
@@ -213,7 +230,7 @@ export default function DentalEnquiryForm({
     const isCall = gatePhase.intent === "call"
     const gateEvent = eventFor(gatePhase.intent)
     return (
-      <div className={`${surface} space-y-4 text-center`} role="status" aria-live="polite">
+      <div ref={resultCard} className={`${surface} space-y-4 text-center`} role="status" aria-live="polite">
         <p className="text-[#032816] text-lg font-semibold">
           {isCall ? "Opening your phone dialer…" : "Opening WhatsApp…"}
         </p>
@@ -249,7 +266,7 @@ export default function DentalEnquiryForm({
 
   if (state?.success) {
     return (
-      <div className={`${surface} space-y-4 text-center`} role="status" aria-live="polite">
+      <div ref={resultCard} className={`${surface} space-y-4 text-center`} role="status" aria-live="polite">
         <p className="text-[#032816] text-lg font-semibold">{state.message}</p>
         <p className="text-[#4b5563] text-sm">You can also reach us directly:</p>
         <div className="flex justify-center gap-3 flex-wrap">

@@ -1,6 +1,7 @@
 'use client';
 
 import Image from 'next/image';
+import CampusPhotoGrid from '@/components/mds/CampusPhotoGrid';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import DentalEnquiryForm from "@/components/lead/DentalEnquiryForm";
@@ -124,7 +125,7 @@ export default function MDSOrthodontics() {
             <div>
               {/* NDC Badge */}
               <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 mb-6 bg-[#e4f3ea] text-[#032816]">
-                <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
                 <span className="text-[#032816] font-semibold text-sm">NAAC Accredited (A) · NDC (formerly DCI) Approved</span>
@@ -181,18 +182,18 @@ export default function MDSOrthodontics() {
                   quality={85}
                   priority
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex flex-col justify-end p-4 sm:p-6">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#032816]/90 via-[#032816]/55 to-transparent flex flex-col justify-end p-4 sm:p-6">
                   <h2 className="text-white font-semibold text-2xl lg:text-[32px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Orthodontics Excellence</h2>
 
                   {/* Stats Badges */}
                   <div className="flex flex-wrap justify-center gap-2">
-                    <span className="text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-[#032816]/70">
+                    <span className="text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-[#032816]/85">
                       3 Years
                     </span>
-                    <span className="text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-[#032816]/70">
+                    <span className="text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-[#032816]/85">
                       100% MDS Placement (2024-25)
                     </span>
-                    <span className="text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-[#032816]/70">
+                    <span className="text-white text-xs sm:text-sm font-semibold px-3 py-1.5 rounded-full bg-[#032816]/85">
                       39+ Years Legacy
                     </span>
                   </div>
@@ -206,9 +207,9 @@ export default function MDSOrthodontics() {
       {/* Info Bar Section */}
       <section className="px-4 sm:px-6 py-6 sm:py-8 bg-white border-y border-[#d9e4dc]">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {/* Duration */}
-            <div className="flex items-center gap-4">
+            <div className="flex items-start gap-4">
               <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                 <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-12a1 1 0 10-2 0v4a1 1 0 00.293.707l2.828 2.829a1 1 0 101.415-1.415L11 9.586V6z" clipRule="evenodd" />
@@ -221,10 +222,10 @@ export default function MDSOrthodontics() {
             </div>
 
             {/* Intake */}
-            <div className="flex items-center gap-4">
+            <div className="flex items-start gap-4">
               <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                 <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
-                  <path fillRule="evenodd" d="M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z" clipRule="evenodd" />
+                  <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                 </svg>
               </div>
               <div>
@@ -234,7 +235,7 @@ export default function MDSOrthodontics() {
             </div>
 
             {/* Admission */}
-            <div className="flex items-center gap-4">
+            <div className="flex items-start gap-4">
               <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                 <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" />
@@ -248,7 +249,7 @@ export default function MDSOrthodontics() {
             </div>
 
             {/* Affiliation */}
-            <div className="flex items-center gap-4">
+            <div className="flex items-start gap-4">
               <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                 <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
@@ -285,7 +286,7 @@ export default function MDSOrthodontics() {
               {/* Features Grid */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="flex items-start gap-3">
-                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 text-[#032816]">
+                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -294,7 +295,7 @@ export default function MDSOrthodontics() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 text-[#032816]">
+                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -303,7 +304,7 @@ export default function MDSOrthodontics() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 text-[#032816]">
+                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -312,7 +313,7 @@ export default function MDSOrthodontics() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 text-[#032816]">
+                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -321,7 +322,7 @@ export default function MDSOrthodontics() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 text-[#032816]">
+                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -330,7 +331,7 @@ export default function MDSOrthodontics() {
                 </div>
 
                 <div className="flex items-start gap-3">
-                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 text-[#032816]">
+                  <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
                       <path fillRule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clipRule="evenodd" />
                     </svg>
@@ -351,7 +352,7 @@ export default function MDSOrthodontics() {
                   sizes="(max-width: 768px) 100vw, 50vw"
                   quality={80}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent flex items-end justify-center pb-8">
+                <div className="absolute inset-0 bg-gradient-to-t from-[#032816]/85 via-[#032816]/30 to-transparent flex items-end justify-center pb-8">
                   <h3 className="text-4xl md:text-5xl font-bold text-white text-center">Clinical Training</h3>
                 </div>
               </div>
@@ -361,7 +362,7 @@ export default function MDSOrthodontics() {
       </section>
 
       {/* Course Structure Section */}
-      <section id="curriculum" className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+      <section id="curriculum" className="scroll-mt-10 lg:scroll-mt-16 px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">COURSE STRUCTURE</p>
@@ -585,7 +586,7 @@ export default function MDSOrthodontics() {
                   <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Clinical Competencies</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Clinical Competencies</h3>
               <ul className="space-y-3 text-[#46564d]">
                 <li className="flex items-start gap-2">
                   <span className="text-[#0b6d41] mt-1">•</span>
@@ -613,7 +614,7 @@ export default function MDSOrthodontics() {
                   <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Diagnostic Skills</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Diagnostic Skills</h3>
               <ul className="space-y-3 text-[#46564d]">
                 <li className="flex items-start gap-2">
                   <span className="text-[#0b6d41] mt-1">•</span>
@@ -641,7 +642,7 @@ export default function MDSOrthodontics() {
                   <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Professional Development</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Professional Development</h3>
               <ul className="space-y-3 text-[#46564d]">
                 <li className="flex items-start gap-2">
                   <span className="text-[#0b6d41] mt-1">•</span>
@@ -680,7 +681,7 @@ export default function MDSOrthodontics() {
             {/* Eligibility Requirements */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-3 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M9 2a1 1 0 000 2h2a1 1 0 100-2H9z" />
                     <path fillRule="evenodd" d="M4 5a2 2 0 012-2 3 3 0 003 3h2a3 3 0 003-3 2 2 0 012 2v11a2 2 0 01-2 2H6a2 2 0 01-2-2V5zm3 4a1 1 0 000 2h.01a1 1 0 100-2H7zm3 0a1 1 0 000 2h3a1 1 0 100-2h-3zm-3 4a1 1 0 100 2h.01a1 1 0 100-2H7zm3 0a1 1 0 100 2h3a1 1 0 100-2h-3z" clipRule="evenodd" />
@@ -740,7 +741,7 @@ export default function MDSOrthodontics() {
             {/* Required Documents */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-3 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M4 4a2 2 0 012-2h4.586A2 2 0 0112 2.586L15.414 6A2 2 0 0116 7.414V16a2 2 0 01-2 2H6a2 2 0 01-2-2V4zm2 6a1 1 0 011-1h6a1 1 0 110 2H7a1 1 0 01-1-1zm1 3a1 1 0 100 2h6a1 1 0 100-2H7z" clipRule="evenodd" />
                   </svg>
@@ -826,7 +827,7 @@ export default function MDSOrthodontics() {
             {/* Digital Orthodontics Lab */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M3 5a2 2 0 012-2h10a2 2 0 012 2v8a2 2 0 01-2 2h-2.22l.123.489.804.804A1 1 0 0113 18H7a1 1 0 01-.707-1.707l.804-.804L7.22 15H5a2 2 0 01-2-2V5zm5.771 7H5V5h10v7H8.771z" clipRule="evenodd" />
                   </svg>
@@ -841,7 +842,7 @@ export default function MDSOrthodontics() {
             {/* CBCT & 3D Imaging Center */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M4 3a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V5a2 2 0 00-2-2H4zm12 12H4l4-8 3 6 2-4 3 6z" clipRule="evenodd" />
                   </svg>
@@ -856,7 +857,7 @@ export default function MDSOrthodontics() {
             {/* Wire Bending Laboratory */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clipRule="evenodd" />
                     <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z" />
@@ -872,7 +873,7 @@ export default function MDSOrthodontics() {
             {/* Clinical Treatment Unit */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clipRule="evenodd" />
                   </svg>
@@ -887,7 +888,7 @@ export default function MDSOrthodontics() {
             {/* Research & Library */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
                   </svg>
@@ -902,7 +903,7 @@ export default function MDSOrthodontics() {
             {/* Seminar & Conference Hall */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z" />
                   </svg>
@@ -919,7 +920,7 @@ export default function MDSOrthodontics() {
              {/* Seminar & Conference Hall */}
              <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
-                <div className="flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z" />
                   </svg>
@@ -946,52 +947,7 @@ export default function MDSOrthodontics() {
           </div>
 
           {/* Gallery Grid */}
-          <div className="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-4 max-md:[&>*:last-child]:col-span-2">
-            {/* Clinical Setup */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Clinical Setup</h3>
-            </div>
-
-            {/* Digital Lab */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Digital Learning Lab</h3>
-            </div>
-
-            {/* CBCT Center */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">CBCT Center</h3>
-            </div>
-
-            {/* Wire Lab */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Wire Learning Lab</h3>
-            </div>
-
-            {/* Seminar Hall */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Seminar Hall</h3>
-            </div>
-
-            {/* Patient Care */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Patient Care</h3>
-            </div>
-
-            {/* Research Lab */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Research Learning Lab</h3>
-            </div>
-
-            {/* Library */}
-            <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">Learning Commons</h3>
-            </div>
-
-              {/* JKKN Align Studio */}
-              <div className="rounded-[10px] flex items-center min-h-[56px] px-5 py-3 bg-[#e4f3ea]">
-              <h3 className="text-[#032816] font-semibold text-sm sm:text-base">JKKN Align Studio</h3>
-            </div>
-          </div>
+          <CampusPhotoGrid places={['Clinical Setup', 'Digital Learning Lab', 'CBCT Center', 'Wire Learning Lab', 'Seminar Hall', 'Patient Care', 'Research Learning Lab', 'Learning Commons', 'JKKN Align Studio']} />
         </div>
       </section>
 
@@ -1015,7 +971,7 @@ export default function MDSOrthodontics() {
                   <path fillRule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clipRule="evenodd" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Private Practice</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Private Practice</h3>
               <p className="text-[#46564d] leading-relaxed">
                 Establish your own orthodontic clinic or join an established practice. High demand for orthodontic specialists with excellent earning potential.
               </p>
@@ -1028,7 +984,7 @@ export default function MDSOrthodontics() {
                   <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Academic Career</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Academic Career</h3>
               <p className="text-[#46564d] leading-relaxed">
                 Join dental colleges as Learning Facilitator, pursue PhD/MOrtho/IBO, contribute to dental education and research, and shape future orthodontists.
               </p>
@@ -1041,7 +997,7 @@ export default function MDSOrthodontics() {
                   <path fillRule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Hospital Consultant</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Hospital Consultant</h3>
               <p className="text-[#46564d] leading-relaxed">
               Serve as an Orthodontist or Aligner Consultant in multispecialty hospitals, corporate dental chains, and government healthcare institutions.              </p>
             </div>
@@ -1053,7 +1009,7 @@ export default function MDSOrthodontics() {
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clipRule="evenodd" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">International Practice</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">International Practice</h3>
               <p className="text-[#46564d] leading-relaxed">
                 Pursue international licensing and practice opportunities in countries with high demand for qualified orthodontic specialists.
               </p>
@@ -1066,7 +1022,7 @@ export default function MDSOrthodontics() {
                   <path fillRule="evenodd" d="M7 2a1 1 0 00-.707 1.707L7 4.414v3.758a1 1 0 01-.293.707l-4 4C.817 14.769 2.156 18 4.828 18h10.343c2.673 0 4.012-3.231 2.122-5.121l-4-4A1 1 0 0113 8.172V4.414l.707-.707A1 1 0 0013 2H7zm2 6.172V4h2v4.172a3 3 0 00.879 2.12l1.027 1.028a4 4 0 00-2.171.102l-.47.156a4 4 0 01-2.53 0l-.563-.187a1.993 1.993 0 00-.114-.035l1.063-1.063A3 3 0 009 8.172z" clipRule="evenodd" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Research & Innovation</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Research & Innovation</h3>
               <p className="text-[#46564d] leading-relaxed">
                 Contribute to orthodontic research, develop new treatment techniques, and collaborate with aligner companies and dental product manufacturers.
               </p>
@@ -1079,7 +1035,7 @@ export default function MDSOrthodontics() {
                   <path fillRule="evenodd" d="M6.267 3.455a3.066 3.066 0 001.745-.723 3.066 3.066 0 013.976 0 3.066 3.066 0 001.745.723 3.066 3.066 0 012.812 2.812c.051.643.304 1.254.723 1.745a3.066 3.066 0 010 3.976 3.066 3.066 0 00-.723 1.745 3.066 3.066 0 01-2.812 2.812 3.066 3.066 0 00-1.745.723 3.066 3.066 0 01-3.976 0 3.066 3.066 0 00-1.745-.723 3.066 3.066 0 01-2.812-2.812 3.066 3.066 0 00-.723-1.745 3.066 3.066 0 010-3.976 3.066 3.066 0 00.723-1.745 3.066 3.066 0 012.812-2.812zm7.44 5.252a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                 </svg>
               </div>
-              <h3 className="text-2xl font-bold text-[#032816] mb-4">Armed Forces Dental Corps</h3>
+              <h3 className="text-2xl md:text-xl lg:text-2xl font-bold text-[#032816] mb-4">Armed Forces Dental Corps</h3>
               <p className="text-[#46564d] leading-relaxed">
                 Join Indian Army, Navy, or Air Force Dental Corps as an orthodontic specialist with excellent career progression and benefits.
               </p>
@@ -1178,7 +1134,7 @@ export default function MDSOrthodontics() {
             <details className="group overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <summary className="flex items-center justify-between cursor-pointer font-bold text-[#032816] px-5 py-4 gap-4 min-h-[56px] text-base">
                 What is the duration of the MDS Orthodontics program?
-                <svg className="w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
               </summary>
@@ -1191,7 +1147,7 @@ export default function MDSOrthodontics() {
             <details className="group overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <summary className="flex items-center justify-between cursor-pointer font-bold text-[#032816] px-5 py-4 gap-4 min-h-[56px] text-base">
                 What is the admission process for MDS Orthodontics?
-                <svg className="w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
               </summary>
@@ -1204,7 +1160,7 @@ export default function MDSOrthodontics() {
             <details className="group overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <summary className="flex items-center justify-between cursor-pointer font-bold text-[#032816] px-5 py-4 gap-4 min-h-[56px] text-base">
                 What clinical exposure will I receive during the program?
-                <svg className="w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
               </summary>
@@ -1217,7 +1173,7 @@ export default function MDSOrthodontics() {
             <details className="group overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <summary className="flex items-center justify-between cursor-pointer font-bold text-[#032816] px-5 py-4 gap-4 min-h-[56px] text-base">
                 What are the career prospects after completing MDS Orthodontics?
-                <svg className="w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
               </summary>
@@ -1230,7 +1186,7 @@ export default function MDSOrthodontics() {
             <details className="group overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <summary className="flex items-center justify-between cursor-pointer font-bold text-[#032816] px-5 py-4 gap-4 min-h-[56px] text-base">
                 Is clear aligner training included in the learning framework?
-                <svg className="w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
               </summary>
@@ -1243,7 +1199,7 @@ export default function MDSOrthodontics() {
             <details className="group overflow-hidden transition-shadow duration-300 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
               <summary className="flex items-center justify-between cursor-pointer font-bold text-[#032816] px-5 py-4 gap-4 min-h-[56px] text-base">
                 What research opportunities are available?
-                <svg className="w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
+                <svg className="shrink-0 w-6 h-6 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clipRule="evenodd" />
                 </svg>
               </summary>

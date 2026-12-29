@@ -183,13 +183,13 @@ export default function BDSProgram() {
               {/* Badges Row */}
               <div className="flex flex-wrap gap-3 mb-6">
                 <div className="inline-flex items-center gap-2 bg-[#e4f3ea] px-3.5 py-2 rounded-full">
-                  <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+                  <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
                   <span className="text-[#0b6d41] font-semibold text-sm">NDC Approved</span>
                 </div>
                 <div className="inline-flex items-center gap-2 bg-[#e4f3ea] px-3.5 py-2 rounded-full">
-                  <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+                  <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
                   </svg>
                   <span className="text-[#0b6d41] font-semibold text-sm">NAAC Accredited (A)</span>
@@ -287,7 +287,7 @@ export default function BDSProgram() {
               </div>
 
               {/* NAAC + Last Updated Badge */}
-              <div className="absolute bottom-2 right-2 sm:bottom-8 sm:right-4 bg-white rounded-lg sm:rounded-xl shadow-2xl p-2 sm:p-4 flex items-center gap-2 sm:gap-3 scale-75 sm:scale-100 origin-bottom-right">
+              <div className="absolute bottom-2 right-2 sm:bottom-8 sm:right-4 bg-white rounded-lg sm:rounded-xl shadow-2xl p-2 sm:p-4 flex items-center gap-2 sm:gap-3">
                 <div className="bg-[#ffde59] rounded-lg p-2 sm:p-3 text-[#032816]">
                   <svg className="w-4 h-4 sm:w-6 sm:h-6 text-[#032816]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
@@ -802,7 +802,7 @@ export default function BDSProgram() {
           </div>
 
           <div className="overflow-x-auto">
-            <table className="w-full border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden text-xs sm:text-sm">
+            <table className="phone-cards w-full border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden text-xs sm:text-sm">
               <thead>
                 <tr className="bg-[#e4f3ea] text-[#032816]">
                   <th className="px-2 sm:px-6 py-4 text-left text-xs sm:text-sm font-semibold">Fee Category</th>
@@ -813,18 +813,18 @@ export default function BDSProgram() {
               <tbody className="divide-y divide-[#d9e4dc]">
                 <tr className="bg-white">
                   <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm font-semibold text-[#032816]">Government Quota</td>
-                  <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-center text-[#46564d]">As Per Government Norm</td>
-                  <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-[#46564d]">Fixed by the Tamil Nadu Fee Committee for every self-financing dental college; confirmed at counselling</td>
+                  <td data-label="Annual Fee" className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-center text-[#46564d]">As Per Government Norm</td>
+                  <td data-label="Remarks" className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-[#46564d]">Fixed by the Tamil Nadu Fee Committee for every self-financing dental college; confirmed at counselling</td>
                 </tr>
                 <tr className="bg-[#f3f9f5]">
                   <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm font-semibold text-[#032816]">Management Quota (With Hostel & Instruments)</td>
-                  <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-center text-[#46564d]">₹5,50,000/year</td>
-                  <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-[#46564d]">As per TN Government fixation committee norms</td>
+                  <td data-label="Annual Fee" className="phone-amount px-2 sm:px-6 py-4 text-xs sm:text-sm text-center text-[#46564d]">₹5,50,000/year</td>
+                  <td data-label="Remarks" className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-[#46564d]">As per TN Government fixation committee norms</td>
                 </tr>
                 <tr className="bg-white">
                   <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm font-semibold text-[#032816]">Management Quota (Day Scholar with Instruments)</td>
-                  <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-center text-[#46564d]">₹4,50,000/year</td>
-                  <td className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-[#46564d]">As per TN Government fixation committee norms</td>
+                  <td data-label="Annual Fee" className="phone-amount px-2 sm:px-6 py-4 text-xs sm:text-sm text-center text-[#46564d]">₹4,50,000/year</td>
+                  <td data-label="Remarks" className="px-2 sm:px-6 py-4 text-xs sm:text-sm text-[#46564d]">As per TN Government fixation committee norms</td>
                 </tr>
               </tbody>
             </table>
@@ -835,19 +835,19 @@ export default function BDSProgram() {
             <ul className="space-y-2 text-sm text-[#46564d]">
               <li className="flex items-start gap-2">
                 <span className="text-[#0b6d41] mt-1">&#8226;</span>
-                Fee structure is regulated by the Tamil Nadu Government Fee Fixation Committee
+                <span>Fee structure is regulated by the Tamil Nadu Government Fee Fixation Committee</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#0b6d41] mt-1">&#8226;</span>
-                Hostel is included in the &ldquo;With Hostel &amp; Instruments&rdquo; fee; for mess, examination and other charges, ask the admissions office
+                <span>Hostel is included in the &ldquo;With Hostel &amp; Instruments&rdquo; fee; for mess, examination and other charges, ask the admissions office</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#0b6d41] mt-1">&#8226;</span>
-                <a href="/admission/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">Scholarships available</a> for meritorious and economically weaker learners
+                <span><a href="/admission/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">Scholarships available</a> for meritorious and economically weaker learners</span>
               </li>
               <li className="flex items-start gap-2">
                 <span className="text-[#0b6d41] mt-1">&#8226;</span>
-                Contact admissions for current year fees: <a href="tel:+919345855001" className="text-[#0b6d41] underline font-semibold">+91 93458 55001</a>
+                <span>Contact admissions for current year fees: <a href="tel:+919345855001" className="whitespace-nowrap text-[#0b6d41] underline font-semibold">+91 93458 55001</a></span>
               </li>
             </ul>
           </div>

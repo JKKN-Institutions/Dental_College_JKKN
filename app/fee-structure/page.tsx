@@ -2,7 +2,6 @@ import { Metadata } from 'next';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
-import { AlertTriangle } from 'lucide-react';
 import Link from 'next/link';
 import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateWebPageSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
@@ -173,9 +172,8 @@ export default function FeesStructure() {
         <div className="max-w-7xl mx-auto">
           <div>
             <div className="inline-flex items-center gap-2 rounded-full px-4 py-2 mb-6 bg-[#e4f3ea] text-[#032816]">
-              <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M8.433 7.418c.155-.103.346-.196.567-.267v1.698a2.305 2.305 0 01-.567-.267C8.07 8.34 8 8.114 8 8c0-.114.07-.34.433-.582zM11 12.849v-1.698c.22.071.412.164.567.267.364.243.433.468.433.582 0 .114-.07.34-.433.582a2.305 2.305 0 01-.567.267z" />
-                <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm1-13a1 1 0 10-2 0v.092a4.535 4.535 0 00-1.676.662C6.602 6.234 6 7.009 6 8c0 .99.602 1.765 1.324 2.246.48.32 1.054.545 1.676.662v1.941c-.391-.127-.68-.317-.843-.504a1 1 0 10-1.51 1.31c.562.649 1.413 1.076 2.353 1.253V15a1 1 0 102 0v-.092a4.535 4.535 0 001.676-.662C13.398 13.766 14 12.991 14 12c0-.99-.602-1.765-1.324-2.246A4.535 4.535 0 0011 9.092V7.151c.391.127.68.317.843.504a1 1 0 101.511-1.31c-.563-.649-1.413-1.076-2.354-1.253V5z" clipRule="evenodd" />
+              <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+                <path fillRule="evenodd" d="M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z" clipRule="evenodd" />
               </svg>
               <span className="text-[#0b6d41] font-semibold text-sm">Academic Year 2026-27</span>
             </div>
@@ -201,7 +199,7 @@ export default function FeesStructure() {
             </svg>
             <div>
               <p className="text-sm md:text-base text-[#032816] font-semibold mb-1">
-                <AlertTriangle className="w-5 h-5 inline-block mr-2" /> Before you pay
+                Before you pay
               </p>
               <p className="text-sm text-[#46564d]">
                 These are the 2026-27 fees published by JKKN Dental College. Government-quota fees: As Per Government Norm.{' '}
@@ -229,7 +227,7 @@ export default function FeesStructure() {
 
           {/* BDS Fee Table */}
           <div className="overflow-x-auto bg-white rounded-[14px] border border-[#d9e4dc]">
-            <table className="w-full text-xs sm:text-base">
+            <table className="phone-cards w-full text-xs sm:text-base">
               <thead className="bg-[#e4f3ea] text-[#032816]">
                 <tr>
                   <th className="px-2.5 sm:px-6 py-4 text-left font-bold">Program</th>
@@ -241,15 +239,15 @@ export default function FeesStructure() {
               <tbody className="divide-y divide-[#d9e4dc]">
                 <tr className="hover:bg-white transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">BDS</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d]">As Per Government Norm*</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;5,50,000</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#46564d]">With Hostel &amp; Instruments</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d]">As Per Government Norm*</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;5,50,000</td>
+                  <td data-label="Remarks" className="px-2.5 sm:px-6 py-4 text-[#46564d]">With Hostel &amp; Instruments</td>
                 </tr>
                 <tr className="hover:bg-white transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">BDS</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d]">As Per Government Norm*</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;4,50,000</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#46564d]">Dayscholar with Instruments</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d]">As Per Government Norm*</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;4,50,000</td>
+                  <td data-label="Remarks" className="px-2.5 sm:px-6 py-4 text-[#46564d]">Dayscholar with Instruments</td>
                 </tr>
               </tbody>
             </table>
@@ -272,7 +270,7 @@ export default function FeesStructure() {
               first, then the form. Measured live before: the only form sat 5.4 phone screens down, and 87% of
               this page's Google clicks are phones (GSC 2026-08-01..10-30). Same white card + compact form as
               the homepage hero; the full form below the MDS table stays, tagged "fees-structure". */}
-          <div className="lg:mt-8 lg:grid lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-x-8 lg:items-start">
+          <div className="lg:mt-8 lg:grid lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] lg:gap-x-8 lg:items-stretch">
 <div className="mt-8 max-w-xl mx-auto rounded-[20px] bg-white border border-[#d4f1e4] p-5 sm:p-6 lg:p-7 border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)] lg:mx-0 lg:mt-0 lg:max-w-none">
             <h2 className="mb-4 text-xl font-bold text-[#032816] leading-snug">Want the full BDS / MDS cost for your quota?</h2>
             <DentalEnquiryForm sourcePage="fees-top" compact bare />
@@ -280,8 +278,8 @@ export default function FeesStructure() {
 
           {/* BDS Additional Information */}
           <div className="mt-8 border-[#d9e4dc] p-6 border rounded-[14px] sm:p-7 bg-white lg:mt-0">
-            <h3 className="font-bold text-[#032816] mb-3 flex items-center gap-2">
-              <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+            <h3 className="text-lg font-bold leading-snug text-[#032816] mb-3 flex items-center gap-2 lg:text-xl">
+              <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clipRule="evenodd" />
               </svg>
               Additional Notes for BDS:
@@ -314,11 +312,11 @@ export default function FeesStructure() {
 
           {/* MDS Fee Table */}
           <div className="overflow-x-auto bg-white rounded-[14px] border border-[#d9e4dc]">
-            <table className="w-full text-xs sm:text-base">
+            <table className="phone-cards w-full text-xs sm:text-base">
               <thead className="bg-[#e4f3ea] text-[#032816]">
                 <tr>
                   <th className="px-2.5 sm:px-6 py-4 text-left font-bold">Specialization</th>
-                  <th className="px-2.5 sm:px-6 py-4 font-bold">Seats</th>
+                  <th className="px-2.5 sm:px-6 py-4 text-center font-bold">Seats</th>
                   <th className="px-2.5 sm:px-6 py-4 text-left font-bold">GQ</th>
                   <th className="px-2.5 sm:px-6 py-4 text-right font-bold">MQ (&#8377;)</th>
                 </tr>
@@ -326,39 +324,39 @@ export default function FeesStructure() {
               <tbody className="divide-y divide-[#d9e4dc]">
                 <tr className="hover:bg-[#f3f9f5] transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Orthodontics</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">5</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
+                  <td data-label="Seats" className="px-2.5 sm:px-6 py-4 text-center text-[#032816]">5</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
                 <tr className="hover:bg-[#f3f9f5] transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Endodontics</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">5</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
+                  <td data-label="Seats" className="px-2.5 sm:px-6 py-4 text-center text-[#032816]">5</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
                 <tr className="hover:bg-[#f3f9f5] transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Prosthodontics</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">3</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
+                  <td data-label="Seats" className="px-2.5 sm:px-6 py-4 text-center text-[#032816]">3</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
                 <tr className="hover:bg-[#f3f9f5] transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Periodontics</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">2</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
+                  <td data-label="Seats" className="px-2.5 sm:px-6 py-4 text-center text-[#032816]">2</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
                 <tr className="hover:bg-[#f3f9f5] transition-colors">
                   <td className="px-2.5 sm:px-6 py-4 font-semibold text-[#032816]">Oral Medicine</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-[#032816]">3</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
+                  <td data-label="Seats" className="px-2.5 sm:px-6 py-4 text-center text-[#032816]">3</td>
+                  <td data-label="GQ" className="px-2.5 sm:px-6 py-4 text-left text-[#46564d] italic">As Per Government Norm</td>
+                  <td data-label="MQ (&#8377;)" className="phone-amount px-2.5 sm:px-6 py-4 text-right text-[#032816]">&#8377;8,50,000</td>
                 </tr>
                 <tr className="font-bold bg-[#e4f3ea] text-[#032816]">
                   <td className="px-2.5 sm:px-6 py-4">Total MDS Seats</td>
-                  <td className="px-2.5 sm:px-6 py-4">18</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right">—</td>
-                  <td className="px-2.5 sm:px-6 py-4 text-right">—</td>
+                  <td data-label="Seats" className="px-2.5 sm:px-6 py-4 text-center">18</td>
+                  <td data-label="GQ" className="phone-skip px-2.5 sm:px-6 py-4 text-left">—</td>
+                  <td data-label="MQ (&#8377;)" className="phone-skip px-2.5 sm:px-6 py-4 text-right">—</td>
                 </tr>
               </tbody>
             </table>
@@ -376,8 +374,8 @@ export default function FeesStructure() {
 
           {/* MDS Additional Information */}
           <div className="mt-8 bg-[#f3f9f5] border-[#d9e4dc] p-6 border rounded-[14px] sm:p-7">
-            <h3 className="font-bold text-[#032816] mb-3 flex items-center gap-2">
-              <svg className="w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
+            <h3 className="text-lg font-bold leading-snug text-[#032816] mb-3 flex items-center gap-2 lg:text-xl">
+              <svg className="shrink-0 w-5 h-5 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                 <path fillRule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-7-4a1 1 0 11-2 0 1 1 0 012 0zM9 9a1 1 0 000 2v3a1 1 0 001 1h1a1 1 0 100-2v-3a1 1 0 00-1-1H9z" clipRule="evenodd" />
               </svg>
               Additional Notes for MDS:
@@ -419,7 +417,7 @@ export default function FeesStructure() {
             {/* Payment Modes */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <h3 className="text-xl font-bold text-[#0b6d41] mb-4 flex items-center gap-2">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="shrink-0 w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 10h18M7 15h1m4 0h1m-7 4h12a3 3 0 003-3V8a3 3 0 00-3-3H6a3 3 0 00-3 3v8a3 3 0 003 3z" />
                 </svg>
                 Accepted Payment Modes
@@ -455,7 +453,7 @@ export default function FeesStructure() {
             {/* Installment Options */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <h3 className="text-xl font-bold text-[#0b6d41] mb-4 flex items-center gap-2">
-                <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <svg className="shrink-0 w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
                 </svg>
                 Installment Facility

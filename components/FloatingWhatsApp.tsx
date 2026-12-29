@@ -1,9 +1,12 @@
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
+import { useOverForm } from '@/hooks/use-over-form';
 
 export default function FloatingWhatsApp() {
   const [isVisible, setIsVisible] = useState(false);
+  const button = useRef<HTMLButtonElement>(null);
+  const overForm = useOverForm(button, isVisible);
 
   useEffect(() => {
     const toggleVisibility = () => {
@@ -32,12 +35,13 @@ export default function FloatingWhatsApp() {
     <>
       {isVisible && (
         <button
+          ref={button}
           onClick={scrollToTop}
-          className="fixed bottom-24 right-4 md:right-6 lg:bottom-8 lg:right-8 z-50 bg-[#0f8f56] hover:bg-[#0b6d41] text-white p-2 lg:p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110"
+          className={`fixed bottom-24 right-4 md:right-1.5 lg:bottom-8 min-[1440px]:right-4 2xl:right-8 z-50 bg-[#0f8f56] hover:bg-[#0b6d41] text-white p-2 md:p-3 min-[1440px]:p-4 rounded-full shadow-lg transition-all duration-300 transform hover:scale-110${overForm ? ' invisible opacity-0' : ''}`}
           aria-label="Scroll to top"
         >
           <svg
-            className="w-5 h-5 lg:w-8 lg:h-8"
+            className="w-5 h-5 min-[1440px]:w-6 min-[1440px]:h-6"
             fill="none"
             stroke="currentColor"
             viewBox="0 0 24 24"
