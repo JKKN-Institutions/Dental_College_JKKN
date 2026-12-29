@@ -721,14 +721,16 @@ export default function MDSAdmissionPage() {
             </p>
           </div>
 
-          <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-5 sm:max-lg:[&>*:last-child]:col-span-2">
+          <div className="card-grid">
             {admissionSteps.map((item) => (
               <div key={item.step}>
                 <div className="p-5 sm:p-6 transition-colors h-full bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
-                  <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-[#0b6d41] text-base font-bold text-white">
-                    {item.step}
+                  <div className="mb-3 flex items-center gap-3">
+                    <div className="flex h-9 w-9 items-center justify-center rounded-full bg-[#0b6d41] text-base font-bold text-white">
+                      {item.step}
+                    </div>
+                    <item.icon className="h-7 w-7 text-[#0b6d41]" />
                   </div>
-                  <item.icon className="mb-3 h-7 w-7 text-[#0b6d41]" />
                   <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{item.title}</h3>
                   <p className="text-[15px] leading-[1.6] text-[#46564d] [overflow-wrap:anywhere]">{item.description}</p>
                 </div>
@@ -789,7 +791,7 @@ export default function MDSAdmissionPage() {
       {/* FAQ */}
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             MDS Admission — FAQs
           </h2>
 

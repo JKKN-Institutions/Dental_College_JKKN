@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { ArrowRight } from 'lucide-react';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateWebPageSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
@@ -88,16 +89,18 @@ export default function CommitteeHub() {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="flex h-full items-center rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-base font-semibold leading-snug text-[#032816] transition-colors hover:border-[#0b6d41] hover:bg-[#f3f9f5] hover:text-[#0b6d41] sm:p-5"
+                    className="flex h-full items-start justify-between gap-3 rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-base font-semibold leading-snug text-[#0b6d41] transition-colors hover:border-[#0b6d41] hover:bg-[#f3f9f5] hover:text-[#0b6d41] sm:p-5"
                   >
                     {item.label}
+                    <ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
                   </a>
                 ) : (
                   <Link
                     href={item.href}
-                    className="flex h-full items-center rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-base font-semibold leading-snug text-[#032816] transition-colors hover:border-[#0b6d41] hover:bg-[#f3f9f5] hover:text-[#0b6d41] sm:p-5"
+                    className="flex h-full items-start justify-between gap-3 rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-base font-semibold leading-snug text-[#0b6d41] transition-colors hover:border-[#0b6d41] hover:bg-[#f3f9f5] hover:text-[#0b6d41] sm:p-5"
                   >
                     {item.label}
+                    <ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
                   </Link>
                 )}
               </li>

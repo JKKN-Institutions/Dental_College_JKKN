@@ -126,7 +126,7 @@ export default function NAAC() {
                     </div>
 
                     {/* Content */}
-                    <div className="max-w-[900px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
+                    <div className="max-w-[760px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
                       <p>
                         India has one of the largest and most diverse education systems in the world. Privatization, widespread expansion, increased autonomy and introduction of Programmes in new and emerging areas have improved access to higher education. At the same time, it has also led to widespread concern on the quality and relevance of higher education. To address these Mconcerns, the National Policy on Education (NPE, 1986) and the Programme of Action (PoA, 1992) spelt out strategic plans for the policies and advocated the establishment of an independent National Accreditation Agency. Consequently, the National Assessment and Accreditation Council (NAAC) was established in 1994 as an autonomous institution of the University Grants Commission (UGC) with its Head Quarter in Bengaluru. The mandate of NAAC as reflected in its vision statement is to make quality assurance an integral part of the functioning of Higher Education Institutions (HEIs).
                       </p>
@@ -152,7 +152,7 @@ export default function NAAC() {
                     </h2>
 
                     {/* Content */}
-                    <div className="max-w-[900px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
+                    <div className="max-w-[760px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
                       <p>
                         The vision of NAAC is: To make quality the defining element of higher education in India through a combination of self and external quality evaluation, promotion and sustenance initiatives. The mission statements of the NAAC aim at translating the NAAC's vision into action plans and define NAAC's engagement and endeavor as given below:
                       </p>
@@ -202,7 +202,7 @@ export default function NAAC() {
                     </h2>
 
                     {/* Content */}
-                    <div className="max-w-[900px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
+                    <div className="max-w-[760px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
                       <p>
                         Throughout the world, Higher Education Institutions (HEIs) function in a dynamic environment. The need to expand the system of higher education, the impact of technology on the educational delivery, the increasing private participation in higher education and the impact of globalization (including liberal cross-border and trans-national educational imperatives), have necessitated marked changes in the Indian higher education system. These changes and the consequent shift in values have been taken into cognizance by NAAC while formulating the core values. Accordingly, in order to ensure external and internal validity and credibility, the QA process of NAAC is grounded within a value framework which is suitable and appropriate to the National context.
                       </p>
@@ -267,7 +267,7 @@ export default function NAAC() {
                     </h2>
 
                     {/* Content */}
-                    <div className="max-w-[900px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
+                    <div className="max-w-[760px] space-y-5 text-base leading-[1.7] text-[#46564d] [&_p]:text-base [&_p]:leading-[1.7]">
                       <p>
                         The NAAC has been carrying out the process of quality assessment and accreditation of HEIs over the past two decades. Several HEIs have gone through this process and a sizeable number has also undergone subsequent cycles of accreditation. True to its commitment for promoting quality culture in HEIs in consonance with the overall developments in the field of education as well as the outside world, NAAC has strived to be sensitive to these and adequately reflect these in its processes. The A&A process of NAAC continue to be an exercise in partnership of NAAC with the HEI being assessed. As is known by now, the A&A process of NAAC is being revised and this revision attempts to enhance such a partnership. Over years the feedback procured from the HEIs, other stakeholders and the developments in the national scene – all have contributed for the revision process of NAAC. Revised Assessment and Accreditation(A&A)Framework The Revised Assessment and Accreditation Framework is launched in July 2017. It represents an explicit Paradigm Shift making it ICT enabled, objective, transparent, scalable and robust. The Shift is:
                       </p>

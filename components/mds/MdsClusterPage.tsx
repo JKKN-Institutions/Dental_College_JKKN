@@ -184,7 +184,7 @@ export default function MdsClusterPage({
           {/* Enquiry box right after the seat table (lead options round 2, 2026-11-06): the page's own
               form sat about 8 phone screens down. No course pre-selected - MDS has several
               specialities, the parent picks. */}
-          <BlogEnquiryBox sourcePage={`mds-${slug || 'fees'}-table`} variant="counselling" programmeKey={null} />
+          <BlogEnquiryBox wide sourcePage={`mds-${slug || 'fees'}-table`} variant="counselling" programmeKey={null} />
 
           <div className="mt-8 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-7">
             <h2 className="mb-2 text-[22px] sm:text-[26px] font-semibold text-[#032816] leading-[1.25] tracking-[-0.014em] text-balance">

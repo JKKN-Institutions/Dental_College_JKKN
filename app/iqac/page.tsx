@@ -43,8 +43,8 @@ export default function IQAC() {
       <Header />
 
       {/* Page Content */}
-      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
-        <div className="max-w-7xl mx-auto">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="mx-auto max-w-7xl">
 
           {/* Page Title */}
           <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
@@ -60,16 +60,24 @@ export default function IQAC() {
             The <span className="font-bold">Internal Quality Assurance Cell (IQAC)</span> was established at JKKN Dental College & Hospital as per the guidelines of the National Assessment and Accreditation Council (NAAC) to develop a system for conscious, consistent, and catalytic improvement in the overall performance of the institution.
           </p>
 
-          <p className="mb-12 max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
+          <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
             IQAC ensures quality enhancement and sustenance through institutionalizing good practices in teaching-learning, research, administration, and infrastructure development. It acts as a nodal agency to coordinate quality-related activities and promotes a culture of excellence throughout the institution.
           </p>
 
-          {/* Objectives of IQAC */}
-          <h3 className="mb-4 flex items-center text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
-            <Target className="mr-3 h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Objectives of IQAC
-          </h3>
+          </div>
+      </section>
 
-          <ul className="mb-12 max-w-[900px] list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto grid max-w-7xl gap-3 sm:gap-6 lg:grid-cols-2">
+          <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
+              <Target className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+            </div>
+            <h3 className="mb-3 text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
+              Objectives of IQAC
+            </h3>
+
+          <ul className="list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
             <li>
               To ensure timely, efficient, and progressive performance of academic, administrative, and financial tasks.
             </li>
@@ -96,12 +104,16 @@ export default function IQAC() {
             </li>
           </ul>
 
-          {/* Functions of IQAC */}
-          <h3 className="mb-4 flex items-center text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
-            <Cog className="mr-3 h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Functions of IQAC
-          </h3>
+          </div>
+          <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
+              <Cog className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+            </div>
+            <h3 className="mb-3 text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
+              Functions of IQAC
+            </h3>
 
-          <ul className="mb-12 max-w-[900px] list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+          <ul className="list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
             <li>
               Development and application of quality benchmarks/parameters for various academic and administrative activities.
             </li>
@@ -128,16 +140,21 @@ export default function IQAC() {
             </li>
           </ul>
 
-          {/* IQAC Composition */}
-          <h3 className="mb-4 flex items-center text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
-            <Users className="mr-3 h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> IQAC Composition
+          </div>
+        </div>
+      </section>
+
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <h3 className="mb-4 text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
+            IQAC Composition
           </h3>
 
           <p className="mb-6 max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
             The IQAC comprises of the following members as per NAAC guidelines:
           </p>
 
-          <ul className="mb-8 max-w-[900px] list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+          <ul className="mb-8 grid max-w-[1000px] list-outside list-disc gap-x-10 gap-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41] sm:grid-cols-2">
             <li>
               Chairperson - Principal/Head of the Institution
             </li>
@@ -159,7 +176,7 @@ export default function IQAC() {
           </ul>
 
           {/* View IQAC Document */}
-          <div className="mb-12">
+          <div>
             <a
               href="/pdf/IQAC.pdf"
               className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
@@ -168,12 +185,20 @@ export default function IQAC() {
             </a>
           </div>
 
-          {/* IQAC Activities */}
-          <h3 className="mb-4 flex items-center text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
-            <ClipboardList className="mr-3 h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Key Activities
-          </h3>
+          </div>
+      </section>
 
-          <ul className="mb-12 max-w-[900px] list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto grid max-w-7xl items-start gap-3 sm:gap-6 lg:grid-cols-[minmax(0,1.3fr)_minmax(0,0.7fr)]">
+          <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
+              <ClipboardList className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+            </div>
+            <h3 className="mb-3 text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
+              Key Activities
+            </h3>
+
+          <ul className="list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
             <li>
               Conducting regular IQAC meetings and maintaining minutes
             </li>
@@ -200,17 +225,21 @@ export default function IQAC() {
             </li>
           </ul>
 
-          {/* Quality Initiatives */}
-          <h3 className="mb-4 flex items-center text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
-            <Star className="mr-3 h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Quality Initiatives
-          </h3>
+          </div>
+          <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
+              <Star className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+            </div>
+            <h3 className="mb-3 text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
+              Quality Initiatives
+            </h3>
 
-          <p className="mb-12 max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
+          <p className="text-base leading-[1.65] text-[#46564d]">
             JKKN Dental College & Hospital, through IQAC, continuously strives for excellence in dental education by implementing innovative teaching methodologies, promoting research culture, ensuring infrastructure development, and fostering industry-academia collaboration. Our commitment to quality assurance reflects in our NAAC accreditation and continuous improvement in NIRF rankings.
           </p>
-
+          </div>
         </div>
-      </div>
+      </section>
 
       <Footer />
       <FloatingWhatsApp />

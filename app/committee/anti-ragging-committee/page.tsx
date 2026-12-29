@@ -85,7 +85,7 @@ export default function AntiRaggingCommittee() {
               href="/pdf/ANTI-RAGGING-COMMITTEE-ViewCommitteeMembers.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
               VIEW COMMITTEE MEMBERS
@@ -121,7 +121,7 @@ export default function AntiRaggingCommittee() {
             href="/pdf/ANTI-RAGGING-COMMITTEE-PublicDisclosures.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
           >
             <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
             DOWNLOAD UGC PUBLIC DISCLOSURE
@@ -156,7 +156,7 @@ export default function AntiRaggingCommittee() {
             href="/pdf/ANTI-RAGGING-COMMITTEE-UGC-Guideliness.pdf"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
           >
             <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
             READ FULL UGC GUIDELINES

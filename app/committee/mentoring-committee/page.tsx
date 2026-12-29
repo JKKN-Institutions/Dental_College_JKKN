@@ -63,7 +63,7 @@ export default function MentoringCommittee() {
           </div>
 
           {/* Committee Members */}
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {[
               { label: '1.Chairman', name: 'Dr. B . Dhanasekar' },
               { label: '2.Co-Chairman', name: 'Dr.B. Sasirekha' },

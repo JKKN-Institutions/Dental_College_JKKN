@@ -63,7 +63,7 @@ export default function PrivacyPolicy() {
 
       {/* Policy Sections */}
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6">
 
           {/* Personal Information We Collect */}
           <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">

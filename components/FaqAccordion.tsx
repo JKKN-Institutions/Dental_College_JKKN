@@ -19,6 +19,7 @@ export default function FaqAccordion({
   intro,
   id = 'faq',
   clean = false,
+  tight = false,
 }: {
   items?: FaqItem[];
   schema?: unknown;
@@ -27,12 +28,14 @@ export default function FaqAccordion({
   id?: string;
   /** Homepage look (2026-12-28). Off = the look the other pages have. */
   clean?: boolean;
+  /** The block above is white too: no second gap on top. */
+  tight?: boolean;
 }) {
   const faqs = items ?? faqItems(schema);
   if (!faqs.length) return null;
 
   return (
-    <section id={id} className={clean ? 'bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]' : 'bg-[#FBFBEE] py-14 px-4 sm:py-16'}>
+    <section id={id} className={clean ? (tight ? 'bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]' : 'bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]') : 'bg-[#FBFBEE] py-14 px-4 sm:py-16'}>
       <div className={clean ? 'max-w-7xl mx-auto' : 'max-w-4xl mx-auto'}>
         <div className={clean ? 'mb-8 lg:mb-12' : 'text-center mb-10'}>
           <span className="block text-[#0b6d41] text-xs sm:text-sm font-bold uppercase tracking-wider mb-3">

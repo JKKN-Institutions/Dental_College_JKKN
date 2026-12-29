@@ -4,6 +4,7 @@ import { generateSpeakableWebPageSchema } from '@/lib/metadata';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { Accessibility, Ambulance, BedDouble, Bus, DoorOpen, FlaskConical, HeartPulse, Landmark, Library, MonitorPlay, Presentation, Theater, Trophy, UtensilsCrossed, Wifi } from 'lucide-react';
 import collegeFacts from '@/data/collegeFacts';
 
 export const metadata: Metadata = {
@@ -67,10 +68,15 @@ export default function FacilitiesPage() {
                   <li key={i.href}>
                     <Link
                       href={i.href}
-                      className="block h-full rounded-[14px] border border-[#d9e4dc] bg-white p-4 transition-colors hover:border-[#0b6d41] sm:p-5"
+                      className="flex h-full items-start gap-4 rounded-[14px] border border-[#d9e4dc] bg-white p-4 transition-colors hover:border-[#0b6d41] sm:p-5"
                     >
-                      <span className="block text-[17px] font-semibold leading-snug text-[#0b6d41]">{i.label}</span>
-                      <span className="mt-1.5 block text-[15px] leading-[1.55] text-[#46564d]">{i.desc}</span>
+                      <span className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                        <i.icon className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+                      </span>
+                      <span className="min-w-0">
+                        <span className="block text-[17px] font-semibold leading-snug text-[#0b6d41]">{i.label}</span>
+                        <span className="mt-1 block text-[15px] leading-[1.55] text-[#46564d]">{i.desc}</span>
+                      </span>
                     </Link>
                   </li>
                 ))}
@@ -91,31 +97,31 @@ const groups = [
   {
     title: 'Clinical training and learning',
     items: [
-      { href: '/facilities/labs/', label: 'Dental Labs', desc: 'Pre-clinical and clinical laboratories.' },
-      { href: '/facilities/digital-class-room/', label: 'Digital Classrooms', desc: 'Smart classrooms for lectures and case discussion.' },
-      { href: '/facilities/library/', label: 'Library', desc: 'Dental textbooks, journals and e-resources.' },
-      { href: '/facilities/seminar-hall/', label: 'Seminar Hall', desc: 'Seminars, CDE programmes and presentations.' },
-      { href: '/facilities/auditorium/', label: 'Auditorium', desc: 'Lectures, conferences and cultural events.' },
+      { icon: FlaskConical, href: '/facilities/labs/', label: 'Dental Labs', desc: 'Pre-clinical and clinical laboratories.' },
+      { icon: MonitorPlay, href: '/facilities/digital-class-room/', label: 'Digital Classrooms', desc: 'Smart classrooms for lectures and case discussion.' },
+      { icon: Library, href: '/facilities/library/', label: 'Library', desc: 'Dental textbooks, journals and e-resources.' },
+      { icon: Presentation, href: '/facilities/seminar-hall/', label: 'Seminar Hall', desc: 'Seminars, CDE programmes and presentations.' },
+      { icon: Theater, href: '/facilities/auditorium/', label: 'Auditorium', desc: 'Lectures, conferences and cultural events.' },
     ],
   },
   {
     title: 'Living on campus',
     items: [
-      { href: '/facilities/hostel/', label: 'Hostels', desc: 'Separate boys and girls hostels with mess.' },
-      { href: '/facilities/food-court/', label: 'Food Court', desc: 'Meals and snacks on campus.' },
-      { href: '/facilities/transport/', label: 'Transport', desc: 'College buses for day scholars.' },
-      { href: '/facilities/wi-fi-campus/', label: 'Wi-Fi Campus', desc: 'Internet across the campus.' },
-      { href: '/facilities/bank-and-post-office/', label: 'Bank & Post Office', desc: 'ATM, banking and post office on campus.' },
-      { href: '/facilities/sports-club/', label: 'Sports', desc: 'Grounds, indoor stadium and gym.' },
+      { icon: BedDouble, href: '/facilities/hostel/', label: 'Hostels', desc: 'Separate boys and girls hostels with mess.' },
+      { icon: UtensilsCrossed, href: '/facilities/food-court/', label: 'Food Court', desc: 'Meals and snacks on campus.' },
+      { icon: Bus, href: '/facilities/transport/', label: 'Transport', desc: 'College buses for day scholars.' },
+      { icon: Wifi, href: '/facilities/wi-fi-campus/', label: 'Wi-Fi Campus', desc: 'Internet across the campus.' },
+      { icon: Landmark, href: '/facilities/bank-and-post-office/', label: 'Bank & Post Office', desc: 'ATM, banking and post office on campus.' },
+      { icon: Trophy, href: '/facilities/sports-club/', label: 'Sports', desc: 'Grounds, indoor stadium and gym.' },
     ],
   },
   {
     title: 'Health, safety and access',
     items: [
-      { href: '/facilities/health-facilities/', label: 'Health Facilities', desc: 'Medical care for learners and staff.' },
-      { href: '/facilities/ambulance-services/', label: 'Ambulance', desc: 'Emergency transport.' },
-      { href: '/facilities/accessibility-and-inclusion-at-jkkndch/', label: 'Accessibility & Inclusion', desc: 'Access for learners, patients and visitors with disabilities.' },
-      { href: '/facilities/barrier-free-environment/', label: 'Barrier-Free Campus', desc: 'The barrier-free environment policy.' },
+      { icon: HeartPulse, href: '/facilities/health-facilities/', label: 'Health Facilities', desc: 'Medical care for learners and staff.' },
+      { icon: Ambulance, href: '/facilities/ambulance-services/', label: 'Ambulance', desc: 'Emergency transport.' },
+      { icon: Accessibility, href: '/facilities/accessibility-and-inclusion-at-jkkndch/', label: 'Accessibility & Inclusion', desc: 'Access for learners, patients and visitors with disabilities.' },
+      { icon: DoorOpen, href: '/facilities/barrier-free-environment/', label: 'Barrier-Free Campus', desc: 'The barrier-free environment policy.' },
     ],
   },
 ];

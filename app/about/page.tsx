@@ -4,6 +4,7 @@ import { generateSpeakableWebPageSchema } from '@/lib/metadata';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { ArrowRight } from 'lucide-react';
 import EnquirySection from '@/components/lead/EnquirySection';
 import collegeFacts from '@/data/collegeFacts';
 
@@ -69,16 +70,16 @@ export default function AboutPage() {
 
         <article className="px-4 py-12 sm:px-6 sm:py-16 lg:py-[72px]">
           <div className="mx-auto max-w-7xl">
-          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-4">JKKN Dental College at a glance</h2>
-          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
+          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-5 sm:mb-6">JKKN Dental College at a glance</h2>
+          <dl className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white [&>*+*]:border-t [&>*+*]:border-[#e3ece6]">
             {facts.map((f) => (
-              <div key={f.label} className="rounded-[14px] border border-[#d9e4dc] bg-white p-4 sm:p-5">
-                <dt className="text-[13px] font-semibold uppercase tracking-[0.04em] text-[#5f6b66]">{f.label}</dt>
-                <dd className="mt-1 text-base font-semibold leading-snug text-[#032816]">{f.value}</dd>
+              <div key={f.label} className="px-4 py-3.5 sm:grid sm:grid-cols-[230px_minmax(0,1fr)] sm:gap-x-6 sm:px-6">
+                <dt className="sm:pt-0.5 text-[13px] font-semibold uppercase tracking-[0.04em] text-[#5f6b66]">{f.label}</dt>
+                <dd className="mt-1 sm:mt-0 text-base font-semibold leading-snug text-[#032816]">{f.value}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-4 text-sm leading-relaxed text-[#5f6b66]">
+          <p className="mt-4 max-w-[900px] text-sm leading-relaxed text-[#5f6b66]">
             Sources: National Dental Commission college record, the university&rsquo;s seat matrix 2025-26, NAAC list as on
             14-08-2025 and the AISHE directory, read 29-10-2026. Links on the{' '}
             <Link href="/about/approvals-and-affiliation/" className="underline text-[#0b6d41]">Approvals &amp; Official Data</Link> page.
@@ -92,7 +93,7 @@ export default function AboutPage() {
                   href={l.href}
                   className="block h-full rounded-[14px] border border-[#d9e4dc] bg-white p-4 transition-colors hover:border-[#0b6d41] sm:p-5"
                 >
-                  <span className="block text-[17px] font-semibold leading-snug text-[#0b6d41]">{l.label}</span>
+                  <span className="flex items-start justify-between gap-3 text-[17px] font-semibold leading-snug text-[#0b6d41]">{l.label}<ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /></span>
                   <span className="mt-1.5 block text-[15px] leading-[1.55] text-[#46564d]">{l.desc}</span>
                 </Link>
               </li>

@@ -181,7 +181,7 @@ export default function Library() {
       </section>
 
       {/* Subtitle */}
-      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+      <section className="bg-white px-4 sm:px-6 pt-12 sm:pt-16 lg:pt-[72px]">
         <div className="max-w-7xl mx-auto">
           <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6]">
             Dental College Learning Commons – Your Partner in Dental Excellence
@@ -190,7 +190,7 @@ export default function Library() {
       </section>
 
       {/* Feature Cards */}
-      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+      <section className="bg-white px-4 sm:px-6 pt-6 sm:pt-8 pb-12 sm:pb-16 lg:pb-[72px]">
         <div className="max-w-7xl mx-auto card-grid">
           {features.map(({ icon: Icon, title, description }) => (
             <div

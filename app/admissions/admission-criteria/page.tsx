@@ -173,7 +173,7 @@ export default function AdmissionCriteria() {
       {/* Enquiry form (user's call 2026-11-13): eligibility readers are deciding, and the page had no form. */}
       <EnquirySection clean sourcePage="admission-criteria" />
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean tight schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

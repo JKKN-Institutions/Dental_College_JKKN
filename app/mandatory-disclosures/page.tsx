@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { ArrowRight } from 'lucide-react';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateWebPageSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
@@ -50,7 +51,7 @@ export default function MandatoryDisclosuresHub() {
   });
 
   const cardClass =
-    'block h-full rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 text-base font-semibold leading-snug text-[#0b6d41] transition-colors hover:border-[#0b6d41]';
+    'flex h-full items-start justify-between gap-3 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 text-base font-semibold leading-snug text-[#0b6d41] transition-colors hover:border-[#0b6d41]';
 
   return (
     <main>
@@ -76,6 +77,7 @@ export default function MandatoryDisclosuresHub() {
               <li key={item.href} className="w-full">
                 <a href={item.href} target="_blank" rel="noopener noreferrer" className={cardClass}>
                   {item.label}
+                  <ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
                 </a>
               </li>
             ))}
@@ -90,6 +92,7 @@ export default function MandatoryDisclosuresHub() {
               <li key={item.href} className="w-full">
                 <Link href={item.href} className={cardClass}>
                   {item.label}
+                  <ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" />
                 </Link>
               </li>
             ))}

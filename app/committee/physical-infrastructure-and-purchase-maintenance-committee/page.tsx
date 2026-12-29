@@ -74,7 +74,7 @@ export default function PhysicalInfrastructureCommittee() {
       {/* Committee Members */}
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {[
               '1 .Chairperson- Mrs. Senthamarai',
               '2.Managing Director- Mr.Ommsharravana',

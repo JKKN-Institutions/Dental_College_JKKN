@@ -290,7 +290,7 @@ export default function AdmissionProcess() {
       {/* Eligibility Criteria */}
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             Eligibility Criteria
           </h2>
 
@@ -423,7 +423,7 @@ export default function AdmissionProcess() {
           site (30 India views 2026-05-12..11-11, GA4). */}
       <EnquirySection clean sourcePage="admission-process" />
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean tight schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

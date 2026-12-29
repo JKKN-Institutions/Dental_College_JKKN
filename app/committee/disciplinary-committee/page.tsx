@@ -61,7 +61,7 @@ export default function DisciplinaryCommittee() {
           </div>
 
           {/* Committee Members */}
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             <div className="flex items-center gap-4 p-4 sm:p-5 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                 <User className="w-6 h-6 text-[#0b6d41]" />

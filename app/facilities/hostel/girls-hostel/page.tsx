@@ -148,7 +148,7 @@ export default function GirlsHostel() {
 
       {/* Feature Cards */}
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
-        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-3 sm:gap-6">
 
           {/* Location and Facilities */}
           <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
@@ -201,7 +201,7 @@ export default function GirlsHostel() {
         </div>
       </section>
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean tight schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

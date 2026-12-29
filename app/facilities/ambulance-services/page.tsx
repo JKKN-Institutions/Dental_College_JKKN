@@ -69,7 +69,7 @@ export default function AmbulanceServices() {
 
       {/* Content Paragraphs */}
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
-        <div className="max-w-7xl mx-auto flex flex-col gap-6">
+        <div className="max-w-7xl mx-auto flex flex-col gap-3 sm:gap-6">
           <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
             <strong>JKKN Institutions, we are dedicated to delivering excellent education to our learners, team members, and community. In line with our pledge to the community, we take pride in presenting our exceptional ambulance services, available round-the-clock for emergency responses and medical transportation.</strong>
           </p>

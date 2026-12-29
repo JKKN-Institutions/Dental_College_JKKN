@@ -171,7 +171,7 @@ export default function AcademicCouncil() {
                           <td data-label="Designation" className="phone-line px-3 lg:px-4 py-3 align-top text-[#46564d]">{row.designation}</td>
                           <td data-label="Role" className="phone-line px-3 lg:px-4 py-3 align-top text-[#46564d]">{row.role}</td>
                           <td data-label="Contact Number" className="phone-line px-3 lg:px-4 py-3 align-top text-[#46564d]">{row.contact}</td>
-                          <td data-label="E-Mail Id" className="phone-line [overflow-wrap:anywhere] before:flex-shrink-0 px-3 lg:px-4 py-3 align-top text-[#46564d]">{row.email}</td>
+                          <td data-label="E-Mail Id" className="phone-line [overflow-wrap:anywhere] before:flex-shrink-0 lg:whitespace-nowrap px-3 lg:px-4 py-3 align-top text-[#46564d]">{row.email}</td>
                         </tr>
                       ))}
                     </tbody>

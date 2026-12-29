@@ -366,7 +366,7 @@ export default function ScholarshipPolicy() {
           applying, and this page had no form (75 India views 2026-05-12..11-11, GA4). */}
       <EnquirySection clean sourcePage="scholarship-policy" heading="Ask About Scholarships and Fees" />
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean tight schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

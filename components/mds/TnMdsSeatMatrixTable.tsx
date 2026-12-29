@@ -30,6 +30,8 @@ const PHONE_NAME: Record<string, string> = {
   publicHealth: 'Public Health',
   oralMedicine: 'Oral Medicine',
 };
+/** The rest of the name for the laptop heading: "Oral" alone would stand there three times. */
+const restOfName = (s: { key: string }) => PHONE_NAME[s.key]?.split(' ').slice(1).join(' ');
 const phoneName = (s: { key: string; label: string }) => PHONE_NAME[s.key] ?? s.label.split(' ')[0];
 
 export default function TnMdsSeatMatrixTable({
@@ -71,16 +73,18 @@ export default function TnMdsSeatMatrixTable({
             {k === 'all' ? 'All colleges' : k}
           </button>
         ))}
-        <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[#5f6b66] sm:ml-auto">
-          Sort
-        </span>
-        <button
+        <div className="flex items-center gap-2 max-sm:w-full sm:ml-auto">
+          <span className="text-[13px] font-semibold uppercase tracking-[0.06em] text-[#5f6b66]">
+            Sort
+          </span>
+          <button
           type="button"
           onClick={() => setSort(sort === 'total' ? 'name' : 'total')}
           className="min-h-[44px] rounded-[10px] border px-4 text-sm font-semibold transition-colors border-[#9fc4b0] bg-white text-[#0b6d41] hover:border-[#0b6d41]"
         >
           {sort === 'total' ? 'By seats' : 'By name'}
         </button>
+        </div>
       </div>
 
       <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
@@ -105,8 +109,9 @@ export default function TnMdsSeatMatrixTable({
                   <th
                     key={s.key}
                     scope="col"
-                    className="px-1.5 py-3 text-center text-[13px] font-semibold whitespace-nowrap max-xl:[writing-mode:vertical-rl] max-xl:rotate-180 max-xl:py-2 max-xl:text-left"
+                    className="px-1.5 xl:px-1 py-3 text-center align-bottom text-[13px] xl:text-xs xl:tracking-[-0.01em] font-semibold leading-tight whitespace-nowrap after:block after:content-[attr(data-rest)] max-xl:[writing-mode:vertical-rl] max-xl:rotate-180 max-xl:py-2 max-xl:text-left"
                     title={s.label}
+                    data-rest={restOfName(s)}
                   >
                     {s.label.split(' ')[0]}
                   </th>

@@ -64,12 +64,12 @@ export default function ScholarshipsPage() {
               SC / SCA / ST / BC-CC
             </h2>
             <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
-              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6] lg:table-fixed">
                 <thead>
                   <tr>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Scholarship</th>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Course</th>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">GQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[38%]">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[14%]">Course</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[24%]">GQ</th>
                     <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">MQ</th>
                   </tr>
                 </thead>
@@ -97,12 +97,12 @@ export default function ScholarshipsPage() {
               BC / MBC / DNC / BCM
             </h2>
             <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
-              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6] lg:table-fixed">
                 <thead>
                   <tr>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Scholarship</th>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Course</th>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">GQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[38%]">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[14%]">Course</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[24%]">GQ</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -130,12 +130,12 @@ export default function ScholarshipsPage() {
               Govt / Govt Aided School (6 to 12 Std) — Tamil Medium
             </p>
             <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
-              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6] lg:table-fixed">
                 <thead>
                   <tr>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Scholarship</th>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Course</th>
-                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Amount</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[38%]">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[14%]">Course</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816] lg:w-[24%]">Amount</th>
                     <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Quota</th>
                   </tr>
                 </thead>

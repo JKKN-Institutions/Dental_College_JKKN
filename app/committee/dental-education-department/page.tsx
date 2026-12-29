@@ -63,7 +63,7 @@ export default function DentalEducationDepartment() {
           </div>
 
           {/* Committee Members */}
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {[
               { label: 'Chairman', name: 'Dr. B . Dhanasekar' },
               { label: 'Co-Chairman', name: 'Dr.B. Sasirekha' },
@@ -87,7 +87,7 @@ export default function DentalEducationDepartment() {
           <p className="mb-4 mt-10 text-xl font-semibold text-[#032816]">
             Executive members :
           </p>
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {[
               'Dr. Kumaran',
               'Dr. Linda Christabel',

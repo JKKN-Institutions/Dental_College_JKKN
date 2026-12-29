@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { GraduationCap, Briefcase, Hospital, Globe, Microscope, Users, Phone, Mail, MapPin, Building2 } from 'lucide-react';
+import { GraduationCap, Briefcase, Hospital, Globe, Microscope, Users, Phone, Mail, MapPin, Building2, Landmark } from 'lucide-react';
 import { ScrollToTop } from '@/components/ScrollToTop';
 import { collegeFacts } from '@/data/collegeFacts';
 import { faqs } from './faqs';
@@ -32,11 +32,11 @@ export default function PlacementsPage() {
   // Employer names (Apollo, Clove, NHS UK, Cleveland Clinic ...) were listed here with no offer letter,
   // alumni record or consent behind them, and were removed on 2026-10-21. Add a name back only with one.
   const graduateDestinations = [
-    { name: 'Government dental posts', sector: 'PHCs, district hospitals and other government services' },
-    { name: 'Corporate dental chains', sector: 'Multi-clinic dental groups' },
-    { name: 'Hospital dentistry', sector: 'Dental departments of multi-specialty hospitals' },
-    { name: 'Private practice', sector: 'Own clinic or an established practice' },
-    { name: 'Higher studies', sector: 'MDS and other postgraduate courses' },
+    { icon: Landmark, name: 'Government dental posts', sector: 'PHCs, district hospitals and other government services' },
+    { icon: Building2, name: 'Corporate dental chains', sector: 'Multi-clinic dental groups' },
+    { icon: Hospital, name: 'Hospital dentistry', sector: 'Dental departments of multi-specialty hospitals' },
+    { icon: Briefcase, name: 'Private practice', sector: 'Own clinic or an established practice' },
+    { icon: GraduationCap, name: 'Higher studies', sector: 'MDS and other postgraduate courses' },
   ];
 
   const trendData = [
@@ -188,7 +188,7 @@ export default function PlacementsPage() {
             {graduateDestinations.map((d) => (
               <li key={d.name} className="flex items-center gap-4 rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-left sm:p-5">
                 <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
-                  <Building2 className="w-6 h-6 text-[#0b6d41]" />
+                  <d.icon className="h-6 w-6 text-[#0b6d41]" />
                 </div>
                 <div>
                   <p className="text-lg font-semibold leading-snug text-[#032816]">{d.name}</p>
@@ -220,7 +220,7 @@ export default function PlacementsPage() {
               <tbody>
                 {trendData.map((row) => (
                   <tr key={row.batch}>
-                    <td className="px-3 py-3 align-top sm:px-5 font-semibold text-[#032816]">{row.batch}</td>
+                    <td className="whitespace-nowrap px-3 py-3 align-top sm:px-5 font-semibold text-[#032816]">{row.batch}</td>
                     <td className="px-3 py-3 align-top sm:px-5 font-semibold text-[#0b6d41]">{row.rate}</td>
                     <td className="px-3 py-3 align-top sm:px-5 text-[#46564d]">{row.higherStudies}</td>
                   </tr>
@@ -279,7 +279,7 @@ export default function PlacementsPage() {
       )}
 
       {/* -- FAQ Section -- */}
-      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
           <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions — Placements

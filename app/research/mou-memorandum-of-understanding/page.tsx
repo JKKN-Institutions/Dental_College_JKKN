@@ -205,7 +205,7 @@ export default function MOUPage() {
               href="/pdf/AROKYA-HOSPITAL-SALEM-MOU.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
               AROKYA HOSPITAL SALEM MOU
@@ -214,7 +214,7 @@ export default function MOUPage() {
               href="/pdf/DHANVANTHRI-MOU.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
               DHANVANTHRI MOU
@@ -223,7 +223,7 @@ export default function MOUPage() {
               href="/pdf/NANDHA-COLLEGE-MOU.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
               NANDHA COLLEGE MOU
@@ -232,7 +232,7 @@ export default function MOUPage() {
               href="/pdf/SENTHIL-MULTI-SPECIALIT-HOSPITAL-MOU.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-left text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               <FileText className="h-5 w-5 flex-shrink-0" aria-hidden="true" />
               SENTHIL MULTI SPECIALIT HOSPITAL- MOU- 06.03.2025

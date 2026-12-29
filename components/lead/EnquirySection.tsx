@@ -14,6 +14,8 @@ type Props = {
   programmeId?: string
   /** Homepage look: a green card on white (2026-12-28). Off = the full-width green band. */
   clean?: boolean
+  /** The block above is white too: no second gap on top. */
+  tight?: boolean
 }
 
 export default function EnquirySection({
@@ -22,6 +24,7 @@ export default function EnquirySection({
   subheading = "Fill your details, then call or WhatsApp our admission team right away.",
   programmeId,
   clean = false,
+  tight = false,
 }: Props) {
   const head = (
     <>
@@ -31,7 +34,7 @@ export default function EnquirySection({
   )
 
   return (
-    <section className={clean ? "bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]" : "bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16"}>
+    <section className={clean ? (tight ? "bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]" : "bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]") : "bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16"}>
       <div className={clean ? "max-w-7xl mx-auto rounded-[20px] bg-[#0b6d41] p-4 sm:p-8 lg:p-12 lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14" : "max-w-3xl mx-auto px-4"}>
         {clean ? <div>{head}</div> : head}
         <DentalEnquiryForm sourcePage={sourcePage} defaultProgrammeId={programmeId} />

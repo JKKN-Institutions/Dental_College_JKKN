@@ -61,17 +61,19 @@ type Props = {
   programmeKey?: string | null
   /** true = no outer margins, for a page that places the box in its own grid (BDS hero). */
   flush?: boolean
+  /** true = as wide as the page, words left and form right from 1024 px (the Tamil Nadu list pages). */
+  wide?: boolean
 }
 
-export default function BlogEnquiryBox({ sourcePage, variant = "neet-bds", programmeKey = "bds", flush = false }: Props) {
+export default function BlogEnquiryBox({ sourcePage, variant = "neet-bds", programmeKey = "bds", flush = false, wide = false }: Props) {
   const copy = COPY[variant]
   const programmeId = programmeKey ? DEFAULT_PROGRAMME_BY_PAGE[programmeKey] : undefined
   return (
     <aside
       aria-label={copy.label}
-      className={`${flush ? "w-full border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)]" : "my-10 border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)]"} max-w-xl mx-auto rounded-[20px] bg-white border p-5 sm:p-6 lg:p-7`}
+      className={`${flush ? "w-full border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)]" : "my-10 border-[#d9e4dc] shadow-[0_20px_48px_-24px_rgba(3,40,22,0.28)]"} ${wide ? "max-w-xl lg:max-w-none lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14 lg:px-12 lg:py-10 mx-auto rounded-[20px] bg-white border p-5 sm:p-6" : "max-w-xl mx-auto rounded-[20px] bg-white border p-5 sm:p-6 lg:p-7"}`}
     >
-      <div className="mb-4">
+      <div className={wide ? "mb-4 lg:mb-0" : "mb-4"}>
         <div className="text-xl lg:text-2xl font-bold text-[#032816] leading-snug">{copy.title}</div>
         <div className="mt-2 text-base text-[#374151] leading-relaxed">
           {copy.text}{" "}
@@ -81,7 +83,13 @@ export default function BlogEnquiryBox({ sourcePage, variant = "neet-bds", progr
           .
         </div>
       </div>
-      <DentalEnquiryForm sourcePage={sourcePage} defaultProgrammeId={programmeId} compact bare />
+      {wide ? (
+        <div>
+          <DentalEnquiryForm sourcePage={sourcePage} defaultProgrammeId={programmeId} compact bare />
+        </div>
+      ) : (
+        <DentalEnquiryForm sourcePage={sourcePage} defaultProgrammeId={programmeId} compact bare />
+      )}
     </aside>
   )
 }

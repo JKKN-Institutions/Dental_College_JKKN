@@ -323,7 +323,7 @@ export default function Academics() {
           leave the site (70 India views 2026-05-12..11-11, GA4). */}
       <EnquirySection clean sourcePage="academics" />
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean tight schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

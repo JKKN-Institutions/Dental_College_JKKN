@@ -142,7 +142,7 @@ export default function FAQClient() {
       </section>
 
       {/* Enquiry form (user's call 2026-11-13): a parent who read the FAQ and still has a question. */}
-      <EnquirySection clean sourcePage="faq" />
+      <EnquirySection clean tight sourcePage="faq" />
 
       <Footer />
       <FloatingWhatsApp />

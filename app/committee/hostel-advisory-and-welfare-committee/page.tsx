@@ -68,7 +68,7 @@ export default function HostelAdvisoryWelfareCommittee() {
           <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6">
             Boys Hostel Team Members Incharge
           </h3>
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {[
               'Dr. N. Jegadeesan',
               'Dr. P.K. Sasikumar',
@@ -93,7 +93,7 @@ export default function HostelAdvisoryWelfareCommittee() {
           <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6">
             Girls Hostel Team Members Incharge
           </h3>
-          <div className="card-grid">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
             {[
               'Dr. M. Rekha',
               'Dr. K. Sakthisaranyadevi',

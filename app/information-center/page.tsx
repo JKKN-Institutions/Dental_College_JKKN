@@ -2,6 +2,7 @@ import { Metadata } from 'next';
 import Link from 'next/link';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import { ArrowRight } from 'lucide-react';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
 import StructuredData from '@/components/StructuredData';
 import { generateBreadcrumbSchema, generateWebPageSchema, generateSpeakableWebPageSchema } from '@/lib/metadata';
@@ -87,12 +88,12 @@ export default function InformationCenterHub() {
               <li key={item.href} className="w-full">
                 {item.external ? (
                   <a href={item.href} target="_blank" rel="noopener noreferrer" className={cardClass}>
-                    <span className="mb-1.5 block text-lg font-semibold leading-snug text-[#0b6d41]">{item.label}</span>
+                    <span className="mb-1.5 flex items-start justify-between gap-3 text-lg font-semibold leading-snug text-[#0b6d41]">{item.label}<ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /></span>
                     <span className="block text-[15px] leading-[1.6] text-[#46564d]">{item.description}</span>
                   </a>
                 ) : (
                   <Link href={item.href} className={cardClass}>
-                    <span className="mb-1.5 block text-lg font-semibold leading-snug text-[#0b6d41]">{item.label}</span>
+                    <span className="mb-1.5 flex items-start justify-between gap-3 text-lg font-semibold leading-snug text-[#0b6d41]">{item.label}<ArrowRight className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /></span>
                     <span className="block text-[15px] leading-[1.6] text-[#46564d]">{item.description}</span>
                   </Link>
                 )}

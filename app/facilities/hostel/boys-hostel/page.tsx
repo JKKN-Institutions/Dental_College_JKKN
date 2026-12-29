@@ -191,7 +191,7 @@ export default function BoysHostel() {
         </div>
       </section>
 
-      <FaqAccordion clean schema={faqSchema} />
+      <FaqAccordion clean tight schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>
