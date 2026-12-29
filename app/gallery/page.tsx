@@ -118,7 +118,7 @@ export default async function Gallery() {
           </h1>
 
           <div className="mb-10 sm:mb-12">
-            <GalleryCarousel title="Campus & Hospital" images={CAMPUS_IMAGES} />
+            <GalleryCarousel first title="Campus & Hospital" images={CAMPUS_IMAGES} />
           </div>
 
           {/* ── Admin albums ── */}

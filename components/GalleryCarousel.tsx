@@ -1,6 +1,7 @@
 'use client';
 
 import { useState } from 'react';
+import Image from 'next/image';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
 export interface GalleryImage {
@@ -12,11 +13,21 @@ export interface GalleryImage {
 interface GalleryCarouselProps {
   title?: string;
   images: GalleryImage[];
+  /** The first row on the page: its first photo loads at once, the rest when they come near. */
+  first?: boolean;
 }
 
 const PER_PAGE = 3;
 
-export default function GalleryCarousel({ title, images }: GalleryCarouselProps) {
+// Until 2026-12-29 every photo went out as the original file (up to 6,960 px wide and 2.1 MB) for a
+// picture that is at most 380 px wide on screen. next/image sends the same photo in the width the
+// screen needs. A photo from a host that next.config does not allow would make next/image throw, so
+// it keeps the plain tag.
+const RESIZABLE = /^(\/|https:\/\/[^/]+\.supabase\.co\/storage\/v1\/object\/public\/)/;
+const SIZES =
+  '(max-width: 639px) calc(100vw - 136px), (max-width: 767px) calc(50vw - 100px), (max-width: 1279px) calc(33vw - 60px), 380px';
+
+export default function GalleryCarousel({ title, images, first = false }: GalleryCarouselProps) {
   const [page, setPage] = useState(0);
 
   const totalPages = Math.max(1, Math.ceil(images.length / PER_PAGE));
@@ -45,14 +56,21 @@ export default function GalleryCarousel({ title, images }: GalleryCarouselProps)
         {/* Images */}
         <div className="flex-1 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4 sm:gap-5 md:gap-6">
           {visible.map((img, i) => (
-            <div key={i}>
-              <div className="aspect-[4/3] rounded-[14px] overflow-hidden bg-[#e4f3ea]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img
-                  src={img.src}
-                  alt={img.alt}
-                  className="w-full h-full object-cover"
-                />
+            <div key={`${img.src}-${i}`}>
+              <div className="relative aspect-[4/3] rounded-[14px] overflow-hidden bg-[#e4f3ea]">
+                {RESIZABLE.test(img.src) ? (
+                  <Image
+                    src={img.src}
+                    alt={img.alt}
+                    fill
+                    sizes={SIZES}
+                    priority={first && page === 0 && i === 0}
+                    className="object-cover"
+                  />
+                ) : (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img src={img.src} alt={img.alt} className="w-full h-full object-cover" />
+                )}
               </div>
               {img.caption && (
                 <p className="mt-2 text-sm font-semibold text-[#032816]">{img.caption}</p>
