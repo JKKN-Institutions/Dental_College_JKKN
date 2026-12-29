@@ -146,7 +146,7 @@ export default function MdsOralMedicineClient({ faqs }: { faqs: FAQ[] }) {
             <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6 mb-10">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-5 h-5 rounded-full border-2 border-[#0b6d41] flex items-center justify-center flex-shrink-0">
-                  <span className="text-[#0b6d41] font-bold text-[11px] leading-none">i</span>
+                  <span className="text-[#0b6d41] font-bold text-xs leading-none">i</span>
                 </div>
                 <span className="text-[#0b6d41] font-bold text-[13px] uppercase tracking-[0.08em]">Quick Answer</span>
               </div>

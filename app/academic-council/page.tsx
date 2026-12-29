@@ -132,7 +132,7 @@ export default function AcademicCouncil() {
                   </h3>
                 </div>
                 <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
-                  <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+                  <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6] sm:max-md:text-[13px] sm:max-md:[&_td]:px-2 sm:max-md:[&_th]:px-2 sm:max-md:[&_th]:text-[13px]">
                     <thead>
                       <tr>
                         <th scope="col" className="bg-[#e4f3ea] px-3 lg:px-4 py-3 align-bottom text-sm font-semibold text-[#032816]">S.No</th>
