@@ -35,17 +35,17 @@ export default function FdpAttended() {
       <Header />
 
       {/* Page Content */}
-      <div className="bg-[#fbfbee] py-12 px-4">
+      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto">
           {/* Title */}
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-black mb-8">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             FDP ATTENDED
           </h1>
 
           {/* View Document Button */}
           <a
             href="#"
-            className="inline-block bg-[#E8E3F3] hover:bg-[#d9d3e8] text-gray-700 font-semibold py-4 px-8 rounded transition-all duration-300"
+            className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
           >
             View Document
           </a>

@@ -93,41 +93,44 @@ export default function GirlsHostel() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Girls Hostel
           </h1>
-          <div className="h-1 w-24 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Image Gallery */}
-      <section className="bg-white py-12 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <div className="relative h-[280px] md:h-[300px] rounded-2xl overflow-hidden shadow-lg group">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 [&>*:first-child]:col-span-2 md:[&>*:first-child]:col-span-1">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/girls-hostel-1.jpg"
                 alt="Girls hostel building exterior"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="relative h-[280px] md:h-[300px] rounded-2xl overflow-hidden shadow-lg group">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/girls-hostel-2.jpg"
                 alt="Girls hostel campus view"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="relative h-[280px] md:h-[300px] rounded-2xl overflow-hidden shadow-lg group">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/girls-hostel-3.jpg"
                 alt="Girls hostel dining area"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
           </div>
@@ -135,25 +138,25 @@ export default function GirlsHostel() {
       </section>
 
       {/* Intro Paragraph */}
-      <section className="bg-[#FBFBEE] py-10 px-4">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-base md:text-lg leading-relaxed text-gray-700 border-l-4 border-[#0f8f56] pl-6">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
             <strong>Nestled within the vibrant JKKN campus, our Girls Hostel offers an inviting and secure environment that is meticulously designed to support the unique needs of our female learners. Equipped with modern amenities, the hostel serves as a sanctuary where academic dreams and personal well-being flourish in harmony.</strong>
           </p>
         </div>
       </section>
 
       {/* Feature Cards */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
 
           {/* Location and Facilities */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <MapPin className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <MapPin className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Location and Facilities:</h2>
-            <div className="text-gray-600 text-sm leading-relaxed flex flex-col gap-2">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Location and Facilities:</h2>
+            <div className="text-[15px] leading-[1.6] text-[#46564d] flex flex-col gap-2 [&>p]:text-[15px] [&>p]:leading-[1.6]">
               <p><strong>On-Campus Convenience:</strong> Located within the JKKN campus, the hostel ensures that learners have immediate access to educational and recreational facilities.</p>
               <p><strong>Choice and Comfort:</strong> Rooms come with essential furnishings—comfortable beds, study tables, and ample storage. Air-conditioned rooms are available upon request.</p>
               <p><strong>Self-Contained Living:</strong> Each room boasts an attached bathroom, providing a personal space that respects privacy.</p>
@@ -161,44 +164,44 @@ export default function GirlsHostel() {
           </div>
 
           {/* Academic and Personal Support */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <Wifi className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <Wifi className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Academic and Personal Support:</h2>
-            <div className="text-gray-600 text-sm leading-relaxed flex flex-col gap-2">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Academic and Personal Support:</h2>
+            <div className="text-[15px] leading-[1.6] text-[#46564d] flex flex-col gap-2 [&>p]:text-[15px] [&>p]:leading-[1.6]">
               <p><strong>Round-the-Clock Utilities:</strong> Continuous electricity and water supply mean you&apos;re never left without essential services.</p>
               <p><strong>Internet Connectivity:</strong> Robust high-speed internet aids in uninterrupted research and study, aligning with our mission of academic excellence.</p>
             </div>
           </div>
 
           {/* Security and Wellness */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <ShieldCheck className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <ShieldCheck className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Security and Wellness:</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Security and Wellness:</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">
               <strong>Impenetrable Security:</strong> The hostel features 24/7 security, CCTV surveillance, and access control systems. A strict no-visitor policy is enforced for added safety.
             </p>
           </div>
 
           {/* Holistic Wellness */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <Heart className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <Heart className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Holistic Wellness:</h2>
-            <div className="text-gray-600 text-sm leading-relaxed flex flex-col gap-2">
-              <p><strong>Committed to promoting a balanced lifestyle, we offer a well-equipped gymnasium, yoga room, and sports complex within the hostel premises.</strong></p>
-              <p><strong>Step into our Girls Hostel and become part of a growing community of empowered female learners who embody JKKN&apos;s values of academic rigor, personal growth, and mutual respect.</strong></p>
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Holistic Wellness:</h2>
+            <div className="text-[15px] leading-[1.6] text-[#46564d] flex flex-col gap-2 [&>p]:text-[15px] [&>p]:leading-[1.6]">
+              <p className="[&_strong]:font-normal"><strong>Committed to promoting a balanced lifestyle, we offer a well-equipped gymnasium, yoga room, and sports complex within the hostel premises.</strong></p>
+              <p className="[&_strong]:font-normal"><strong>Step into our Girls Hostel and become part of a growing community of empowered female learners who embody JKKN&apos;s values of academic rigor, personal growth, and mutual respect.</strong></p>
             </div>
           </div>
 
         </div>
       </section>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

@@ -42,25 +42,25 @@ export default function FinanceCommittee() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             FINANCE COMMITTEE
           </h1>
-          <h2 className="text-lg md:text-xl font-semibold text-[#d4f1e4] mb-1">
+          <h2 className="text-base font-semibold text-[#46564d] sm:text-lg mb-1">
             JKKN DENTAL COLLEGE AND HOSPITAL
           </h2>
-          <h3 className="text-lg md:text-xl font-semibold text-[#d4f1e4]">
+          <h3 className="text-base font-semibold text-[#46564d] sm:text-lg">
             FINANCE COMMITTEE
           </h3>
         </div>
       </section>
 
       {/* Description */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4] border-l-4 border-l-[#0f8f56]">
-            <p className="hero-description text-gray-700 text-base leading-relaxed">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-[900px]">
+            <p className="hero-description text-base text-[#46564d] leading-[1.7] sm:text-[17px]">
               The Finance Committee of JKKN DENTAL COLELGE AND HOSPITAL is constituted with the following members
             </p>
           </div>
@@ -68,50 +68,50 @@ export default function FinanceCommittee() {
       </section>
 
       {/* Committee Members Table */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="overflow-x-auto rounded-xl shadow-sm border border-[#d4f1e4]">
-            <table className="w-full border-collapse bg-white">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+            <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
               <thead>
-                <tr className="bg-[#0b6d41]">
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                <tr>
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     S.NO
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     NAME
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     DESIGNATION
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     RESPONISIBILITY
                   </th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="bg-white">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">1</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">DR B DHANASEKAR</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">PRINCIPAL</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">CHAIRMAN</td>
+                <tr>
+                  <td className="phone-num px-4 sm:px-5 py-3 align-top text-[#46564d]">1</td>
+                  <td className="phone-title px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">DR B DHANASEKAR</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">PRINCIPAL</td>
+                  <td data-label="RESPONISIBILITY" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">CHAIRMAN</td>
                 </tr>
-                <tr className="bg-[#f9fdf9]">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">2</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MRS. ISVARYALAKSHMI O</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">TREASURER</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MEMBER</td>
+                <tr>
+                  <td className="phone-num px-4 sm:px-5 py-3 align-top text-[#46564d]">2</td>
+                  <td className="phone-title px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">MRS. ISVARYALAKSHMI O</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">TREASURER</td>
+                  <td data-label="RESPONISIBILITY" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
-                <tr className="bg-white">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">3</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">DR J. V. KARUNAKARAN</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">HEAD OF THE DEPARTMENT</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MEMBER</td>
+                <tr>
+                  <td className="phone-num px-4 sm:px-5 py-3 align-top text-[#46564d]">3</td>
+                  <td className="phone-title px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">DR J. V. KARUNAKARAN</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">HEAD OF THE DEPARTMENT</td>
+                  <td data-label="RESPONISIBILITY" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
-                <tr className="bg-[#f9fdf9]">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">4</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">MR. VELAYUDHAM</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">FINANCE OFFICER</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">MEMBER</td>
+                <tr>
+                  <td className="phone-num px-4 sm:px-5 py-3 align-top text-[#46564d]">4</td>
+                  <td className="phone-title px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">MR. VELAYUDHAM</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">FINANCE OFFICER</td>
+                  <td data-label="RESPONISIBILITY" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
               </tbody>
             </table>

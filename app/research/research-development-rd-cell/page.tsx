@@ -66,38 +66,38 @@ export default function ResearchDevelopmentRDCell() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <h2 className="text-base md:text-lg font-semibold text-[#ffde59] mb-2 uppercase tracking-widest">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="mb-3 text-[13px] font-bold uppercase leading-[1.4] tracking-[0.08em] text-[#0b6d41]">
             JKKN Dental College &amp; Hospital
           </h2>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4 uppercase tracking-wide">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4 uppercase">
             RESEARCH &amp; DEVELOPMENT (R&amp;D) CELL
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] mb-5 rounded-full" />
-          <p className="text-white/80 text-base md:text-lg font-semibold mb-5">
+          
+          <p className="mb-4 text-base font-medium text-[#032816] sm:text-lg">
             Fostering Innovation &amp; Excellence in Research
           </p>
-          <p className="hero-description text-white/80 text-base leading-relaxed max-w-3xl">
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             At JKKN Dental College &amp; Hospital, research is the driving force behind academic excellence and scientific advancement. Our Research and Development (R&amp;D) Cell is committed to promoting a culture of innovation, interdisciplinary collaboration, and impactful research in dentistry, biomedical sciences, and healthcare. By supporting senior learner and learner-led research initiatives, the R&amp;D Cell plays a vital role in advancing knowledge, improving patient care, and contributing to global scientific progress.
           </p>
         </div>
       </section>
 
-      <div className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto space-y-10">
+      <div className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto space-y-10">
 
           {/* Objectives */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="bg-[#0b6d41] px-6 py-4">
-              <h3 className="text-white font-bold text-base md:text-lg">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <h3 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                 Objectives of the R&amp;D Cell
               </h3>
             </div>
-            <ul className="px-6 py-5 space-y-4">
+            <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-4">
               {objectives.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-sm md:text-base font-semibold text-gray-700">
-                  <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#0b6d41] text-white flex items-center justify-center text-xs font-bold mt-0.5">
+                <li key={i} className="flex items-start gap-3 text-base leading-[1.6] text-[#46564d]">
+                  <div className="mt-0.5 flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full text-[13px] font-bold bg-[#0b6d41] text-white">
                     {i + 1}
                   </div>
                   {item}
@@ -108,24 +108,24 @@ export default function ResearchDevelopmentRDCell() {
 
           {/* Key Initiatives & Facilities */}
           <div>
-            <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6">
+            <h3 className="mb-5 text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
               Key Initiatives &amp; Facilities
             </h3>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
               {pdfLinks.map((link, i) => (
                 <a
                   key={i}
                   href={link.href}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={`flex items-center gap-3 bg-white hover:bg-[#0b6d41] border-2 border-[#0b6d41] text-[#0b6d41] hover:text-white font-bold py-4 px-5 rounded-xl transition-all duration-200 shadow-sm group ${i === 3 ? 'sm:col-span-2 sm:max-w-sm' : ''}`}
+                  className="group flex items-center gap-3 rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-[#032816] transition-colors hover:border-[#0b6d41] hover:text-[#0b6d41]"
                 >
-                  <div className="flex-shrink-0 w-8 h-8 rounded-full bg-[#0b6d41] group-hover:bg-white flex items-center justify-center transition-colors duration-200">
-                    <svg className="w-4 h-4 text-white group-hover:text-[#0b6d41] transition-colors duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                  <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                    <svg className="h-6 w-6 text-[#0b6d41]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                       <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />
                     </svg>
                   </div>
-                  <span className="text-sm leading-snug">{link.label}</span>
+                  <span className="text-base font-semibold leading-snug">{link.label}</span>
                 </a>
               ))}
             </div>

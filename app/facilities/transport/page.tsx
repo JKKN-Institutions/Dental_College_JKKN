@@ -44,161 +44,116 @@ export default function Transport() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
             TRANSPORT
           </h1>
         </div>
       </section>
 
       {/* Images + Intro */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
-            <div className="w-full h-[280px] md:h-[240px] bg-gray-200 rounded-xl overflow-hidden shadow-sm">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 [&>*:first-child]:col-span-2 md:[&>*:first-child]:col-span-1 mb-8 sm:mb-10">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/transport-1.webp"
                 alt="JKKN college buses"
-                width={400}
-                height={240}
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="w-full h-[280px] md:h-[240px] bg-gray-200 rounded-xl overflow-hidden shadow-sm">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/transport-2.webp"
                 alt="College bus fleet"
-                width={400}
-                height={240}
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="w-full h-[280px] md:h-[240px] bg-gray-200 rounded-xl overflow-hidden shadow-sm">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/transport-3.webp"
                 alt="JKKN buses parked"
-                width={400}
-                height={240}
-                className="w-full h-full object-cover"
+                fill
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
           </div>
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4] border-l-4 border-l-[#0f8f56]">
-            <p className="hero-description text-gray-700 text-base leading-relaxed">
+          <p className="hero-description max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
               <strong>Navigating your way to academic excellence should be as smooth as possible, and that&apos;s precisely what our transport services at JKKN Institutions aim to provide. From the quality of our fleet to the training of our drivers, every aspect has been carefully curated to offer you not just a ride, but a journey you can count on.</strong>
             </p>
-          </div>
         </div>
       </section>
 
-      {/* Well-Equipped Fleet */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <div className="w-9 h-9 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <Bus className="w-5 h-5 text-[#0b6d41]" />
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl card-grid">
+            <div className="rounded-[14px] border border-[#d9e4dc] flex flex-col gap-3 bg-white p-5 sm:p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Bus className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+              </div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">Well-Equipped Fleet:</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal">
+                <strong>Our vehicles are more than just a means of transport; they&apos;re an extension of the high-quality experience we provide on campus. Regular servicing and cleanliness checks ensure that each bus is in optimal condition. Features like air conditioning, plush seating, and advanced GPS tracking systems redefine the concept of comfortable commuting.</strong>
+              </p>
             </div>
-            Well-Equipped Fleet:
-          </h2>
-          <div className="bg-[#FBFBEE] rounded-xl p-8 border border-[#d4f1e4]">
-            <p className="text-gray-700 text-base leading-relaxed">
-              <strong>Our vehicles are more than just a means of transport; they&apos;re an extension of the high-quality experience we provide on campus. Regular servicing and cleanliness checks ensure that each bus is in optimal condition. Features like air conditioning, plush seating, and advanced GPS tracking systems redefine the concept of comfortable commuting.</strong>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Expert Drivers */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <div className="w-9 h-9 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <UserCheck className="w-5 h-5 text-[#0b6d41]" />
+            <div className="rounded-[14px] border border-[#d9e4dc] flex flex-col gap-3 bg-white p-5 sm:p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <UserCheck className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+              </div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">Expert Drivers:</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal">
+                <strong>Behind every wheel is a highly trained professional who is well-versed in local routes and traffic conditions. Frequent skill-upgradation sessions make sure our drivers are always equipped to get you safely and efficiently to your destination.</strong>
+              </p>
             </div>
-            Expert Drivers:
-          </h2>
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4]">
-            <p className="text-gray-700 text-base leading-relaxed">
-              <strong>Behind every wheel is a highly trained professional who is well-versed in local routes and traffic conditions. Frequent skill-upgradation sessions make sure our drivers are always equipped to get you safely and efficiently to your destination.</strong>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Cost-Efficiency */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <div className="w-9 h-9 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <Banknote className="w-5 h-5 text-[#0b6d41]" />
+            <div className="rounded-[14px] border border-[#d9e4dc] flex flex-col gap-3 bg-white p-5 sm:p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Banknote className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+              </div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">Cost-Efficiency:</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal">
+                <strong>Accessibility and affordability go hand-in-hand at JKKN Institutions. The pricing structure is transparent and is calculated based on the distance from your residence to the campus, making sure that premium service does not come with a premium price tag.</strong>
+              </p>
             </div>
-            Cost-Efficiency:
-          </h2>
-          <div className="bg-[#FBFBEE] rounded-xl p-8 border border-[#d4f1e4]">
-            <p className="text-gray-700 text-base leading-relaxed">
-              <strong>Accessibility and affordability go hand-in-hand at JKKN Institutions. The pricing structure is transparent and is calculated based on the distance from your residence to the campus, making sure that premium service does not come with a premium price tag.</strong>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Safety Measures */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <div className="w-9 h-9 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <Shield className="w-5 h-5 text-[#0b6d41]" />
+            <div className="rounded-[14px] border border-[#d9e4dc] flex flex-col gap-3 bg-white p-5 sm:p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Shield className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+              </div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">Safety Measures:</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal">
+                <strong>We have a zero-compromise policy when it comes to safety. Each bus is monitored via CCTV, and designated female attendants are in place to assist female passengers. A stringent set of guidelines ensures a secure commute for everyone aboard.</strong>
+              </p>
             </div>
-            Safety Measures:
-          </h2>
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4]">
-            <p className="text-gray-700 text-base leading-relaxed">
-              <strong>We have a zero-compromise policy when it comes to safety. Each bus is monitored via CCTV, and designated female attendants are in place to assist female passengers. A stringent set of guidelines ensures a secure commute for everyone aboard.</strong>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Timely Operation */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <div className="w-9 h-9 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <Clock className="w-5 h-5 text-[#0b6d41]" />
+            <div className="rounded-[14px] border border-[#d9e4dc] flex flex-col gap-3 bg-white p-5 sm:p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Clock className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+              </div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">Timely Operation:</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal">
+                <strong>Time is of the essence, especially in an academic setting. Our transport services adhere to a strict timetable, facilitating punctuality that allows you to optimize your academic and personal schedules.</strong>
+              </p>
             </div>
-            Timely Operation:
-          </h2>
-          <div className="bg-[#FBFBEE] rounded-xl p-8 border border-[#d4f1e4]">
-            <p className="text-gray-700 text-base leading-relaxed">
-              <strong>Time is of the essence, especially in an academic setting. Our transport services adhere to a strict timetable, facilitating punctuality that allows you to optimize your academic and personal schedules.</strong>
-            </p>
-          </div>
-        </div>
-      </section>
-
-      {/* Inclusive Accessibility */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <div className="w-9 h-9 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <Users className="w-5 h-5 text-[#0b6d41]" />
+            <div className="rounded-[14px] border border-[#d9e4dc] flex flex-col gap-3 bg-white p-5 sm:p-6">
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Users className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
+              </div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">Inclusive Accessibility:</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal">
+                <strong>We believe in inclusivity and offer buses equipped with wheelchair ramps and other assistive features, ensuring that every learner, irrespective of physical capabilities, can easily use our services.</strong>
+              </p>
             </div>
-            Inclusive Accessibility:
-          </h2>
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4]">
-            <p className="text-gray-700 text-base leading-relaxed">
-              <strong>We believe in inclusivity and offer buses equipped with wheelchair ramps and other assistive features, ensuring that every learner, irrespective of physical capabilities, can easily use our services.</strong>
-            </p>
-          </div>
         </div>
       </section>
 
       {/* Final Statement */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="bg-white/10 rounded-xl p-8 border border-white/20">
-            <p className="text-white text-base leading-relaxed">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div>
+            <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
               <strong>In essence, JKKN Institutions&apos; transport services are an embodiment of our core values—offering a safe, reliable, and comfortable comm</strong>
             </p>
           </div>

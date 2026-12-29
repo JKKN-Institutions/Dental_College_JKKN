@@ -72,41 +72,44 @@ export default function SeminarHall() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Seminar Hall
           </h1>
-          <div className="h-1 w-24 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Image Gallery */}
-      <section className="bg-white py-12 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <div className="relative h-[280px] md:h-[320px] rounded-2xl overflow-hidden shadow-lg group">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 [&>*:first-child]:col-span-2 md:[&>*:first-child]:col-span-1">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/Seminar-hall-1.avif"
                 alt="Seminar hall with audience"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="relative h-[280px] md:h-[320px] rounded-2xl overflow-hidden shadow-lg group">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/Seminar-hall-2.avif"
                 alt="JKKN Dental College seminar hall interior with ergonomic seating and AV equipment"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="relative h-[280px] md:h-[320px] rounded-2xl overflow-hidden shadow-lg group">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/Seminar-hall-3.avif"
                 alt="JKKN Dental College air-conditioned seminar hall set up for academic workshop"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
           </div>
@@ -114,28 +117,28 @@ export default function SeminarHall() {
       </section>
 
       {/* Intro Paragraph */}
-      <section className="bg-[#FBFBEE] py-10 px-4">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-base md:text-lg leading-relaxed text-gray-700 border-l-4 border-[#0f8f56] pl-6">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
             <strong>Our Seminar Hall is designed as an inviting environment equipped for both learning and networking. We blend modern technology with thoughtful amenities to make every event a success.</strong>
           </p>
         </div>
       </section>
 
       {/* Features Section */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-8">Features:</h2>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="mb-6 text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">Features:</h2>
+          <div className="card-grid">
             {features.map(({ icon: Icon, label, description }) => (
               <div
                 key={label}
-                className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4"
+                className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
               >
-                <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-                  <Icon className="text-white w-6 h-6" />
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                  <Icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
-                <p className="text-gray-600 text-sm leading-relaxed">
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">
                   <strong>{label}</strong> {description}
                 </p>
               </div>
@@ -145,9 +148,9 @@ export default function SeminarHall() {
       </section>
 
       {/* Closing Statement */}
-      <section className="bg-[#0b6d41] py-12 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <p className="text-white text-base md:text-lg leading-relaxed">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
             <strong>JKKN Institutions takes pride in offering a Seminar Hall that combines functionality, comfort, and cutting-edge technology to create an enriching experience for all.</strong>
           </p>
         </div>

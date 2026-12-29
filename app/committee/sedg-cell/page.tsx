@@ -43,25 +43,25 @@ export default function SEDGCell() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             SEDG CELL
           </h1>
-          <h2 className="text-xl md:text-2xl font-semibold text-[#d4f1e4]">
+          <h2 className="text-lg sm:text-xl font-semibold leading-snug text-[#0b6d41]">
             Socio-Economically Disadvantaged Groups (SEDG) Cell
           </h2>
         </div>
       </section>
 
       {/* About the Cell */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <BookOpen className="w-6 h-6" /> About the Cell
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6 flex items-center gap-3">
+            <BookOpen className="h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> About the Cell
           </h3>
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4] border-l-4 border-l-[#0f8f56]">
-            <p className="hero-description text-gray-700 text-base leading-relaxed">
+          <div className="max-w-[900px]">
+            <p className="hero-description text-base text-[#46564d] leading-[1.7] sm:text-[17px]">
               The Socio-Economically Disadvantaged Groups (SEDG) Cell at JKK N Dental College &amp; Hospital is committed to fostering an inclusive academic and social environment for learners from marginalized, underprivileged, and economically weaker sections. Guided by the principles of equity and inclusion under NEP 2020 and UGC Guidelines, the Cell strives to ensure that every learner has equal access to academic resources, support services, and growth opportunities.
             </p>
           </div>
@@ -69,182 +69,182 @@ export default function SEDGCell() {
       </section>
 
       {/* Objectives */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <Target className="w-6 h-6" /> Objectives
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6 flex items-center gap-3">
+            <Target className="h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Objectives
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">To identify learners from SEDGs and assess their academic and non-academic support needs.</p>
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">To identify learners from SEDGs and assess their academic and non-academic support needs.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">To implement initiatives that improve access, equity, and outcomes for disadvantaged learners.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">To implement initiatives that improve access, equity, and outcomes for disadvantaged learners.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">To promote inclusive practices in teaching, learning, and evaluation.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">To promote inclusive practices in teaching, learning, and evaluation.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">To monitor and evaluate welfare schemes such as scholarships, mentoring, and skill development.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">To monitor and evaluate welfare schemes such as scholarships, mentoring, and skill development.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">To address grievances related to access, discrimination, or equity gaps.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">To address grievances related to access, discrimination, or equity gaps.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Committee Members */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <Users className="w-6 h-6" /> Committee Members
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6 flex items-center gap-3">
+            <Users className="h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Committee Members
           </h3>
-          <div className="overflow-x-auto rounded-xl shadow-sm border border-[#d4f1e4]">
-            <table className="w-full border-collapse bg-white">
+          <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+            <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
               <thead>
-                <tr className="bg-[#0b6d41]">
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                <tr>
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     NAME
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     DESIGNATION
                   </th>
-                  <th className="px-6 py-4 text-left font-bold text-white uppercase text-sm">
+                  <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                     ROLE IN THE CELL
                   </th>
                 </tr>
               </thead>
               <tbody>
-                <tr className="bg-white">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">DR./PROF. DHANASEKAR</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">PRINCIPAL</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">CHAIRPERSON</td>
+                <tr>
+                  <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">DR./PROF. DHANASEKAR</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">PRINCIPAL</td>
+                  <td data-label="ROLE IN THE CELL" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">CHAIRPERSON</td>
                 </tr>
-                <tr className="bg-[#f9fdf9]">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">DR./PROF. RAMYA</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">HEAD OF THE DEPARTMENT - ORTHODONTICS</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">CONVENOR</td>
+                <tr>
+                  <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">DR./PROF. RAMYA</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">HEAD OF THE DEPARTMENT - ORTHODONTICS</td>
+                  <td data-label="ROLE IN THE CELL" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">CONVENOR</td>
                 </tr>
-                <tr className="bg-white">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">DR. KARKUZHALI</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">FACULTY - MICROBIOLOGY</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MEMBER</td>
+                <tr>
+                  <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">DR. KARKUZHALI</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">FACULTY - MICROBIOLOGY</td>
+                  <td data-label="ROLE IN THE CELL" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
-                <tr className="bg-[#f9fdf9]">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">DR. K.M. RAJENDRAN</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">ADMINISTRATIVE STAFF - CAO</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MEMBER</td>
+                <tr>
+                  <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">DR. K.M. RAJENDRAN</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">ADMINISTRATIVE STAFF - CAO</td>
+                  <td data-label="ROLE IN THE CELL" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
-                <tr className="bg-white">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MR./MS. GAYATHRI.P</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">STUDENT REPRESENTATIVE (UG - CRRI)</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700 border-b border-[#d4f1e4]">MEMBER</td>
+                <tr>
+                  <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">MR./MS. GAYATHRI.P</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">STUDENT REPRESENTATIVE (UG - CRRI)</td>
+                  <td data-label="ROLE IN THE CELL" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
-                <tr className="bg-[#f9fdf9]">
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">MR./MS. KRISHNIKA.S</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">STUDENT REPRESENTATIVE (UG - SECOND YEAR)</td>
-                  <td className="px-6 py-4 text-sm font-semibold text-gray-700">MEMBER</td>
+                <tr>
+                  <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">MR./MS. KRISHNIKA.S</td>
+                  <td data-label="DESIGNATION" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">STUDENT REPRESENTATIVE (UG - SECOND YEAR)</td>
+                  <td data-label="ROLE IN THE CELL" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MEMBER</td>
                 </tr>
               </tbody>
             </table>
           </div>
-          <p className="text-sm text-gray-600 italic mt-4">
+          <p className="mt-4 text-[15px] italic text-[#46564d]">
             (Constituted as per UGC Guidelines for Equitable Opportunity to SEDGs in HEIs)
           </p>
         </div>
       </section>
 
       {/* Functions */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <Settings2 className="w-6 h-6" /> Functions
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6 flex items-center gap-3">
+            <Settings2 className="h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Functions
           </h3>
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Organize orientation and sensitization programs on inclusion and equity.</p>
+          <div className="grid grid-cols-1 gap-3 md:grid-cols-2 md:gap-4">
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Organize orientation and sensitization programs on inclusion and equity.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Coordinate with departments to track academic performance and offer remedial support.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Coordinate with departments to track academic performance and offer remedial support.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Facilitate access to scholarships, internships, and funding opportunities.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Facilitate access to scholarships, internships, and funding opportunities.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Act as a nodal point for addressing concerns and feedback from SEDG learners.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Act as a nodal point for addressing concerns and feedback from SEDG learners.</p>
             </div>
-            <div className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg p-4 border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Collaborate with other institutional bodies like Equal Opportunity Cell, SC/ST Cell, and Women&apos;s Cell.</p>
+            <div className="flex items-start gap-3 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Collaborate with other institutional bodies like Equal Opportunity Cell, SC/ST Cell, and Women&apos;s Cell.</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Support Services */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-            <GraduationCap className="w-6 h-6" /> Support Services
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6 flex items-center gap-3">
+            <GraduationCap className="h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Support Services
           </h3>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <div className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Remedial Coaching</p>
+            <div className="flex items-start gap-3 p-4 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Remedial Coaching</p>
             </div>
-            <div className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Career Guidance and Skill Development</p>
+            <div className="flex items-start gap-3 p-4 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Career Guidance and Skill Development</p>
             </div>
-            <div className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Access to Digital Learning Resources</p>
+            <div className="flex items-start gap-3 p-4 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Access to Digital Learning Resources</p>
             </div>
-            <div className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Scholarship and Financial Aid Support</p>
+            <div className="flex items-start gap-3 p-4 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Scholarship and Financial Aid Support</p>
             </div>
-            <div className="flex items-start gap-3 bg-white rounded-lg p-4 shadow-sm border border-[#d4f1e4]">
-              <div className="w-2.5 h-2.5 rounded-full bg-[#0b6d41] mt-1.5 flex-shrink-0" />
-              <p className="text-gray-700 text-sm font-semibold leading-relaxed">Mentorship Programs</p>
+            <div className="flex items-start gap-3 p-4 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">Mentorship Programs</p>
             </div>
           </div>
         </div>
       </section>
 
       {/* Contact Us */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h3 className="text-xl md:text-2xl font-bold text-white mb-6 flex items-center gap-3">
-            <Phone className="w-6 h-6" /> Contact Us
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-6 flex items-center gap-3">
+            <Phone className="h-6 w-6 flex-shrink-0 text-[#0b6d41]" aria-hidden="true" /> Contact Us
           </h3>
-          <div className="bg-white/10 rounded-xl p-8 border border-white/20">
-            <p className="text-white font-bold text-base mb-3">
+          <div className="p-8 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]">
+            <p className="text-[#032816] font-bold text-base mb-3">
               Dr Ramya
             </p>
-            <p className="text-white text-base mb-1">
+            <p className="text-[#032816] text-base mb-1">
               SEDG Cell,
             </p>
-            <p className="text-white font-bold text-base mb-4">
+            <p className="text-[#032816] font-bold text-base mb-4">
               JKKN Dental College &amp; Hospital, Natarajapuram, NH-544 (Salem To Coimbatore National Highway), Komarapalayam (TK), Namakkal (DT), Tamil Nadu. 638183.
             </p>
-            <p className="text-white text-base mb-1">
+            <p className="text-[#032816] text-base mb-1">
               Email: dental@jkkn.ac.in
             </p>
-            <p className="text-white text-base mb-1">
-              Phone: <span className="font-bold text-white">+91 93458 55001</span>
+            <p className="text-[#032816] text-base mb-1">
+              Phone: <span className="font-bold text-[#032816]">+91 93458 55001</span>
             </p>
-            <p className="text-white text-base">
+            <p className="text-[#032816] text-base">
               Website: https://dental.jkkn.ac.in/sedg-cell/
             </p>
           </div>

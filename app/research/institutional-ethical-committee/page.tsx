@@ -62,54 +62,54 @@ export default function InstitutionalEthicalCommittee() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-5 uppercase tracking-wide">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5 uppercase">
             INSTITUTIONAL ETHICAL COMMITTEE
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] mb-6 rounded-full" />
-          <p className="hero-description text-white/85 text-base leading-relaxed max-w-3xl">
+          
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             The JKKN Institutional Ethics Committee (IEC) is dedicated to ensuring the highest ethical standards in research involving human participants. As a multidisciplinary committee, the IEC plays a critical role in safeguarding the rights, safety, and well-being of research participants while promoting ethical and responsible research practices within JKKN.
           </p>
         </div>
       </section>
 
-      <div className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto space-y-8">
+      <div className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="mx-auto max-w-7xl space-y-4 sm:space-y-6">
 
           {/* Official Recognition & Compliance */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="bg-[#0b6d41] px-6 py-4">
-              <h2 className="text-white font-bold text-base md:text-lg">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                 Official Recognition &amp; Compliance
               </h2>
             </div>
-            <div className="px-6 py-5">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 The JKKN IEC is registered with the Department of Health Research (DHR), Government of India, in compliance with the National Ethical Guidelines for Biomedical and Health Research Involving Human Participants. This registration underscores our commitment to ethical research practices, aligning with national and international standards to ensure research integrity and participant protection.
               </p>
             </div>
           </div>
 
           {/* Role & Responsibilities */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="bg-[#0b6d41] px-6 py-4">
-              <h2 className="text-white font-bold text-base md:text-lg">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                 Role &amp; Responsibilities
               </h2>
             </div>
-            <div className="px-6 pt-5 pb-2">
-              <p className="text-sm md:text-base font-bold text-[#032816] mb-4">
+            <div className="px-5 pt-5 sm:px-7 sm:pt-6">
+              <p className="mb-4 text-base font-semibold text-[#032816]">
                 The IEC serves as an independent body that:
               </p>
             </div>
-            <ul className="px-6 pb-5 space-y-4">
+            <ul className="space-y-4 px-5 pb-5 sm:px-7 sm:pb-7">
               {responsibilities.map((item, i) => (
                 <li key={i} className="flex items-start gap-4">
-                  <div className="flex-shrink-0 w-7 h-7 rounded-full bg-[#0b6d41] text-white flex items-center justify-center text-xs font-bold mt-0.5">
+                  <div className="mt-0.5 flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full text-[13px] font-bold bg-[#0b6d41] text-white">
                     {i + 1}
                   </div>
-                  <p className="text-sm md:text-base text-gray-700 leading-relaxed">
+                  <p className="text-base leading-[1.7] text-[#46564d]">
                     <span className="font-bold text-[#0b6d41]">{item.label}</span>{' '}
                     {item.text}
                   </p>
@@ -119,24 +119,24 @@ export default function InstitutionalEthicalCommittee() {
           </div>
 
           {/* Commitment to Ethical Research */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="bg-[#0b6d41] px-6 py-4">
-              <h2 className="text-white font-bold text-base md:text-lg">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                 Commitment to Ethical Research
               </h2>
             </div>
-            <div className="px-6 py-5 space-y-5">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6 space-y-5">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 By fostering a culture of ethical research, the JKKN IEC strengthens public trust, promotes academic excellence, and ensures that scientific advancements are conducted with integrity and accountability. Our institution remains committed to upholding ethical research practices that contribute to societal well-being while respecting participant dignity and rights. For inquiries or research proposal submissions, please contact
               </p>
 
               {/* Contact Box */}
-              <div className="bg-[#FBFBEE] border border-[#0f8f56]/30 rounded-xl p-5 space-y-1">
-                <p className="font-bold text-[#032816] text-sm md:text-base">Dr T Dinesh Kumar</p>
-                <p className="font-bold text-[#032816] text-sm md:text-base">Member Secretary</p>
-                <p className="font-bold text-[#032816] text-sm md:text-base">JKKN Institutional Ethics Committee</p>
-                <p className="font-bold text-[#032816] text-sm md:text-base">E mail Id: iec@jkkn.ac.in</p>
-                <p className="font-bold text-[#032816] text-sm md:text-base">Contact No. 8610365007</p>
+              <div className="p-5 space-y-1 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+                <p className="break-words text-base font-semibold leading-[1.6] text-[#032816]">Dr T Dinesh Kumar</p>
+                <p className="break-words text-base font-semibold leading-[1.6] text-[#032816]">Member Secretary</p>
+                <p className="break-words text-base font-semibold leading-[1.6] text-[#032816]">JKKN Institutional Ethics Committee</p>
+                <p className="break-words text-base font-semibold leading-[1.6] text-[#032816]">E mail Id: iec@jkkn.ac.in</p>
+                <p className="break-words text-base font-semibold leading-[1.6] text-[#032816]">Contact No. 8610365007</p>
               </div>
             </div>
           </div>
@@ -147,7 +147,7 @@ export default function InstitutionalEthicalCommittee() {
               href="/pdf/INSTITUTIONAL-ETHICS-COMMITTEE-Provisional-Certificate.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-[#0b6d41] hover:bg-[#085032] text-white font-bold py-3 px-12 rounded-xl transition-colors duration-200 uppercase text-sm shadow-sm"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               PROVISIONAL CERTIFICATE
             </a>

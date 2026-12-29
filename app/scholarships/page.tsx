@@ -43,48 +43,48 @@ export default function ScholarshipsPage() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#032816] py-16 px-4">
-        <div className="max-w-7xl mx-auto text-center">
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
-            Scholarship <span className="text-[#ffde59]">Details</span>
+      <section className="relative bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            Scholarship <span className="text-[#0b6d41]">Details</span>
           </h1>
-          <p className="text-lg text-gray-100 max-w-3xl mx-auto leading-relaxed">
+          <p className="max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             Government and institutional scholarships available for eligible BDS learners at JKKN Dental College &amp; Hospital.
           </p>
         </div>
       </section>
 
       {/* Scholarship Table */}
-      <section className="py-16 px-4 bg-white">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
 
           {/* SC/SCA/ST/BC-CC */}
-          <div className="mb-14">
-            <h2 className="text-2xl md:text-3xl font-bold text-[#0b6d41] mb-6">
+          <div className="mb-10 sm:mb-12">
+            <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-4">
               SC / SCA / ST / BC-CC
             </h2>
-            <div className="overflow-x-auto rounded-xl shadow-lg">
-              <table className="w-full">
-                <thead className="bg-[#0b6d41] text-white">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+                <thead>
                   <tr>
-                    <th className="px-6 py-4 text-left font-bold">Scholarship</th>
-                    <th className="px-6 py-4 text-left font-bold">Course</th>
-                    <th className="px-6 py-4 text-right font-bold">GQ</th>
-                    <th className="px-6 py-4 text-right font-bold">MQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Course</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">GQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">MQ</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-gray-200 bg-[#FBFBEE]">
-                  <tr className="hover:bg-white transition-colors">
-                    <td className="px-6 py-4 font-semibold text-gray-800">PMSS (Community Scholarship)</td>
-                    <td className="px-6 py-4 text-gray-700">BDS</td>
-                    <td className="px-6 py-4 text-right text-gray-800">As Per Government Norm</td>
-                    <td className="px-6 py-4 text-right text-gray-800">&#8377;6L / Yr</td>
+                <tbody>
+                  <tr>
+                    <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">PMSS (Community Scholarship)</td>
+                    <td data-label="Course" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">BDS</td>
+                    <td data-label="GQ" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">As Per Government Norm</td>
+                    <td data-label="MQ" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">&#8377;6L / Yr</td>
                   </tr>
-                  <tr className="hover:bg-white transition-colors">
-                    <td className="px-6 py-4 font-semibold text-gray-800">Maintenance Scholarship</td>
-                    <td className="px-6 py-4 text-gray-700">BDS</td>
-                    <td className="px-6 py-4 text-right text-gray-800">&#8377;5K–10K / Yr</td>
-                    <td className="px-6 py-4 text-right text-gray-500">—</td>
+                  <tr>
+                    <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">Maintenance Scholarship</td>
+                    <td data-label="Course" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">BDS</td>
+                    <td data-label="GQ" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">&#8377;5K–10K / Yr</td>
+                    <td data-label="MQ" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">—</td>
                   </tr>
                 </tbody>
               </table>
@@ -92,29 +92,29 @@ export default function ScholarshipsPage() {
           </div>
 
           {/* BC/MBC/DNC/BCM */}
-          <div className="mb-14">
-            <h2 className="text-2xl md:text-3xl font-bold text-[#0b6d41] mb-6">
+          <div className="mb-10 sm:mb-12">
+            <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-4">
               BC / MBC / DNC / BCM
             </h2>
-            <div className="overflow-x-auto rounded-xl shadow-lg">
-              <table className="w-full">
-                <thead className="bg-[#0b6d41] text-white">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+                <thead>
                   <tr>
-                    <th className="px-6 py-4 text-left font-bold">Scholarship</th>
-                    <th className="px-6 py-4 text-left font-bold">Course</th>
-                    <th className="px-6 py-4 text-right font-bold">GQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Course</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">GQ</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-gray-200 bg-[#FBFBEE]">
-                  <tr className="hover:bg-white transition-colors">
-                    <td className="px-6 py-4 font-semibold text-gray-800">First Graduate</td>
-                    <td className="px-6 py-4 text-gray-700">BDS</td>
-                    <td className="px-6 py-4 text-right text-gray-800">&#8377;40K / Yr</td>
+                <tbody>
+                  <tr>
+                    <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">First Graduate</td>
+                    <td data-label="Course" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">BDS</td>
+                    <td data-label="GQ" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">&#8377;40K / Yr</td>
                   </tr>
-                  <tr className="hover:bg-white transition-colors">
-                    <td className="px-6 py-4 font-semibold text-gray-800">Community Scholarship</td>
-                    <td className="px-6 py-4 text-gray-700">BDS</td>
-                    <td className="px-6 py-4 text-right text-gray-800">&#8377;5K–10K / Yr</td>
+                  <tr>
+                    <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">Community Scholarship</td>
+                    <td data-label="Course" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">BDS</td>
+                    <td data-label="GQ" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">&#8377;5K–10K / Yr</td>
                   </tr>
                 </tbody>
               </table>
@@ -122,35 +122,35 @@ export default function ScholarshipsPage() {
           </div>
 
           {/* All Community – Tamil Medium */}
-          <div className="mb-6">
-            <h2 className="text-2xl md:text-3xl font-bold text-[#0b6d41] mb-2">
+          <div>
+            <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-1">
               All Community
             </h2>
-            <p className="text-sm text-gray-600 mb-6">
+            <p className="mb-4 text-base leading-[1.6] text-[#46564d]">
               Govt / Govt Aided School (6 to 12 Std) — Tamil Medium
             </p>
-            <div className="overflow-x-auto rounded-xl shadow-lg">
-              <table className="w-full">
-                <thead className="bg-[#0b6d41] text-white">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+                <thead>
                   <tr>
-                    <th className="px-6 py-4 text-left font-bold">Scholarship</th>
-                    <th className="px-6 py-4 text-left font-bold">Course</th>
-                    <th className="px-6 py-4 text-right font-bold">Amount</th>
-                    <th className="px-6 py-4 text-left font-bold">Quota</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Course</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Amount</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">Quota</th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-gray-200 bg-[#FBFBEE]">
-                  <tr className="hover:bg-white transition-colors">
-                    <td className="px-6 py-4 font-semibold text-gray-800">Trust Scholarship (Merit Based)</td>
-                    <td className="px-6 py-4 text-gray-700">BDS</td>
-                    <td className="px-6 py-4 text-right text-gray-500">—</td>
-                    <td className="px-6 py-4 text-gray-600">MQ / GQ</td>
+                <tbody>
+                  <tr>
+                    <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">Trust Scholarship (Merit Based)</td>
+                    <td data-label="Course" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">BDS</td>
+                    <td data-label="Amount" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">—</td>
+                    <td data-label="Quota" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">MQ / GQ</td>
                   </tr>
-                  <tr className="hover:bg-white transition-colors">
-                    <td className="px-6 py-4 font-semibold text-gray-800">Naan Mudhalvan Scholarship</td>
-                    <td className="px-6 py-4 text-gray-700">BDS</td>
-                    <td className="px-6 py-4 text-right text-gray-800">&#8377;1,000 / month</td>
-                    <td className="px-6 py-4 text-gray-600">Boys &amp; Girls</td>
+                  <tr>
+                    <td className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">Naan Mudhalvan Scholarship</td>
+                    <td data-label="Course" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">BDS</td>
+                    <td data-label="Amount" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">&#8377;1,000 / month</td>
+                    <td data-label="Quota" className="phone-line px-4 sm:px-5 py-3 align-top text-[#46564d]">Boys &amp; Girls</td>
                   </tr>
                 </tbody>
               </table>
@@ -161,22 +161,22 @@ export default function ScholarshipsPage() {
       </section>
 
       {/* Contact Section */}
-      <section className="py-16 px-4 bg-gradient-to-br from-[#0b6d41] to-[#032816]">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+      <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Have Questions About Scholarships?
           </h2>
-          <p className="text-lg text-gray-100 mb-10">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Contact our admission office for eligibility details and application process.
           </p>
-          <div className="grid md:grid-cols-2 gap-6 max-w-2xl mx-auto">
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
-              <h3 className="text-white font-bold mb-2">Call Us</h3>
-              <p className="text-gray-100">+91 93458 55001</p>
+          <div className="grid gap-3 md:grid-cols-2 md:gap-5">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-6">
+              <h3 className="mb-1 text-lg font-semibold leading-snug text-[#032816]">Call Us</h3>
+              <p className="text-base text-[#46564d]">+91 93458 55001</p>
             </div>
-            <div className="bg-white/10 backdrop-blur-sm rounded-lg p-6">
-              <h3 className="text-white font-bold mb-2">Email Us</h3>
-              <p className="text-gray-100">dental@jkkn.ac.in</p>
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-6">
+              <h3 className="mb-1 text-lg font-semibold leading-snug text-[#032816]">Email Us</h3>
+              <p className="text-base text-[#46564d]">dental@jkkn.ac.in</p>
             </div>
           </div>
         </div>
@@ -184,7 +184,7 @@ export default function ScholarshipsPage() {
 
       {/* Enquiry form (user's call 2026-11-13): scholarship readers are fee-minded parents and the page
           had no form. */}
-      <EnquirySection sourcePage="scholarships" heading="Ask About Scholarships and Fees" />
+      <EnquirySection clean sourcePage="scholarships" heading="Ask About Scholarships and Fees" />
 
       <Footer />
       <FloatingWhatsApp />

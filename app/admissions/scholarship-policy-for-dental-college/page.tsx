@@ -136,33 +136,33 @@ export default function ScholarshipPolicy() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <div className="mb-5 text-sm text-white/60 flex items-center gap-2">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-4 flex flex-wrap items-center gap-x-2 text-sm text-[#46564d]">
             <span>Home</span>
             <span>›</span>
-            <span className="text-white/90">SCHOLARSHIP POLICY FOR DENTAL COLLEGE</span>
+            <span className="text-[#032816]">SCHOLARSHIP POLICY FOR DENTAL COLLEGE</span>
           </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 uppercase tracking-wide">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5 uppercase">
             SCHOLARSHIP POLICY FOR DENTAL COLLEGE
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
-      <div className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto space-y-8">
+      <div className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="mx-auto max-w-7xl space-y-4 sm:space-y-6">
 
           {/* Table of Contents */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8">
-            <p className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-4">Contents</p>
-            <ul className="space-y-2">
+          <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
+            <p className="mb-4 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">Contents</p>
+            <ul className="grid gap-x-10 gap-y-2 md:grid-cols-2">
               {tocItems.map((item, index) => (
                 <li
                   key={index}
-                  className={`flex items-start gap-2 text-sm md:text-base font-semibold text-gray-700 ${item.indent ? 'pl-6' : ''}`}
+                  className={`flex items-start gap-2 text-base leading-snug text-[#46564d] ${item.indent ? 'pl-6' : ''}`}
                 >
-                  <div className={`flex-shrink-0 mt-2 rounded-full bg-[#ffde59] ${item.indent ? 'w-1 h-1' : 'w-1.5 h-1.5'}`} />
+                  
                   {item.label}
                 </li>
               ))}
@@ -170,48 +170,48 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 1: Purpose */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">1</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Purpose:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">1</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Purpose:</h2>
             </div>
-            <div className="px-6 py-5">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 The Dental College Scholarship Program aims to provide financial assistance to learners who exhibit exceptional academic performance, sports achievements, and special circumstances. This policy outlines the eligibility criteria, application process, and award details for various scholarship categories.
               </p>
             </div>
           </div>
 
           {/* Section 2: Academic Achievement Scholarships */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">2</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Academic Achievement Scholarships:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">2</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Academic Achievement Scholarships:</h2>
             </div>
-            <div className="px-6 py-5">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 The following scholarships will be awarded based on the applicant's rural area ( villages, Tribal areas, underdeveloped towns, hamlets, and farms) and NEET mark percentage
               </p>
             </div>
           </div>
 
           {/* Section 3: Sports Quota Scholarships */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">3</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Sports Quota Scholarships:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">3</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Sports Quota Scholarships:</h2>
             </div>
-            <div className="px-6 py-5 space-y-4">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6 space-y-4">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 A tuition fee scholarship will be provided to learners who have achieved winner or runner-up positions in state-level tournaments in the following sports: Wrestling, Volleyball, Basketball, Kho Kho, Kabaddi, and Badminton.
               </p>
               {/* Important Note */}
-              <div className="bg-amber-50 border border-amber-200 rounded-xl p-4">
-                <p className="font-bold text-amber-800 text-sm md:text-base mb-3">*Important Note</p>
+              <div className="p-4 bg-[#f3f9f5] sm:p-5 rounded-[14px] border border-[#d9e4dc]">
+                <p className="mb-3 text-base font-semibold text-[#032816]">*Important Note</p>
                 <ul className="space-y-2">
                   {['A minimum of two learners is required for admission', 'Daily Practice Compulsory', 'Participating in All Tournaments is compulsory.'].map((note, i) => (
-                    <li key={i} className="flex items-start gap-2 text-sm md:text-base text-amber-800">
-                      <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-amber-500 mt-2" />
+                    <li key={i} className="flex items-start gap-3 text-base leading-[1.6] text-[#46564d]">
+                      <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]" />
                       {note}
                     </li>
                   ))}
@@ -221,15 +221,15 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 4: Other Scholarships */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">4</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Other Scholarships:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">4</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Other Scholarships:</h2>
             </div>
-            <ul className="px-6 py-5 space-y-3">
+            <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-3">
               {otherScholarships.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-sm md:text-base font-semibold text-gray-700">
-                  <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#ffde59] mt-2" />
+                <li key={i} className="flex items-start gap-3 text-base leading-[1.6] text-[#46564d]">
+                  
                   {item}
                 </li>
               ))}
@@ -237,61 +237,61 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 5: Government Scholarships */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">5</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Government scholarships:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">5</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Government scholarships:</h2>
             </div>
-            <div className="px-6 pt-5 pb-2">
-              <p className="text-gray-700 text-sm md:text-base mb-4">
+            <div className="px-5 pt-5 sm:px-7 sm:pt-6">
+              <p className="mb-4 text-base leading-[1.7] text-[#46564d]">
                 The following government scholarships are available for BDS learners as per eligibility:
               </p>
             </div>
-            <div className="overflow-x-auto px-6 pb-6">
-              <table className="w-full text-sm text-gray-700 border border-gray-200 rounded-xl overflow-hidden">
-                <thead className="bg-[#0b6d41] text-white">
+            <div className="px-5 pb-5 sm:px-7 sm:pb-7">
+              <table className="phone-cards phone-split w-full overflow-hidden rounded-[14px] border border-[#d9e4dc] text-left text-[15px] leading-[1.5] text-[#46564d] sm:border-separate sm:border-spacing-0 [&_td]:align-top sm:[&_td]:border-t sm:[&_td]:border-[#e3ece6]">
+                <thead>
                   <tr>
-                    <th className="border border-[#085032] px-4 py-3 text-left font-bold">Category</th>
-                    <th className="border border-[#085032] px-4 py-3 text-left font-bold">Scholarship</th>
-                    <th className="border border-[#085032] px-4 py-3 text-center font-bold">GQ</th>
-                    <th className="border border-[#085032] px-4 py-3 text-center font-bold">MQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 py-3 text-sm font-semibold text-[#032816] sm:px-5">Category</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 py-3 text-sm font-semibold text-[#032816] sm:px-5">Scholarship</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 py-3 text-sm font-semibold text-[#032816] sm:px-5">GQ</th>
+                    <th scope="col" className="bg-[#e4f3ea] px-4 py-3 text-sm font-semibold text-[#032816] sm:px-5">MQ</th>
                   </tr>
                 </thead>
                 <tbody>
-                  <tr className="bg-[#FBFBEE]/60">
-                    <td className="border border-gray-200 px-4 py-3 font-semibold text-[#032816]" rowSpan={2}>SC / SCA / ST / BC-CC</td>
-                    <td className="border border-gray-200 px-4 py-3">PMSS (Community Scholarship)</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center font-semibold text-[#0b6d41]">As Per Government Norm</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center font-semibold text-[#0b6d41]">6L / Yr</td>
+                  <tr>
+                    <td className="phone-group px-4 py-3 font-semibold text-[#032816] sm:border-r sm:px-5" rowSpan={2}>SC / SCA / ST / BC-CC</td>
+                    <td className="phone-title px-4 py-3 sm:px-5">PMSS (Community Scholarship)</td>
+                    <td data-label="GQ" className="phone-line px-4 py-3 font-semibold text-[#0b6d41] sm:px-5">As Per Government Norm</td>
+                    <td data-label="MQ" className="phone-line px-4 py-3 font-semibold text-[#0b6d41] sm:px-5">6L / Yr</td>
                   </tr>
-                  <tr className="bg-[#FBFBEE]/60">
-                    <td className="border border-gray-200 px-4 py-3">Maintenance Scholarship</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center font-semibold text-[#0b6d41]">5K &lt; 10K / Yr</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center text-gray-400">—</td>
+                  <tr>
+                    <td className="phone-title px-4 py-3 sm:px-5">Maintenance Scholarship</td>
+                    <td data-label="GQ" className="phone-line px-4 py-3 font-semibold text-[#0b6d41] sm:px-5">5K &lt; 10K / Yr</td>
+                    <td data-label="MQ" className="phone-line px-4 py-3 text-[#46564d] sm:px-5">—</td>
                   </tr>
-                  <tr className="bg-white">
-                    <td className="border border-gray-200 px-4 py-3 font-semibold text-[#032816]" rowSpan={3}>BC / MBC / DNC / BCM</td>
-                    <td className="border border-gray-200 px-4 py-3">First Graduate</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center font-semibold text-[#0b6d41]">40K / Yr</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center text-gray-400">—</td>
+                  <tr>
+                    <td className="phone-group px-4 py-3 font-semibold text-[#032816] sm:border-r sm:px-5" rowSpan={3}>BC / MBC / DNC / BCM</td>
+                    <td className="phone-title px-4 py-3 sm:px-5">First Graduate</td>
+                    <td data-label="GQ" className="phone-line px-4 py-3 font-semibold text-[#0b6d41] sm:px-5">40K / Yr</td>
+                    <td data-label="MQ" className="phone-line px-4 py-3 text-[#46564d] sm:px-5">—</td>
                   </tr>
-                  <tr className="bg-white">
-                    <td className="border border-gray-200 px-4 py-3">Community Scholarship</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center font-semibold text-[#0b6d41]">5K &lt; 10K / Yr</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center text-gray-400">—</td>
+                  <tr>
+                    <td className="phone-title px-4 py-3 sm:px-5">Community Scholarship</td>
+                    <td data-label="GQ" className="phone-line px-4 py-3 font-semibold text-[#0b6d41] sm:px-5">5K &lt; 10K / Yr</td>
+                    <td data-label="MQ" className="phone-line px-4 py-3 text-[#46564d] sm:px-5">—</td>
                   </tr>
-                  <tr className="bg-white">
-                    <td className="border border-gray-200 px-4 py-3">Trust Scholarship (Merit Based)</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center text-gray-400">—</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center text-gray-400">—</td>
+                  <tr>
+                    <td className="phone-title px-4 py-3 sm:px-5">Trust Scholarship (Merit Based)</td>
+                    <td data-label="GQ" className="phone-line px-4 py-3 text-[#46564d] sm:px-5">—</td>
+                    <td data-label="MQ" className="phone-line px-4 py-3 text-[#46564d] sm:px-5">—</td>
                   </tr>
-                  <tr className="bg-[#FBFBEE]/60">
-                    <td className="border border-gray-200 px-4 py-3 font-semibold text-[#032816]">
+                  <tr>
+                    <td className="phone-group px-4 py-3 font-semibold text-[#032816] sm:border-r sm:px-5">
                       All Community<br />
-                      <span className="font-normal text-xs text-gray-500">(Govt / Govt Aided School 6 to 12 Std, Tamil Medium)</span>
+                      <span className="text-sm font-normal text-[#46564d]">(Govt / Govt Aided School 6 to 12 Std, Tamil Medium)</span>
                     </td>
-                    <td className="border border-gray-200 px-4 py-3">Naan Mudhalvan Scholarship</td>
-                    <td className="border border-gray-200 px-4 py-3 text-center font-semibold text-[#0b6d41]" colSpan={2}>₹1,000 / month (Boys &amp; Girls)</td>
+                    <td className="phone-title px-4 py-3 sm:px-5">Naan Mudhalvan Scholarship</td>
+                    <td data-label="GQ, MQ" className="phone-line px-4 py-3 font-semibold text-[#0b6d41] sm:px-5" colSpan={2}>₹1,000 / month (Boys &amp; Girls)</td>
                   </tr>
                 </tbody>
               </table>
@@ -299,15 +299,15 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 6: Application Process */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">6</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Application Process:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">6</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Application Process:</h2>
             </div>
-            <ul className="px-6 py-5 space-y-3">
+            <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-3">
               {applicationSteps.map((step, i) => (
-                <li key={i} className={`flex items-start gap-3 text-sm md:text-base font-semibold text-gray-700 ${i >= 5 ? 'pl-4' : ''}`}>
-                  <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#ffde59] mt-2" />
+                <li key={i} className={`flex items-start gap-3 text-base leading-[1.6] text-[#46564d] ${i >= 5 ? 'pl-4' : ''}`}>
+                  
                   {step}
                 </li>
               ))}
@@ -315,15 +315,15 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 7: Award Details */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">7</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Award Details:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">7</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Award Details:</h2>
             </div>
-            <ul className="px-6 py-5 space-y-3">
+            <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-3">
               {awardDetails.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-sm md:text-base font-semibold text-gray-700">
-                  <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#ffde59] mt-2" />
+                <li key={i} className="flex items-start gap-3 text-base leading-[1.6] text-[#46564d]">
+                  
                   {item}
                 </li>
               ))}
@@ -331,15 +331,15 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 8: Renewal and Compliance */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">8</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Renewal and Compliance:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">8</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Renewal and Compliance:</h2>
             </div>
-            <ul className="px-6 py-5 space-y-3">
+            <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-3">
               {renewalItems.map((item, i) => (
-                <li key={i} className="flex items-start gap-3 text-sm md:text-base font-semibold text-gray-700">
-                  <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#ffde59] mt-2" />
+                <li key={i} className="flex items-start gap-3 text-base leading-[1.6] text-[#46564d]">
+                  
                   {item}
                 </li>
               ))}
@@ -347,13 +347,13 @@ export default function ScholarshipPolicy() {
           </div>
 
           {/* Section 9: Policy Review */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">9</div>
-              <h2 className="text-white font-bold text-base md:text-lg">Policy Review:</h2>
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">9</div>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Policy Review:</h2>
             </div>
-            <div className="px-6 py-5">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 This scholarship policy will be reviewed quarterly by the relevant Committee to ensure its relevance and effectiveness.
               </p>
             </div>
@@ -364,9 +364,9 @@ export default function ScholarshipPolicy() {
 
       {/* Enquiry form (user's call 2026-11-13): a parent reading the scholarship policy is close to
           applying, and this page had no form (75 India views 2026-05-12..11-11, GA4). */}
-      <EnquirySection sourcePage="scholarship-policy" heading="Ask About Scholarships and Fees" />
+      <EnquirySection clean sourcePage="scholarship-policy" heading="Ask About Scholarships and Fees" />
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

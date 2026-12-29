@@ -136,41 +136,44 @@ export default function Library() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Library
           </h1>
-          <div className="h-1 w-24 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Image Gallery */}
-      <section className="bg-white py-12 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-5">
-            <div className="relative h-[300px] md:h-[370px] rounded-2xl overflow-hidden shadow-lg group">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 gap-3 md:grid-cols-3 md:gap-5 [&>*:first-child]:col-span-2 md:[&>*:first-child]:col-span-1">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/library-1.webp"
                 alt="JKKN Dental College library study area with students reading at study desks"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="relative h-[300px] md:h-[370px] rounded-2xl overflow-hidden shadow-lg group">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/library-2.webp"
                 alt="Dental students browsing textbooks at JKKN library bookshelves"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
-            <div className="relative h-[300px] md:h-[370px] rounded-2xl overflow-hidden shadow-lg group">
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
               <Image
                 src="/images/library-3.webp"
                 alt="Students exploring journals and periodicals section at JKKN Dental College library"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                sizes="(max-width: 767px) 100vw, 420px"
+                className="object-cover"
               />
             </div>
           </div>
@@ -178,42 +181,42 @@ export default function Library() {
       </section>
 
       {/* Subtitle */}
-      <section className="bg-[#FBFBEE] py-10 px-4">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-base md:text-lg leading-relaxed text-gray-700 border-l-4 border-[#0f8f56] pl-6">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6]">
             Dental College Learning Commons – Your Partner in Dental Excellence
           </p>
         </div>
       </section>
 
       {/* Feature Cards */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto card-grid">
           {features.map(({ icon: Icon, title, description }) => (
             <div
               key={title}
-              className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4"
+              className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
             >
-              <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-                <Icon className="text-white w-6 h-6" />
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Icon className="w-6 h-6 text-[#0b6d41]" />
               </div>
-              <h2 className="text-lg font-bold text-[#0b6d41]">{title}</h2>
-              <p className="text-gray-600 text-sm leading-relaxed"><strong>{description}</strong></p>
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">{title}</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d] [&_strong]:font-normal"><strong>{description}</strong></p>
             </div>
           ))}
         </div>
       </section>
 
       {/* Closing Statement */}
-      <section className="bg-[#0b6d41] py-12 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <p className="text-white text-base md:text-lg leading-relaxed">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6] [&_strong]:font-normal">
             <strong>At the Dental College Learning Commons, we are committed to your growth in dental excellence. Explore, learn, collaborate, and contribute to the future of dentistry with us.</strong>
           </p>
         </div>
       </section>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

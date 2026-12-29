@@ -99,37 +99,37 @@ export default function HealthFacilities() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             HEALTH FACILITIES
           </h1>
-          <div className="h-1 w-24 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Intro Paragraph */}
-      <section className="bg-[#FBFBEE] py-10 px-4">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-base md:text-lg leading-relaxed text-gray-700 border-l-4 border-[#0f8f56] pl-6">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6]">
             At JKKN Institutions, the safety and well-being of our community are of paramount importance. While our on-campus facilities are centered around our multidisciplinary dental hospital, we are well-prepared for various emergency situations through a multi-tiered approach.
           </p>
         </div>
       </section>
 
       {/* Feature Cards */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto card-grid">
           {features.map(({ icon: Icon, title, content }) => (
             <div
               key={title}
-              className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4"
+              className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
             >
-              <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-                <Icon className="text-white w-6 h-6" />
+              <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                <Icon className="w-6 h-6 text-[#0b6d41]" />
               </div>
-              <h2 className="text-lg font-bold text-[#0b6d41]">{title}</h2>
-              <div className="text-gray-600 text-sm leading-relaxed flex flex-col gap-2">
+              <h2 className="text-lg font-semibold leading-snug text-[#032816]">{title}</h2>
+              <div className="text-[15px] leading-[1.6] text-[#46564d] flex flex-col gap-2 [&>p]:text-[15px] [&>p]:leading-[1.6]">
                 {content}
               </div>
             </div>
@@ -138,9 +138,9 @@ export default function HealthFacilities() {
       </section>
 
       {/* Closing Statement */}
-      <section className="bg-[#0b6d41] py-12 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <p className="text-white text-base md:text-lg leading-relaxed">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6]">
             At JKKN Institutions, we are diligently working to create a holistic healthcare ecosystem that aligns with our institutional values and vision. As we construct our new hospital, we continue to enhance our existing medical preparedness to ensure the safety and well-being of our community.
           </p>
         </div>

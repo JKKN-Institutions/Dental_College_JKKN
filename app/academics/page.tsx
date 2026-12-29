@@ -97,13 +97,13 @@ export default function Academics() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16 px-4">
+      <section className="relative bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center">
-            <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6">
+          <div>
+            <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Academic Programs
             </h1>
-            <p className="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto">
+            <p className="max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
               Comprehensive dental education with NDC-approved programs designed to create skilled dental professionals
             </p>
           </div>
@@ -111,25 +111,25 @@ export default function Academics() {
       </section>
 
       {/* Programs Overview */}
-      <section className="py-16 px-4 bg-[#fbfbee]">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid gap-4 md:grid-cols-2 md:gap-6">
             {/* BDS Program */}
             <Link href="/academics/details-of-academic-programs/bds" className="group">
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-[#0f8f56] h-full">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-[#ffde59] text-[#032816] w-16 h-16 rounded-xl flex items-center justify-center text-2xl font-bold">
+              <div className="h-full rounded-[14px] border border-[#d9e4dc] bg-white p-5 transition-colors group-hover:border-[#0b6d41] sm:p-7">
+                <div className="mb-4 flex items-center gap-4">
+                  <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#0b6d41] text-lg font-bold text-white">
                     BDS
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-[#0b6d41]">Bachelor of Dental Surgery</h2>
-                    <p className="text-sm text-gray-600">5-Year Undergraduate Program</p>
+                    <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Bachelor of Dental Surgery</h2>
+                    <p className="mt-0.5 text-[15px] leading-snug text-[#46564d]">5-Year Undergraduate Program</p>
                   </div>
                 </div>
-                <p className="text-sm text-gray-700 mb-6 leading-relaxed">
+                <p className="mb-5 text-base leading-[1.65] text-[#46564d]">
                   Comprehensive undergraduate program with 100 seats. Includes 4 years of academic training plus 1-year compulsory rotatory internship. NDC approved learning framework with extensive clinical exposure.
                 </p>
-                <div className="flex items-center text-sm text-[#0b6d41] font-semibold group-hover:translate-x-2 transition-transform">
+                <div className="text-[15px] font-semibold text-[#0b6d41] underline-offset-4 group-hover:underline">
                   Learn More →
                 </div>
               </div>
@@ -137,20 +137,20 @@ export default function Academics() {
 
             {/* MDS Programs */}
             <Link href="/academics/details-of-academic-programs/mds" className="group">
-              <div className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border-2 border-transparent hover:border-[#0f8f56] h-full">
-                <div className="flex items-center gap-4 mb-6">
-                  <div className="bg-[#0b6d41] text-white w-16 h-16 rounded-xl flex items-center justify-center text-2xl font-bold">
+              <div className="h-full rounded-[14px] border border-[#d9e4dc] bg-white p-5 transition-colors group-hover:border-[#0b6d41] sm:p-7">
+                <div className="mb-4 flex items-center gap-4">
+                  <div className="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#0b6d41] text-lg font-bold text-white">
                     MDS
                   </div>
                   <div>
-                    <h2 className="text-xl font-bold text-[#0b6d41]">Master of Dental Surgery</h2>
-                    <p className="text-sm text-gray-600">3-Year Postgraduate Programs</p>
+                    <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Master of Dental Surgery</h2>
+                    <p className="mt-0.5 text-[15px] leading-snug text-[#46564d]">3-Year Postgraduate Programs</p>
                   </div>
                 </div>
-                <p className="text-sm text-gray-700 mb-6 leading-relaxed">
+                <p className="mb-5 text-base leading-[1.65] text-[#46564d]">
                   5 NDC-permitted MDS specializations with 18 total seats. Advanced postgraduate training in specialized fields with research, dissertation, and comprehensive clinical practice.
                 </p>
-                <div className="flex items-center text-sm text-[#0b6d41] font-semibold group-hover:translate-x-2 transition-transform">
+                <div className="text-[15px] font-semibold text-[#0b6d41] underline-offset-4 group-hover:underline">
                   Explore Specializations →
                 </div>
               </div>
@@ -160,12 +160,12 @@ export default function Academics() {
       </section>
 
       {/* MDS Specializations */}
-      <section className="py-16 px-4 bg-white">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-12 text-center">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             MDS Specializations
           </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="card-grid">
             {[
               {
                 name: 'Periodontics',
@@ -199,16 +199,16 @@ export default function Academics() {
               },
             ].map((spec, index) => (
               <Link key={index} href={spec.href} className="group">
-                <div className="bg-[#fbfbee] rounded-xl p-6 hover:bg-[#085032] hover:text-white transition-all duration-300 h-full border-2 border-transparent hover:border-[#0b6d41]">
-                  <div className="flex justify-between items-start mb-3">
-                    <h3 className="text-lg font-bold group-hover:text-white text-[#0b6d41]">
+                <div className="h-full rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 transition-colors group-hover:border-[#0b6d41] sm:p-6">
+                  <div className="mb-2 flex items-start justify-between gap-3">
+                    <h3 className="text-lg font-semibold leading-snug text-[#032816]">
                       {spec.name}
                     </h3>
-                    <span className="bg-[#ffde59] group-hover:bg-white group-hover:text-[#0b6d41] text-[#032816] px-3 py-1 rounded-full text-sm font-semibold whitespace-nowrap shrink-0 ml-2">
+                    <span className="shrink-0 whitespace-nowrap rounded-full bg-[#e4f3ea] px-3 py-1 text-sm font-semibold text-[#0b6d41]">
                       {spec.seats} Seats
                     </span>
                   </div>
-                  <p className="text-gray-600 group-hover:text-white text-sm">
+                  <p className="text-[15px] leading-[1.6] text-[#46564d]">
                     {spec.description}
                   </p>
                 </div>
@@ -219,12 +219,12 @@ export default function Academics() {
       </section>
 
       {/* Academic Resources */}
-      <section className="py-16 px-4 bg-[#fbfbee]">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-12 text-center">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             Academic Resources
           </h2>
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             {[
               {
                 title: 'Curriculum & Syllabus',
@@ -276,14 +276,14 @@ export default function Academics() {
               },
             ].map((resource, index) => (
               <Link key={index} href={resource.href} className="group">
-                <div className="bg-white rounded-xl p-6 shadow-md hover:shadow-xl transition-all duration-300 h-full">
-                  <div className="mb-4"><resource.icon className="w-10 h-10 text-[#0b6d41]" /></div>
-                  <h3 className="text-lg font-bold text-[#0b6d41] mb-2 group-hover:text-[#0b6d41]">
+                <div className="flex h-full gap-4 rounded-[14px] border border-[#d9e4dc] bg-white p-4 transition-colors group-hover:border-[#0b6d41] sm:block sm:p-6">
+                  <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] sm:mb-4"><resource.icon className="h-6 w-6 text-[#0b6d41]" /></div>
+                  <div className="min-w-0"><h3 className="text-lg font-semibold leading-snug text-[#032816] mb-1">
                     {resource.title}
                   </h3>
-                  <p className="text-gray-600 text-sm">
+                  <p className="text-[15px] leading-[1.6] text-[#46564d]">
                     {resource.description}
-                  </p>
+                  </p></div>
                 </div>
               </Link>
             ))}
@@ -292,26 +292,26 @@ export default function Academics() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 px-4 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-6">
+      <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Begin Your Dental Education Journey?
           </h2>
-          <p className="text-lg text-gray-200 mb-8">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Join JKKN Dental College and embark on a rewarding career in dentistry with comprehensive academic programs and excellent clinical training.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=academics"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white hover:bg-gray-100 text-[#0b6d41] font-bold px-8 py-4 rounded-lg text-lg transition-all duration-300 shadow-lg"
+              className="px-6 sm:px-8 py-3.5 rounded-[10px] text-base transition-colors text-center bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold"
             >
               Apply Now
             </a>
             <Link
               href="/contact"
-              className="bg-transparent border-2 border-white hover:bg-white hover:text-[#0b6d41] text-white font-bold px-8 py-4 rounded-lg text-lg transition-all duration-300"
+              className="font-bold px-6 sm:px-8 py-3.5 rounded-[10px] text-base transition-colors text-center border-[1.5px] border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white"
             >
               Contact Us
             </Link>
@@ -321,9 +321,9 @@ export default function Academics() {
 
       {/* Enquiry form (user's call 2026-11-13): the course hub had only jkkn.ai Apply links, which
           leave the site (70 India views 2026-05-12..11-11, GA4). */}
-      <EnquirySection sourcePage="academics" />
+      <EnquirySection clean sourcePage="academics" />
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

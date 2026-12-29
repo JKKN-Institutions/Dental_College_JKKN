@@ -44,13 +44,13 @@ export default function HostelFacilities() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Hostel Facilities
           </h1>
-          <div className="h-1 w-24 bg-[#ffde59] rounded-full" />
-          <p className="text-gray-200 text-base md:text-lg mt-6 max-w-3xl">
+          
+          <p className="mt-4 max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             JKKN Dental College &amp; Hospital provides separate hostels for boys and girls
             within walking distance of the campus, offering a safe, comfortable and
             study-focused residential experience for learners.
@@ -59,28 +59,28 @@ export default function HostelFacilities() {
       </section>
 
       {/* Hostel Cards */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-8">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 gap-4 sm:gap-6 md:grid-cols-2">
           <Link
             href="/facilities/hostel/boys-hostel/"
-            className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+            className="group overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white transition-colors hover:border-[#0b6d41]"
           >
-            <div className="relative h-[240px]">
+            <div className="relative aspect-[16/9] bg-[#e4f3ea]">
               <Image
                 src="/images/boys-hostel-1.jpg"
                 alt="Boys hostel building at JKKN Dental College"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
-            <div className="p-6">
-              <h2 className="text-xl font-bold text-[#0b6d41] mb-2">Boys Hostel</h2>
-              <p className="text-gray-600 text-sm leading-relaxed">
+            <div className="p-5 sm:p-6">
+              <h2 className="mb-2 text-xl font-semibold leading-snug text-[#032816] sm:text-2xl">Boys Hostel</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">
                 Well-ventilated rooms a short walk from campus with high-speed internet,
                 round-the-clock security and a quiet, study-focused environment.
               </p>
-              <span className="inline-block mt-4 text-[#0b6d41] font-semibold group-hover:text-[#0b6d41] transition-colors">
+              <span className="mt-4 inline-block font-semibold text-[#0b6d41] underline-offset-4 group-hover:underline">
                 View Boys Hostel →
               </span>
             </div>
@@ -88,24 +88,24 @@ export default function HostelFacilities() {
 
           <Link
             href="/facilities/hostel/girls-hostel/"
-            className="group bg-white rounded-2xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow duration-300"
+            className="group overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white transition-colors hover:border-[#0b6d41]"
           >
-            <div className="relative h-[240px]">
+            <div className="relative aspect-[16/9] bg-[#e4f3ea]">
               <Image
                 src="/images/girls-hostel-1.jpg"
                 alt="Girls hostel building at JKKN Dental College"
                 fill
-                className="object-cover group-hover:scale-105 transition-transform duration-500"
+                className="object-cover"
                 sizes="(max-width: 768px) 100vw, 50vw"
               />
             </div>
-            <div className="p-6">
-              <h2 className="text-xl font-bold text-[#0b6d41] mb-2">Girls Hostel</h2>
-              <p className="text-gray-600 text-sm leading-relaxed">
+            <div className="p-5 sm:p-6">
+              <h2 className="mb-2 text-xl font-semibold leading-snug text-[#032816] sm:text-2xl">Girls Hostel</h2>
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">
                 Safe on-campus accommodation for girls with 24/7 security, Wi-Fi
                 connectivity, hygienic mess and dedicated warden support.
               </p>
-              <span className="inline-block mt-4 text-[#0b6d41] font-semibold group-hover:text-[#0b6d41] transition-colors">
+              <span className="mt-4 inline-block font-semibold text-[#0b6d41] underline-offset-4 group-hover:underline">
                 View Girls Hostel →
               </span>
             </div>
@@ -114,37 +114,37 @@ export default function HostelFacilities() {
       </section>
 
       {/* Common Amenities */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h2 className="text-2xl md:text-3xl font-bold text-[#0b6d41] mb-8">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="mb-6 sm:mb-8 text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
             Common Hostel Amenities
           </h2>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div className="bg-[#FBFBEE] rounded-xl p-6">
+          <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6">
               <ShieldCheck className="w-8 h-8 text-[#0b6d41] mb-3" />
-              <h3 className="font-bold text-gray-800 mb-1">24/7 Security</h3>
-              <p className="text-sm text-gray-600">
+              <h3 className="mb-1 text-lg font-semibold leading-snug text-[#032816]">24/7 Security</h3>
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">
                 Round-the-clock security measures and committed staff support.
               </p>
             </div>
-            <div className="bg-[#FBFBEE] rounded-xl p-6">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6">
               <Wifi className="w-8 h-8 text-[#0b6d41] mb-3" />
-              <h3 className="font-bold text-gray-800 mb-1">Wi-Fi Connectivity</h3>
-              <p className="text-sm text-gray-600">
+              <h3 className="mb-1 text-lg font-semibold leading-snug text-[#032816]">Wi-Fi Connectivity</h3>
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">
                 High-speed internet across hostel blocks for study and research.
               </p>
             </div>
-            <div className="bg-[#FBFBEE] rounded-xl p-6">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6">
               <Utensils className="w-8 h-8 text-[#0b6d41] mb-3" />
-              <h3 className="font-bold text-gray-800 mb-1">Hygienic Mess</h3>
-              <p className="text-sm text-gray-600">
+              <h3 className="mb-1 text-lg font-semibold leading-snug text-[#032816]">Hygienic Mess</h3>
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">
                 Vegetarian and non-vegetarian meals with laundry and hot water services.
               </p>
             </div>
-            <div className="bg-[#FBFBEE] rounded-xl p-6">
+            <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6">
               <HomeIcon className="w-8 h-8 text-[#0b6d41] mb-3" />
-              <h3 className="font-bold text-gray-800 mb-1">Near Campus</h3>
-              <p className="text-sm text-gray-600">
+              <h3 className="mb-1 text-lg font-semibold leading-snug text-[#032816]">Near Campus</h3>
+              <p className="text-[15px] leading-[1.6] text-[#46564d]">
                 Minutes from academic buildings, labs and the dental hospital on NH-544.
               </p>
             </div>

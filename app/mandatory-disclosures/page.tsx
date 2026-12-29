@@ -50,7 +50,7 @@ export default function MandatoryDisclosuresHub() {
   });
 
   const cardClass =
-    'block h-full border border-gray-200 rounded p-5 text-gray-800 font-semibold hover:border-[#0b6d41] hover:text-[#0b6d41] transition-all duration-300';
+    'block h-full rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 text-base font-semibold leading-snug text-[#0b6d41] transition-colors hover:border-[#0b6d41]';
 
   return (
     <main>
@@ -59,19 +59,19 @@ export default function MandatoryDisclosuresHub() {
       <StructuredData data={speakableSchema} />
       <Header />
 
-      <div className="bg-white py-12 px-4">
+      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto">
 
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#0b6d41] mb-6">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             MANDATORY DISCLOSURES
           </h1>
 
-          <p className="hero-description text-base md:text-lg text-gray-700 max-w-4xl mb-10">
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg mb-8 lg:mb-10">
             This page carries the public disclosure documents published by JKKN Dental College &amp;
             Hospital. Open a document below to read or download it.
           </p>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-4 list-none p-0 mb-14">
+          <ul className="m-0 mb-12 grid list-none gap-3 p-0 md:grid-cols-2 md:gap-5">
             {disclosureLinks.map((item) => (
               <li key={item.href} className="w-full">
                 <a href={item.href} target="_blank" rel="noopener noreferrer" className={cardClass}>
@@ -81,11 +81,11 @@ export default function MandatoryDisclosuresHub() {
             ))}
           </ul>
 
-          <h2 className="text-2xl md:text-3xl font-bold text-[#0b6d41] mb-6">
+          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-5">
             Related institutional documents
           </h2>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 list-none p-0">
+          <ul className="m-0 grid list-none gap-3 p-0 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             {relatedLinks.map((item) => (
               <li key={item.href} className="w-full">
                 <Link href={item.href} className={cardClass}>

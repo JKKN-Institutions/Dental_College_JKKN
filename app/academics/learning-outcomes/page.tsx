@@ -88,42 +88,42 @@ export default function LearningOutcomes() {
       <Header />
 
       {/* Hero Banner */}
-      <div className="bg-[#0b6d41] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <nav className="text-sm mb-4" aria-label="Breadcrumb">
-            <ol className="flex flex-wrap items-center gap-1.5 text-white/70">
-              <li><a href="/" className="hover:text-white transition-colors">Home</a></li>
-              <li><span className="text-white/40">›</span></li>
-              <li><span className="text-white/70">Academics</span></li>
-              <li><span className="text-white/40">›</span></li>
-              <li><span className="text-white">Learning Outcomes</span></li>
+      <div className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="mx-auto max-w-7xl">
+          <nav className="mb-4 text-sm" aria-label="Breadcrumb">
+            <ol className="flex flex-wrap items-center gap-1.5 text-[#46564d]">
+              <li><a href="/" className="hover:text-[#032816] transition-colors">Home</a></li>
+              <li><span className="text-[#46564d]">›</span></li>
+              <li><span className="text-[#46564d]">Academics</span></li>
+              <li><span className="text-[#46564d]">›</span></li>
+              <li><span className="text-[#032816]">Learning Outcomes</span></li>
             </ol>
           </nav>
-          <h1 className="text-3xl md:text-5xl font-bold text-white leading-tight">Learning Outcomes</h1>
-          <p className="mt-3 text-white/80 text-base md:text-lg max-w-2xl">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">Learning Outcomes</h1>
+          <p className="mt-3 max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             Comprehensive program and course outcomes for BDS &amp; MDS programs at JKKN Dental College &amp; Hospital.
           </p>
         </div>
       </div>
 
       {/* Page Content */}
-      <div className="bg-[#FBFBEE] py-12 px-4">
-        <div className="max-w-6xl mx-auto">
+      <div className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
 
           {/* PROGRAM OUTCOME - BDS */}
-          <section className="mb-12">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-[#0b6d41]/20">
-              <div className="bg-[#0b6d41] px-6 py-5 flex items-center gap-3">
-                <span className="bg-white text-[#0b6d41] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">BDS Program</span>
-                <h2 className="text-2xl md:text-3xl font-bold text-white">
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <span className="mb-1 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">BDS Program</span>
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                   PROGRAM OUTCOME – BDS
                 </h2>
               </div>
-              <div className="bg-white px-6 py-6">
-                <p className="text-base md:text-lg text-[#0b6d41] font-semibold mb-6 border-l-4 border-[#0f8f56] pl-4">
+              <div className="px-5 py-5 sm:px-7 sm:py-6">
+                <p className="mb-5 max-w-[900px] text-base font-semibold leading-snug text-[#032816] sm:text-lg">
                   The graduates should acquire the following during the period of training:
                 </p>
-                <ol className="space-y-3">
+                <ol className="space-y-2.5">
                   {[
                     "Use critical thinking and problem-solving abilities, as well as capabilities in comprehensive patient care, scientific investigation, and research technique.",
                     "Adequate understanding of the developmental, structure, and function of the teeth, mouth, jaws, and associated structures in health and disease as well as their relationship and effect on general health and patient's physical and social well-being.",
@@ -141,9 +141,9 @@ export default function LearningOutcomes() {
                     "Acquire the skill to recognize the complexity of the patient treatment and identification when the referral is indicated.",
                     "Willing to apply the current skills and capabilities acquired in the best way possible for the welfare of the patients and community health.",
                   ].map((item, i) => (
-                    <li key={i} className="flex gap-3 items-start text-gray-700 text-base leading-relaxed">
-                      <span className="flex-shrink-0 w-7 h-7 rounded-full bg-[#0b6d41] text-white text-xs font-bold flex items-center justify-center mt-0.5">{i + 1}</span>
-                      <span>{item}</span>
+                    <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                      <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-xs font-bold text-white">{i + 1}</span>
+                      <span>{item.replace(/^•\s*/, '')}</span>
                     </li>
                   ))}
                 </ol>
@@ -152,19 +152,19 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PROGRAM OUTCOME - MDS */}
-          <section className="mb-12">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-[#0f8f56]/30">
-              <div className="bg-[#032816] px-6 py-5 flex items-center gap-3">
-                <span className="bg-[#ffde59] text-[#032816] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">MDS Program</span>
-                <h2 className="text-2xl md:text-3xl font-bold text-white">
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <span className="mb-1 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">MDS Program</span>
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                   PROGRAM OUTCOME – MDS
                 </h2>
               </div>
-              <div className="bg-white px-6 py-6">
-                <p className="text-base md:text-lg text-[#032816] font-semibold mb-5 border-l-4 border-[#0f8f56] pl-4">
+              <div className="px-5 py-5 sm:px-7 sm:py-6">
+                <p className="mb-5 max-w-[900px] text-base font-semibold leading-snug text-[#032816] sm:text-lg">
                   Utilize scientific knowledge and expertise to practice your respective specialty successfully and effectively.
                 </p>
-                <ul className="space-y-2.5 mb-8">
+                <ul className="mb-8 space-y-2.5">
                   {[
                     "Maintain high ethical standards while exercising empathy and a caring mindset.",
                     "Maintain a strong commitment to continuous professional development in the specialty and the allied specializations, whether you are a teacher or a practitioner.",
@@ -179,14 +179,14 @@ export default function LearningOutcomes() {
                     "Acquire adequate skills and competence in performing various procedures required in these specialties.",
                     "Take a thorough clinical history, examine the patient, execute necessary diagnostic procedures, and interpret relevant tests to arrive at an accurate diagnosis of the problem.",
                   ].map((item, i) => (
-                    <li key={i} className="flex gap-2.5 items-start text-gray-700 text-base">
-                      <span className="flex-shrink-0 text-[#0b6d41] mt-1 font-bold text-lg leading-none">›</span>
-                      <span className="leading-relaxed">{item}</span>
+                    <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                      <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                      <span>{item.replace(/^•\s*/, '')}</span>
                     </li>
                   ))}
                 </ul>
-                <div className="border-t border-[#0f8f56]/30 pt-6">
-                  <p className="text-base md:text-lg text-[#032816] font-semibold mb-5 border-l-4 border-[#0b6d41] pl-4">
+                <div className="border-t border-[#d9e4dc] pt-6">
+                  <p className="mb-5 max-w-[900px] text-base font-semibold leading-snug text-[#032816] sm:text-lg">
                     The learners should acquire the following during the period of training:
                   </p>
                   <ul className="space-y-2.5">
@@ -207,9 +207,9 @@ export default function LearningOutcomes() {
                       "Social responsibility and community engagement, including an understanding of the broader social and cultural contexts of oral health, and a commitment to promoting oral health and reducing oral health disparities.",
                       "Willingness to continue professional development and lifelong learning, including participation in continuing education programs in specialized areas of dental practice",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2.5 items-start text-gray-700 text-base">
-                        <span className="flex-shrink-0 text-[#0b6d41] mt-1 font-bold text-lg leading-none">›</span>
-                        <span className="leading-relaxed">{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -219,19 +219,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* COURSE OUTCOME - BDS GENERAL ANATOMY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">COURSE OUTCOME – BDS GENERAL ANATOMY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">COURSE OUTCOME – BDS GENERAL ANATOMY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To identify, show, draw, and describe the structural components of the body responsible for carrying out normal body functions.",
                       "To know the process of development of human embryo emphasizing the development and developmental anomalies of oral, dental, and maxillofacial structures including head and neck region",
@@ -241,19 +240,18 @@ export default function LearningOutcomes() {
                       "To demonstrate movements of joints of the head and neck",
                       "To demonstrate the boundary and identify the contents of the oral cavity, the gross features of the nerve supply of tongue, gum, and teeth Skills:",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To understand the knowledge acquire in anatomy and to correlate, appreciate and apply in other subjects taught in the BDS courseThe learner must be able to describe the location, nerve supply, mode of termination of ducts of salivary glands, and their functions",
                       "To describe and classify neurons and neuralgia",
@@ -263,9 +261,9 @@ export default function LearningOutcomes() {
                       "To correlate the important clinical conditions associated with structures in the head and neck",
                       "To identify the different types of tissue on the slide under the microscope",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -275,38 +273,36 @@ export default function LearningOutcomes() {
           </section>
 
           {/* DENTAL ANATOMY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">DENTAL ANATOMY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">DENTAL ANATOMY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "The learner should be able to identify different teeth in the different dentitions",
                       "To differentiate between normal and pathological states of oral structures",
                       "Demonstrate knowledge about the development of the maxilla, mandible,",
                       "palate, tongue, and lips and state the congenital defects during their formation",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To describe the physiological process of tooth development",
                       "To describe any tooth by its morphology",
@@ -318,9 +314,9 @@ export default function LearningOutcomes() {
                       "To identify and describe different histologic structures of oro-dental tissues",
                       "To explain the clinical importance of teeth and oral tissues",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -330,38 +326,36 @@ export default function LearningOutcomes() {
           </section>
 
           {/* HUMAN PHYSIOLOGY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">HUMAN PHYSIOLOGY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">HUMAN PHYSIOLOGY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To understand the goal of Physiology",
                       "To perform physiological experiments",
                       "To interpret experimental and investigational data",
                       "To demonstrate basic knowledge and understanding of the normal functions of all the organ systems of the human body and apply it as a background for clinical subjects.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To develop a sound attitude for continuing- self-education to improve efficiency and skill in physiology",
                       "To demonstrate knowledge about blood grouping and blood transfusion",
@@ -377,9 +371,9 @@ export default function LearningOutcomes() {
                       "To record oral and axillary temperature",
                       "To determine the bleeding time, clotting time, ESR, differential count of WBC",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -389,38 +383,36 @@ export default function LearningOutcomes() {
           </section>
 
           {/* BIOCHEMISTRY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">BIOCHEMISTRY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">BIOCHEMISTRY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Demonstrate basic knowledge and understanding of major biomolecules, forming the structure of the human body, their functions, and their role in health and disease",
                       "Knowledge about the role of enzymes in the diagnosis of disease",
                       "To explain the metabolic reactions in the body",
                       "To acquire knowledge on fundamental chemical principles involved in body mechanism upon which life process depends",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Demonstrate skills in performing and interpreting common biochemistry laboratory tests",
                       "To apply the knowledge and understanding of biochemistry in medicine and surgery",
@@ -429,9 +421,9 @@ export default function LearningOutcomes() {
                       "The learner will be able to list the laboratory hazards and the precautions to prevent them",
                       "To interpret the result of serum urea, creatinine, total protein, bilirubin",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -441,19 +433,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* GENERAL MICROBIOLOGY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">GENERAL MICROBIOLOGY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">GENERAL MICROBIOLOGY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Demonstrate the knowledge and understanding of microorganisms and their role in disease",
                       "Knowledge and understanding of immunology for the prevention of disease",
@@ -472,19 +463,18 @@ export default function LearningOutcomes() {
                       "To interpret microbiological and serological laboratory tests for the diagnosis of disease",
                       "To apply microbiological knowledge in practicing dental surgery to improve the oral and dental health of the patients.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Learners should be able to follow proper aseptic techniques in dental practice",
                       "Should be able to collect samples from the oral cavity and carefully transfer them to the laboratory",
@@ -492,9 +482,9 @@ export default function LearningOutcomes() {
                       "To define and classify hypersensitivity with mechanism and function",
                       "Knowledge about the importance of respiratory viruses with their pathogenesis, clinical importance, and lab diagnosis.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -504,19 +494,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* GENERAL PATHOLOGY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">GENERAL PATHOLOGY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">GENERAL PATHOLOGY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Understanding about causes and pathogenesis of diseases",
                       "Understanding about preventive aspects of diseases",
@@ -530,19 +519,18 @@ export default function LearningOutcomes() {
                       "State different diagnostic procedures for tumors",
                       "Knowledge about various hematologic disorders",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "The learner should be able to identify and differentiate neoplastic and non-neoplastic lesions around the head and neck region",
                       "Advise appropriate investigations for correct diagnosis of disease",
@@ -557,9 +545,9 @@ export default function LearningOutcomes() {
                       "To know the importance of diabetes mellitus in dentistry",
                       "To interpret TC, DC, absolute values, ESR, platelet count, bone marrow examination, BT, CT, and PT and determine their clinical significance",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -569,19 +557,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* GENERAL& DENTAL PHARMACOLOGY & THERAPEUTICS */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">GENERAL&amp; DENTAL PHARMACOLOGY &amp; THERAPEUTICS</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">GENERAL&amp; DENTAL PHARMACOLOGY &amp; THERAPEUTICS</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Understanding of the pharmacokinetics and pharmacodynamics of essential and commonly used drugs in dentistry",
                       "To understand the indications, contraindications, interactions, and adverse reactions of commonly used drugs in dentistry",
@@ -591,19 +578,18 @@ export default function LearningOutcomes() {
                       "Knowledge about geriatric pharmacology, treatment for medically compromised patients, pregnant women, and common dental problems",
                       "Knowledge about medical emergencies of relevance to dental practice like syncope, angina pectoris, myocardial infarction, cardiac arrest, hypertension, hypotension, acute allergic reactions/anaphylaxis, insulin shock/diabetic coma, asthma",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Management of shock",
                       "Understanding the drugs for medical emergencies in dental practice and management",
@@ -621,9 +607,9 @@ export default function LearningOutcomes() {
                       "State the principles of cancer chemotherapy and the chemotherapeutic drugs",
                       "State the pharmacology of sialogogues and antisialogogues",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -633,19 +619,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* DENTAL MATERIALS */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">DENTAL MATERIALS</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">DENTAL MATERIALS</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To understand the physical, chemical, biological, and mechanical properties of materials used in dentistry",
                       "Describe the proper handling and caring of materials",
@@ -660,19 +645,18 @@ export default function LearningOutcomes() {
                       "Understanding of cast partial dentures",
                       "Knowledge about denture base materials, techniques of manipulation, maintenance, and allergic reactions",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "The learner should be able to",
                       "To identify the materials used in dentistry",
@@ -683,9 +667,9 @@ export default function LearningOutcomes() {
                       "Manipulate amalgam",
                       "Manipulate acrylic resin and construct denture base",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -695,36 +679,34 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PRECLINICAL CONSERVATIVE DENTISTRY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">PRECLINICAL CONSERVATIVE DENTISTRY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PRECLINICAL CONSERVATIVE DENTISTRY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Understanding of the treatment procedures carried out in conservative dentistry",
                       "Knowledge about the composition and properties of restorative materials",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Preparation of different types of cavities in plaster models and simulation phantom heads.",
                       "Identification of different types of restorative materials",
@@ -734,9 +716,9 @@ export default function LearningOutcomes() {
                       "To list the dentin bonding agents and their mechanism of adhesion",
                       "To describe the pit and fissure sealants",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -746,19 +728,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PRECLINICAL PROSTHODONTICS */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">PRECLINICAL PROSTHODONTICS</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PRECLINICAL PROSTHODONTICS</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Knowledge about the structure and functions of teeth, and jaws and their physiological importance in the physical and social well-being of a patient",
                       "Understanding teeth occlusion",
@@ -766,19 +747,18 @@ export default function LearningOutcomes() {
                       "Knowledge about sequelae following discrepancies in occlusion following improper fabrication of dentures",
                       "Demonstrate understanding of the properties and composition of elastomeric impression materials",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Fabrication of removal of partial dentures",
                       "Fabrication of fixed partial dentures",
@@ -790,9 +770,9 @@ export default function LearningOutcomes() {
                       "Technique to construct denture base using acrylic resin",
                       "Technique to repair fractured denture /mode",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -802,37 +782,35 @@ export default function LearningOutcomes() {
           </section>
 
           {/* GENERAL MEDICINE */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">GENERAL MEDICINE</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">GENERAL MEDICINE</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Understanding the various manifestations of common diseases",
                       "To understand the basic principles of history-taking and clinical examination",
                       "Knowledge to correlate the clinical symptoms and physical signs to make a provisional diagnosis of common diseases and suggest relevant investigation.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skill
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To elicit the required history from the patient,",
                       "To develop communication skills so as to establish effective communication with the patients and with the scientific community",
@@ -843,9 +821,9 @@ export default function LearningOutcomes() {
                       "Writing prescriptions and following professional ethics during practice",
                       "To acquire skills in performing intramuscular and intravenous injections.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -855,19 +833,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* GENERAL SURGERY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">GENERAL SURGERY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">GENERAL SURGERY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Knowledge about common surgical conditions of head and neck",
                       "Knowledge about the appropriate",
@@ -875,19 +852,18 @@ export default function LearningOutcomes() {
                       "Knowledge about the various benign and malignant lesions of the head and neck",
                       "Region and to learn surgical principles.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To perform the proper general, local, and systemic examination",
                       "To identify common surgical problems",
@@ -896,9 +872,9 @@ export default function LearningOutcomes() {
                       "To know minor surgical procedures like abscess drainage, taking a biopsy",
                       "To know about the universal precautions to be taken against HIV, Hepatitis.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -908,19 +884,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* ORAL PATHOLOGY AND ORAL MICROBIOLOGY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">ORAL PATHOLOGY AND ORAL MICROBIOLOGY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">ORAL PATHOLOGY AND ORAL MICROBIOLOGY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To know the basic mechanism of different types of diseases that involves the orofacial tissues",
                       "To know the oral manifestations of systemic and metabolic diseases",
@@ -928,19 +903,18 @@ export default function LearningOutcomes() {
                       "Knowledge about common developmental disturbances of teeth and jaws",
                       "To know about developmental disturbances of oral soft tissues and para-oral tissues",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Writing oral histopathology and requisition form",
                       "Handling and maintenance of microscope",
@@ -948,9 +922,9 @@ export default function LearningOutcomes() {
                       "Preservation of surgical specimens and preparation of fixative for surgical specimens in 10%formalin",
                       "Preservation of surgical specimens for immunohistochemistry",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -960,19 +934,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* ORAL MEDICINE AND RADIOLOGY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">ORAL MEDICINE AND RADIOLOGY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">ORAL MEDICINE AND RADIOLOGY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To know the treatment plan and differential diagnosis of common infective and non-infective ulcers occurring in the oral cavity",
                       "To describe the clinical features, histopathology, and laboratory investigations for common infective and non-infective ulcers in the oral cavity.",
@@ -982,19 +955,18 @@ export default function LearningOutcomes() {
                       "Knowledge about common viral and bacterial diseases of salivary glands",
                       "Knowledge about causes and complications of xerostomia",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Able to manage dental, and non-dental pain",
                       "Management of trigeminal neuralgia, facial paralysis",
@@ -1004,9 +976,9 @@ export default function LearningOutcomes() {
                       "Ability to frame appropriate treatment planning",
                       "Ability to take intraoral periapical radiographs and orthopantomograms and interpret",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1016,38 +988,36 @@ export default function LearningOutcomes() {
           </section>
 
           {/* CONSERVATIVE DENTISTRY AND ENDODONTICS */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">CONSERVATIVE DENTISTRY AND ENDODONTICS</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">CONSERVATIVE DENTISTRY AND ENDODONTICS</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To have theoretical knowledge about conservative dentistry and endodontic, in order to integrate theory and practice",
                       "Knowledge about current concepts of operative and endodontic care",
                       "Knowledge about new concepts of aesthetic dentistry",
                       "Knowledge about dental radiology",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skill
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "The learner should be able to demonstrate adequate diagnostic skills, restorative skills, endodontic skills,",
                       "Ability to perform manual skill and dexterity",
@@ -1058,9 +1028,9 @@ export default function LearningOutcomes() {
                       "Competent enough to practice Minimally Invasive Dentistry (MID) and",
                       "Evidence-Based Dentistry (EBD) with scientific understanding and thought",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1070,19 +1040,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PERIODONTICS */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">PERIODONTICS</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PERIODONTICS</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "The learner should be able to describe the background and scope of Periodontology",
                       "Knowledge about the classification of periodontal diseases and framing of treatment plan as required",
@@ -1092,19 +1061,18 @@ export default function LearningOutcomes() {
                       "Knowledge about the interrelationship between periodontal disease and systemic disease",
                       "Knowledge about the basic concepts and periodontal aspects of dental implants and management of periodontal health of implants",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Skilled enough to diagnose and manage common periodontal diseases",
                       "To develop an attitude for further learning of subjects",
@@ -1115,9 +1083,9 @@ export default function LearningOutcomes() {
                       "To apply the knowledge and understanding of the prevention of periodontal diseases",
                       "To apply knowledge of Periodontology to integrate with a multidisciplinary treatment approach",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1127,19 +1095,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PROSTHODONTICS AND CROWN AND BRIDGE */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">PROSTHODONTICS AND CROWN AND BRIDGE</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PROSTHODONTICS AND CROWN AND BRIDGE</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To understand the normal relations of human teeth and jaws in dentulous patients",
                       "To demonstrate knowledge about complete anatomy and physiology of complete or parte edentulous state.",
@@ -1151,19 +1118,18 @@ export default function LearningOutcomes() {
                       "To understand the basic principles of tooth preparation for the construction of crowns",
                       "To understand the basic principles of diagnosis, treatment planning of maxillofacial defects",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To handle various dental materials effectively",
                       "Competent to treat edentulous and partially edentulous patients",
@@ -1173,9 +1139,9 @@ export default function LearningOutcomes() {
                       "Skilled enough to perform construction of inlay, onlay, partial veneer crown, and full veneer crown",
                       "Skilled enough to perform various impression techniques",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1185,19 +1151,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* ORAL AND MAXILLOFACIAL SURGERY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">ORAL AND MAXILLOFACIAL SURGERY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">ORAL AND MAXILLOFACIAL SURGERY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To demonstrate knowledge about basic concepts in oral and maxillofacial surgery",
                       "Demonstrate the appropriate attitude to practice in the oral and maxillofacial surgical field",
@@ -1206,19 +1171,18 @@ export default function LearningOutcomes() {
                       "To value the ethical issues",
                       "To understand the principles of inpatient management",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skill
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "History taking and clinical examination of common disorders of oral and maxillofacial surgery",
                       "Competent enough to make appropriate decisions based on risk benefits of maxillofacial surgery",
@@ -1232,9 +1196,9 @@ export default function LearningOutcomes() {
                       "Able to perform the biopsy and other minor oral surgical procedures",
                       "To maintain a high standard of professional ethics",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1244,19 +1208,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Knowledge about the etiology, pathophysiology, principles of diagnosis, and management of common dentofacial and orthodontic problems",
                       "To demonstrate basic knowledge and skill to examine, investigate and diagnose the patient's malocclusion for orthodontic treatment",
@@ -1264,19 +1227,18 @@ export default function LearningOutcomes() {
                       "To understand the design, plan, and fabrication of functional appliance",
                       "Understand the principles of cephalometric tracing",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To identify and diagnose anomalies of dentition, occlusion, facial structures, and abnormal functional conditions (orthodontic patients)",
                       "Skilled enough to detect deviations in the development of dentition, facial growth, and the occurrence of functional abnormalities",
@@ -1293,9 +1255,9 @@ export default function LearningOutcomes() {
                       "To identify the changes in face form and facial profile",
                       "To evaluate the psychological and social impact of abnormal growth and malocclusion",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1305,38 +1267,36 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PEDODONTICS AND PREVENTIVE DENTISTRY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">PEDODONTICS AND PREVENTIVE DENTISTRY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PEDODONTICS AND PREVENTIVE DENTISTRY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To demonstrate knowledge about the diagnosis of dental diseases in pediatric patients",
                       "To demonstrate knowledge of relative analgesia",
                       "To understand the concept of fixed and removable space maintainer",
                       "Understanding simple surgical procedures like excision of cysts, epulis, and ranula",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To identify primary dentition",
                       "To differentiate between primary and permanent dentition",
@@ -1353,9 +1313,9 @@ export default function LearningOutcomes() {
                       "To teach pediatric patients about different brushing techniques",
                       "To diagnose, manage and refer patients with communicative disorders",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1365,38 +1325,36 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PUBLIC HEALTH DENTISTRY */}
-          <section className="mb-8">
-            <div className="rounded-xl overflow-hidden shadow-sm border border-gray-200">
-              <div className="bg-[#0b6d41] px-5 py-4 flex items-center justify-between">
-                <h2 className="text-lg md:text-xl font-bold text-white">PUBLIC HEALTH DENTISTRY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">BDS</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PUBLIC HEALTH DENTISTRY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">BDS</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200 bg-white">
-                <div className="px-5 py-5">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#0b6d41] inline-block"></span>
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc] bg-white">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "To demonstrate a complete understanding of the concepts of public health and primary healthcare and their delivery system in the community",
                       "To understand the different preventive measures to address the prevailing oral and dental problems in the community at each and every level",
                       "To describe the concept and methods of epidemiology to design simple research in dental background",
                       "To understand the concept of dental jurisprudence and address the legal issues in dentistryDemonstrate knowledge of the social and psychological patterns of disease causation and its management accordingly",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3 flex items-center gap-2">
-                    <span className="w-2 h-2 rounded-full bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Competent to plan and conduct field surveys properly",
                       "To interact with the community people about oral health status",
@@ -1407,9 +1365,9 @@ export default function LearningOutcomes() {
                       "To interpret research findings from published journals and articles",
                       "To promote health promotional materials such as posters, festoons, leaflets, handbills, banners, etc.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1419,20 +1377,19 @@ export default function LearningOutcomes() {
           </section>
 
           {/* COURSE OUTCOME - MDS PERIODONTICS */}
-          <section className="mb-10">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-[#0b6d41]/20">
-              <div className="bg-[#032816] px-6 py-5 flex items-center gap-3">
-                <span className="bg-[#ffde59] text-[#032816] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">MDS</span>
-                <h2 className="text-xl md:text-2xl font-bold text-white">COURSE OUTCOME – MDS PERIODONTICS</h2>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <span className="mb-1 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">MDS</span>
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">COURSE OUTCOME – MDS PERIODONTICS</h2>
               </div>
-              <div className="bg-white divide-y divide-gray-100">
+              <div className="bg-white divide-y divide-[#d9e4dc]">
                 {/* Knowledge */}
-                <div className="px-6 py-5">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#0b6d41] inline-block"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "Discuss historical perspective to advancement in the subject proper and related topics.",
                       "• Describe the etiology, pathogenesis, diagnosis, and management of common periodontal diseases with emphasis on the Indian population",
@@ -1453,20 +1410,19 @@ export default function LearningOutcomes() {
                       "• Principals of Surgery and Medical Emergencies.",
                       "To sensitize learners about the interdisciplinary approach towards the soft tissues of the oral cavity with the help of specialists from other departments.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
                 {/* Skills */}
-                <div className="px-6 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "• Take a proper clinical history, thorough examination of intraoral,",
                       "extraoral, medical history evaluation, advice on essential diagnostic procedures, and interpret them to come to a reasonable diagnosis",
@@ -1479,9 +1435,9 @@ export default function LearningOutcomes() {
                       "• Adopt ethical principles in all aspects of treatment modalities; Professional honesty & integrity are to be fostered. Develop Communication skills to make awareness regarding periodontal disease Apply high moral and ethical standards while carrying out human or animal research, Be humble, accept the limitations in his/her knowledge and skill, ask for help from colleagues when needed, Respect patient's rights and privileges, including patients right to information and right to seek a second opinion.",
                       "• To learn the principal of lip repositioning and perio esthetics surgeries.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1491,19 +1447,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* PROSTHODONTICS AND CROWN AND BRIDGES (MDS) */}
-          <section className="mb-10">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-[#0b6d41]/20">
-              <div className="bg-[#032816] px-6 py-5 flex items-center gap-3">
-                <span className="bg-[#ffde59] text-[#032816] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">MDS</span>
-                <h2 className="text-xl md:text-2xl font-bold text-white">PROSTHODONTICS AND CROWN AND BRIDGES</h2>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <span className="mb-1 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">MDS</span>
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">PROSTHODONTICS AND CROWN AND BRIDGES</h2>
               </div>
-              <div className="bg-white divide-y divide-gray-100">
-                <div className="px-6 py-5">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#0b6d41] inline-block"></span>
+              <div className="bg-white divide-y divide-[#d9e4dc]">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "The candidate should possess knowledge of applied basic and systemic medical sciences.",
                       "• On human anatomy, embryology, histology, applied in general and particularly to head and neck, Physiology & Biochemistry, Pathology Microbiology & virology; health and diseases of various systems of the body (systemic) principles in surgery and medicine, pharmacology, nutrition, behavioral science, age changes, genetics, Immunology, Congenital defects & syndromes and Anthropology. Bio-medical & Biological Principles",
@@ -1533,19 +1488,18 @@ export default function LearningOutcomes() {
                       "• Should have the ability to plan and establish Prosthodontics clinic/hospital teaching department and practice management.",
                       "• Should have a sound knowledge (of the applications in pharmacology, effects of drugs on oral tissues and systems of the body and in medically compromised patients.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-6 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "• The candidate should be able to examine the patients requiring Prosthodontic therapy, investigate the patient systemically, analyze the investigation results, and radiographs, diagnose the ailment, plan the treatment, communicate it with the patient, and execute it. 44",
                       "• To understand the prevalence and prevention of diseases of the craniomandibular system related to prosthetic dentistry.",
@@ -1559,19 +1513,18 @@ export default function LearningOutcomes() {
                       "• To carry out necessary adjunctive procedures to prepare the patient before prosthesis like tissue preparation and pre-prosthetic surgery and to prepare the patient before prosthesis / prosthetic procedures",
                       "• To understand the demographic distribution and target diseases of the Craniomandibular region related to Prosthodontics.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-6 py-5 bg-amber-50">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-amber-700">
-                    <span className="w-3 h-3 rounded-sm bg-amber-500 inline-block"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Attitudes
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "• To adopt ethical principles in Prosthodontic practice, Professional honesty, credibility, and integrity are to be fostered. Treatment is to be delivered irrespective of the social status, caste, creed, or religion of the patient. • Should be willing to share knowledge and clinical experience with professional colleagues.",
                       "• Should develop an attitude towards quality, excellence, and non-compromising in treatment.",
@@ -1585,9 +1538,9 @@ export default function LearningOutcomes() {
                       "• Should be able to communicate in simple understandable language with the patient and explain the principles of prosthodontics to the patient. She/he should be able to guide and counsel the patient with regard to various treatment modalities available.",
                       "• To develop the ability to communicate with professional colleagues through various media like the Internet, e-mails, videoconferences, etc. to render the best possible treatment. Should demonstrate good explanatory and demonstrating ability as a teacher in order to facilitate learning among learners",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-amber-600 font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1597,19 +1550,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* CONSERVATIVE DENTISTRY AND ENDODONTICS (MDS) */}
-          <section className="mb-10">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-[#0b6d41]/20">
-              <div className="bg-[#032816] px-6 py-5 flex items-center gap-3">
-                <span className="bg-[#ffde59] text-[#032816] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">MDS</span>
-                <h2 className="text-xl md:text-2xl font-bold text-white">CONSERVATIVE DENTISTRY AND ENDODONTICS</h2>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <span className="mb-1 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">MDS</span>
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">CONSERVATIVE DENTISTRY AND ENDODONTICS</h2>
               </div>
-              <div className="bg-white divide-y divide-gray-100">
-                <div className="px-6 py-5">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#0b6d41] inline-block"></span>
+              <div className="bg-white divide-y divide-[#d9e4dc]">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "At the end of 36 months of training, the candidates should be able to:",
                       "• Describe etiology, pathophysiology, periapical diagnosis, and management of common restorative situations, and endodontic situations that will include contemporary management of dental caries, management of trauma, and pulpal pathosis including periodontal situations.",
@@ -1619,19 +1571,18 @@ export default function LearningOutcomes() {
                       "• Update himself by self-study and by attending basic and advanced courses, conferences, seminars, and workshops in the specialty of –Conservative Dentistry-Endodontics-Dental Materials and Restorative Dentistry.",
                       "• Ability to teach/guide, colleagues and other learners. Use information technology tools and carry out research both basic and clinical with the aim of publishing his work and presenting the same on a scientific platform.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-6 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "• Take proper chair side history, examine the patient, and perform medical and dental diagnostic procedures as well as perform relevant tests and interpret them to come to a reasonable diagnosis about the dental condition in general and Conservative Dentistry – Endodontics in particular. And undertake complete patient monitoring including preoperative as well as post-operative care of the patient.",
                       "• Perform all levels of restorative work, surgical and non-surgical Endodontics as well as endodontic-periodontal surgical procedures as part of the multidisciplinary approach to clinical condition.",
@@ -1640,19 +1591,18 @@ export default function LearningOutcomes() {
                       "• Have a thorough knowledge of infection control measures in the dental clinical environment and laboratories.",
                       "• Should have proper knowledge of sterilization procedures.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-6 py-5 bg-amber-50">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-amber-700">
-                    <span className="w-3 h-3 rounded-sm bg-amber-500 inline-block"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Human values, Ethical practice, Communication abilities
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "• Adopt ethical principles in all aspects of restorative and contemporary Endodontics including non-surgical and surgical Endodontics.",
                       "• Professional honesty and integrity should be the top priority.",
@@ -1661,9 +1611,9 @@ export default function LearningOutcomes() {
                       "• Apply high moral and ethical standards while carrying on human or animal research.",
                       "• She/he shall not carry out any heroic procedures and must know his limitations in performing all aspects of restorative dentistry including Endodontics. Ask for help from colleagues or seniors when required without hesitation.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-amber-600 font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1673,19 +1623,18 @@ export default function LearningOutcomes() {
           </section>
 
           {/* ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS (MDS) */}
-          <section className="mb-10">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-[#0b6d41]/20">
-              <div className="bg-[#032816] px-6 py-5 flex items-center gap-3">
-                <span className="bg-[#ffde59] text-[#032816] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">MDS</span>
-                <h2 className="text-xl md:text-2xl font-bold text-white">ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS</h2>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <span className="mb-1 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">MDS</span>
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">ORTHODONTICS AND DENTOFACIAL ORTHOPEDICS</h2>
               </div>
-              <div className="bg-white divide-y divide-gray-100">
-                <div className="px-6 py-5">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#0b6d41] inline-block"></span>
+              <div className="bg-white divide-y divide-[#d9e4dc]">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Knowledge and Understanding
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "1. The dynamic interaction of biologic processes and mechanical forces acting on the stomatognathic system during orthodontic treatment",
                       "2. The etiology, pathophysiology, diagnosis, and treatment planning of various common Orthodontic problems",
@@ -1695,36 +1644,34 @@ export default function LearningOutcomes() {
                       "6. Factors affecting the long-range stability of orthodontic correction and their management",
                       "7. Personal hygiene and infection control, prevention of cross-infection, and safe disposal of hospital waste keeping in view the high prevalence of Hepatitis and HIV, and other highly contagious diseases.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-6 py-5 bg-[#FBFBEE]">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-[#0b6d41]">
-                    <span className="w-3 h-3 rounded-sm bg-[#ffde59] inline-block text-[#032816]"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Skills
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "1. To obtain proper clinical history, and methodical examination of the patient, perform essential diagnostic procedures and interpret them and arrive at a reasonable diagnosis about the dentofacial deformities.",
                       "2. To be competent to fabricate and manage the most appropriate appliance – intra or extra oral, removable or fixed, mechanical or functional, and active or passive – for the treatment of any orthodontic problem to be treated singly or as a part of multidisciplinary treatment of oro-facial deformities.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-6 py-5 bg-amber-50">
-                  <h3 className="text-sm font-bold uppercase tracking-wide mb-3 flex items-center gap-2 text-amber-700">
-                    <span className="w-3 h-3 rounded-sm bg-amber-500 inline-block"></span>
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">
                     Attitude
                   </h3>
-                  <ul className="space-y-2">
+                  <ul className="space-y-2.5">
                     {[
                       "1. Develop an attitude to adopt ethical principles in all aspects of Orthodontic practice.",
                       "2. Professional honesty and integrity are to be fostered",
@@ -1736,9 +1683,9 @@ export default function LearningOutcomes() {
                       "8. Develop adequate communication skills particularly with the patients giving them the various options available to manage a particular Dento-facial problem and to obtain true informed consent from them for the most appropriate treatment available at that point in time.",
                       "9. Develop the ability to communicate with professional colleagues, in Orthodontics or other specialties through various media like correspondence.",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm leading-relaxed">
-                        <span className="flex-shrink-0 text-amber-600 font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
@@ -1748,56 +1695,56 @@ export default function LearningOutcomes() {
           </section>
 
           {/* FORMATIVE/INTERNAL ASSESSMENT */}
-          <section className="mb-12">
-            <div className="rounded-2xl overflow-hidden shadow-md border border-gray-200">
-              <div className="bg-[#0b6d41] px-6 py-5">
-                <h2 className="text-xl md:text-2xl font-bold text-white">FORMATIVE/INTERNAL ASSESSMENT</h2>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">FORMATIVE/INTERNAL ASSESSMENT</h2>
               </div>
-              <div className="bg-white px-6 py-6">
-                <div className="bg-[#FBFBEE] border-l-4 border-[#0f8f56] rounded-r-lg px-5 py-4 mb-6 text-gray-700 text-sm leading-relaxed">
+              <div className="px-5 py-5 sm:px-7 sm:py-6">
+                <div className="mb-6 max-w-[900px] text-base leading-[1.65] text-[#46564d]">
                   The continuing assessment examination (both Theory/Practical) held at least 3 times in a particular year and the better of two examinations should be considered. The Internal Assessment marks are to be submitted to the University, once every three months. The marks scored by the learners shall be displayed on the Notice board and a copy forwarded by HOD shall be sent to the University once every 3 months.
                 </div>
-                <div className="grid grid-cols-3 gap-4 mb-8">
+                <div className="mb-8 grid grid-cols-3 gap-2 sm:gap-4">
                   {[
                     { label: "Total", value: "20 Marks" },
                     { label: "Theory IA", value: "10 Marks" },
                     { label: "Practical IA", value: "10 Marks" },
                   ].map((stat, i) => (
-                    <div key={i} className="bg-[#0b6d41] rounded-xl px-2 sm:px-4 py-5 text-center">
-                      <p className="text-xl sm:text-2xl font-bold text-white">{stat.value}</p>
-                      <p className="text-white/80 text-xs mt-1 font-medium uppercase tracking-wide">{stat.label}</p>
+                    <div key={i} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-3 sm:p-5">
+                      <p className="text-lg font-semibold leading-tight text-[#0b6d41] sm:text-2xl">{stat.value}</p>
+                      <p className="mt-1 text-[13px] leading-snug text-[#46564d] sm:text-sm">{stat.label}</p>
                     </div>
                   ))}
                 </div>
 
-                <h3 className="text-base font-bold text-[#0b6d41] mb-4 border-b border-gray-200 pb-2">
+                <h3 className="text-lg font-semibold leading-snug text-[#032816] mb-5 border-t border-[#d9e4dc] pt-6">
                   ASSESSMENT METHOD OF LEARNING OUTCOME – MDS LEARNING FRAMEWORK
                 </h3>
                 <div className="space-y-4">
-                  <div className="flex gap-4 items-start">
-                    <span className="flex-shrink-0 w-8 h-8 bg-[#0b6d41] text-white rounded-full text-sm font-bold flex items-center justify-center">A</span>
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-[13px] font-bold text-white">A</span>
                     <div>
-                      <p className="font-semibold text-gray-800 text-sm">Theory:</p>
-                      <p className="text-gray-600 text-sm mt-1"><strong>Part – I: Basic Sciences Paper</strong></p>
-                      <p className="text-gray-600 text-sm"><strong>Part – II: Paper-I, Paper-II &amp; Paper-III</strong></p>
-                      <p className="text-gray-600 text-sm mt-1">The written examination shall consist of Basic Sciences (Part-I) of three hours duration and shall be conducted at the end of the First year of the MDS course. Part-II Examination shall be conducted at the end of the Third year of the MDS course. Part-II Examination shall consist of Paper-I, Paper-II, and Paper-III, each of three hours duration.</p>
+                      <p className="text-base font-semibold leading-snug text-[#032816]">Theory:</p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#032816] [&_strong]:font-semibold"><strong>Part – I: Basic Sciences Paper</strong></p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#032816] [&_strong]:font-semibold"><strong>Part – II: Paper-I, Paper-II &amp; Paper-III</strong></p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#46564d]">The written examination shall consist of Basic Sciences (Part-I) of three hours duration and shall be conducted at the end of the First year of the MDS course. Part-II Examination shall be conducted at the end of the Third year of the MDS course. Part-II Examination shall consist of Paper-I, Paper-II, and Paper-III, each of three hours duration.</p>
                     </div>
                   </div>
-                  <div className="flex gap-4 items-start">
-                    <span className="flex-shrink-0 w-8 h-8 bg-[#ffde59] text-[#032816] rounded-full text-sm font-bold flex items-center justify-center">B</span>
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-[13px] font-bold text-white">B</span>
                     <div>
-                      <p className="font-semibold text-gray-800 text-sm">Practical / Clinical Examination: 200 Marks (Varies with different subjects)</p>
-                      <p className="text-gray-600 text-sm mt-1">The clinical examination shall be of two days duration</p>
+                      <p className="text-base font-semibold leading-snug text-[#032816]">Practical / Clinical Examination: 200 Marks (Varies with different subjects)</p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#46564d]">The clinical examination shall be of two days duration</p>
                     </div>
                   </div>
-                  <div className="flex gap-4 items-start">
-                    <span className="flex-shrink-0 w-8 h-8 bg-[#0b6d41] text-white rounded-full text-sm font-bold flex items-center justify-center">C</span>
+                  <div className="flex items-start gap-3 sm:gap-4">
+                    <span className="flex h-7 w-7 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-[13px] font-bold text-white">C</span>
                     <div>
-                      <p className="font-semibold text-gray-800 text-sm">Viva Voce: 100 Marks</p>
-                      <p className="text-gray-600 text-sm mt-1"><strong>I. Viva-Voce examination: 80 marks</strong></p>
-                      <p className="text-gray-600 text-sm mt-1">All examiners will conduct viva-voce conjointly on the candidate's comprehension, analytical approach, expression, interpretation of data, and communication skills. It includes all components of course content. It includes a presentation and discussion on the dissertation also.</p>
-                      <p className="text-gray-600 text-sm mt-2"><strong>II. Pedagogy Exercise: 20 marks</strong></p>
-                      <p className="text-gray-600 text-sm mt-1">A topic will be given to each candidate at the beginning of the clinical examination. He/she is asked to make a presentation on the topic for 8-10 minutes.</p>
+                      <p className="text-base font-semibold leading-snug text-[#032816]">Viva Voce: 100 Marks</p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#032816] [&_strong]:font-semibold"><strong>I. Viva-Voce examination: 80 marks</strong></p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#46564d]">All examiners will conduct viva-voce conjointly on the candidate's comprehension, analytical approach, expression, interpretation of data, and communication skills. It includes all components of course content. It includes a presentation and discussion on the dissertation also.</p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#032816] [&_strong]:font-semibold"><strong>II. Pedagogy Exercise: 20 marks</strong></p>
+                      <p className="mt-1.5 max-w-[900px] text-[15px] leading-[1.6] text-[#46564d]">A topic will be given to each candidate at the beginning of the clinical examination. He/she is asked to make a presentation on the topic for 8-10 minutes.</p>
                     </div>
                   </div>
                 </div>
@@ -1806,38 +1753,38 @@ export default function LearningOutcomes() {
           </section>
 
           {/* GENERAL ANATOMY */}
-          <section className="mb-6">
-            <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm">
-              <div className="bg-[#0b6d41] px-5 py-3 flex items-center justify-between">
-                <h2 className="text-base md:text-lg font-bold text-white">GENERAL ANATOMY</h2>
-                <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">Competencies</span>
+          <section className="mb-4 sm:mb-6">
+            <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+              <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">GENERAL ANATOMY</h2>
+                <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">Competencies</span>
               </div>
-              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200">
-                <div className="px-5 py-4 bg-white">
-                  <h3 className="text-xs font-bold text-[#0b6d41] uppercase tracking-wide mb-2.5">Specific Competencies</h3>
-                  <ul className="space-y-1.5">
+              <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc]">
+                <div className="px-5 py-5 sm:px-7 sm:py-6">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">Specific Competencies</h3>
+                  <ul className="space-y-2.5">
                     {[
                       "To acquire knowledge about structural components of the body (macroscopic and microscopic) and correlate it with normal body functions.",
                       "To emphasize development and developmental anomalies of oral, dental, and maxillofacial structures",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm">
-                        <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="px-5 py-4 bg-[#0b6d41]/5">
-                  <h3 className="text-xs font-bold text-[#0b6d41] uppercase tracking-wide mb-2.5">Steps Taken to Attain</h3>
-                  <ol className="space-y-1.5">
+                <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                  <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">Steps Taken to Attain</h3>
+                  <ol className="space-y-2.5">
                     {[
                       "Dissection of human cadavers",
                       "Study of preserved specimens",
                       "Demonstrations",
                     ].map((item, i) => (
-                      <li key={i} className="flex gap-2 items-start text-gray-600 text-sm">
-                        <span className="flex-shrink-0 w-5 h-5 rounded-full bg-[#0b6d41] text-white text-xs font-bold flex items-center justify-center mt-0.5">{i + 1}</span>
-                        <span>{item}</span>
+                      <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                        <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-xs font-bold text-white">{i + 1}</span>
+                        <span>{item.replace(/^•\s*/, '')}</span>
                       </li>
                     ))}
                   </ol>
@@ -2141,31 +2088,31 @@ export default function LearningOutcomes() {
               ],
             },
           ].map((subject, idx) => (
-            <section key={idx} className="mb-6">
-              <div className="rounded-xl overflow-hidden border border-gray-200 shadow-sm">
-                <div className="bg-[#0b6d41] px-5 py-3 flex items-center justify-between">
-                  <h2 className="text-base md:text-lg font-bold text-white">{subject.title}</h2>
-                  <span className="hidden sm:block text-white/60 text-xs font-medium uppercase tracking-widest">Competencies</span>
+            <section key={idx} className="mb-4 sm:mb-6">
+              <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+                <div className="flex items-center justify-between gap-4 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                  <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">{subject.title}</h2>
+                  <span className="hidden flex-shrink-0 rounded-full bg-white px-3 py-1 text-xs font-bold uppercase tracking-[0.08em] text-[#46564d] sm:block">Competencies</span>
                 </div>
-                <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-gray-200">
-                  <div className="px-5 py-4 bg-white">
-                    <h3 className="text-xs font-bold text-[#0b6d41] uppercase tracking-wide mb-2.5">Specific Competencies</h3>
-                    <ul className="space-y-1.5">
+                <div className="grid md:grid-cols-2 divide-y md:divide-y-0 md:divide-x divide-[#d9e4dc]">
+                  <div className="px-5 py-5 sm:px-7 sm:py-6">
+                    <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">Specific Competencies</h3>
+                    <ul className="space-y-2.5">
                       {subject.competencies.map((item, i) => (
-                        <li key={i} className="flex gap-2 items-start text-gray-600 text-sm">
-                          <span className="flex-shrink-0 text-[#0b6d41] font-bold mt-0.5">›</span>
-                          <span>{item}</span>
+                        <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                          <span className="flex-shrink-0 font-bold leading-[1.6] text-[#0b6d41]">›</span>
+                          <span>{item.replace(/^•\s*/, '')}</span>
                         </li>
                       ))}
                     </ul>
                   </div>
-                  <div className="px-5 py-4 bg-[#0b6d41]/5">
-                    <h3 className="text-xs font-bold text-[#0b6d41] uppercase tracking-wide mb-2.5">Steps Taken to Attain</h3>
-                    <ol className="space-y-1.5">
+                  <div className="px-5 py-5 sm:px-7 sm:py-6 bg-[#f3f9f5]">
+                    <h3 className="mb-3 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">Steps Taken to Attain</h3>
+                    <ol className="space-y-2.5">
                       {subject.steps.map((item, i) => (
-                        <li key={i} className="flex gap-2 items-start text-gray-600 text-sm">
-                          <span className="flex-shrink-0 w-5 h-5 rounded-full bg-[#0b6d41] text-white text-xs font-bold flex items-center justify-center mt-0.5">{i + 1}</span>
-                          <span>{item}</span>
+                        <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.6] text-[#46564d]">
+                          <span className="flex h-6 w-6 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-xs font-bold text-white">{i + 1}</span>
+                          <span>{item.replace(/^•\s*/, '')}</span>
                         </li>
                       ))}
                     </ol>
@@ -2178,7 +2125,7 @@ export default function LearningOutcomes() {
         </div>
       </div>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

@@ -43,33 +43,33 @@ export default function ExaminationCommittee() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
             EXAMINATION COMMITTEE
           </h1>
         </div>
       </section>
 
       {/* Content */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
 
           {/* Description */}
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4] border-l-4 border-l-[#0f8f56] mb-10">
-            <p className="hero-description text-gray-700 text-base leading-relaxed text-justify font-semibold">
+          <div className="max-w-[900px] mb-10">
+            <p className="hero-description text-base text-[#46564d] leading-[1.7] sm:text-[17px]">
               The Examination Committee is a vital body within educational institutions responsible for overseeing all aspects related to learning assessments. Comprising senior learner members, administrators, and sometimes external experts, the committee ensures the smooth and fair conduct of learning assessments. It formulates learning assessment policies, schedules, and guidelines, adhering to academic regulations and standards. The committee designs question papers, coordinates learning assessment logistics, and arranges invigilation teams. After the learning assessments, it oversees the evaluation process, results compilation, and grade allocation. Additionally, the Examination Committee handles learner grievances related to learning assessments and works diligently to uphold the integrity and credibility of the learning assessment system, contributing to a robust and reliable assessment process.
             </p>
           </div>
 
           {/* Chairman */}
-          <div className="bg-white rounded-xl p-6 shadow-sm border border-[#d4f1e4] flex items-start gap-4 w-full md:w-96">
-            <div className="w-10 h-10 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-              <User className="w-5 h-5 text-[#0b6d41]" />
+          <div className="flex items-center gap-4 p-4 sm:p-5 w-full md:w-96 bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <User className="w-6 h-6 text-[#0b6d41]" />
             </div>
             <div>
-              <p className="text-xs font-semibold text-[#0b6d41] uppercase tracking-wide mb-1">Chairman</p>
-              <p className="text-[#032816] font-bold text-sm">Dr.Dhanabal</p>
+              <p className="mb-0.5 text-[13px] font-semibold uppercase tracking-[0.04em] text-[#0b6d41]">Chairman</p>
+              <p className="text-base font-semibold leading-snug text-[#032816]">Dr.Dhanabal</p>
             </div>
           </div>
 

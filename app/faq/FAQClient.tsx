@@ -9,14 +9,14 @@ import { faqCategories } from './faqData';
 
 function CategoryAccordion({ category }: { category: (typeof faqCategories)[0] }) {
   return (
-    <div className="space-y-3">
+    <div className="grid gap-3 text-left lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:[&>*:last-child:nth-child(odd)]:col-span-2">
       {category.faqs.map((faq) => (
         <details
           key={faq.question}
-          className="group bg-white border border-gray-200 rounded-xl overflow-hidden open:border-[#0f8f56] hover:shadow-md transition-shadow duration-300"
+          className="group overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white"
         >
-          <summary className="w-full flex items-center justify-between gap-4 p-5 md:p-6 text-left cursor-pointer list-none min-h-[56px] hover:bg-gray-50 transition-colors duration-200 [&::-webkit-details-marker]:hidden">
-            <h3 className="text-sm sm:text-base md:text-lg font-bold text-[#0b6d41] leading-snug">
+          <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left transition-colors duration-200 hover:bg-[#f3f9f5] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden">
+            <h3 className="text-base font-semibold leading-snug text-[#032816]">
               {faq.question}
             </h3>
             <svg
@@ -30,8 +30,8 @@ function CategoryAccordion({ category }: { category: (typeof faqCategories)[0] }
               <path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" />
             </svg>
           </summary>
-          <div className="px-5 md:px-6 pb-5 md:pb-6 pt-2 border-t border-[#0f8f56]/20">
-            <p className="text-gray-600 leading-relaxed text-sm sm:text-base">{faq.answer}</p>
+          <div className="border-t border-[#d9e4dc] px-5 pb-5 pt-3 sm:px-6 sm:pb-6">
+            <p className="text-[15px] leading-[1.65] text-[#46564d] sm:text-base">{faq.answer}</p>
           </div>
         </details>
       ))}
@@ -46,50 +46,49 @@ export default function FAQClient() {
     <main className="overflow-x-hidden w-full">
       <Header />
 
-      {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] to-[#032816] pt-16">
-        <div className="max-w-7xl mx-auto px-4 py-14 md:py-20 text-center">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white uppercase tracking-wide">
-            Frequently Asked Questions
-          </h1>
-          <p className="mt-4 text-[#ffde59] text-base md:text-lg max-w-2xl mx-auto">
-            Everything you need to know about JKKN Dental College &amp; Hospital — admissions, programs, fees, facilities, and more.
-          </p>
-          <div className="mt-6 mx-auto w-20 h-[3px] bg-[#ffde59] rounded-full" />
-        </div>
-      </section>
-
       {/* Breadcrumb */}
-      <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100 px-4 py-3">
+      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 py-3 sm:px-6">
         <div className="max-w-7xl mx-auto">
           <ol className="flex items-center gap-2 text-sm">
             <li>
-              <a href="/" className="text-gray-500 hover:text-[#0b6d41] transition-colors">
+              <a href="/" className="text-[#46564d] transition-colors hover:text-[#0b6d41]">
                 Home
               </a>
             </li>
-            <li className="text-gray-300 select-none">/</li>
-            <li className="text-[#0b6d41] font-medium" aria-current="page">
+            <li className="select-none text-[#46564d]">/</li>
+            <li className="font-medium text-[#032816]" aria-current="page">
               FAQ
             </li>
           </ol>
         </div>
       </nav>
 
+      {/* Hero Banner */}
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="mx-auto max-w-7xl">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
+            Frequently Asked Questions
+          </h1>
+          <p className="mt-3 max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
+            Everything you need to know about JKKN Dental College &amp; Hospital — admissions, programs, fees, facilities, and more.
+          </p>
+        </div>
+      </section>
+
       {/* Main Content */}
-      <section className="bg-[#FBFBEE] py-12 md:py-16 px-4">
-        <div className="max-w-6xl mx-auto">
+      <section className="bg-white px-4 pb-12 sm:px-6 sm:pb-16 lg:pb-[72px]">
+        <div className="mx-auto max-w-7xl">
 
           {/* Category Tabs */}
-          <div className="flex flex-wrap gap-2 sm:gap-3 mb-10 justify-center">
+          <div className="mb-8 grid grid-cols-2 gap-2 sm:mb-10 sm:flex sm:flex-wrap sm:gap-2.5">
             {faqCategories.map((cat) => (
               <button
                 key={cat.id}
                 onClick={() => setActiveCategory(cat.id)}
-                className={`px-4 py-2 rounded-full text-sm font-semibold transition-colors duration-200 border ${
+                className={`min-h-[44px] rounded-[10px] border px-2 py-2 text-sm font-semibold leading-tight transition-colors duration-200 sm:px-4 sm:text-[15px] ${
                   activeCategory === cat.id
                     ? 'bg-[#0b6d41] text-white border-[#0b6d41]'
-                    : 'bg-white text-[#0b6d41] border-[#0b6d41] hover:bg-[#0b6d41] hover:text-white'
+                    : 'border-[#d9e4dc] bg-[#f3f9f5] text-[#0b6d41] hover:border-[#0b6d41]'
                 }`}
               >
                 {cat.label}
@@ -100,27 +99,27 @@ export default function FAQClient() {
           {/* Every category is rendered; the tab only chooses which one is SHOWN.
               GL6-178: rendering just the active one kept 43 of 54 declared questions out
               of the served HTML while the FAQPage schema still promised them. */}
-          <div className="max-w-4xl mx-auto">
+          <div>
             {faqCategories.map((cat) => (
               <div key={cat.id} className={cat.id === activeCategory ? 'block' : 'hidden'}>
-                <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-6">{cat.label}</h2>
+                <h2 className="mb-5 text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">{cat.label}</h2>
                 <CategoryAccordion category={cat} />
               </div>
             ))}
           </div>
 
           {/* CTA */}
-          <div className="mt-14 bg-white rounded-2xl shadow-sm border border-gray-100 p-8 md:p-10 text-center max-w-2xl mx-auto">
-            <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-3">
+          <div className="mt-10 rounded-[14px] bg-[#e4f3ea] p-5 sm:p-8 lg:mt-14 lg:grid lg:grid-cols-[minmax(0,1fr)_auto] lg:items-center lg:gap-x-10">
+            <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816] sm:text-xl lg:col-start-1">
               Still have questions?
             </h3>
-            <p className="text-gray-600 mb-6 text-sm sm:text-base">
+            <p className="mb-5 text-base leading-[1.6] text-[#46564d] lg:col-start-1 lg:mb-0">
               Our admissions team is available Monday to Saturday, 9:00 AM to 5:00 PM.
             </p>
-            <div className="flex flex-col sm:flex-row gap-3 justify-center">
+            <div className="flex flex-col gap-3 sm:flex-row lg:col-start-2 lg:row-span-2 lg:row-start-1">
               <a
                 href="tel:+919345855001"
-                className="inline-flex items-center justify-center gap-2 bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-semibold px-6 py-3 rounded-lg transition-colors duration-200 text-sm"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] bg-[#ffde59] px-6 py-2.5 text-center text-base font-bold text-[#032816] transition-colors hover:bg-[#e6c64d]"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
@@ -129,7 +128,7 @@ export default function FAQClient() {
               </a>
               <a
                 href="mailto:dental@jkkn.ac.in"
-                className="inline-flex items-center justify-center gap-2 border-2 border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white font-semibold px-6 py-3 rounded-lg transition-colors duration-200 text-sm"
+                className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
               >
                 <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
@@ -143,7 +142,7 @@ export default function FAQClient() {
       </section>
 
       {/* Enquiry form (user's call 2026-11-13): a parent who read the FAQ and still has a question. */}
-      <EnquirySection sourcePage="faq" />
+      <EnquirySection clean sourcePage="faq" />
 
       <Footer />
       <FloatingWhatsApp />

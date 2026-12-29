@@ -68,19 +68,19 @@ export default function CommitteeHub() {
       <StructuredData data={speakableSchema} />
       <Header />
 
-      <div className="bg-white py-12 px-4">
+      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto">
 
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#0b6d41] mb-6">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             COMMITTEES
           </h1>
 
-          <p className="hero-description text-base md:text-lg text-gray-700 max-w-4xl mb-10">
+          <p className="hero-description mb-8 max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:mb-10 sm:text-lg">
             This page lists the committees of JKKN Dental College &amp; Hospital. Choose a committee
             below to open its page or the document published for it.
           </p>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 list-none p-0">
+          <ul className="m-0 grid list-none grid-cols-1 gap-3 p-0 md:grid-cols-2 md:gap-4 lg:grid-cols-3">
             {committeeLinks.map((item) => (
               <li key={item.href} className="w-full">
                 {item.external ? (
@@ -88,14 +88,14 @@ export default function CommitteeHub() {
                     href={item.href}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="block h-full border border-gray-200 rounded p-5 text-gray-800 font-semibold hover:border-[#0b6d41] hover:text-[#0b6d41] transition-all duration-300"
+                    className="flex h-full items-center rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-base font-semibold leading-snug text-[#032816] transition-colors hover:border-[#0b6d41] hover:bg-[#f3f9f5] hover:text-[#0b6d41] sm:p-5"
                   >
                     {item.label}
                   </a>
                 ) : (
                   <Link
                     href={item.href}
-                    className="block h-full border border-gray-200 rounded p-5 text-gray-800 font-semibold hover:border-[#0b6d41] hover:text-[#0b6d41] transition-all duration-300"
+                    className="flex h-full items-center rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-base font-semibold leading-snug text-[#032816] transition-colors hover:border-[#0b6d41] hover:bg-[#f3f9f5] hover:text-[#0b6d41] sm:p-5"
                   >
                     {item.label}
                   </Link>

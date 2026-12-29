@@ -88,81 +88,81 @@ export default function AdmissionCriteria() {
       <Header />
 
       {/* Page Content */}
-      <div className="bg-[#fbfbee] py-12 px-4">
-        <div className="max-w-6xl mx-auto">
+      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
 
           {/* Page Title */}
-          <h1 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-8">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             ADMISSION CRITERIA
           </h1>
 
           {/* Content */}
-          <div className="text-gray-700 space-y-4 leading-relaxed">
-            <p className="font-semibold">
+          <div className="max-w-[900px] space-y-3 text-[#46564d] [&>p]:text-base [&>p]:leading-[1.65] sm:[&>p]:text-[17px]">
+            <p>
               Candidate must have obtained 50% marks in Physics, Chemistry and Biology taken together also should have compulsorily qualified from NEET-UG examination.
             </p>
 
-            <p className="font-semibold">
+            <p>
               The minimum eligibility for MDS is a BDS degree with a one year mandatory internship from a dental college recognized by the National Dental Commission.
             </p>
 
-            <p className="font-semibold">
+            <p>
               The score in the NEET- MDS will be the basis of selection in MDS course.
             </p>
 
-            <p className="font-bold">
+            <p className="!mt-9 !text-xl font-semibold !leading-snug text-[#032816] sm:!text-2xl">
               BDS ADMISSION
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               PROGRAM -BDS
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               ELIGIBILITY CRITERIA-50% marks taken together in 12th physics, chemistry, biology with NEET-UG qualified
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               DURATION-5 years (4 years +1 year CRRI)
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               SEAT METRIX-GOVERNMENT:35
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               MANAGEMENT:65
             </p>
 
-            <p className="font-bold">
+            <p className="!mt-9 !text-xl font-semibold !leading-snug text-[#032816] sm:!text-2xl">
               MDS ADMISSION
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               PROGRAM-MDS
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               ELIGIBILITY CRITERIA-BDS degree from NDC recognized dental college + NEET-PG qualified
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               SPECIALIZATION AND DURATION-
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               PROSTHODONTICS & ORAL IMPLANTOLOGY-3 years
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               CONSERVATIVE DENTISTRY & ENDODONTICS-3 years
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               ORTHODONTICS & DENTOFACIAL ORTHOPEDICS-3 years
             </p>
 
-            <p className="font-bold">
+            <p className="border-t border-[#e3ece6] pt-3 text-[#032816]">
               PERIODONTICS-3 years
             </p>
           </div>
@@ -171,9 +171,9 @@ export default function AdmissionCriteria() {
       </div>
 
       {/* Enquiry form (user's call 2026-11-13): eligibility readers are deciding, and the page had no form. */}
-      <EnquirySection sourcePage="admission-criteria" />
+      <EnquirySection clean sourcePage="admission-criteria" />
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

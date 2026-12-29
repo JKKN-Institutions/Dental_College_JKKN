@@ -70,44 +70,44 @@ export default function EquitableOpportunityForSEDGGroup() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <div className="mb-5 text-sm text-white/60 flex items-center gap-2">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-4 flex flex-wrap items-center gap-x-2 text-sm text-[#46564d]">
             <span>Home</span>
             <span>›</span>
-            <span className="text-white/90">EQUITABLE OPPORTUNITY FOR SEDG GROUP</span>
+            <span className="text-[#032816]">EQUITABLE OPPORTUNITY FOR SEDG GROUP</span>
           </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 uppercase tracking-wide">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5 uppercase">
             EQUITABLE OPPORTUNITY FOR SEDG GROUP
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] mb-6 rounded-full" />
-          <p className="hero-description text-white/85 text-base md:text-lg leading-relaxed max-w-3xl">
+          
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             JKKN Dental College is committed to inclusive education by providing equitable access to learners from Socio-Economically Disadvantaged Groups (SEDGs). The following initiatives reflect our alignment with the UGC&apos;s 2024 guidelines:
           </p>
         </div>
       </section>
 
-      <div className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto space-y-6">
+      <div className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="mx-auto max-w-7xl space-y-4 sm:space-y-6">
 
           {/* 4 Section Cards */}
           {sections.map((section) => (
             <div
               key={section.number}
-              className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden"
+              className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]"
             >
-              <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-                <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">
+              <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+                <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">
                   {section.number}
                 </div>
-                <h2 className="text-white font-bold text-base md:text-lg">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                   {section.title}
                 </h2>
               </div>
-              <ul className="px-6 py-5 space-y-3">
+              <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-3">
                 {section.points.map((point, i) => (
-                  <li key={i} className="flex items-start gap-3 text-sm md:text-base font-semibold text-gray-700">
-                    <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#ffde59] mt-2" />
+                  <li key={i} className="flex items-start gap-3 text-base leading-[1.6] text-[#46564d]">
+                    
                     {point}
                   </li>
                 ))}
@@ -116,19 +116,19 @@ export default function EquitableOpportunityForSEDGGroup() {
           ))}
 
           {/* Conclusion */}
-          <div className="bg-white rounded-2xl shadow-sm border border-[#0f8f56]/30 px-6 py-5">
-            <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+          <div className="px-5 py-5 sm:px-7 sm:py-6 bg-white rounded-[14px] border border-[#d9e4dc]">
+            <p className="text-base leading-[1.7] text-[#46564d]">
               This integrated approach ensures JKKN Dental College&apos;s alignment with UGC&apos;s vision for empowering disadvantaged learners and promoting inclusive education in higher education institutions.
             </p>
           </div>
 
           {/* Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 pt-2">
+          <div className="flex flex-col gap-3 pt-2 sm:flex-row sm:gap-4">
             <a
               href="/pdf/Equitable-Opportunity-for-SEDG.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-[#0b6d41] hover:bg-[#085032] text-white font-bold py-3 px-10 rounded-xl transition-colors duration-200 uppercase text-sm text-center shadow-sm"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               EQUITABLE OPPORTUNITY FOR SEDGs
             </a>
@@ -136,7 +136,7 @@ export default function EquitableOpportunityForSEDGGroup() {
               href="/pdf/EQUITABLE-OPPORTUNITY-FOR-SEDG-UGC-Guidelines.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-white hover:bg-[#FBFBEE] text-[#0b6d41] font-bold py-3 px-10 rounded-xl border-2 border-[#0b6d41] transition-colors duration-200 uppercase text-sm text-center"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               UGC GUIDELINES
             </a>

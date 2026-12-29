@@ -37,44 +37,23 @@ export default function GoverningBody() {
         <Header />
 
         {/* Hero Section */}
-        <div className="bg-[#0b6d41] pt-16 overflow-hidden">
-          <div className="max-w-4xl mx-auto px-4 py-10 flex flex-col items-center gap-6">
-            <div className="flex items-center gap-4">
-              <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-              <div className="w-2 h-2 rounded-full bg-[#ffde59]" />
-              <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-            </div>
-            <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white text-center tracking-wide">
+        <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+          <div className="mx-auto max-w-7xl">
+            <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
               GOVERNING BODY
             </h1>
-            <div className="flex items-center gap-4">
-              <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-              <div className="w-2 h-2 rounded-full bg-[#ffde59]" />
-              <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-            </div>
           </div>
-          <div className="overflow-hidden leading-none">
-            <svg
-              viewBox="0 0 1440 60"
-              preserveAspectRatio="none"
-              className="w-full h-12 md:h-16 block"
-              fill="#FBFBEE"
-            >
-              <path d="M0,30 C480,0 960,60 1440,30 L1440,60 L0,60 Z" />
-            </svg>
-          </div>
-        </div>
+        </section>
 
         {/* Intro Section */}
-        <section className="bg-[#FBFBEE] pt-2 pb-8 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
-            <div className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <h2 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-4">
+        <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+          <div className="max-w-7xl mx-auto">
+            <div>
+              <div>
+                <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-4">
                   Guiding Excellence in Dental Education &amp; Healthcare
                 </h2>
-                <p className="text-sm sm:text-base leading-relaxed text-gray-700 text-justify">
+                <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-lg">
                   The <span className="font-bold text-[#032816]">Governing Body of JKKN Dental College &amp; Hospital</span> is dedicated to upholding the highest standards of <span className="font-bold text-[#032816]">academic excellence, research innovation, and patient care</span>. Comprising distinguished professionals from academia, healthcare, and administration, the governing body plays a pivotal role in <span className="font-bold text-[#032816]">strategic planning, policy formulation, and institutional growth</span>.
                 </p>
               </div>
@@ -83,19 +62,16 @@ export default function GoverningBody() {
         </section>
 
         {/* Role & Responsibilities */}
-        <section className="bg-[#FBFBEE] pb-8 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
-            <div className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <div className="flex items-center gap-2 mb-4">
-                  <div className="w-1 h-8 bg-[#0b6d41] rounded-full" />
-                  <div className="w-1 h-5 bg-[#ffde59] rounded-full" />
-                  <h3 className="text-lg md:text-xl font-bold text-[#0b6d41] ml-2">
+        <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+          <div className="max-w-7xl mx-auto">
+            <div>
+              <div>
+                <div className="mb-5">
+                  <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
                     Role &amp; Responsibilities
                   </h3>
                 </div>
-                <p className="text-sm sm:text-base text-gray-700 mb-5">
+                <p className="mb-5 text-base leading-[1.65] text-[#46564d] sm:text-lg">
                   The Governing Body provides <span className="font-bold text-[#032816]">visionary leadership</span> and ensures the smooth functioning of the institution by:
                 </p>
                 <div className="space-y-3">
@@ -106,9 +82,9 @@ export default function GoverningBody() {
                     { title: 'Upholding Ethical Standards', desc: 'Ensuring compliance with regulatory authorities, accreditation bodies, and ethical guidelines.' },
                     { title: 'Strengthening Community Engagement', desc: 'Promoting outreach programs, public health initiatives, and social responsibility.' },
                   ].map((item) => (
-                    <div key={item.title} className="flex items-start gap-3 bg-[#FBFBEE] rounded-lg px-4 py-3">
+                    <div key={item.title} className="flex items-start gap-3 rounded-[14px] border border-[#d9e4dc] bg-white px-4 py-3.5 sm:px-5">
                       <Check className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
-                      <p className="text-sm sm:text-base text-gray-700">
+                      <p className="text-base leading-[1.6] text-[#46564d]">
                         <span className="font-bold text-[#032816]">{item.title}</span> – {item.desc}
                       </p>
                     </div>
@@ -120,29 +96,26 @@ export default function GoverningBody() {
         </section>
 
         {/* Council Members Table */}
-        <section className="bg-[#FBFBEE] pb-8 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
-            <div className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <div className="flex items-center gap-2 mb-6">
-                  <div className="w-1 h-8 bg-[#0b6d41] rounded-full" />
-                  <div className="w-1 h-5 bg-[#ffde59] rounded-full" />
-                  <h3 className="text-lg md:text-xl font-bold text-[#0b6d41] ml-2">
+        <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+          <div className="max-w-7xl mx-auto">
+            <div>
+              <div>
+                <div className="mb-5">
+                  <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
                     GOVERNING COUNCIL MEMBERS 2025-26
                   </h3>
                 </div>
-                <div className="overflow-x-auto">
-                  <table className="w-full border-collapse min-w-[500px]">
+                <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+                  <table className="phone-cards phone-split w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
                     <thead>
-                      <tr className="bg-[#0b6d41]">
-                        <th className="px-4 py-3 text-left text-xs sm:text-sm font-bold text-white whitespace-nowrap rounded-tl-lg">
+                      <tr>
+                        <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                           S.NO
                         </th>
-                        <th className="px-4 py-3 text-left text-xs sm:text-sm font-bold text-white">
+                        <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                           DESIGNATION
                         </th>
-                        <th className="px-4 py-3 text-left text-xs sm:text-sm font-bold text-white rounded-tr-lg">
+                        <th scope="col" className="bg-[#e4f3ea] px-4 sm:px-5 py-3 align-bottom text-sm font-semibold text-[#032816]">
                           NAME OF THE MEMBER
                         </th>
                       </tr>
@@ -158,15 +131,15 @@ export default function GoverningBody() {
                         { no: '7.', designation: 'FACULTY MEMBER-ACADEMICS', name: '1.DR.J.V.KARUNAKARAN, 2.DR.G.PRANAVADHYANI, 3.DR.C.DHINESH KUMAR' },
                         { no: '8.', designation: 'EXPERTISE IN HEALTH CARE AND PUBLIC HEALTH', name: '1.DR.NAVEEN RAJ' },
                         { no: '9.', designation: 'EXTERNAL EXPERT-EDUCATIONALIST', name: 'PROFESSOR.DR.H.THAMIZHCHELVAN' },
-                      ].map((row, i) => (
-                        <tr key={row.no} className={i % 2 === 0 ? 'bg-white' : 'bg-[#FBFBEE]'}>
-                          <td className="px-4 py-3 text-xs sm:text-sm text-gray-700 border-b border-gray-100">
+                      ].map((row) => (
+                        <tr key={row.no}>
+                          <td className="phone-num px-4 sm:px-5 py-3 align-top text-[#46564d]">
                             {row.no}
                           </td>
-                          <td className="px-4 py-3 text-xs sm:text-sm font-semibold text-gray-600 border-b border-gray-100">
+                          <td className="phone-title px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">
                             {row.designation}
                           </td>
-                          <td className="px-4 py-3 text-xs sm:text-sm font-semibold text-gray-700 border-b border-gray-100">
+                          <td data-label="NAME OF THE MEMBER" className="px-4 sm:px-5 py-3 align-top font-semibold text-[#032816]">
                             {row.name}
                           </td>
                         </tr>
@@ -180,19 +153,16 @@ export default function GoverningBody() {
         </section>
 
         {/* Commitment to Excellence */}
-        <section className="bg-[#FBFBEE] pb-20 px-4 sm:px-6 lg:px-8">
-          <div className="max-w-5xl mx-auto">
-            <div className="bg-white rounded-2xl shadow-md overflow-hidden border border-gray-100">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <div className="flex items-center gap-2 mb-4">
-                  <div className="w-1 h-8 bg-[#0b6d41] rounded-full" />
-                  <div className="w-1 h-5 bg-[#ffde59] rounded-full" />
-                  <h3 className="text-lg md:text-xl font-bold text-[#0b6d41] ml-2">
+        <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+          <div className="max-w-7xl mx-auto">
+            <div>
+              <div>
+                <div className="mb-5">
+                  <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">
                     Commitment to Excellence
                   </h3>
                 </div>
-                <p className="text-sm sm:text-base leading-relaxed text-gray-700 text-justify">
+                <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-lg">
                   The <span className="font-bold text-[#032816]">Governing Body of JKKN Dental College &amp; Hospital</span> is committed to fostering a <span className="font-bold text-[#032816]">progressive learning environment, innovative research, and high-quality patient care</span>. By ensuring efficient governance, the institution continues to make a significant impact in <span className="font-bold text-[#032816]">dental education, healthcare, and community service</span>.
                 </p>
               </div>

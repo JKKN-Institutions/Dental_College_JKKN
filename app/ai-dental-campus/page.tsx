@@ -169,56 +169,52 @@ export default function AIDentalCampus() {
       <Header />
 
       {/* Hero Section */}
-      <section className="relative bg-gradient-to-br from-[#032816] via-[#085032] to-[#032816] text-white py-20">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-[#085032]/50 backdrop-blur-sm px-6 py-3 rounded-full text-sm font-semibold mb-6 border border-[#0f8f56]/30">
-              <Sparkles className="w-5 h-5 text-yellow-300" />
+      <section className="relative bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="mx-auto max-w-7xl">
+          <div>
+            <div className="mb-5 inline-flex items-center gap-2 rounded-full bg-[#e4f3ea] px-4 py-2 text-sm font-semibold text-[#0b6d41]">
+              <Sparkles className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" />
               <span>INNOVATION IN DENTAL EDUCATION</span>
             </div>
 
-            <h1 className="text-4xl md:text-6xl font-bold mb-6 leading-tight">
+            <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               AI-Integrated<br />Dental Campus
             </h1>
 
-            <p className="text-xl md:text-2xl mb-8 text-[#d4f1e4]">
+            <p className="mb-4 text-lg sm:text-xl font-semibold leading-snug text-[#0b6d41]">
               Transforming Dental Education Through Artificial Intelligence
             </p>
 
-            <p className="text-lg text-[#d4f1e4] leading-relaxed max-w-3xl mx-auto">
+            <p className="max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
               JKKN Dental College & Hospital integrates
                digital dentistry and AI tools
               into every aspect of dental education, clinical practice, and research.
             </p>
           </div>
         </div>
-
-        {/* Decorative Elements */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-[#0f8f56]/10 rounded-full blur-3xl"></div>
-        <div className="absolute bottom-0 left-0 w-96 h-96 bg-[#0f8f56]/10 rounded-full blur-3xl"></div>
       </section>
 
       {/* What Makes Us Different */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               What Makes JKKN Different?
             </h2>
-            <p className="text-lg text-gray-600">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               We don't just teach dentistry — we prepare students for the AI-powered future of healthcare
             </p>
           </div>
 
-          <div className="max-w-5xl mx-auto bg-gradient-to-br from-[#fbfbee] to-[#fbfbee] rounded-2xl p-8 md:p-12 border border-[#d4f1e4]">
-            <div className="prose prose-lg max-w-none">
-              <p className="text-gray-700 leading-relaxed mb-6">
-                <strong className="text-[#085032]">JKKN Dental College integrates AI at every level</strong> —
+          <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-8">
+            <div className="max-w-[900px] space-y-4">
+              <p className="text-base leading-[1.7] text-[#46564d] sm:text-lg sm:leading-[1.7]">
+                <strong className="font-semibold text-[#032816]">JKKN Dental College integrates AI at every level</strong> —
                 from how students learn and research, to how they diagnose and treat patients.
               </p>
 
-              <p className="text-gray-700 leading-relaxed mb-6">
-                Our students use <strong className="text-[#085032]">ChatGPT and other AI tools</strong> for
+              <p className="text-base leading-[1.7] text-[#46564d] sm:text-lg sm:leading-[1.7]">
+                Our students use <strong className="font-semibold text-[#032816]">ChatGPT and other AI tools</strong> for
                 research assistance, case discussion and continuous learning. Every patient&apos;s treatment is
                 planned and supervised by our faculty.
               </p>
@@ -228,42 +224,42 @@ export default function AIDentalCampus() {
       </section>
 
       {/* AI Tools & Technologies */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               AI Tools & Technologies We Use
             </h2>
-            <p className="text-lg text-gray-600">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Cutting-edge AI integration across education, clinical practice, and research
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-8 max-w-6xl mx-auto">
+          <div className="grid gap-4 md:grid-cols-2 md:gap-6">
             {aiTools.map((tool, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl shadow-lg p-8 hover:shadow-xl transition-shadow duration-300 border border-gray-100"
+                className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-7"
               >
                 <div className="flex items-start gap-4 mb-4">
-                  <div className="bg-[#d4f1e4] w-12 h-12 rounded-lg flex items-center justify-center flex-shrink-0">
+                  <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                     <tool.icon className="w-6 h-6 text-[#0b6d41]" />
                   </div>
                   <div>
-                    <h3 className="text-xl font-semibold text-gray-900 mb-2">
+                    <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">
                       {tool.title}
                     </h3>
-                    <p className="text-gray-600">
+                    <p className="text-base leading-[1.6] text-[#46564d]">
                       {tool.description}
                     </p>
                   </div>
                 </div>
 
-                <div className="mt-6 space-y-3">
+                <div className="mt-5 space-y-2.5 border-t border-[#e3ece6] pt-5">
                   {tool.benefits.map((benefit, idx) => (
                     <div key={idx} className="flex items-start gap-3">
-                      <CheckCircle2 className="w-5 h-5 text-[#0b6d41] flex-shrink-0 mt-0.5" />
-                      <span className="text-gray-700 text-sm">{benefit}</span>
+                      <CheckCircle2 className="mt-0.5 h-5 w-5 flex-shrink-0 text-[#0b6d41]" />
+                      <span className="text-[15px] leading-[1.6] text-[#46564d]">{benefit}</span>
                     </div>
                   ))}
                 </div>
@@ -274,37 +270,37 @@ export default function AIDentalCampus() {
       </section>
 
       {/* AI Courses & Curriculum */}
-      <section className="py-16 bg-white">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               AI-Enhanced Curriculum
             </h2>
-            <p className="text-lg text-gray-600">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Comprehensive AI education integrated into our BDS and MDS programs
             </p>
           </div>
 
-          <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="card-grid">
             {aiCourses.map((course, index) => (
               <div
                 key={index}
-                className="bg-gradient-to-br from-[#fbfbee] to-white rounded-xl shadow-lg p-6 border border-[#d4f1e4] hover:shadow-xl transition-shadow duration-300"
+                className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-6"
               >
                 <div className="mb-4">
-                  <h3 className="text-xl font-semibold text-gray-900 mb-2">
+                  <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">
                     {course.title}
                   </h3>
-                  <p className="text-sm text-[#0b6d41] font-medium">
+                  <p className="text-[15px] font-medium text-[#0b6d41]">
                     {course.duration}
                   </p>
                 </div>
 
                 <div className="space-y-2">
                   {course.topics.map((topic, idx) => (
-                    <div key={idx} className="flex items-start gap-2">
-                      <div className="w-1.5 h-1.5 bg-[#0b6d41] rounded-full mt-2 flex-shrink-0"></div>
-                      <span className="text-gray-700 text-sm">{topic}</span>
+                    <div key={idx} className="flex items-start gap-3">
+                      <div className="mt-2 h-2 w-2 flex-shrink-0 rounded-full bg-[#0b6d41]"></div>
+                      <span className="text-[15px] leading-[1.6] text-[#46564d]">{topic}</span>
                     </div>
                   ))}
                 </div>
@@ -315,30 +311,30 @@ export default function AIDentalCampus() {
       </section>
 
       {/* Advantages Section */}
-      <section className="py-16 bg-gray-50">
-        <div className="container mx-auto px-4">
-          <div className="max-w-4xl mx-auto text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-gray-900 mb-4">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               How AI Integration Benefits You
             </h2>
-            <p className="text-lg text-gray-600">
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Real advantages for students, faculty, and patients
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div className="card-grid">
             {advantages.map((advantage, index) => (
               <div
                 key={index}
-                className="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300 border border-gray-100"
+                className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6"
               >
-                <div className="bg-gradient-to-br from-[#d4f1e4] to-[#d4f1e4] w-14 h-14 rounded-lg flex items-center justify-center mb-4">
-                  <advantage.icon className="w-7 h-7 text-[#0b6d41]" />
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
+                  <advantage.icon className="h-6 w-6 text-[#0b6d41]" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-3">
+                <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">
                   {advantage.title}
                 </h3>
-                <p className="text-gray-600 leading-relaxed">
+                <p className="text-base leading-[1.6] text-[#46564d]">
                   {advantage.description}
                 </p>
               </div>
@@ -348,19 +344,19 @@ export default function AIDentalCampus() {
       </section>
 
       {/* CTA Section */}
-      <section className="py-16 bg-gradient-to-br from-[#032816] via-[#085032] to-[#032816] text-white">
-        <div className="container mx-auto px-4 text-center">
-          <h2 className="text-3xl md:text-4xl font-bold mb-6">
+      <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Be Part of India's AI Dental Revolution?
           </h2>
-          <p className="text-xl text-[#d4f1e4] mb-8 max-w-3xl mx-auto">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Join JKKN Dental College and become a future-ready dental professional
             with expertise in both clinical excellence and AI technology
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4">
             <a
               href="/admissions/prospectus"
-              className="inline-flex items-center justify-center gap-2 bg-white text-[#032816] px-8 py-4 rounded-lg font-semibold hover:bg-[#fbfbee] transition-colors duration-300 shadow-lg"
+              className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold"
             >
               View Prospectus
               <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -369,7 +365,7 @@ export default function AIDentalCampus() {
             </a>
             <a
               href="/contact"
-              className="inline-flex items-center justify-center gap-2 bg-[#085032] text-white px-8 py-4 rounded-lg font-semibold hover:bg-[#0b6d41] transition-colors duration-300 border border-[#0f8f56]"
+              className="inline-flex items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] px-6 py-3.5 font-bold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white sm:px-8"
             >
               Contact Admissions
             </a>

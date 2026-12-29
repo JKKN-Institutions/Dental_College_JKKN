@@ -19,6 +19,7 @@ import {
   MapPin,
   CheckCircle,
   ArrowRight,
+  ChevronDown,
   Stethoscope,
   BookOpen,
   Building2,
@@ -433,18 +434,18 @@ export default function BDSAdmissionPage() {
       <Header />
 
       {/* Inline breadcrumb — Home is the only clickable item */}
-      <nav aria-label="Breadcrumb" className="bg-[#FBFBEE] border-b border-gray-100">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 text-xs sm:text-sm text-gray-600">
+      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6">
+        <div className="mx-auto max-w-7xl py-3 text-[13px] text-[#46564d] sm:text-sm">
           <ol className="flex flex-wrap items-center gap-1 sm:gap-2">
             <li>
               <Link href="/" className="text-[#0b6d41] hover:underline font-medium">
                 Home
               </Link>
             </li>
-            <li className="text-gray-400" aria-hidden="true">/</li>
-            <li><span className="text-gray-600">Admission</span></li>
-            <li className="text-gray-400" aria-hidden="true">/</li>
-            <li><span className="text-gray-900 font-semibold" aria-current="page">BDS Admission</span></li>
+            <li className="text-[#46564d]" aria-hidden="true">/</li>
+            <li><span className="text-[#46564d]">Admission</span></li>
+            <li className="text-[#46564d]" aria-hidden="true">/</li>
+            <li><span className="text-[#032816] font-semibold" aria-current="page">BDS Admission</span></li>
           </ol>
         </div>
       </nav>
@@ -452,45 +453,45 @@ export default function BDSAdmissionPage() {
       {/* ============================================================ */}
       {/*  HERO                                                        */}
       {/* ============================================================ */}
-      <section className="relative bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16 sm:py-20 lg:py-24 px-4">
-        <div className="max-w-7xl mx-auto text-center">
-          <div className="flex flex-col sm:flex-row items-center justify-center gap-3 mb-6">
-            <span className="inline-flex items-center gap-2 bg-[#0f8f56]/20 backdrop-blur-sm text-[#ffde59] px-4 py-2 rounded-full text-sm font-bold border border-[#0f8f56]/30">
+      <section className="relative bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto lg:grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-x-14 lg:[&>*]:col-start-1">
+          <div className="mb-6 flex flex-col items-start gap-3 sm:flex-row sm:flex-wrap">
+            <span className="inline-flex items-center gap-2 bg-[#e4f3ea] text-[#0b6d41] px-4 py-2 rounded-full text-sm font-bold border border-[#d9e4dc]">
               <Cpu className="w-4 h-4" />
               AI-Integrated Dental Campus
             </span>
-            <span className="inline-flex items-center gap-2 bg-white/15 backdrop-blur-sm text-white px-4 py-2 rounded-full text-sm font-medium">
+            <span className="inline-flex items-center gap-2 px-4 py-2 rounded-full text-sm font-medium bg-[#e4f3ea] text-[#032816]">
               <GraduationCap className="w-4 h-4" />
               BDS Admission Enquiry
             </span>
           </div>
 
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-white mb-6 leading-tight md:leading-tight lg:leading-tight">
-            BDS Admission — <span className="text-[#ffde59]">JKKN Dental College, Tamil Nadu</span>
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            BDS Admission&nbsp;—{' '}<span className="text-[#0b6d41]">JKKN Dental College, Tamil Nadu</span>
           </h1>
 
-          <p className="hero-description text-lg md:text-xl text-gray-200 max-w-3xl mx-auto mb-8">
+          <p className="hero-description mb-8 max-w-3xl text-base leading-[1.65] text-[#46564d] sm:text-lg">
             Apply for the Bachelor of Dental Surgery programme at JKKN Dental College &
             Hospital, Komarapalayam — NDC approved, NAAC A grade, with 100 seats, 200+
             dental chairs, and 93.9% placed or in higher studies (2024-25 batch).
           </p>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 sm:gap-6 max-w-2xl mx-auto mb-10">
+          <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4 lg:mb-0 lg:!col-start-2 lg:grid-cols-2 lg:self-center lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5] lg:p-6 lg:[grid-row:1/span_8]">
             {heroStats.map((stat) => (
-              <div key={stat.label} className="text-center">
-                <div className="text-3xl sm:text-4xl font-bold text-[#ffde59]">{stat.number}</div>
-                <div className="text-sm text-gray-200 mt-1">{stat.label}</div>
+              <div key={stat.label} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 lg:bg-white lg:p-6">
+                <div className="text-2xl font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41] sm:text-3xl lg:text-[36px]">{stat.number}</div>
+                <div className="text-sm text-[#46564d] mt-1">{stat.label}</div>
               </div>
             ))}
           </div>
 
-          <div className="flex justify-center">
+          <div className="flex flex-col gap-4 sm:flex-row">
             <EnquiryButton
               sourcePage="admissions-bds-hero-btn"
               programmeId={DEFAULT_PROGRAMME_BY_PAGE["bds"]}
               fallbackHref="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=admissions-bds"
               fallbackLabel="Apply Now"
-              className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold py-3.5 px-10 rounded-full transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2 hover:scale-105 active:scale-95 text-lg"
+              className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] py-3.5 px-6 sm:px-8 rounded-[10px] transition-colors min-h-[44px] flex items-center justify-center gap-2 active:scale-95 text-base font-bold"
             >
               Get BDS Fee & Admission Details <ArrowRight className="w-5 h-5" />
             </EnquiryButton>
@@ -499,17 +500,17 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* TRUST BADGES */}
-      <section className="py-6 px-4 bg-white border-b border-gray-100">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+      <section className="border-y border-[#d9e4dc] bg-white px-4 sm:px-6 py-5 sm:py-6">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-6">
             {trustBadges.map((badge) => (
-              <div key={badge.label} className="flex items-center gap-3 bg-[#FBFBEE] rounded-xl px-4 py-3 border border-gray-100">
-                <div className="bg-[#0b6d41] text-white w-10 h-10 rounded-lg flex items-center justify-center shrink-0">
-                  <badge.icon className="w-5 h-5" />
+              <div key={badge.label} className="flex items-center gap-2.5 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] px-2.5 py-3 sm:gap-3 sm:px-4">
+                <div className="flex h-9 w-9 flex-none items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41] sm:h-12 sm:w-12">
+                  <badge.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
                 <div className="min-w-0">
-                  <p className="text-sm font-bold text-[#0b6d41] leading-tight">{badge.label}</p>
-                  <p className="text-xs text-gray-500 leading-tight truncate">{badge.sublabel}</p>
+                  <p className="text-[13px] font-bold leading-tight text-[#0b6d41] sm:text-sm">{badge.label}</p>
+                  <p className="mt-0.5 text-xs leading-snug text-[#46564d]">{badge.sublabel}</p>
                 </div>
               </div>
             ))}
@@ -519,17 +520,17 @@ export default function BDSAdmissionPage() {
 
       {/* Order changed 2026-10-21 (marketing audit M6): why JKKN, fees and the form come first. */}
       {/* WHY JKKN */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">Why Choose JKKN for BDS?</h2>
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for BDS?</h2>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
             {whyJKKN.map((item) => (
-              <div key={item.text} className="bg-white rounded-xl p-5 flex items-start gap-3 shadow-sm hover:shadow-md transition-shadow">
+              <div key={item.text} className="flex items-start gap-3 rounded-[14px] border border-[#d9e4dc] bg-white p-4 sm:p-5">
                 <item.icon className="w-5 h-5 text-[#0b6d41] mt-0.5 shrink-0" />
-                <p className="text-gray-700 text-sm font-medium">{item.text}</p>
+                <p className="text-[15px] leading-[1.55] text-[#032816]">{item.text}</p>
               </div>
             ))}
           </div>
@@ -537,31 +538,31 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* FEE STRUCTURE */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">BDS Fee Structure 2026-27</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Fee Structure 2026-27</h2>
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Transparent fee structure across Government Quota and Management Quota seats.{' '}
               {collegeFacts.nextYearFeeNote}
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid gap-3 md:grid-cols-2 md:gap-6">
             {feeBreakdown.map((fee) => (
-              <div key={fee.quota} className="bg-[#FBFBEE] rounded-2xl p-6 border border-gray-100 hover:shadow-lg transition-shadow">
+              <div key={fee.quota} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 sm:p-6">
                 <div className="flex items-center gap-3 mb-3">
                   <IndianRupee className="w-6 h-6 text-[#0b6d41]" />
-                  <h3 className="text-lg font-bold text-[#0b6d41]">{fee.quota}</h3>
+                  <h3 className="text-lg font-semibold leading-snug text-[#032816]">{fee.quota}</h3>
                 </div>
-                <p className="text-2xl font-bold text-[#032816] mb-2">{fee.tuition}</p>
-                <p className="text-sm text-gray-600">{fee.note}</p>
+                <p className="mb-2 text-xl font-semibold leading-snug text-[#0b6d41] sm:text-2xl">{fee.tuition}</p>
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">{fee.note}</p>
               </div>
             ))}
           </div>
 
-          <div className="mt-8 bg-[#0f8f56]/10 border border-[#0f8f56]/30 rounded-2xl p-6 text-center">
-            <p className="text-[#0b6d41] font-medium">
+          <div className="mt-4 rounded-[14px] bg-[#e4f3ea] p-5 sm:p-6 md:mt-6">
+            <p className="text-base leading-[1.65] text-[#032816] [&_a]:text-[#0b6d41]">
               Installment payment options and scholarships are available. For the complete
               fee structure including exam fees, hostel & mess, visit{' '}
               <Link href="/fees-structure/" className="underline font-bold">fee structure page</Link>.
@@ -572,19 +573,21 @@ export default function BDSAdmissionPage() {
 
       {/* DEP-34 - enquiry form. Posts to the CRM from the server; a browser cannot POST there */}
       {/* directly - the endpoint sends no Access-Control-Allow-Origin header. */}
-      <section className="bg-gradient-to-br from-[#0b6d41] to-[#0f8f56] py-16">
-          <div className="max-w-3xl mx-auto px-4">
-              <h2 className="text-white text-2xl md:text-3xl font-bold text-center mb-2">Want the full 5-year cost for your quota?</h2>
-              <p className="text-white/80 text-center text-sm mb-8">Leave your number, then call or WhatsApp our admission team right away.</p>
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+          <div className="max-w-7xl mx-auto rounded-[20px] bg-[#0b6d41] p-4 sm:p-8 lg:p-12 lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-center lg:gap-x-14">
+              <div>
+              <h2 className="mb-2 text-balance text-2xl font-semibold leading-[1.18] tracking-[-0.018em] text-white lg:mb-4 lg:text-[38px]">Want the full 5-year cost for your quota?</h2>
+              <p className="mb-6 text-pretty text-sm leading-[1.65] text-white/80 sm:text-base lg:mb-0 lg:text-lg">Leave your number, then call or WhatsApp our admission team right away.</p>
+              </div>
               <DentalEnquiryForm sourcePage="admissions-bds" defaultProgrammeId={DEFAULT_PROGRAMME_BY_PAGE["bds"]} />
           </div>
       </section>
 
       {/* NEET UG 2027 (replaces the 2026-27 dates table, all of which had passed by October 2026). */}
-      <section className="py-10 px-4 bg-gradient-to-br from-[#0b6d41] to-[#032816]">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="text-2xl md:text-3xl font-bold text-white mb-3">Planning for 2027?</h2>
-          <p className="text-gray-200">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-baseline lg:gap-x-14">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4 lg:mb-0">Planning for 2027?</h2>
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
             NEET UG 2027 dates will be added here when NTA announces them. Leave your number above and our
             admission team will call you with the counselling steps and fees.
           </p>
@@ -592,28 +595,28 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* PROGRAMME OVERVIEW */}
-      <section className="py-16 px-4 bg-white">
-        <article className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">About the BDS Programme</h2>
-            <p className="text-gray-600 max-w-3xl mx-auto">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <article className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">About the BDS Programme</h2>
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               The Bachelor of Dental Surgery (BDS) at JKKN is a 5-year undergraduate
               dental programme designed to produce skilled, ethical dental surgeons with
               strong clinical, academic and research foundations.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
             {[
               { label: 'Duration', value: '5 Years (4 + 1 CRRI)', icon: Clock },
               { label: 'Seats', value: '100', icon: Users },
               { label: 'Mode', value: 'Full-time', icon: BookOpen },
               { label: 'Affiliation', value: 'TN Dr. MGR Univ.', icon: GraduationCap },
             ].map((item) => (
-              <div key={item.label} className="bg-[#FBFBEE] rounded-2xl p-6 text-center border border-gray-100">
-                <item.icon className="w-8 h-8 text-[#0b6d41] mx-auto mb-3" />
-                <div className="text-lg font-bold text-[#0b6d41]">{item.value}</div>
-                <div className="text-sm text-gray-600">{item.label}</div>
+              <div key={item.label} className="rounded-[14px] border border-[#d9e4dc] bg-white p-4 sm:p-6">
+                <item.icon className="mb-3 h-7 w-7 text-[#0b6d41]" />
+                <div className="text-lg font-semibold leading-snug text-[#032816]">{item.value}</div>
+                <div className="mt-1 text-sm text-[#46564d]">{item.label}</div>
               </div>
             ))}
           </div>
@@ -621,23 +624,23 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* ELIGIBILITY */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
-        <div className="max-w-6xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">BDS Eligibility Criteria</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Eligibility Criteria</h2>
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Candidates must satisfy all of the following requirements to be eligible for BDS admission.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="card-grid">
             {eligibility.map((item) => (
-              <div key={item.title} className="bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-shadow duration-300 border border-gray-100">
-                <div className="bg-[#0f8f56]/15 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+              <div key={item.title} className="p-5 sm:p-6 transition-colors bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
                   <item.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
-                <h3 className="text-lg font-bold text-[#0b6d41] mb-2">{item.title}</h3>
-                <p className="text-gray-600 text-sm">{item.text}</p>
+                <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{item.title}</h3>
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">{item.text}</p>
               </div>
             ))}
           </div>
@@ -645,25 +648,25 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* ADMISSION PROCESS */}
-      <section className="py-16 px-4 bg-white">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">BDS Admission Process</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Admission Process</h2>
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               A transparent, NEET-based admission process completed in five simple steps.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6 max-w-6xl mx-auto">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-5 sm:max-lg:[&>*:last-child]:col-span-2">
             {admissionSteps.map((item) => (
-              <div key={item.step} className="text-center">
-                <div className="bg-[#FBFBEE] rounded-2xl p-6 shadow-md hover:shadow-xl transition-shadow duration-300 h-full">
-                  <div className="bg-[#0b6d41] text-white w-12 h-12 rounded-full flex items-center justify-center mx-auto mb-4 text-lg font-bold">
+              <div key={item.step}>
+                <div className="p-5 sm:p-6 transition-colors h-full bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+                  <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-[#0b6d41] text-base font-bold text-white">
                     {item.step}
                   </div>
-                  <item.icon className="w-8 h-8 text-[#0b6d41] mx-auto mb-3" />
-                  <h3 className="text-base font-bold text-[#0b6d41] mb-2">{item.title}</h3>
-                  <p className="text-gray-600 text-sm">{item.description}</p>
+                  <item.icon className="mb-3 h-7 w-7 text-[#0b6d41]" />
+                  <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{item.title}</h3>
+                  <p className="text-[15px] leading-[1.6] text-[#46564d]">{item.description}</p>
                 </div>
               </div>
             ))}
@@ -672,21 +675,21 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* DOCUMENTS REQUIRED */}
-      <section className="py-16 px-4 bg-[#FBFBEE]">
-        <div className="max-w-5xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">Documents Required for BDS Admission</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Documents Required for BDS Admission</h2>
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Keep these documents ready (originals + 2 sets of self-attested photocopies) for verification.
             </p>
           </div>
 
-          <div className="bg-white rounded-2xl p-6 sm:p-8 shadow-sm border border-gray-100">
-            <div className="grid sm:grid-cols-2 gap-4">
+          <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-8">
+            <div className="grid gap-x-10 gap-y-4 sm:grid-cols-2">
               {requiredDocs.map((doc) => (
                 <div key={doc} className="flex items-start gap-3">
                   <IdCard className="w-5 h-5 text-[#0b6d41] mt-0.5 shrink-0" />
-                  <p className="text-gray-700 text-sm">{doc}</p>
+                  <p className="text-[15px] leading-[1.6] text-[#46564d]">{doc}</p>
                 </div>
               ))}
             </div>
@@ -695,24 +698,24 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* CAREER PATHS */}
-      <section className="py-16 px-4 bg-white">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <div className="text-center mb-12">
-            <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] mb-4">Career Opportunities After BDS</h2>
-            <p className="text-gray-600 max-w-2xl mx-auto">
+          <div className="mb-12">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities After BDS</h2>
+            <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               A BDS degree from JKKN opens up diverse career options — from private
               practice to global healthcare.
             </p>
           </div>
 
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             {careerPaths.map((career) => (
-              <div key={career.title} className="bg-[#FBFBEE] rounded-2xl p-6 border border-gray-100 hover:shadow-lg transition-shadow">
-                <div className="bg-[#0f8f56]/15 w-12 h-12 rounded-xl flex items-center justify-center mb-4">
+              <div key={career.title} className="p-5 sm:p-6 transition-colors bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
                   <career.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
-                <h3 className="text-base font-bold text-[#0b6d41] mb-2">{career.title}</h3>
-                <p className="text-gray-600 text-sm">{career.description}</p>
+                <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{career.title}</h3>
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">{career.description}</p>
               </div>
             ))}
           </div>
@@ -720,21 +723,21 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* FAQ */}
-      <section className="py-16 px-4 bg-white">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-3xl md:text-4xl font-bold text-[#0b6d41] text-center mb-12">
+      <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS Admission — FAQs
           </h2>
 
-          <div className="space-y-4">
+          <div className="grid gap-3 text-left lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:[&>*:last-child:nth-child(odd)]:col-span-2">
             {bdsFaqs.map((faq) => (
-              <details key={faq.q} className="group bg-[#FBFBEE] rounded-xl overflow-hidden shadow-sm">
-                <summary className="flex items-center justify-between p-6 cursor-pointer hover:bg-white transition-colors duration-200">
-                  <h3 className="text-base md:text-lg font-semibold text-[#0b6d41] pr-4">{faq.q}</h3>
-                  <ArrowRight className="w-5 h-5 text-[#0b6d41] shrink-0 transition-transform duration-300 group-open:rotate-90" />
+              <details key={faq.q} className="group overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+                <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 transition-colors duration-200 hover:bg-[#f3f9f5] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden">
+                  <h3 className="text-base font-semibold leading-snug text-[#032816]">{faq.q}</h3>
+                  <ChevronDown className="h-5 w-5 flex-shrink-0 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180 sm:h-6 sm:w-6" />
                 </summary>
-                <div className="px-6 pb-6">
-                  <p className="text-gray-700 leading-relaxed">{faq.a}</p>
+                <div className="border-t border-[#d9e4dc] px-5 pb-5 pt-3 sm:px-6 sm:pb-6">
+                  <p className="text-[15px] leading-[1.65] text-[#46564d] sm:text-base">{faq.a}</p>
                 </div>
               </details>
             ))}
@@ -743,38 +746,38 @@ export default function BDSAdmissionPage() {
       </section>
 
       {/* FINAL CTA */}
-      <section className="py-16 px-4 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">Ready to Begin Your BDS Journey?</h2>
-          <p className="text-lg text-gray-200 mb-8 max-w-2xl mx-auto">
+      <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Ready to Begin Your BDS Journey?</h2>
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Join 100 BDS learners admitted every year at JKKN Dental College &
             Hospital — NDC approved, NAAC A grade, with industry-leading clinical
             exposure and placement support.
           </p>
 
-          <div className="flex justify-center mb-10">
+          <div className="mb-8 flex flex-col gap-4 sm:flex-row">
             <a
               href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=admissions-bds"
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-white hover:bg-[#FBFBEE] text-[#0b6d41] font-bold px-10 py-4 rounded-full transition-all duration-300 min-h-[44px] flex items-center justify-center gap-2 hover:scale-105 active:scale-95 text-lg"
+              className="px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors min-h-[44px] flex items-center justify-center gap-2 active:scale-95 text-base bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold"
             >
               Apply Now <ArrowRight className="w-5 h-5" />
             </a>
           </div>
 
-          <div className="grid sm:grid-cols-3 gap-6 max-w-3xl mx-auto text-white/90">
-            <div className="flex flex-col items-center gap-2">
-              <Phone className="w-5 h-5" />
-              <a href="tel:+919345855001" className="hover:text-white text-sm">{collegeFacts.phone}</a>
+          <div className="flex flex-col sm:flex-row sm:flex-wrap gap-x-10 gap-y-1 text-[#032816]">
+            <div className="flex min-h-[44px] items-center gap-2">
+              <Phone className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" />
+              <a href="tel:+919345855001" className="inline-flex min-h-[44px] items-center text-[15px] hover:underline">{collegeFacts.phone}</a>
             </div>
-            <div className="flex flex-col items-center gap-2">
-              <Mail className="w-5 h-5" />
-              <a href={`mailto:${collegeFacts.email}`} className="hover:text-white text-sm">{collegeFacts.email}</a>
+            <div className="flex min-h-[44px] items-center gap-2">
+              <Mail className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" />
+              <a href={`mailto:${collegeFacts.email}`} className="inline-flex min-h-[44px] items-center text-[15px] hover:underline">{collegeFacts.email}</a>
             </div>
-            <div className="flex flex-col items-center gap-2">
-              <MapPin className="w-5 h-5" />
-              <span className="text-sm text-center">{collegeFacts.address.shortAddress}</span>
+            <div className="flex min-h-[44px] items-center gap-2">
+              <MapPin className="h-5 w-5 flex-shrink-0 text-[#0b6d41]" />
+              <span className="text-[15px]">{collegeFacts.address.shortAddress}</span>
             </div>
           </div>
         </div>

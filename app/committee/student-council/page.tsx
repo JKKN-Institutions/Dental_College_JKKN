@@ -1,4 +1,5 @@
 import { Metadata } from 'next';
+import Image from 'next/image';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import FloatingWhatsApp from '@/components/FloatingWhatsApp';
@@ -42,11 +43,11 @@ export default function StudentCouncil() {
       <Header />
 
       {/* Page Content */}
-      <div className="bg-white py-12 px-4">
+      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto">
 
           {/* Page Title */}
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#0b6d41] mb-8">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             LEARNER COUNCIL
           </h1>
 
@@ -56,56 +57,66 @@ export default function StudentCouncil() {
               href="/pdf/Student-Council-ViewDocument.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-[#E8E1F0] hover:bg-[#D9CEE8] text-gray-700 font-semibold py-3 px-8 rounded transition-all duration-300 text-base"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               View Document
             </a>
           </div>
 
           {/* Image Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div className="card-grid">
             {/* Image 1 */}
-            <div className="w-full">
-              <img
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
+              <Image
                 src="/images/student-council-1.jpg"
                 alt="Learner Council 1"
-                className="w-full h-64 object-cover rounded"
+                fill
+                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 640px"
+                className="object-cover"
               />
             </div>
 
             {/* Image 2 */}
-            <div className="w-full">
-              <img
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
+              <Image
                 src="/images/student-council-2.webp"
                 alt="Learner Council 2"
-                className="w-full h-64 object-cover rounded"
+                fill
+                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 640px"
+                className="object-cover"
               />
             </div>
 
             {/* Image 3 */}
-            <div className="w-full">
-              <img
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
+              <Image
                 src="/images/student-council-3.webp"
                 alt="Learner Council 3"
-                className="w-full h-64 object-cover rounded"
+                fill
+                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 640px"
+                className="object-cover"
               />
             </div>
 
             {/* Image 4 */}
-            <div className="w-full">
-              <img
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
+              <Image
                 src="/images/student-council-4.jpg"
                 alt="Learner Council 4"
-                className="w-full h-64 object-cover rounded"
+                fill
+                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 640px"
+                className="object-cover"
               />
             </div>
 
             {/* Image 5 */}
-            <div className="w-full">
-              <img
+            <div className="relative aspect-[4/3] overflow-hidden rounded-[14px] bg-[#e4f3ea]">
+              <Image
                 src="/images/student-council-5.jpeg"
                 alt="Learner Council 5"
-                className="w-full h-64 object-cover rounded"
+                fill
+                sizes="(max-width: 639px) 100vw, (max-width: 1023px) 50vw, 640px"
+                className="object-cover"
               />
             </div>
           </div>

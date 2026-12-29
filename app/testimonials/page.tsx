@@ -42,36 +42,30 @@ export default function TestimonialsPage() {
 
       <main>
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100">
-          <div className="max-w-5xl mx-auto px-4 py-3">
-            <ol className="flex items-center gap-2 text-sm text-gray-500">
+        <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 sm:px-6">
+          <div className="mx-auto max-w-7xl py-3">
+            <ol className="flex items-center gap-2 text-sm text-[#46564d]">
               <li>
                 <Link href="/" className="hover:text-[#0b6d41] transition-colors">
                   Home
                 </Link>
               </li>
-              <li className="text-gray-300">/</li>
-              <li className="text-gray-900 font-medium">Testimonials</li>
+              <li className="text-[#46564d]">/</li>
+              <li className="text-[#032816] font-medium">Testimonials</li>
             </ol>
           </div>
         </nav>
 
         {/* Hero */}
-        <section
-          className="py-16 px-4 text-center"
-          style={{ background: 'linear-gradient(135deg, #0b6d41 0%, #032816 100%)' }}
-        >
-          <div className="max-w-3xl mx-auto">
-            <div className="inline-flex items-center gap-2 bg-white/10 backdrop-blur-sm border border-white/20 rounded-full px-4 py-2 mb-6">
-              <span className="text-[#ffde59] font-semibold text-sm">LEARNER VOICES</span>
-            </div>
+        <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+          <div className="max-w-7xl mx-auto">
+            <span className="mb-3 block text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">LEARNER VOICES</span>
             <h1
-              className="text-white font-extrabold leading-tight mb-4"
-              style={{ fontSize: 'clamp(2rem, 4vw + 0.5rem, 3rem)' }}
+              className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4"
             >
               What Our Graduates Say
             </h1>
-            <p className="text-white/80 leading-relaxed" style={{ fontSize: 'clamp(0.9rem, 1vw + 0.4rem, 1.1rem)' }}>
+            <p className="max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
               Hear directly from BDS and MDS alumni about their experience — clinical training, placement support, and
               the career foundation they built at JKKN Dental College &amp; Hospital.
             </p>
@@ -79,10 +73,10 @@ export default function TestimonialsPage() {
         </section>
 
         {/* Testimonials Grid */}
-        <section className="bg-[#FBFBEE] py-16 px-4">
-          <div className="max-w-6xl mx-auto">
+        <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+          <div className="max-w-7xl mx-auto">
             {testimonials.length === 0 && (
-              <p className="text-center text-gray-500 text-sm leading-relaxed max-w-xl mx-auto">
+              <p className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 text-base leading-[1.65] text-[#46564d] sm:p-7 sm:text-lg">
                 Alumni stories are on the way. Our Career Development Centre is collecting
                 consented graduate interviews.
               </p>
@@ -91,14 +85,14 @@ export default function TestimonialsPage() {
               {testimonials.map((t) => (
                 <article
                   key={t.name}
-                  className="bg-white rounded-2xl p-6 shadow-sm flex flex-col"
+                  className="p-6 flex flex-col bg-white rounded-[14px] border border-[#d9e4dc]"
                 >
-                  <div className="text-5xl text-gray-200 font-serif leading-none mb-3 select-none">&ldquo;</div>
-                  <p className="text-gray-600 text-sm leading-relaxed italic flex-1 mb-6">{t.quote}</p>
-                  <div className="border-t border-gray-100 pt-4">
-                    <p className="font-bold text-gray-900 text-sm">{t.name}</p>
-                    <p className="text-gray-400 text-xs mt-0.5">{t.role}</p>
-                    <span className="inline-block mt-2 text-xs font-semibold text-[#0b6d41] bg-[#FBFBEE] border border-[#0f8f56] rounded-full px-3 py-0.5">
+                  <div className="text-5xl text-[#0b6d41] font-serif leading-none mb-3 select-none">&ldquo;</div>
+                  <p className="text-[#46564d] text-sm leading-relaxed italic flex-1 mb-6">{t.quote}</p>
+                  <div className="border-t border-[#d9e4dc] pt-4">
+                    <p className="font-bold text-[#032816] text-sm">{t.name}</p>
+                    <p className="text-[#46564d] text-xs mt-0.5">{t.role}</p>
+                    <span className="inline-block mt-2 text-xs font-semibold text-[#0b6d41] bg-[#f3f9f5] border border-[#d9e4dc] rounded-full px-3 py-0.5">
                       {t.programme}
                     </span>
                   </div>
@@ -109,27 +103,27 @@ export default function TestimonialsPage() {
         </section>
 
         {/* CTA */}
-        <section className="bg-white py-14 px-4 text-center">
-          <div className="max-w-2xl mx-auto">
-            <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.4rem, 2.5vw + 0.5rem, 2rem)' }}>
+        <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+          <div className="max-w-7xl mx-auto">
+            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Begin Your Journey at JKKN
             </h2>
-            <p className="text-gray-500 text-sm leading-relaxed mb-8">
+            <p className="mb-8 max-w-[680px] text-base leading-[1.65] text-[#46564d] lg:text-lg">
               Join a college where clinical exposure, research culture, and placement support work together for your
               career — just as they did for our alumni.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
+            <div className="flex flex-col sm:flex-row gap-4">
               <a
                 href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=testimonials"
                 target="_blank"
                 rel="nofollow noopener noreferrer"
-                className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-sm"
+                className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors text-base text-center font-bold"
               >
                 Enquire for 2027-28
               </a>
               <Link
                 href="/admissions/"
-                className="bg-white border border-[#0f8f56] hover:bg-[#d4f1e4] text-[#0b6d41] font-semibold px-8 py-4 rounded-full transition-colors text-sm"
+                className="rounded-[10px] border-[1.5px] border-[#0b6d41] px-6 py-3.5 text-center text-base font-bold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white sm:px-8"
               >
                 Admission Process
               </Link>
@@ -139,6 +133,7 @@ export default function TestimonialsPage() {
 
         {/* Enquiry form (marketing audit L3, 2026-10-21). */}
         <EnquirySection
+          clean
           sourcePage="testimonials"
           heading="Talk to Our Admission Team"
           subheading="Ask anything about BDS / MDS, fees or hostel. Call or WhatsApp us right after the form."

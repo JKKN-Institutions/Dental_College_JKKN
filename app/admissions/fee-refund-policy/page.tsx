@@ -64,63 +64,63 @@ export default function FeeRefundPolicy() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 uppercase tracking-wide">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5 uppercase">
             FEE REFUND POLICY
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] mb-6 rounded-full" />
-          <h2 className="text-lg md:text-xl font-semibold text-white/90 mb-5">
+          
+          <h2 className="text-lg sm:text-xl font-semibold leading-snug text-[#0b6d41] mb-5">
             Fee Refund Policy - JKKN Dental College &amp; Hospital
           </h2>
-          <div className="bg-white/10 rounded-2xl p-6 max-w-3xl">
-            <p className="text-sm font-bold text-[#ffde59] uppercase tracking-wide mb-2">Introduction</p>
-            <p className="hero-description text-white text-base leading-relaxed">
+          <div className="max-w-[860px] p-5 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]">
+            <p className="mb-2 text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41]">Introduction</p>
+            <p className="hero-description text-base leading-[1.65] text-[#46564d]">
               At JKKN Dental College &amp; Hospital, we are committed to upholding transparency and fairness in financial transactions. In accordance with the University Grants Commission (UGC) Fee Refund Policy, we have established a structured refund policy to ensure a smooth process for learners who wish to withdraw their admission.
             </p>
           </div>
         </div>
       </section>
 
-      <div className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto space-y-8">
+      <div className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="mx-auto max-w-7xl space-y-4 sm:space-y-6">
 
           {/* Guidelines Header */}
-          <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41]">
+          <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance pb-1">
             Fee Refund Guidelines (As per UGC Regulations 2024-25)
           </h3>
 
           {/* 1. Full Refund */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">
                 1
               </div>
-              <h4 className="text-white font-bold text-base md:text-lg">Full Refund:</h4>
+              <h4 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Full Refund:</h4>
             </div>
-            <div className="px-6 py-5">
-              <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <div className="px-5 py-5 sm:px-7 sm:py-6">
+              <p className="text-base leading-[1.7] text-[#46564d]">
                 Learners who withdraw their admission on or before September 30, 2025, will receive a 100% refund, with a maximum deduction of ₹1,000 as a processing fee.
               </p>
             </div>
           </div>
 
           {/* 2. Partial Refunds */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">
                 2
               </div>
-              <h4 className="text-white font-bold text-base md:text-lg">Partial Refunds (Based on Withdrawal Date):</h4>
+              <h4 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Partial Refunds (Based on Withdrawal Date):</h4>
             </div>
-            <div className="overflow-x-auto">
-              <table className="w-full">
+            <div>
+              <table className="w-full border-separate border-spacing-0 text-left [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
                 <thead>
-                  <tr className="bg-[#FBFBEE] border-b border-gray-200">
-                    <th className="px-6 py-4 text-left text-xs md:text-sm font-bold text-[#0b6d41] uppercase tracking-wide w-3/4">
+                  <tr>
+                    <th scope="col" className="bg-[#f3f9f5] px-4 py-3 align-bottom text-[13px] font-semibold leading-snug text-[#032816] sm:px-7 sm:text-sm w-[64%] sm:w-3/4">
                       POINT OF TIME WHEN NOTICE OF WITHDRAWAL IS RECEIVED
                     </th>
-                    <th className="px-6 py-4 text-left text-xs md:text-sm font-bold text-[#0b6d41] uppercase tracking-wide">
+                    <th scope="col" className="bg-[#f3f9f5] px-4 py-3 align-bottom text-[13px] font-semibold leading-snug text-[#032816] sm:px-7 sm:text-sm">
                       REFUND PERCENTAGE
                     </th>
                   </tr>
@@ -129,12 +129,11 @@ export default function FeeRefundPolicy() {
                   {partialRefundRows.map((row, index) => (
                     <tr
                       key={index}
-                      className={`border-b border-gray-100 ${index % 2 === 0 ? 'bg-white' : 'bg-[#FBFBEE]/60'}`}
                     >
-                      <td className="px-6 py-4 text-sm md:text-base text-gray-600">
+                      <td className="px-4 py-3 align-top text-sm leading-[1.5] text-[#46564d] sm:px-7 sm:text-base">
                         {row.condition}
                       </td>
-                      <td className="px-6 py-4 text-sm md:text-base font-bold text-[#0b6d41]">
+                      <td className="px-4 py-3 align-top text-sm font-semibold text-[#0b6d41] sm:px-7 sm:text-base">
                         {row.percentage}
                       </td>
                     </tr>
@@ -145,17 +144,17 @@ export default function FeeRefundPolicy() {
           </div>
 
           {/* 3. Applicability */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
-            <div className="flex items-center gap-4 bg-[#0b6d41] px-6 py-4">
-              <div className="flex-shrink-0 w-9 h-9 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-base">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+            <div className="flex items-center gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">
                 3
               </div>
-              <h4 className="text-white font-bold text-base md:text-lg">Applicability of the Policy:</h4>
+              <h4 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">Applicability of the Policy:</h4>
             </div>
-            <ul className="px-6 py-5 space-y-3">
+            <ul className="px-5 py-5 sm:px-7 sm:py-6 space-y-3">
               {applicabilityPoints.map((point, index) => (
-                <li key={index} className="flex items-start gap-3 text-sm md:text-base text-gray-700 leading-relaxed">
-                  <div className="flex-shrink-0 w-1.5 h-1.5 rounded-full bg-[#ffde59] mt-2" />
+                <li key={index} className="flex items-start gap-3 text-base leading-[1.7] text-[#46564d]">
+                  
                   {point}
                 </li>
               ))}
@@ -163,28 +162,28 @@ export default function FeeRefundPolicy() {
           </div>
 
           {/* Grievance Redressal */}
-          <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8">
-            <h3 className="text-xl md:text-2xl font-bold text-[#0b6d41] mb-4">
+          <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
+            <h3 className="mb-3 text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
               Grievance Redressal
             </h3>
-            <p className="text-gray-700 leading-relaxed text-sm md:text-base mb-4">
+            <p className="text-base leading-[1.7] text-[#46564d] mb-4">
               Learners facing any issues related to the fee refund process may reach out to our Grievance Redressal Committee in accordance with UGC Redressal of Grievances of Students Regulations, 2023.
             </p>
-            <p className="text-gray-700 leading-relaxed text-sm md:text-base mb-5">
+            <p className="text-base leading-[1.7] text-[#46564d] mb-5">
               For any inquiries or to initiate a refund request, please contact:
             </p>
 
             {/* Contact Info Box */}
-            <div className="bg-[#FBFBEE] border border-[#0f8f56]/30 rounded-xl p-5 space-y-2 mb-6">
-              <p className="text-[#032816] font-bold text-sm md:text-base">
+            <div className="p-5 space-y-2 mb-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+              <p className="break-words text-base font-semibold text-[#032816]">
                 Phone: +91 93458 55001
               </p>
-              <p className="text-[#032816] font-bold text-sm md:text-base">
+              <p className="break-words text-base font-semibold text-[#032816]">
                 Email: [dental@jkkn.ac.in]
               </p>
             </div>
 
-            <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+            <p className="text-base leading-[1.7] text-[#46564d]">
               JKKN Dental College &amp; Hospital remains committed to ensuring a fair and transparent admission and refund process for all learners.
             </p>
           </div>
@@ -195,7 +194,7 @@ export default function FeeRefundPolicy() {
               href="/pdf/UGC-Fee-Refund-Policy.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-[#0b6d41] hover:bg-[#085032] text-white font-bold py-3 px-12 rounded-xl transition-colors duration-200 shadow-sm uppercase text-sm tracking-wide"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               UGC FEE REFUND POLICY
             </a>

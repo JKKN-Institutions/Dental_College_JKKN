@@ -43,28 +43,28 @@ export default function PhysicalInfrastructureCommittee() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
             PHYSICAL INFRASTRUCTURE AND PURCHASE &amp; MAINTENANCE COMMITTEE
           </h1>
         </div>
       </section>
 
       {/* Description */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="bg-white rounded-xl p-8 shadow-sm border border-[#d4f1e4] border-l-4 border-l-[#0f8f56] space-y-5">
-            <p className="hero-description text-gray-700 text-base leading-relaxed text-justify font-semibold">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="max-w-[900px] space-y-5">
+            <p className="hero-description text-base text-[#46564d] leading-[1.7] sm:text-[17px]">
               Physical infrastructure refers to the built environment and facilities that support an institution or organization&apos;s operations. This includes buildings, learning studios, learning labs, learning commons, sports facilities, dormitories, and other physical structures.
             </p>
-            <p className="text-gray-700 text-base leading-relaxed text-justify font-semibold">
+            <p className="text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               Maintenance and Upgradation of physical infrastructure are essential to ensure the safety, functionality, and efficiency of the facilities. It involves ongoing inspections, repairs, and improvements to keep the infrastructure in optimal condition. Regular maintenance includes tasks like plumbing and electrical repairs, HVAC (heating, ventilation, and air conditioning) system checks, structural inspections, and general upkeep.
             </p>
-            <p className="text-gray-700 text-base leading-relaxed text-justify font-semibold">
+            <p className="text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               Upgradation, on the other hand, focuses on enhancing the infrastructure to meet changing needs and technological advancements. This may involve renovating existing buildings, upgrading equipment and technology, improving energy efficiency, or expanding facilities to accommodate a growing population.
             </p>
-            <p className="text-gray-700 text-base leading-relaxed text-justify font-semibold">
+            <p className="text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               Efficient maintenance and strategic upgradation of physical infrastructure contribute to creating a conducive environment for learning, research, and other institutional activities. It also reflects the institution&apos;s commitment to providing a high-quality and modern learning environment for its community. Proper planning and allocation of resources are essential to ensure that physical infrastructure remains functional, safe, and up-to-date.
             </p>
           </div>
@@ -72,9 +72,9 @@ export default function PhysicalInfrastructureCommittee() {
       </section>
 
       {/* Committee Members */}
-      <section className="bg-white py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="card-grid">
             {[
               '1 .Chairperson- Mrs. Senthamarai',
               '2.Managing Director- Mr.Ommsharravana',
@@ -86,11 +86,11 @@ export default function PhysicalInfrastructureCommittee() {
               '8..Members- Dr.Sakthi Saranya Devi',
               '9..Members-Mr.Suresh',
             ].map((member) => (
-              <div key={member} className="bg-[#FBFBEE] rounded-xl p-6 shadow-sm border border-[#d4f1e4] flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-                  <User className="w-5 h-5 text-[#0b6d41]" />
+              <div key={member} className="flex items-center gap-4 p-4 sm:p-5 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                  <User className="w-6 h-6 text-[#0b6d41]" />
                 </div>
-                <p className="text-[#032816] font-bold text-sm leading-relaxed">{member}</p>
+                <p className="text-base font-semibold leading-snug text-[#032816]">{member}</p>
               </div>
             ))}
           </div>

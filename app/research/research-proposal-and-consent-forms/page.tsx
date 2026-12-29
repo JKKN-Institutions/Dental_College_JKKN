@@ -74,36 +74,36 @@ export default function ResearchProposalAndConsentForms() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <div className="mb-5 text-sm text-white/60 flex items-center gap-2">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto">
+          <div className="mb-4 flex flex-wrap items-center gap-x-2 text-sm text-[#46564d]">
             <span>Home</span>
             <span>›</span>
-            <span className="text-white/90">RESEARCH PROPOSAL AND CONSENT FORMS</span>
+            <span className="text-[#032816]">RESEARCH PROPOSAL AND CONSENT FORMS</span>
           </div>
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white mb-5 uppercase tracking-wide">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5 uppercase">
             RESEARCH PROPOSAL AND CONSENT FORMS
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Forms Grid */}
-      <section className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="grid grid-cols-1 gap-3 sm:gap-5 md:grid-cols-2">
             {forms.map((form, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 flex flex-col gap-4 hover:shadow-md hover:border-[#0f8f56]/40 transition-all duration-200"
+                className="flex flex-col items-start gap-4 p-5 transition-colors bg-white rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]"
               >
-                <h2 className="text-sm md:text-base font-bold text-[#032816] leading-snug flex-1">
+                <h2 className="flex-1 text-base font-semibold leading-snug text-[#032816] sm:text-lg">
                   {form.title}
                 </h2>
                 <a
                   href={form.href}
                   download
-                  className="inline-flex items-center gap-2 self-start bg-[#0b6d41] hover:bg-[#085032] text-white font-semibold py-2 px-5 rounded-xl transition-colors duration-200 text-sm"
+                  className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
                 >
                   <svg className="w-4 h-4 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 10v6m0 0l-3-3m3 3l3-3M3 17V7a2 2 0 012-2h6l2 2h6a2 2 0 012 2v8a2 2 0 01-2 2H5a2 2 0 01-2-2z" />

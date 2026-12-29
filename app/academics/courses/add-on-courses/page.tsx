@@ -86,44 +86,44 @@ export default function AddOnCourses() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto text-center">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-6 uppercase tracking-wide">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance uppercase mb-4">
             ADD-ON COURSES
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] mx-auto mb-6 rounded-full" />
-          <h2 className="text-xl md:text-2xl font-semibold text-white/90 mb-4">
+          
+          <h2 className="text-lg sm:text-xl font-semibold leading-snug text-[#0b6d41] mb-5">
             Expand Your Expertise in Dentistry
           </h2>
-          <p className="hero-description text-white/80 text-base md:text-lg leading-relaxed max-w-3xl mx-auto">
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             Our add-on courses provide BDS learners with advanced clinical skills, hands-on training, and exposure to the latest advancements in dentistry. These courses help learners stay ahead in their careers by offering specialized knowledge beyond the standard learning framework.
           </p>
         </div>
       </section>
 
-      <div className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto space-y-12">
+      <div className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="mx-auto max-w-7xl space-y-10 sm:space-y-12">
 
           {/* Completed Course */}
           <section>
-            <div className="flex items-center gap-3 mb-6">
-              <h3 className="text-2xl font-bold text-[#0b6d41]">Completed Course</h3>
-              <span className="bg-[#ffde59] text-[#032816] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">
+            <div className="mb-5 flex flex-wrap items-center gap-3">
+              <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">Completed Course</h3>
+              <span className="rounded-full bg-[#e4f3ea] px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#0b6d41]">
                 Completed
               </span>
             </div>
 
-            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 md:p-8">
+            <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-start gap-3 mb-4">
-                <div className="flex-shrink-0 w-7 h-7 rounded-full bg-[#ffde59] flex items-center justify-center mt-0.5 text-[#032816]">
-                  <Check className="w-4 h-4 text-[#032816]" />
+                <div className="flex-shrink-0">
+                  <Check className="mt-1 h-5 w-5 text-[#0b6d41]" />
                 </div>
-                <p className="text-base font-semibold text-[#032816]">
+                <p className="text-lg font-semibold leading-snug text-[#032816]">
                   Workshop on Laser Aesthetics (Successfully Conducted – December 2024)
                 </p>
               </div>
-              <div className="pl-10">
-                <p className="text-gray-700 leading-relaxed text-sm md:text-base">
+              <div className="pl-8">
+                <p className="text-[#46564d] leading-relaxed text-sm md:text-base">
                   <span className="font-bold text-[#0b6d41]">Venue:</span>{' '}
                   Senthuraja Hall and Brainstorm Room, JKKN Dental College &amp; Hospital Certification Provided This workshop provided participants with comprehensive training on laser applications in dentistry, including clinical applications, patient safety, and hands-on skill development. The course included brainstorming sessions, live demonstrations, and assessments to ensure practical learning outcomes.
                 </p>
@@ -133,56 +133,56 @@ export default function AddOnCourses() {
 
           {/* Past Courses */}
           <section>
-            <div className="flex items-center gap-3 mb-6">
-              <h3 className="text-2xl font-bold text-[#0b6d41]">Past Courses</h3>
-              <span className="bg-gray-500 text-white text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wide">
+            <div className="mb-5 flex flex-wrap items-center gap-3">
+              <h3 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance">Past Courses</h3>
+              <span className="rounded-full border border-[#d9e4dc] bg-white px-3 py-1 text-xs font-bold uppercase tracking-wide text-[#46564d]">
                 Conducted
               </span>
             </div>
 
             {/* Course 1: Implantology */}
-            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-6">
+            <div className="overflow-hidden mb-6 bg-white rounded-[14px] border border-[#d9e4dc]">
               {/* Course Header */}
-              <div className="bg-[#0b6d41] px-6 py-4 flex items-start gap-4">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-lg">
+              <div className="flex items-start gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-4 sm:gap-4 sm:px-7">
+                <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">
                   1
                 </div>
                 <div>
-                  <p className="text-white font-bold text-base md:text-lg leading-snug">
+                  <p className="text-lg font-semibold leading-snug text-[#032816]">
                     Implantology – A Deep Dive with the Prostho Squad (April 16, 23, 24 and 25, 2025)
                   </p>
-                  <p className="text-white/80 text-sm mt-1">Venue: JKKN Dental College &amp; Hospital &nbsp;·&nbsp; Certification Included</p>
+                  <p className="mt-1 text-[15px] leading-[1.5] text-[#46564d]">Venue: JKKN Dental College &amp; Hospital &nbsp;·&nbsp; Certification Included</p>
                 </div>
               </div>
 
-              <div className="p-6 md:p-8 grid md:grid-cols-2 gap-8">
+              <div className="p-5 sm:p-7 grid md:grid-cols-2 gap-6 md:gap-8">
                 {/* Coordinators */}
                 <div>
-                  <p className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3">Course coordinator:</p>
-                  <ul className="space-y-1 text-gray-700 text-sm md:text-base mb-4">
+                  <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41] mb-3">Course coordinator:</p>
+                  <ul className="space-y-1 text-base leading-[1.6] text-[#46564d] mb-4">
                     <li>Dr. Rekha (Oral Surgery),</li>
                     <li>Dr. Sasikumar(Periodontics),</li>
                     <li>Dr. Dhinesh Kumar (Prosthodontics),</li>
                   </ul>
-                  <p className="text-sm md:text-base text-gray-700">
+                  <p className="text-base leading-[1.6] text-[#46564d]">
                     <span className="font-bold text-[#0b6d41]">co-coordinator:</span> Dr.Nivethitha
                   </p>
 
-                  <div className="mt-6 p-4 bg-[#FBFBEE] rounded-xl border border-[#0f8f56]/30">
+                  <div className="mt-6 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
                     <p className="text-sm font-bold text-[#0b6d41] mb-2">For Registration &amp; Inquiries:</p>
                     <p className="font-bold text-[#032816] text-sm">+91 9443236200 | +91 9842796293</p>
-                    <p className="text-gray-600 text-sm">hodprosthodontics@jkkn.ac.in</p>
+                    <p className="text-[#46564d] text-sm">hodprosthodontics@jkkn.ac.in</p>
                   </div>
                 </div>
 
                 {/* Key Highlights */}
                 <div>
-                  <p className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-3">Key Highlights:</p>
+                  <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41] mb-3">Key Highlights:</p>
                   <ul className="space-y-2">
                     {keyHighlights.map((item, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm md:text-base text-gray-700">
-                        <div className="flex-shrink-0 w-5 h-5 rounded-full bg-[#ffde59] flex items-center justify-center mt-0.5 text-[#032816]">
-                          <Check className="w-3 h-3 text-[#032816]" />
+                      <li key={i} className="flex items-start gap-2 text-base leading-[1.6] text-[#46564d]">
+                        <div className="flex-shrink-0">
+                          <Check className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" />
                         </div>
                         {item}
                       </li>
@@ -193,15 +193,15 @@ export default function AddOnCourses() {
             </div>
 
             {/* Dental Photography Course */}
-            <div className="bg-white rounded-2xl shadow-sm border border-[#0f8f56]/30 p-6 md:p-8 mb-6">
-              <p className="text-base font-bold text-[#0b6d41] mb-4">Dental photography course — dates to be announced</p>
+            <div className="p-5 sm:p-7 mb-6 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <p className="text-lg font-semibold leading-snug text-[#032816] mb-3">Dental photography course — dates to be announced</p>
               <div className="grid md:grid-cols-2 gap-4">
                 <div>
                   <p className="text-sm font-bold text-[#0b6d41] mb-2">Course coordinator:</p>
-                  <p className="text-gray-700 text-sm md:text-base">Dr. Dhinesh HOD Prosthodontics,</p>
+                  <p className="text-base leading-[1.6] text-[#46564d]">Dr. Dhinesh HOD Prosthodontics,</p>
                 </div>
                 <div>
-                  <p className="text-gray-700 text-sm md:text-base">
+                  <p className="text-base leading-[1.6] text-[#46564d]">
                     <span className="font-bold text-[#0b6d41]">co-coordinator:</span> Dr.Vijay Thiyagarajan Oral Surgery
                   </p>
                 </div>
@@ -209,36 +209,36 @@ export default function AddOnCourses() {
             </div>
 
             {/* Course 2: Composite Restoration */}
-            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden mb-8">
+            <div className="overflow-hidden mb-8 bg-white rounded-[14px] border border-[#d9e4dc]">
               {/* Course Header */}
-              <div className="bg-[#0b6d41] px-6 py-4 flex items-start gap-4">
-                <div className="flex-shrink-0 w-10 h-10 rounded-full bg-white/10 flex items-center justify-center font-bold text-white text-lg">
+              <div className="flex items-start gap-3 border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-4 sm:gap-4 sm:px-7">
+                <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-[10px] bg-white text-base font-bold text-[#0b6d41]">
                   2
                 </div>
                 <div>
-                  <p className="text-white font-bold text-base md:text-lg leading-snug">
+                  <p className="text-lg font-semibold leading-snug text-[#032816]">
                     Composite Restoration: A Blueprint for Success (May 2025)
                   </p>
-                  <p className="text-white/80 text-sm mt-1">
+                  <p className="mt-1 text-[15px] leading-[1.5] text-[#46564d]">
                     <span className="font-bold">Venue:</span> JKKN Dental College &amp; Hospital &nbsp;·&nbsp; Certification Upon Completion
                   </p>
                 </div>
               </div>
 
-              <div className="p-6 md:p-8">
+              <div className="p-5 sm:p-7">
                 {/* Course Structure */}
-                <p className="text-sm font-bold text-[#0b6d41] uppercase tracking-wide mb-4">Course Structure:</p>
+                <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41] mb-4">Course Structure:</p>
                 <div className="grid md:grid-cols-3 gap-4 mb-8">
                   {modules.map((mod) => (
-                    <div key={mod.number} className="bg-[#FBFBEE] rounded-xl border border-[#0f8f56]/30 p-4">
+                    <div key={mod.number} className="p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
                       <div className="flex items-center gap-2 mb-2">
-                        <div className="w-7 h-7 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
+                        <div className="w-7 h-7 rounded-full flex items-center justify-center flex-shrink-0 bg-[#0b6d41] text-white">
                           <span className="text-white text-xs font-bold">{mod.number}</span>
                         </div>
-                        <p className="font-bold text-[#0b6d41] text-sm">Module {mod.number}: {mod.title}</p>
+                        <p className="text-base font-semibold leading-snug text-[#032816]">Module {mod.number}: {mod.title}</p>
                       </div>
-                      <p className="text-xs text-[#0b6d41] font-semibold mb-2">Duration: {mod.duration}</p>
-                      <p className="text-gray-600 text-xs leading-relaxed">
+                      <p className="mb-2 text-sm font-semibold text-[#0b6d41]">Duration: {mod.duration}</p>
+                      <p className="text-[15px] leading-[1.55] text-[#46564d]">
                         <span className="font-semibold">Objective:</span> {mod.objective}
                       </p>
                     </div>
@@ -248,15 +248,15 @@ export default function AddOnCourses() {
                 {/* Overall Expected Outcomes */}
                 <div className="mb-6">
                   <div className="flex items-center gap-2 mb-3">
-                    <div className="w-6 h-6 rounded-full bg-[#ffde59] flex items-center justify-center flex-shrink-0 text-[#032816]">
-                      <Check className="w-3.5 h-3.5 text-[#032816]" />
+                    <div className="flex-shrink-0">
+                      <Check className="h-5 w-5 text-[#0b6d41]" />
                     </div>
-                    <p className="font-bold text-[#0b6d41] text-sm md:text-base">Overall Expected Outcomes:</p>
+                    <p className="text-lg font-semibold leading-snug text-[#032816]">Overall Expected Outcomes:</p>
                   </div>
                   <ul className="space-y-2 pl-2">
                     {expectedOutcomes.map((item, i) => (
-                      <li key={i} className="flex items-start gap-2 text-sm md:text-base text-gray-700">
-                        <Check className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" />
+                      <li key={i} className="flex items-start gap-2 text-base leading-[1.6] text-[#46564d]">
+                        <Check className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" />
                         {item}
                       </li>
                     ))}
@@ -264,7 +264,7 @@ export default function AddOnCourses() {
                 </div>
 
                 {/* Contact */}
-                <div className="p-4 bg-[#FBFBEE] rounded-xl border border-[#0f8f56]/30 inline-block">
+                <div className="p-4 inline-block bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
                   <p className="text-sm font-bold text-[#0b6d41] mb-1">For Registration &amp; Inquiries:</p>
                   <p className="font-bold text-[#032816] text-sm">Dr. Chris Susan – +91 9895223882</p>
                 </div>
@@ -273,15 +273,15 @@ export default function AddOnCourses() {
           </section>
 
           {/* Why Choose / Eligibility / Enrollment — 3-column info grid */}
-          <section className="grid md:grid-cols-3 gap-6">
+          <section className="grid gap-4 md:grid-cols-3 md:gap-6">
 
             {/* Why Choose */}
-            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
-              <p className="text-base font-bold text-[#0b6d41] mb-4">Why Choose Our Add-On Courses?</p>
+            <div className="p-6 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <p className="text-lg font-semibold leading-snug text-[#032816] mb-3">Why Choose Our Add-On Courses?</p>
               <ul className="space-y-2">
                 {whyChoose.map((item, i) => (
-                  <li key={i} className="flex items-start gap-2 text-sm text-gray-700">
-                    <Check className="w-4 h-4 text-[#0b6d41] flex-shrink-0 mt-0.5" />
+                  <li key={i} className="flex items-start gap-2 text-[15px] leading-[1.55] text-[#46564d]">
+                    <Check className="mt-1 h-4 w-4 flex-shrink-0 text-[#0b6d41]" />
                     {item}
                   </li>
                 ))}
@@ -289,27 +289,27 @@ export default function AddOnCourses() {
             </div>
 
             {/* Eligibility */}
-            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
-              <p className="text-base font-bold text-[#0b6d41] mb-4">Eligibility</p>
+            <div className="p-6 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <p className="text-lg font-semibold leading-snug text-[#032816] mb-3">Eligibility</p>
               <ul className="space-y-2">
-                <li className="flex items-start gap-2 text-sm text-gray-700">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#ffde59] flex-shrink-0 mt-2" />
+                <li className="flex items-start gap-2 text-[15px] leading-[1.55] text-[#46564d]">
+                  
                   Open to BDS learners and Interns
                 </li>
-                <li className="flex items-start gap-2 text-sm text-gray-700">
-                  <div className="w-1.5 h-1.5 rounded-full bg-[#ffde59] flex-shrink-0 mt-2" />
+                <li className="flex items-start gap-2 text-[15px] leading-[1.55] text-[#46564d]">
+                  
                   Some courses may require prior clinical experience
                 </li>
               </ul>
             </div>
 
             {/* Enrollment Process */}
-            <div className="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
-              <p className="text-base font-bold text-[#0b6d41] mb-4">Enrollment Process</p>
+            <div className="p-6 bg-white rounded-[14px] border border-[#d9e4dc]">
+              <p className="text-lg font-semibold leading-snug text-[#032816] mb-3">Enrollment Process</p>
               <ol className="space-y-3">
                 {enrollmentSteps.map((step, i) => (
-                  <li key={i} className="flex items-start gap-3 text-sm text-gray-700">
-                    <div className="flex-shrink-0 w-6 h-6 rounded-full bg-[#0b6d41] text-white flex items-center justify-center text-xs font-bold">
+                  <li key={i} className="flex items-start gap-3 text-[15px] leading-[1.55] text-[#46564d]">
+                    <div className="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold bg-[#0b6d41] text-white">
                       {i + 1}
                     </div>
                     {step}
@@ -321,12 +321,12 @@ export default function AddOnCourses() {
           </section>
 
           {/* PDF Button */}
-          <div className="text-center pt-4">
+          <div>
             <a
               href="/pdf/Add-on-Course-Implant-program-2025.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-[#0b6d41] hover:bg-[#085032] text-white font-bold py-3 px-8 rounded-xl transition-colors duration-200 shadow-sm"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               Implant program-2025
             </a>

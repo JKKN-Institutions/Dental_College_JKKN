@@ -61,7 +61,7 @@ export default function InformationCenterHub() {
   });
 
   const cardClass =
-    'block h-full border border-gray-200 rounded p-6 hover:border-[#0b6d41] transition-all duration-300';
+    'block h-full rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 transition-colors hover:border-[#0b6d41] sm:p-6';
 
   return (
     <main>
@@ -70,30 +70,30 @@ export default function InformationCenterHub() {
       <StructuredData data={speakableSchema} />
       <Header />
 
-      <div className="bg-white py-12 px-4">
+      <div className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
         <div className="max-w-7xl mx-auto">
 
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-[#0b6d41] mb-6">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             INFORMATION CENTER
           </h1>
 
-          <p className="hero-description text-base md:text-lg text-gray-700 max-w-4xl mb-10">
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg mb-8 lg:mb-10">
             This page collects the information JKKN Dental College &amp; Hospital publishes for
             learners, parents and visitors. Choose a section below.
           </p>
 
-          <ul className="grid grid-cols-1 md:grid-cols-2 gap-6 list-none p-0">
+          <ul className="card-grid m-0 list-none p-0">
             {infoLinks.map((item) => (
               <li key={item.href} className="w-full">
                 {item.external ? (
                   <a href={item.href} target="_blank" rel="noopener noreferrer" className={cardClass}>
-                    <span className="block text-lg font-bold text-[#0b6d41] mb-2">{item.label}</span>
-                    <span className="block text-sm text-gray-700">{item.description}</span>
+                    <span className="mb-1.5 block text-lg font-semibold leading-snug text-[#0b6d41]">{item.label}</span>
+                    <span className="block text-[15px] leading-[1.6] text-[#46564d]">{item.description}</span>
                   </a>
                 ) : (
                   <Link href={item.href} className={cardClass}>
-                    <span className="block text-lg font-bold text-[#0b6d41] mb-2">{item.label}</span>
-                    <span className="block text-sm text-gray-700">{item.description}</span>
+                    <span className="mb-1.5 block text-lg font-semibold leading-snug text-[#0b6d41]">{item.label}</span>
+                    <span className="block text-[15px] leading-[1.6] text-[#46564d]">{item.description}</span>
                   </Link>
                 )}
               </li>

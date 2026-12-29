@@ -98,44 +98,44 @@ export default function VisionAndMission() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] to-[#032816] pt-16">
-        <div className="max-w-7xl mx-auto px-4 py-14 md:py-20 text-center">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white uppercase tracking-wide">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="mx-auto max-w-7xl">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance uppercase">
             OUR VISION AND MISSION
           </h1>
-          <div className="mt-4 mx-auto w-20 h-[3px] bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Breadcrumb strip */}
-      <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100 px-4 py-3">
+      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 py-3 sm:px-6">
         <div className="max-w-7xl mx-auto">
           <ol className="flex items-center gap-2 text-sm">
-            <li><a href="/" className="text-gray-500 hover:text-[#0b6d41] transition-colors">Home</a></li>
-            <li className="text-gray-300 select-none">/</li>
-            <li><span className="text-gray-500">About</span></li>
-            <li className="text-gray-300 select-none">/</li>
+            <li><a href="/" className="text-[#46564d] hover:text-[#0b6d41] transition-colors">Home</a></li>
+            <li className="text-[#46564d] select-none">/</li>
+            <li><span className="text-[#46564d]">About</span></li>
+            <li className="text-[#46564d] select-none">/</li>
             <li className="text-[#0b6d41] font-medium" aria-current="page">Vision &amp; Mission</li>
           </ol>
         </div>
       </nav>
 
       {/* Content Section */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-5xl mx-auto space-y-8">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto grid max-w-7xl gap-4 sm:gap-6 lg:grid-cols-2">
 
           {/* Vision Card */}
-          <div className="bg-white rounded-2xl shadow-sm overflow-hidden">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
             {/* Card header bar */}
-            <div className="bg-[#0b6d41] px-8 py-4">
-              <h2 className="text-xl md:text-2xl font-bold text-white uppercase tracking-widest">
+            <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                 OUR VISION
               </h2>
             </div>
             {/* Card body */}
-            <div className="flex flex-col md:flex-row items-center gap-8 px-8 py-10">
+            <div className="flex flex-col items-start gap-5 sm:flex-row sm:gap-6 px-5 py-5 sm:px-7 sm:py-6">
               {/* Eye Icon */}
-              <div className="shrink-0 w-32 h-32 md:w-40 md:h-40">
+              <div className="h-16 w-16 shrink-0 sm:h-20 sm:w-20">
                 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
                   {/* Outer eye shape */}
                   <ellipse cx="100" cy="100" rx="85" ry="50" fill="none" stroke="#0b6d41" strokeWidth="8"/>
@@ -146,56 +146,56 @@ export default function VisionAndMission() {
                   {/* Inner iris detail */}
                   <circle cx="100" cy="100" r="12" fill="none" stroke="#0b6d41" strokeWidth="4"/>
                   {/* Light reflection */}
-                  <circle cx="92" cy="92" r="6" fill="#FBFBEE"/>
+                  <circle cx="92" cy="92" r="6" fill="#ffffff"/>
                 </svg>
               </div>
               {/* Vision text */}
-              <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-semibold">
+              <p className="text-lg leading-[1.6] text-[#032816] sm:text-xl">
                 To be a Leading Global Innovative Solution provider for the ever-changing needs of society.
               </p>
             </div>
           </div>
 
           {/* Mission Card */}
-          <div className="bg-white rounded-2xl shadow-sm overflow-hidden">
+          <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
             {/* Card header bar */}
-            <div className="bg-[#ffde59] px-8 py-4 text-[#032816]">
-              <h2 className="text-xl md:text-2xl font-bold text-[#032816] uppercase tracking-widest">
+            <div className="border-b border-[#d9e4dc] bg-[#e4f3ea] px-5 py-3.5 sm:px-7 sm:py-4">
+              <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl">
                 OUR MISSION
               </h2>
             </div>
             {/* Card body */}
-            <div className="flex flex-col md:flex-row items-center gap-8 px-8 py-10">
+            <div className="flex flex-col items-start gap-5 sm:flex-row sm:gap-6 px-5 py-5 sm:px-7 sm:py-6">
               {/* Target Icon */}
-              <div className="shrink-0 w-32 h-32 md:w-40 md:h-40">
+              <div className="h-16 w-16 shrink-0 sm:h-20 sm:w-20">
                 <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" className="w-full h-full">
                   {/* Outer circle */}
-                  <circle cx="100" cy="100" r="80" fill="none" stroke="#0f8f56" strokeWidth="6"/>
+                  <circle cx="100" cy="100" r="80" fill="none" stroke="#0b6d41" strokeWidth="6"/>
                   {/* Middle circle */}
-                  <circle cx="100" cy="100" r="55" fill="none" stroke="#0f8f56" strokeWidth="6"/>
+                  <circle cx="100" cy="100" r="55" fill="none" stroke="#0b6d41" strokeWidth="6"/>
                   {/* Inner circle */}
-                  <circle cx="100" cy="100" r="30" fill="none" stroke="#0f8f56" strokeWidth="6"/>
+                  <circle cx="100" cy="100" r="30" fill="none" stroke="#0b6d41" strokeWidth="6"/>
                   {/* Center bullseye */}
-                  <circle cx="100" cy="100" r="15" fill="#0f8f56"/>
+                  <circle cx="100" cy="100" r="15" fill="#0b6d41"/>
                   {/* Arrow */}
                   <g transform="rotate(-45 100 100)">
                     {/* Arrow shaft */}
-                    <line x1="100" y1="20" x2="100" y2="100" stroke="#0f8f56" strokeWidth="5" strokeLinecap="round"/>
+                    <line x1="100" y1="20" x2="100" y2="100" stroke="#0b6d41" strokeWidth="5" strokeLinecap="round"/>
                     {/* Arrow head - left part */}
-                    <line x1="100" y1="20" x2="90" y2="35" stroke="#0f8f56" strokeWidth="5" strokeLinecap="round"/>
+                    <line x1="100" y1="20" x2="90" y2="35" stroke="#0b6d41" strokeWidth="5" strokeLinecap="round"/>
                     {/* Arrow head - right part */}
-                    <line x1="100" y1="20" x2="110" y2="35" stroke="#0f8f56" strokeWidth="5" strokeLinecap="round"/>
+                    <line x1="100" y1="20" x2="110" y2="35" stroke="#0b6d41" strokeWidth="5" strokeLinecap="round"/>
                     {/* Arrow fletching - left */}
-                    <line x1="95" y1="95" x2="85" y2="105" stroke="#0f8f56" strokeWidth="5" strokeLinecap="round"/>
+                    <line x1="95" y1="95" x2="85" y2="105" stroke="#0b6d41" strokeWidth="5" strokeLinecap="round"/>
                     {/* Arrow fletching - right */}
-                    <line x1="105" y1="95" x2="115" y2="105" stroke="#0f8f56" strokeWidth="5" strokeLinecap="round"/>
+                    <line x1="105" y1="95" x2="115" y2="105" stroke="#0b6d41" strokeWidth="5" strokeLinecap="round"/>
                     {/* Arrow fletching - center */}
-                    <line x1="100" y1="90" x2="100" y2="110" stroke="#0f8f56" strokeWidth="5" strokeLinecap="round"/>
+                    <line x1="100" y1="90" x2="100" y2="110" stroke="#0b6d41" strokeWidth="5" strokeLinecap="round"/>
                   </g>
                 </svg>
               </div>
               {/* Mission text */}
-              <p className="text-lg md:text-xl lg:text-2xl text-gray-700 leading-relaxed font-semibold">
+              <p className="text-lg leading-[1.6] text-[#032816] sm:text-xl">
                 Help learners to become great dentists through top-quality education, research, and clinical skill development. Facilitate their understanding of how to use bio convergence to improve oral healthcare and become leaders in their field.
               </p>
             </div>
@@ -204,7 +204,7 @@ export default function VisionAndMission() {
         </div>
       </section>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

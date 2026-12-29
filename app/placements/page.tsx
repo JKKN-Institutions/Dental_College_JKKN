@@ -63,92 +63,91 @@ export default function PlacementsPage() {
     <main className="overflow-x-hidden w-full">
 
       {/* -- Breadcrumb -- */}
-      <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100">
-        <div className="max-w-5xl mx-auto px-4 py-3">
-          <ol className="flex items-center gap-2 text-sm text-gray-500">
+      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 sm:px-6">
+        <div className="mx-auto max-w-7xl py-3">
+          <ol className="flex items-center gap-2 text-sm text-[#46564d]">
             <li><Link href="/" className="hover:text-[#0b6d41] transition-colors">Home</Link></li>
-            <li className="text-gray-300">/</li>
-            <li className="text-gray-900 font-medium">Placements</li>
+            <li className="text-[#46564d]">/</li>
+            <li className="text-[#032816] font-medium">Placements</li>
           </ol>
         </div>
       </nav>
 
       {/* -- Top Announcement Bar -- */}
-      <div className="bg-[#032816] text-white py-2 px-4">
-        <div className="max-w-7xl mx-auto flex items-center justify-center gap-3 sm:gap-6 flex-wrap">
+      <div className="bg-[#e4f3ea] px-4 py-2 text-[#032816] sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-3">
           <span className="flex items-center gap-2 text-sm font-medium">
-            <span className="w-2 h-2 bg-[#0f8f56] rounded-full inline-block" />
+            <span className="w-2 h-2 bg-[#0b6d41] rounded-full inline-block" />
             BDS &amp; MDS Admission Enquiry
           </span>
-          <a href="tel:+919345855001" className="bg-[#0b6d41] hover:bg-[#085032] text-white text-sm font-semibold px-4 py-1.5 rounded-full border border-white/20 transition-colors">
+          <a href="tel:+919345855001" className="inline-flex min-h-[44px] items-center rounded-[10px] bg-[#0b6d41] px-5 text-sm font-semibold text-white transition-colors hover:bg-[#085032]">
             Call Us
           </a>
         </div>
       </div>
 
       {/* -- Hero Section -- */}
-      <section
-        className="relative flex flex-col items-center justify-center text-center px-4 py-16 sm:py-24"
-        style={{ background: 'linear-gradient(135deg, #0b6d41 0%, #032816 100%)', minHeight: '88vh' }}
-      >
-        <div className="mb-6 inline-flex items-center gap-2 bg-white/10 backdrop-blur border border-white/20 text-white text-sm font-medium px-5 py-2 rounded-full">
-          <GraduationCap className="w-4 h-4" /> NDC (formerly DCI) Approved | {collegeFacts.placementOutcomeRate}% placed or in higher studies, {collegeFacts.placementBds.batch}
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="mx-auto max-w-7xl lg:grid lg:grid-cols-[minmax(0,1.1fr)_minmax(0,0.9fr)] lg:gap-x-14 lg:[&>*]:col-start-1">
+        <div className="mb-5 inline-flex items-center gap-2 justify-self-start rounded-[14px] bg-[#e4f3ea] px-4 py-2 text-sm font-medium leading-snug text-[#032816] sm:rounded-full">
+          <GraduationCap className="h-4 w-4 flex-shrink-0 text-[#0b6d41]" /> NDC (formerly DCI) Approved | {collegeFacts.placementOutcomeRate}% placed or in higher studies, {collegeFacts.placementBds.batch}
         </div>
-        <h1 className="text-white font-extrabold leading-tight mb-6 max-w-4xl" style={{ fontSize: 'clamp(2rem, 5vw + 0.5rem, 3.5rem)' }}>
-          BDS &amp; MDS Placements at <span className="text-[#ffde59]">JKKN Dental College</span>
+        <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance max-w-4xl mb-4">
+          BDS &amp; MDS Placements at <span className="text-[#0b6d41]">JKKN Dental College</span>
         </h1>
-        <p className="hero-description text-white/80 max-w-2xl mb-10 leading-relaxed" style={{ fontSize: 'clamp(0.9rem, 1vw + 0.5rem, 1.1rem)' }}>
+        <p className="hero-description mb-8 max-w-2xl text-base leading-[1.65] text-[#46564d] sm:text-lg">
           With {collegeFacts.placementBds.placed} of {collegeFacts.placementBds.graduated} BDS graduates placed and {collegeFacts.placementBds.higherStudies} in higher studies in {collegeFacts.placementBds.batch}, and all {collegeFacts.placementMds.graduated}{' '}MDS graduates placed,
           as filed in JKKN&apos;s NIRF 2026 submission. The Career Development Centre helps every graduate with jobs and higher-study seats.
         </p>
-        <ul className="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-10 w-full max-w-2xl list-none p-0 m-0">
+        <ul className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4 lg:mb-0 lg:!col-start-2 lg:grid-cols-2 lg:self-center lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5] lg:p-6 lg:[grid-row:1/span_8] list-none">
           {heroStats.map((stat) => (
-            <li key={stat.label} className="bg-white/10 backdrop-blur border border-white/20 rounded-2xl px-4 py-4 text-white">
-              <div className="font-extrabold text-white" style={{ fontSize: 'clamp(1.5rem, 3vw, 2rem)' }}>{stat.value}</div>
-              <div className="text-xs font-semibold tracking-widest text-white/70 mt-1">{stat.label}</div>
+            <li key={stat.label} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 lg:bg-white lg:p-6">
+              <div className="text-2xl font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41] sm:text-3xl lg:text-[36px]">{stat.value}</div>
+              <div className="mt-2 text-xs font-semibold leading-[1.45] tracking-[0.04em] text-[#46564d]">{stat.label}</div>
             </li>
           ))}
         </ul>
-        <div className="flex flex-col sm:flex-row gap-4 items-center">
-          <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=placements" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-base">
+        <div className="flex flex-col sm:flex-row gap-4">
+          <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=placements" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors text-base text-center font-bold">
             Enquire About Placements
           </a>
-          <a href="tel:+919345855001" className="bg-[#0b6d41] hover:bg-[#032816] text-white font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-base">
+          <a href="tel:+919345855001" className="rounded-[10px] border-[1.5px] border-[#0b6d41] px-6 py-3.5 text-center text-base font-bold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white sm:px-8">
             Call Placement Cell
           </a>
+        </div>
         </div>
       </section>
 
       {/* -- Trust Bar -- */}
-      <div className="bg-white border-b border-gray-100 py-4 px-4">
-        <div className="max-w-5xl mx-auto flex flex-col sm:flex-row items-center justify-center gap-4 sm:gap-8">
+      <div className="border-y border-[#d9e4dc] bg-white px-4 py-4 sm:px-6">
+        <div className="mx-auto flex max-w-7xl flex-col items-start gap-3 sm:flex-row sm:items-center sm:gap-6">
           <div className="flex items-center gap-3">
-            <span className="flex items-center gap-1.5 bg-[#FBFBEE] border border-[#0f8f56] text-[#0b6d41] text-sm font-semibold px-3 py-1.5 rounded-full">{'\u2713'} NDC</span>
-            <span className="flex items-center gap-1.5 bg-[#FBFBEE] border border-[#0f8f56] text-[#0b6d41] text-sm font-semibold px-3 py-1.5 rounded-full">{'\u2713'} NAAC</span>
+            <span className="flex items-center gap-1.5 bg-[#f3f9f5] border border-[#d9e4dc] text-[#0b6d41] text-sm font-semibold px-3 py-1.5 rounded-full">{'\u2713'} NDC</span>
+            <span className="flex items-center gap-1.5 bg-[#f3f9f5] border border-[#d9e4dc] text-[#0b6d41] text-sm font-semibold px-3 py-1.5 rounded-full">{'\u2713'} NAAC</span>
           </div>
-          <span className="hidden sm:block text-gray-300">|</span>
-          <p className="text-gray-500 text-sm text-center">Affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai</p>
+          <span className="hidden text-[#b9c9bf] sm:block">|</span>
+          <p className="text-[15px] leading-snug text-[#46564d]">Affiliated to The Tamil Nadu Dr. M.G.R. Medical University, Chennai</p>
         </div>
       </div>
 
       {/* -- Placement Highlights -- */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Placement Highlights
           </h2>
-          <p className="text-gray-500 text-base mb-4">Career Development Centre — connecting graduates with India&apos;s top dental employers</p>
-          <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
-          <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 mb-10">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Career Development Centre — connecting graduates with India&apos;s top dental employers</p>
+          
+          <div className="mb-8 grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
             {highlightStats.map((stat) => (
-              <div key={stat.label} className="bg-white border border-gray-100 rounded-2xl p-5 shadow-sm">
-                <div className="font-extrabold text-[#0b6d41]" style={{ fontSize: 'clamp(1.8rem, 3vw, 2.5rem)' }}>{stat.value}</div>
-                <div className="text-xs font-semibold tracking-widest text-gray-400 mt-1">{stat.label}</div>
-                <p className="text-gray-500 text-xs mt-2 leading-relaxed">{stat.desc}</p>
+              <div key={stat.label} className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-6">
+                <div className="text-[28px] font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41] sm:text-[34px]">{stat.value}</div>
+                <div className="mt-2 text-xs font-semibold leading-[1.45] tracking-[0.04em] text-[#46564d]">{stat.label}</div>
+                <p className="mt-2 text-[15px] leading-[1.55] text-[#46564d]">{stat.desc}</p>
               </div>
             ))}
           </div>
-          <p className="text-gray-500 max-w-3xl mx-auto text-sm leading-relaxed">
+          <p className="max-w-[860px] text-base leading-[1.65] text-[#46564d]">
             The Career Development Centre (CDC) at JKKN Dental College provides end-to-end placement support — from resume building and interview coaching
             to campus drives and joining support.
           </p>
@@ -156,22 +155,21 @@ export default function PlacementsPage() {
       </section>
 
       {/* -- Placement Process Timeline -- */}
-      <section className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-4xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             How the Placement Process Works
           </h2>
-          <p className="text-gray-500 text-base mb-4">A structured 5-step process by the Career Development Centre</p>
-          <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
-          <div className="relative text-left max-w-2xl mx-auto">
-            <div className="absolute left-5 top-0 bottom-0 w-0.5 bg-[#ffde59]" />
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">A structured 5-step process by the Career Development Centre</p>
+          
+          <div className="grid gap-3 text-left sm:grid-cols-2 sm:gap-5 lg:grid-cols-5 sm:max-lg:[&>*:last-child]:col-span-2">
             {processSteps.map((step) => (
-              <div key={step.step} className="relative pl-14 pb-10 last:pb-0">
-                <div className="absolute left-2 top-0 w-7 h-7 rounded-full bg-[#0b6d41] text-white text-xs font-bold flex items-center justify-center z-10">
+              <div key={step.step} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5">
+                <div className="mb-4 flex h-9 w-9 items-center justify-center rounded-full bg-[#0b6d41] text-base font-bold text-white">
                   {step.step}
                 </div>
-                <h3 className="text-base font-bold text-gray-900 mb-2">{step.title}</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">{step.desc}</p>
+                <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{step.title}</h3>
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">{step.desc}</p>
               </div>
             ))}
           </div>
@@ -179,22 +177,22 @@ export default function PlacementsPage() {
       </section>
 
       {/* -- Where graduates go (was "Top Recruiters"; see the note at graduateDestinations) -- */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Where Our Graduates Go
           </h2>
-          <p className="text-gray-500 text-base mb-4">Employer names will be shown here once each one is backed by an offer letter or an alumni record</p>
-          <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
-          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 list-none p-0 m-0">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Employer names will be shown here once each one is backed by an offer letter or an alumni record</p>
+          
+          <ul className="card-grid m-0 list-none p-0">
             {graduateDestinations.map((d) => (
-              <li key={d.name} className="bg-[#FBFBEE] rounded-2xl p-4 flex items-center gap-4 text-left">
-                <div className="w-10 h-10 rounded-xl bg-[#0b6d41] text-white flex items-center justify-center flex-shrink-0">
-                  <Building2 className="w-5 h-5" />
+              <li key={d.name} className="flex items-center gap-4 rounded-[14px] border border-[#d9e4dc] bg-white p-4 text-left sm:p-5">
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                  <Building2 className="w-6 h-6 text-[#0b6d41]" />
                 </div>
                 <div>
-                  <p className="font-bold text-gray-900 text-sm">{d.name}</p>
-                  <p className="text-gray-400 text-xs mt-0.5">{d.sector}</p>
+                  <p className="text-lg font-semibold leading-snug text-[#032816]">{d.name}</p>
+                  <p className="mt-0.5 text-[15px] leading-[1.5] text-[#46564d]">{d.sector}</p>
                 </div>
               </li>
             ))}
@@ -203,28 +201,28 @@ export default function PlacementsPage() {
       </section>
 
       {/* -- Year-Wise Placement Trends -- */}
-      <section className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Year-Wise Placement Trends
           </h2>
-          <p className="text-gray-500 text-base mb-4">Consistent growth in placements across batches</p>
-          <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
-          <div className="overflow-x-auto">
-            <table className="w-full text-sm text-left border-collapse">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Consistent growth in placements across batches</p>
+          
+          <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+            <table className="w-full border-separate border-spacing-0 text-left text-[15px] leading-[1.5] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
               <thead>
-                <tr className="bg-[#0b6d41] text-white">
-                  <th className="px-4 py-3 font-semibold rounded-tl-xl">Batch Year</th>
-                  <th className="px-4 py-3 font-semibold">Placed or in Higher Studies (NIRF)</th>
-                  <th className="px-4 py-3 font-semibold rounded-tr-xl">Higher Studies</th>
+                <tr>
+                  <th scope="col" className="bg-[#e4f3ea] px-3 py-3 align-bottom text-sm font-semibold text-[#032816] sm:px-5">Batch Year</th>
+                  <th scope="col" className="bg-[#e4f3ea] px-3 py-3 align-bottom text-sm font-semibold text-[#032816] sm:px-5">Placed or in Higher Studies (NIRF)</th>
+                  <th scope="col" className="bg-[#e4f3ea] px-3 py-3 align-bottom text-sm font-semibold text-[#032816] sm:px-5">Higher Studies</th>
                 </tr>
               </thead>
               <tbody>
-                {trendData.map((row, i) => (
-                  <tr key={row.batch} className={i % 2 === 0 ? 'bg-white' : 'bg-[#FBFBEE]'}>
-                    <td className="px-4 py-3 font-semibold text-gray-900">{row.batch}</td>
-                    <td className="px-4 py-3 text-[#0b6d41] font-bold">{row.rate}</td>
-                    <td className="px-4 py-3 text-gray-600">{row.higherStudies}</td>
+                {trendData.map((row) => (
+                  <tr key={row.batch}>
+                    <td className="px-3 py-3 align-top sm:px-5 font-semibold text-[#032816]">{row.batch}</td>
+                    <td className="px-3 py-3 align-top sm:px-5 font-semibold text-[#0b6d41]">{row.rate}</td>
+                    <td className="px-3 py-3 align-top sm:px-5 text-[#46564d]">{row.higherStudies}</td>
                   </tr>
                 ))}
               </tbody>
@@ -234,21 +232,21 @@ export default function PlacementsPage() {
       </section>
 
       {/* -- Career Pathways -- */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-4" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Career Pathways for Dental Graduates
           </h2>
-          <p className="text-gray-500 max-w-3xl mx-auto mb-4 leading-relaxed" style={{ fontSize: 'clamp(0.875rem, 1vw + 0.4rem, 1.05rem)' }}>
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             A BDS or MDS degree from JKKN opens doors to diverse career opportunities. The CDC provides guidance for every pathway.
           </p>
-          <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
-          <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 list-none p-0 m-0">
+          
+          <ul className="card-grid m-0 list-none p-0">
             {careerPathways.map((item) => (
-              <li key={item.title} className="bg-[#FBFBEE] rounded-2xl p-6 text-center hover:shadow-md transition-shadow">
-                <div className="flex justify-center mb-4">{item.icon}</div>
-                <h3 className="text-base font-bold text-gray-900 mb-2">{item.title}</h3>
-                <p className="text-gray-500 text-sm leading-relaxed">{item.desc}</p>
+              <li key={item.title} className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-6">
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4 [&>svg]:h-6 [&>svg]:w-6">{item.icon}</div>
+                <h3 className="mb-1.5 text-lg font-semibold leading-snug text-[#032816]">{item.title}</h3>
+                <p className="text-[15px] leading-[1.6] text-[#46564d]">{item.desc}</p>
               </li>
             ))}
           </ul>
@@ -257,21 +255,21 @@ export default function PlacementsPage() {
 
       {/* -- Student Testimonials -- */}
       {testimonials.length > 0 && (
-      <section className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-6xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             What Our Placed Alumni Say
           </h2>
-          <p className="text-gray-500 text-base mb-4">Hear from graduates who built their careers through JKKN</p>
-          <div className="w-14 h-1 bg-[#0b6d41] rounded mx-auto mb-12" />
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Hear from graduates who built their careers through JKKN</p>
+          <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]" />
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {testimonials.map((t) => (
-              <div key={t.name} className="bg-white rounded-2xl p-6 text-left shadow-sm">
-                <div className="text-5xl text-gray-200 font-serif leading-none mb-3 select-none">&ldquo;</div>
-                <p className="text-gray-500 text-sm leading-relaxed italic mb-6">{t.quote}</p>
+              <div key={t.name} className="p-6 text-left bg-white rounded-[14px] border border-[#d9e4dc]">
+                <div className="text-5xl text-[#0b6d41] font-serif leading-none mb-3 select-none">&ldquo;</div>
+                <p className="text-[#46564d] text-sm leading-relaxed italic mb-6">{t.quote}</p>
                 <div>
-                  <p className="font-bold text-gray-900 text-sm">{t.name}</p>
-                  <p className="text-gray-400 text-xs mt-0.5">{t.role}</p>
+                  <p className="font-bold text-[#032816] text-sm">{t.name}</p>
+                  <p className="text-[#46564d] text-xs mt-0.5">{t.role}</p>
                 </div>
               </div>
             ))}
@@ -281,21 +279,21 @@ export default function PlacementsPage() {
       )}
 
       {/* -- FAQ Section -- */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-3xl mx-auto text-center">
-          <h2 className="font-extrabold text-gray-900 mb-3" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions — Placements
           </h2>
-          <p className="text-gray-500 text-base mb-4">Your placement queries answered</p>
-          <div className="w-14 h-1 bg-[#ffde59] rounded mx-auto mb-12" />
-          <div className="text-left space-y-3">
+          <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Your placement queries answered</p>
+          
+          <div className="grid gap-3 text-left lg:grid-cols-2 lg:items-start lg:gap-x-6 lg:[&>*:last-child:nth-child(odd)]:col-span-2">
             {faqs.map((faq, i) => (
-              <details key={i} className="rounded-xl overflow-hidden border border-gray-200 group open:border-[#0f8f56]">
-                <summary className="flex items-center justify-between px-5 py-4 text-left font-semibold text-gray-900 text-sm sm:text-base bg-white hover:bg-gray-50 transition-colors cursor-pointer list-none [&::-webkit-details-marker]:hidden">
-                  <span>{faq.q}</span>
-                  <svg className="w-5 h-5 text-[#0b6d41] flex-shrink-0 ml-4 transition-transform group-open:rotate-180" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" /></svg>
+              <details key={i} className="group overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
+                <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 px-5 py-4 text-left transition-colors duration-200 hover:bg-[#f3f9f5] sm:px-6 sm:py-5 [&::-webkit-details-marker]:hidden">
+                  <span className="text-base font-semibold leading-snug text-[#032816]">{faq.q}</span>
+                  <svg className="h-5 w-5 flex-shrink-0 text-[#0b6d41] transition-transform duration-300 group-open:rotate-180 sm:h-6 sm:w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}><path strokeLinecap="round" strokeLinejoin="round" d="M19 9l-7 7-7-7" /></svg>
                 </summary>
-                <div className="faq-answer px-5 pb-5 pt-2 text-gray-500 text-sm leading-relaxed border-t border-[#0f8f56]/20 bg-white">{faq.a}</div>
+                <div className="faq-answer border-t border-[#d9e4dc] px-5 pb-5 pt-3 text-[15px] leading-[1.65] text-[#46564d] sm:px-6 sm:pb-6 sm:text-base">{faq.a}</div>
               </details>
             ))}
           </div>
@@ -303,39 +301,36 @@ export default function PlacementsPage() {
       </section>
 
       {/* -- CTA Section -- */}
-      <section
-        className="py-16 px-4 text-center"
-        style={{ background: 'linear-gradient(135deg, #032816 0%, #0b6d41 100%)' }}
-      >
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-white font-extrabold mb-6" style={{ fontSize: 'clamp(1.6rem, 3vw + 0.5rem, 2.4rem)' }}>
+      <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Start Your Dental Career?
           </h2>
-          <p className="text-white/80 max-w-2xl mx-auto mb-10 leading-relaxed" style={{ fontSize: 'clamp(0.9rem, 1vw + 0.5rem, 1.05rem)' }}>
+          <p className="mb-8 max-w-[680px] text-base leading-[1.65] text-[#46564d] lg:text-lg">
             Connect with the Career Development Centre to learn about placement opportunities, campus drives, and career guidance.
           </p>
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-6 mb-10 max-w-2xl mx-auto">
-            <a href="tel:+919345855001" className="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-5 text-white hover:bg-white/20 transition-colors">
-              <Phone className="w-6 h-6 mx-auto mb-2" />
-              <p className="font-bold text-sm">Call Us</p>
-              <p className="text-white/70 text-xs mt-1">{collegeFacts.phone}</p>
+          <div className="mb-8 grid gap-3 sm:grid-cols-3 sm:gap-5">
+            <a href="tel:+919345855001" className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 text-[#032816] transition-colors hover:border-[#0b6d41]">
+              <Phone className="mb-3 h-6 w-6 text-[#0b6d41]" />
+              <p className="text-lg font-semibold leading-snug text-[#032816]">Call Us</p>
+              <p className="mt-0.5 break-words text-[15px] text-[#46564d]">{collegeFacts.phone}</p>
             </a>
-            <a href={`mailto:${collegeFacts.email}`} className="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-5 text-white hover:bg-white/20 transition-colors">
-              <Mail className="w-6 h-6 mx-auto mb-2" />
-              <p className="font-bold text-sm">Email Us</p>
-              <p className="text-white/70 text-xs mt-1">{collegeFacts.email}</p>
+            <a href={`mailto:${collegeFacts.email}`} className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 text-[#032816] transition-colors hover:border-[#0b6d41]">
+              <Mail className="mb-3 h-6 w-6 text-[#0b6d41]" />
+              <p className="text-lg font-semibold leading-snug text-[#032816]">Email Us</p>
+              <p className="mt-0.5 break-words text-[15px] text-[#46564d]">{collegeFacts.email}</p>
             </a>
-            <a href="https://maps.google.com/?q=JKKN+Dental+College+Komarapalayam" target="_blank" rel="nofollow noopener noreferrer" className="bg-white/10 backdrop-blur border border-white/20 rounded-2xl p-5 text-white hover:bg-white/20 transition-colors">
-              <MapPin className="w-6 h-6 mx-auto mb-2" />
-              <p className="font-bold text-sm">Visit Campus</p>
-              <p className="text-white/70 text-xs mt-1">Komarapalayam, Namakkal</p>
+            <a href="https://maps.google.com/?q=JKKN+Dental+College+Komarapalayam" target="_blank" rel="nofollow noopener noreferrer" className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 text-[#032816] transition-colors hover:border-[#0b6d41]">
+              <MapPin className="mb-3 h-6 w-6 text-[#0b6d41]" />
+              <p className="text-lg font-semibold leading-snug text-[#032816]">Visit Campus</p>
+              <p className="mt-0.5 break-words text-[15px] text-[#46564d]">Komarapalayam, Namakkal</p>
             </a>
           </div>
-          <div className="flex flex-col sm:flex-row gap-4 items-center justify-center">
-            <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=placements" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 shadow-lg text-base">
+          <div className="flex flex-col sm:flex-row gap-4">
+            <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=placements" target="_blank" rel="nofollow noopener noreferrer" className="bg-[#ffde59] hover:bg-[#e6c64d] text-[#032816] px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors text-base text-center font-bold">
               Enquire for {collegeFacts.currentAdmissionYear}
             </a>
-            <Link href="/committee/placement-cell-cdc/" className="bg-white/10 hover:bg-white/20 border border-white/30 text-white font-bold px-8 py-4 rounded-full transition-all transform hover:scale-105 text-base">
+            <Link href="/committee/placement-cell-cdc/" className="font-bold px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors text-base text-center border-[1.5px] border-[#0b6d41] text-[#0b6d41] hover:bg-[#0b6d41] hover:text-white">
               Visit Placement Cell Page
             </Link>
           </div>
@@ -343,7 +338,7 @@ export default function PlacementsPage() {
       </section>
 
       {/* Enquiry form (marketing audit L3, 2026-10-21). */}
-      <EnquirySection sourcePage="placements" />
+      <EnquirySection clean sourcePage="placements" />
 
       <ScrollToTop />
 

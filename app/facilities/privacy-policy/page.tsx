@@ -43,43 +43,43 @@ export default function PrivacyPolicy() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-4">
+      <section className="bg-white px-4 sm:px-6 pt-9 pb-5 sm:pt-12 sm:pb-7 lg:pt-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             PRIVACY POLICY
           </h1>
-          <div className="h-1 w-24 bg-[#ffde59] rounded-full" />
+          
         </div>
       </section>
 
       {/* Intro Paragraph */}
-      <section className="bg-[#FBFBEE] py-10 px-4">
-        <div className="max-w-6xl mx-auto">
-          <p className="text-base md:text-lg leading-relaxed text-gray-700 border-l-4 border-[#0f8f56] pl-6">
+      <section className="bg-white px-4 sm:px-6 pb-12 sm:pb-16 lg:pb-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6]">
             At JKKN Dental College &amp; Hospital, we respect the privacy of our website visitors and are committed to protecting the personal information you share with us. This Privacy Policy outlines our practices with respect to the collection, use, and disclosure of personal information on our website.
           </p>
         </div>
       </section>
 
       {/* Policy Sections */}
-      <section className="bg-white py-16 px-4">
-        <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-6">
 
           {/* Personal Information We Collect */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <User className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <User className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Personal Information We Collect</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">We may collect the following personal information from you when you visit our website:</p>
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Personal Information We Collect</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">We may collect the following personal information from you when you visit our website:</p>
             <ul className="flex flex-col gap-2">
               {[
                 'Name, email address, postal address, and phone number',
                 'Academic qualifications and work experience',
                 'Any other information you voluntarily provide to us through our website, such as when you fill out a contact form or send us an email',
               ].map((item) => (
-                <li key={item} className="flex items-start gap-2 text-sm text-gray-600">
-                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#ffde59] flex-shrink-0" />
+                <li key={item} className="flex items-start gap-2 text-[15px] leading-[1.55] text-[#46564d]">
+                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#0b6d41] flex-shrink-0" />
                   {item}
                 </li>
               ))}
@@ -87,12 +87,12 @@ export default function PrivacyPolicy() {
           </div>
 
           {/* Use of Personal Information */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <FileText className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <FileText className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Use of Personal Information</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">We may use your personal information for the following purposes:</p>
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Use of Personal Information</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">We may use your personal information for the following purposes:</p>
             <ul className="flex flex-col gap-2">
               {[
                 'To respond to your inquiries and provide you with information about our programs, services, and events',
@@ -100,8 +100,8 @@ export default function PrivacyPolicy() {
                 'To communicate with you about news, events, and other updates related to JKK Nattraja Dental College & Hospital',
                 "To improve the content and functionality of our website and to better understand our website visitors' interests and preferences",
               ].map((item) => (
-                <li key={item} className="flex items-start gap-2 text-sm text-gray-600">
-                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#ffde59] flex-shrink-0" />
+                <li key={item} className="flex items-start gap-2 text-[15px] leading-[1.55] text-[#46564d]">
+                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#0b6d41] flex-shrink-0" />
                   {item}
                 </li>
               ))}
@@ -109,20 +109,20 @@ export default function PrivacyPolicy() {
           </div>
 
           {/* Disclosure of Personal Information */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <Share2 className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <Share2 className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Disclosure of Personal Information</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">We do not disclose your personal information to third parties without your consent, except in the following circumstances:</p>
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Disclosure of Personal Information</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">We do not disclose your personal information to third parties without your consent, except in the following circumstances:</p>
             <ul className="flex flex-col gap-2">
               {[
                 'When required by law or legal process',
                 'To protect the rights or property of JKK Nattraja Dental College & Hospital or our website users',
                 'To contractors or service providers who assist us in the operation of our website or in the provision of our programs, services, or events',
               ].map((item) => (
-                <li key={item} className="flex items-start gap-2 text-sm text-gray-600">
-                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#ffde59] flex-shrink-0" />
+                <li key={item} className="flex items-start gap-2 text-[15px] leading-[1.55] text-[#46564d]">
+                  <span className="mt-1.5 w-2 h-2 rounded-full bg-[#0b6d41] flex-shrink-0" />
                   {item}
                 </li>
               ))}
@@ -130,59 +130,59 @@ export default function PrivacyPolicy() {
           </div>
 
           {/* Security of Personal Information */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <ShieldCheck className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <ShieldCheck className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Security of Personal Information</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Security of Personal Information</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">
               We take reasonable measures to protect your personal information from unauthorized access, use, or disclosure. However, no security measures are perfect or impenetrable, and we cannot guarantee the security of your personal information.
             </p>
           </div>
 
           {/* Retention of Personal Information */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <Clock className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <Clock className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Retention of Personal Information</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Retention of Personal Information</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">
               We retain your personal information for as long as necessary to fulfill the purposes for which it was collected, unless a longer retention period is required by law or regulation.
             </p>
           </div>
 
           {/* Your Rights */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <CheckCircle className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <CheckCircle className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Your Rights</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Your Rights</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">
               You have the right to access and correct your personal information, and to request that we delete your personal information. To exercise these rights, please contact us using the contact information below.
             </p>
           </div>
 
           {/* Updates to Privacy Policy */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <RefreshCw className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <RefreshCw className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Updates to Privacy Policy</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Updates to Privacy Policy</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">
               We may update this Privacy Policy from time to time. Any changes to this Privacy Policy will be posted on our website with the updated effective date.
             </p>
           </div>
 
           {/* Contact Us */}
-          <div className="bg-[#FBFBEE] rounded-2xl p-6 border border-[#0f8f56]/20 hover:shadow-md transition-shadow duration-300 flex flex-col gap-4">
-            <div className="w-12 h-12 rounded-full bg-[#0b6d41] flex items-center justify-center flex-shrink-0">
-              <Phone className="text-white w-6 h-6" />
+          <div className="flex flex-col gap-3 p-5 transition-colors sm:p-6 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc] hover:border-[#0b6d41]">
+            <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+              <Phone className="w-6 h-6 text-[#0b6d41]" />
             </div>
-            <h2 className="text-lg font-bold text-[#0b6d41]">Contact Us</h2>
-            <p className="text-gray-600 text-sm leading-relaxed">
+            <h2 className="text-lg font-semibold leading-snug text-[#032816]">Contact Us</h2>
+            <p className="text-[15px] leading-[1.6] text-[#46564d]">
               If you have any questions or concerns about this Privacy Policy, please contact us at JKKN Dental College &amp; Hospital
             </p>
-            <div className="text-sm leading-relaxed text-gray-600 flex flex-col gap-1">
+            <div className="text-sm leading-relaxed text-[#46564d] flex flex-col gap-1 [&>p]:text-[15px] [&>p]:leading-[1.6]">
               <p>Call: +91 93458 55001</p>
               <p>Email: info@jkkn.ac.in</p>
               <p>Address: JKKN Dental College &amp; Hospital , Natarajapuram, NH-544 (Salem To Coimbatore National Highway), Komarapalayam (TK), Namakkal (DT). Tamil Nadu. 638183.</p>

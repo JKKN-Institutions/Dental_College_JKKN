@@ -43,18 +43,18 @@ export default function PhysicalEducationExtraCurricularCommittee() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-gradient-to-br from-[#0b6d41] via-[#085032] to-[#032816] py-16 px-4">
-        <div className="max-w-6xl mx-auto">
-          <h1 className="text-2xl md:text-3xl lg:text-4xl font-bold text-white">
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="max-w-7xl mx-auto">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
             PHYSICAL EDUCATION &amp; EXTRA CURRUCULAR ACTIVITIES COMMITTEE
           </h1>
         </div>
       </section>
 
       {/* Committee Members */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-6xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto">
+          <div className="card-grid">
             {[
               'I . Convener – Principal.Prof.Dr.Dhanasekar B',
               '2.Mr.Rozario Cyril- (Chair)',
@@ -63,11 +63,11 @@ export default function PhysicalEducationExtraCurricularCommittee() {
               '5.Prof.Dr.B.Sasi Rekha',
               '6.Dr.Sasi Kumar',
             ].map((member) => (
-              <div key={member} className="bg-white rounded-xl p-6 shadow-sm border border-[#d4f1e4] flex items-start gap-4">
-                <div className="w-10 h-10 bg-[#d4f1e4] rounded-lg flex items-center justify-center flex-shrink-0">
-                  <User className="w-5 h-5 text-[#0b6d41]" />
+              <div key={member} className="flex items-center gap-4 p-4 sm:p-5 bg-white rounded-[14px] border border-[#d9e4dc]">
+                <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
+                  <User className="w-6 h-6 text-[#0b6d41]" />
                 </div>
-                <p className="text-[#032816] font-bold text-sm leading-relaxed">{member}</p>
+                <p className="text-base font-semibold leading-snug text-[#032816]">{member}</p>
               </div>
             ))}
           </div>

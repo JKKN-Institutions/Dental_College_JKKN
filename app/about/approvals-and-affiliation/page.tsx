@@ -151,7 +151,7 @@ const faqSchema = {
 
 function SourceLine({ keys }: { keys: SourceKey[] }) {
   return (
-    <p className="mt-2 text-xs text-gray-600 leading-relaxed">
+    <p className="mt-2 text-sm leading-relaxed text-[#5f6b66] leading-relaxed">
       Source:{' '}
       {keys.map((k, i) => (
         <span key={k}>
@@ -179,18 +179,18 @@ export default function ApprovalsAndAffiliationPage() {
         ]}
       />
       <Header />
-      <main className="min-h-screen bg-[#fbfbee]">
-        <section className="bg-[#0b6d41] py-12 px-4">
-          <div className="max-w-5xl mx-auto">
-            <nav aria-label="Breadcrumb" className="text-xs text-gray-200 mb-3">
+      <main className="min-h-screen bg-[#f3f9f5]">
+        <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+          <div className="max-w-7xl mx-auto">
+            <nav aria-label="Breadcrumb" className="mb-4 text-sm text-[#46564d]">
               <Link href="/" className="underline">Home</Link>
               <span aria-hidden="true"> / </span>
               <span>About Us</span>
               <span aria-hidden="true"> / </span>
               <span>Approvals &amp; Official Data</span>
             </nav>
-            <h1 className="text-3xl sm:text-4xl font-bold text-white">Approvals, Affiliation and Official Data</h1>
-            <p className="hero-description text-gray-100 mt-4 text-base sm:text-lg leading-relaxed max-w-3xl">
+            <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">Approvals, Affiliation and Official Data</h1>
+            <p className="hero-description text-[#46564d] mt-4 text-base sm:text-lg leading-relaxed max-w-3xl">
               JKKN Dental College &amp; Hospital, Komarapalayam, is listed by the National Dental Commission with 100
               BDS and 18 MDS seats permitted for 2026-27. It is affiliated to The Tamil Nadu Dr. M.G.R. Medical
               University, Chennai (institution code 022), holds NAAC Grade A (CGPA 3.01) and carries AISHE code C-45823.
@@ -198,16 +198,17 @@ export default function ApprovalsAndAffiliationPage() {
           </div>
         </section>
 
-        <article className="max-w-5xl mx-auto px-4 py-12">
-          <h2 className="text-2xl font-bold text-[#0b6d41] mb-2">Key facts from official sources</h2>
-          <p className="text-sm text-gray-700 mb-6">
+        <article className="px-4 py-12 sm:px-6 sm:py-16 lg:py-[72px]">
+          <div className="mx-auto max-w-7xl">
+          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mb-4">Key facts from official sources</h2>
+          <p className="mb-6 text-base text-[#46564d]">
             Each value is copied as the official portal shows it, with the portal and the date it was read.
           </p>
-          <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <dl className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4">
             {FACTS.map((f) => (
-              <div key={f.label} className="rounded-xl bg-white border border-gray-100 p-4 shadow-sm">
-                <dt className="text-xs font-semibold uppercase tracking-wide text-gray-500">{f.label}</dt>
-                <dd className="mt-1 text-base font-semibold text-gray-900">{f.value}</dd>
+              <div key={f.label} className="rounded-[14px] border border-[#d9e4dc] bg-white p-4 sm:p-5">
+                <dt className="text-[13px] font-semibold uppercase tracking-[0.04em] text-[#5f6b66]">{f.label}</dt>
+                <dd className="mt-1 text-base font-semibold leading-snug text-[#032816]">{f.value}</dd>
                 <dd>
                   <SourceLine keys={f.src} />
                 </dd>
@@ -215,47 +216,48 @@ export default function ApprovalsAndAffiliationPage() {
             ))}
           </dl>
 
-          <h2 className="text-2xl font-bold text-[#0b6d41] mt-12 mb-4">MDS seats by speciality, 2026-27</h2>
-          <ul className="rounded-xl bg-white border border-gray-100 shadow-sm divide-y divide-gray-100 list-none p-0 m-0">
+          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mt-12 mb-4 sm:mt-16 sm:mb-6">MDS seats by speciality, 2026-27</h2>
+          <ul className="divide-y divide-[#d9e4dc] list-none p-0 m-0 bg-white rounded-[14px] border border-[#d9e4dc]">
             {MDS_SEATS.map((s) => (
-              <li key={s.name} className="flex items-center justify-between gap-4 px-4 py-3">
-                <span className="text-gray-900">{s.name}</span>
+              <li key={s.name} className="flex items-center justify-between gap-4 px-4 py-3.5 text-base sm:px-5">
+                <span className="text-[#032816]">{s.name}</span>
                 <span className="font-bold text-[#0b6d41] whitespace-nowrap">{s.seats} seats</span>
               </li>
             ))}
           </ul>
           <SourceLine keys={['ndc', 'uni']} />
 
-          <h2 className="text-2xl font-bold text-[#0b6d41] mt-12 mb-6">Documents</h2>
-          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-4 list-none p-0 m-0">
+          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mt-12 mb-4 sm:mt-16 sm:mb-6">Documents</h2>
+          <ul className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-4 list-none p-0 m-0">
             {DOCUMENTS.map((d) => (
               <li key={d.href}>
                 <Link
                   href={d.href}
-                  className="block h-full rounded-xl bg-white border border-gray-100 p-4 shadow-sm hover:border-[#0b6d41] transition-colors"
+                  className="block h-full rounded-[14px] border border-[#d9e4dc] bg-white p-4 transition-colors hover:border-[#0b6d41] sm:p-5"
                 >
-                  <span className="block font-semibold text-[#0b6d41]">{d.label}</span>
-                  <span className="block mt-1 text-sm text-gray-600">{d.desc}</span>
+                  <span className="block text-[17px] font-semibold leading-snug text-[#0b6d41]">{d.label}</span>
+                  <span className="mt-1.5 block text-[15px] leading-[1.55] text-[#46564d]">{d.desc}</span>
                 </Link>
               </li>
             ))}
           </ul>
-          <p className="mt-2 text-xs text-gray-600">Dates as printed on each letter.</p>
+          <p className="mt-2 text-sm leading-relaxed text-[#5f6b66]">Dates as printed on each letter.</p>
 
-          <h2 className="text-2xl font-bold text-[#0b6d41] mt-12 mb-6">Frequently asked questions</h2>
-          <div className="space-y-4">
+          <h2 className="text-[24px] sm:text-[30px] font-semibold leading-[1.22] tracking-[-0.016em] text-[#032816] text-balance mt-12 mb-4 sm:mt-16 sm:mb-6">Frequently asked questions</h2>
+          <div className="grid gap-3 sm:gap-4 lg:grid-cols-2">
             {FAQS.map((f) => (
-              <section key={f.q} className="rounded-xl bg-white border border-gray-100 p-5 shadow-sm">
-                <h3 className="text-lg font-bold text-gray-900">{f.q}</h3>
-                <p className="mt-1 text-xs italic text-gray-500">Also asked: {f.voice}</p>
-                <p className="mt-3 text-gray-800 leading-relaxed">{f.a}</p>
+              <section key={f.q} className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-6">
+                <h3 className="text-lg font-semibold leading-snug text-[#032816]">{f.q}</h3>
+                <p className="mt-1 text-sm italic text-[#5f6b66]">Also asked: {f.voice}</p>
+                <p className="mt-3 text-base leading-[1.65] text-[#46564d]">{f.a}</p>
                 <SourceLine keys={f.src} />
               </section>
             ))}
           </div>
+        </div>
         </article>
 
-        <EnquirySection sourcePage="approvals" />
+        <EnquirySection clean sourcePage="approvals" />
       </main>
       <Footer />
     </>

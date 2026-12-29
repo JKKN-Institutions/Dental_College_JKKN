@@ -94,38 +94,38 @@ export default function CapabilityEnhancementProgram() {
       <Header />
 
       {/* Hero Banner */}
-      <section className="bg-[#0b6d41] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
+      <section className="px-4 sm:px-6 py-9 sm:py-12 lg:py-16 bg-white">
+        <div className="max-w-7xl mx-auto">
           {/* Breadcrumb */}
-          <div className="mb-6 text-sm text-white/60 flex items-center gap-2">
+          <div className="mb-4 flex flex-wrap items-center gap-x-2 text-sm text-[#46564d]">
             <span>Home</span>
             <span>›</span>
-            <span className="text-white/90">Capability enhancement Program</span>
+            <span className="text-[#032816]">Capability enhancement Program</span>
           </div>
 
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white mb-5 tracking-wide">
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance mb-5">
             Capability enhancement Program
           </h1>
-          <div className="w-20 h-1 bg-[#ffde59] mb-6 rounded-full" />
-          <p className="hero-description text-white/85 text-base md:text-lg leading-relaxed max-w-3xl">
+          
+          <p className="hero-description max-w-[760px] text-base leading-[1.65] text-[#46564d] sm:text-lg">
             1.2 Capability enhancement and development schemes employed by the Institution for learners:
           </p>
         </div>
       </section>
 
       {/* Programs Grid */}
-      <section className="bg-[#FBFBEE] py-16 px-4">
-        <div className="max-w-5xl mx-auto">
-          <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mb-12">
+      <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
+        <div className="max-w-7xl mx-auto">
+          <div className="card-grid mb-8 lg:mb-10">
             {programs.map((program, index) => (
               <div
                 key={index}
-                className="bg-white rounded-2xl shadow-sm border border-gray-100 p-5 flex items-center gap-4 hover:shadow-md hover:border-[#0f8f56]/40 transition-all duration-200"
+                className="flex items-center gap-4 rounded-[14px] border border-[#d9e4dc] bg-white p-4 sm:p-5"
               >
-                <div className="flex-shrink-0 w-11 h-11 rounded-full bg-[#0b6d41] text-white flex items-center justify-center font-bold text-base leading-none">
+                <div className="flex h-9 w-9 flex-shrink-0 items-center justify-center rounded-full bg-[#0b6d41] text-[15px] font-bold leading-none text-white">
                   {index + 1}
                 </div>
-                <p className="text-[#032816] font-semibold text-sm md:text-base leading-snug">
+                <p className="text-base font-semibold leading-snug text-[#032816]">
                   {program}
                 </p>
               </div>
@@ -133,12 +133,12 @@ export default function CapabilityEnhancementProgram() {
           </div>
 
           {/* Buttons */}
-          <div className="flex flex-wrap gap-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:gap-4">
             <a
               href="/pdf/Capability-Enhancement-Program-ViewDocument.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-[#0b6d41] hover:bg-[#085032] text-white font-semibold py-3 px-12 rounded-xl transition-colors duration-200 shadow-sm"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               View Document
             </a>
@@ -146,7 +146,7 @@ export default function CapabilityEnhancementProgram() {
               href="/pdf/Capability-Enhancement-Program-NeetQualifiers.pdf"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-block bg-white hover:bg-[#FBFBEE] text-[#0b6d41] font-semibold py-3 px-12 rounded-xl border-2 border-[#0b6d41] transition-colors duration-200"
+              className="inline-flex min-h-[48px] items-center justify-center gap-2 rounded-[10px] border-[1.5px] border-[#0b6d41] bg-white px-6 py-2.5 text-center text-base font-semibold text-[#0b6d41] transition-colors hover:bg-[#0b6d41] hover:text-white"
             >
               Neet Qualifiers
             </a>
@@ -154,7 +154,7 @@ export default function CapabilityEnhancementProgram() {
         </div>
       </section>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

@@ -88,93 +88,70 @@ export default function MentorMenteeProgram() {
       <Header />
 
       {/* Hero Section */}
-      <div className="bg-[#0b6d41] pt-16 overflow-hidden">
-        <div className="max-w-4xl mx-auto px-4 py-10 flex flex-col items-center gap-6">
-          <div className="flex items-center gap-4">
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-            <div className="w-2 h-2 rounded-full bg-[#ffde59]" />
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+          <div className="mx-auto max-w-7xl">
+            <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
+              MENTOR-MENTEE PROGRAM
+            </h1>
           </div>
-          <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white text-center tracking-wide">
-            MENTOR-MENTEE PROGRAM
-          </h1>
-          <div className="flex items-center gap-4">
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-            <div className="w-2 h-2 rounded-full bg-[#ffde59]" />
-            <div className="h-px w-16 sm:w-32 bg-[#ffde59] opacity-60" />
-          </div>
-        </div>
-        <div className="overflow-hidden leading-none">
-          <svg
-            viewBox="0 0 1440 60"
-            preserveAspectRatio="none"
-            className="w-full h-12 md:h-16 block"
-            fill="#FBFBEE"
-          >
-            <path d="M0,30 C480,0 960,60 1440,30 L1440,60 L0,60 Z" />
-          </svg>
-        </div>
-      </div>
+        </section>
 
       {/* Content Section */}
-      <section className="bg-[#FBFBEE] pb-20 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-5xl mx-auto pt-2">
-          <div className="space-y-8">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="mx-auto max-w-7xl">
+          <div className="grid gap-4 sm:gap-6 lg:grid-cols-2 lg:[&>*:last-child]:col-span-2">
 
             {/* Program Vision Card */}
-            <div className="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <h2 className="text-lg md:text-xl font-bold text-[#0b6d41] mb-4 flex items-center gap-3">
-                  <span className="w-1 h-6 bg-[#0b6d41] rounded-full inline-block flex-shrink-0" />
+            <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+              
+              <div className="p-5 sm:p-7">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl mb-4">
                   Program Vision:
                 </h2>
-                <p className="text-base leading-relaxed text-gray-700 text-justify">
+                <p className="text-base leading-[1.7] text-[#46564d]">
                   Our vision for the Mentor-Mentee Program is to nurture a culture of mentorship and support that empowers learners across diverse fields to achieve excellence in their respective domains. We firmly believe that mentorship is an integral part of the educational journey, facilitating both mentees&apos; growth and mentors&apos; professional development.
                 </p>
               </div>
             </div>
 
             {/* Program Overview Card */}
-            <div className="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <h2 className="text-lg md:text-xl font-bold text-[#0b6d41] mb-4 flex items-center gap-3">
-                  <span className="w-1 h-6 bg-[#0b6d41] rounded-full inline-block flex-shrink-0" />
+            <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+              
+              <div className="p-5 sm:p-7">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl mb-4">
                   Program Overview:
                 </h2>
-                <p className="text-base leading-relaxed text-gray-700 text-justify">
+                <p className="text-base leading-[1.7] text-[#46564d]">
                   The Mentor-Mentee Program at JKKN Educational Institution is designed to foster a supportive learning environment where experienced mentors guide and empower learners (mentees) across various disciplines to excel academically and professionally. This program reflects our institution&apos;s commitment to providing holistic education and nurturing future leaders and professionals.
                 </p>
               </div>
             </div>
 
             {/* Mentorship Objectives Card */}
-            <div className="bg-white rounded-2xl shadow-md border border-gray-100 overflow-hidden">
-              <div className="h-1.5 bg-gradient-to-r from-[#0b6d41] to-[#0f8f56]" />
-              <div className="p-8">
-                <h2 className="text-lg md:text-xl font-bold text-[#0b6d41] mb-6 flex items-center gap-3">
-                  <span className="w-1 h-6 bg-[#0b6d41] rounded-full inline-block flex-shrink-0" />
+            <div className="overflow-hidden bg-white rounded-[14px] border border-[#d9e4dc]">
+              
+              <div className="p-5 sm:p-7">
+                <h2 className="text-lg font-semibold leading-snug text-[#032816] sm:text-xl mb-6">
                   Mentorship Objectives:
                 </h2>
-                <div className="space-y-4">
-                  <div className="rounded-xl bg-[#FBFBEE] border-l-4 border-[#0f8f56] p-4">
-                    <p className="text-base text-gray-700 text-justify">
+                <div className="grid gap-3 md:grid-cols-2 md:gap-4">
+                  <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 sm:p-5">
+                    <p className="text-base leading-[1.6] text-[#46564d]">
                       • Cultivate a Sense of Belonging: Create an inclusive atmosphere where mentees feel an integral part of the JKKN educational community, enhancing senior learner-learner relationships.
                     </p>
                   </div>
-                  <div className="rounded-xl bg-[#FBFBEE] border-l-4 border-[#0f8f56] p-4">
-                    <p className="text-base text-gray-700 text-justify">
+                  <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 sm:p-5">
+                    <p className="text-base leading-[1.6] text-[#46564d]">
                       • Enhance Discipline and Excellence: Conduct mentoring sessions to install discipline, punctuality, and commitment to academic and personal growth among learners.
                     </p>
                   </div>
-                  <div className="rounded-xl bg-[#FBFBEE] border-l-4 border-[#0f8f56] p-4">
-                    <p className="text-base text-gray-700 text-justify">
+                  <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 sm:p-5">
+                    <p className="text-base leading-[1.6] text-[#46564d]">
                       • Customized Learning: Tailor mentorship to learners based on their academic performance and individual needs, fostering optimal learning outcomes.
                     </p>
                   </div>
-                  <div className="rounded-xl bg-[#FBFBEE] border-l-4 border-[#0f8f56] p-4">
-                    <p className="text-base text-gray-700 text-justify">
+                  <div className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 sm:p-5">
+                    <p className="text-base leading-[1.6] text-[#46564d]">
                       • Personalized Growth: Identify and leverage the strengths and weaknesses of each learner, assisting them in setting career goals and strategies for achievement.
                     </p>
                   </div>
@@ -186,7 +163,7 @@ export default function MentorMenteeProgram() {
         </div>
       </section>
 
-      <FaqAccordion schema={faqSchema} />
+      <FaqAccordion clean schema={faqSchema} />
       <Footer />
       <FloatingWhatsApp />
     </main>

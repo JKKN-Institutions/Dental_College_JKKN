@@ -23,84 +23,78 @@ export default function OurInstitutions() {
       <Header />
 
       {/* Hero Section — image with gradient overlay + H1 */}
-      <section className="relative bg-[#FBFBEE] pt-16">
-        <div className="relative w-full h-[340px] md:h-[420px] overflow-hidden">
-          <Image
-            src="/images/Our_Institution.webp"
-            alt="Our Institution Campus"
-            width={1400}
-            height={350}
-            className="w-full h-full object-cover"
-            priority
-          />
-          {/* Gradient overlay */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/65 via-black/25 to-transparent" />
-          {/* H1 positioned over image */}
-          <div className="absolute bottom-0 left-0 right-0 px-4 pb-8 md:pb-10">
-            <div className="max-w-7xl mx-auto">
-              <h1 className="text-3xl md:text-4xl lg:text-5xl font-bold text-white drop-shadow-md">
-                Our Institutions
-              </h1>
-              <div className="mt-3 w-16 h-[3px] bg-[#ffde59] rounded-full" />
-            </div>
+      <section className="bg-white px-4 sm:px-6 py-9 sm:py-12 lg:py-16">
+        <div className="mx-auto flex max-w-7xl flex-col gap-5 sm:gap-8">
+          <div className="relative order-last aspect-[4/3] w-full overflow-hidden rounded-[14px] bg-[#e4f3ea] sm:aspect-[21/9] sm:rounded-[20px]">
+            <Image
+              src="/images/Our_Institution.webp"
+              alt="Our Institution Campus"
+              fill
+              sizes="(max-width: 1327px) 100vw, 1280px"
+              className="object-cover"
+              priority
+            />
           </div>
+          <h1 className="text-[#032816] text-[clamp(26px,7.2vw,34px)] md:text-[38px] lg:text-[42px] font-semibold leading-[1.18] tracking-[-0.018em] text-balance">
+            Our Institutions
+          </h1>
         </div>
       </section>
 
       {/* Breadcrumb strip */}
-      <nav aria-label="Breadcrumb" className="bg-white border-b border-gray-100 px-4 py-3">
+      <nav aria-label="Breadcrumb" className="border-b border-[#d9e4dc] bg-white px-4 py-3 sm:px-6">
         <div className="max-w-7xl mx-auto">
           <ol className="flex items-center gap-2 text-sm">
             <li>
-              <a href="/" className="text-gray-500 hover:text-[#0b6d41] transition-colors">Home</a>
+              <a href="/" className="text-[#46564d] hover:text-[#0b6d41] transition-colors">Home</a>
             </li>
-            <li className="text-gray-300 select-none">/</li>
+            <li className="text-[#46564d] select-none">/</li>
             <li>
-              <span className="text-gray-500">About</span>
+              <span className="text-[#46564d]">About</span>
             </li>
-            <li className="text-gray-300 select-none">/</li>
+            <li className="text-[#46564d] select-none">/</li>
             <li className="text-[#0b6d41] font-medium" aria-current="page">Our Institutions</li>
           </ol>
         </div>
       </nav>
 
       {/* Content Section */}
-      <section className="bg-[#FBFBEE] py-14 px-4">
-        <div className="max-w-4xl mx-auto space-y-6">
+      <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
+        <div className="max-w-7xl mx-auto space-y-6">
 
           {/* Paragraph 1 — lead card with left accent border */}
-          <div className="border-l-4 border-[#0f8f56] bg-white rounded-r-xl px-6 py-5 shadow-sm">
-            <p className="text-lg text-gray-700 leading-relaxed text-justify">
+          <div>
+            <p className="max-w-[900px] text-lg leading-[1.6] text-[#032816] sm:text-xl sm:leading-[1.6]">
               At JKKN Institutions, our core teaching objective is to empower learners with technical knowledge and essential skills to meet the growing challenges of today&apos;s competitive world. We implement cutting-edge teaching <span className="font-semibold">practice, laying a robust foundation for holistic education.</span>
             </p>
           </div>
 
           {/* Paragraphs 2–5 — grouped card */}
-          <div className="bg-white rounded-xl shadow-sm px-6 py-8 md:px-10 space-y-6">
+          <div className="space-y-5 rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-8">
 
             {/* Paragraph 2 */}
-            <p className="text-base md:text-lg text-gray-700 leading-relaxed text-justify">
+            <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               Our state-of-the-art campus features meticulously designed academic blocks, advanced learning lab facilities, operation centres, knowledge-rich learning commons, and comprehensive sports infrastructure. We also provide separate accommodations for boys and girls, as well as general and dental hospitals for healthcare services and practices. Our proactive Placement Cell ensures <span className="font-semibold">successful placement opportunities for all our learners.</span>
             </p>
 
-            <hr className="border-gray-100" />
+            <hr className="border-[#d9e4dc]" />
 
             {/* Paragraph 3 */}
-            <p className="text-base md:text-lg text-gray-700 leading-relaxed text-justify">
+            <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               With contemporary facilities designed for the continuous enhancement of both learners and senior learners, we maintain tie-ups with leading manufacturing and commercial enterprises. These connections facilitate valuable industrial and corporate exposure, aligning our educational experiences with real-world applications.
             </p>
 
-            <hr className="border-gray-100" />
+            <hr className="border-[#d9e4dc]" />
 
             {/* Paragraph 4 */}
-            <p className="text-base md:text-lg text-gray-700 leading-relaxed text-justify">
+            <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               Situated in Komarapalayam, 18 km from Erode bus stand in Tamil Nadu, India, we are easily accessible via Erode railway station and Salem/Coimbatore airports.
             </p>
 
-            <hr className="border-gray-100" />
+            <hr className="border-[#d9e4dc]" />
 
             {/* Paragraph 5 */}
-            <p className="text-base md:text-lg text-gray-700 leading-relaxed text-justify">
+            <p className="max-w-[900px] text-base leading-[1.7] text-[#46564d] sm:text-[17px]">
               JKKN Institutions are home to some of the region&apos;s leading institutes of higher learning. We foster a culture that emphasises commitment, transparency, and teamwork. Our continuing success is marked by our reputation as a knowledge centre, generating and nurturing exceptional levels of opportunity and initiative.
             </p>
 
