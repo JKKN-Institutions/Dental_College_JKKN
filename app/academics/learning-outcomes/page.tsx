@@ -1704,7 +1704,7 @@ export default function LearningOutcomes() {
                 <div className="mb-6 max-w-[900px] text-base leading-[1.65] text-[#46564d]">
                   The continuing assessment examination (both Theory/Practical) held at least 3 times in a particular year and the better of two examinations should be considered. The Internal Assessment marks are to be submitted to the University, once every three months. The marks scored by the learners shall be displayed on the Notice board and a copy forwarded by HOD shall be sent to the University once every 3 months.
                 </div>
-                <div className="mb-8 grid grid-cols-3 gap-2 sm:gap-4">
+                <div className="mb-8 grid grid-cols-[repeat(auto-fit,minmax(min(100%,4.75rem),1fr))] gap-2 sm:grid-cols-3 sm:gap-4">
                   {[
                     { label: "Total", value: "20 Marks" },
                     { label: "Theory IA", value: "10 Marks" },

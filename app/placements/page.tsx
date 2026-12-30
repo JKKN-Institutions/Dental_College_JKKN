@@ -133,7 +133,7 @@ export default function PlacementsPage() {
       {/* -- Placement Highlights -- */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Placement Highlights
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Career Development Centre — connecting graduates with India&apos;s top dental employers</p>
@@ -157,7 +157,7 @@ export default function PlacementsPage() {
       {/* -- Placement Process Timeline -- */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             How the Placement Process Works
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">A structured 5-step process by the Career Development Centre</p>
@@ -179,7 +179,7 @@ export default function PlacementsPage() {
       {/* -- Where graduates go (was "Top Recruiters"; see the note at graduateDestinations) -- */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Where Our Graduates Go
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Employer names will be shown here once each one is backed by an offer letter or an alumni record</p>
@@ -203,7 +203,7 @@ export default function PlacementsPage() {
       {/* -- Year-Wise Placement Trends -- */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Year-Wise Placement Trends
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Consistent growth in placements across batches</p>
@@ -234,7 +234,7 @@ export default function PlacementsPage() {
       {/* -- Career Pathways -- */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Career Pathways for Dental Graduates
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -257,7 +257,7 @@ export default function PlacementsPage() {
       {testimonials.length > 0 && (
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             What Our Placed Alumni Say
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Hear from graduates who built their careers through JKKN</p>
@@ -281,7 +281,7 @@ export default function PlacementsPage() {
       {/* -- FAQ Section -- */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions — Placements
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Your placement queries answered</p>
@@ -303,7 +303,7 @@ export default function PlacementsPage() {
       {/* -- CTA Section -- */}
       <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Start Your Dental Career?
           </h2>
           <p className="mb-8 max-w-[680px] text-base leading-[1.65] text-[#46564d] lg:text-lg">

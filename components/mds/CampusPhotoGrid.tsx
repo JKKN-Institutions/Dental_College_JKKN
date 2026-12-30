@@ -39,7 +39,7 @@ export default function CampusPhotoGrid({ places }: { places: string[] }) {
           <h3
             className={
               photo || !small
-                ? "absolute bottom-2 left-2 whitespace-nowrap rounded-full bg-white px-2.5 py-1 text-[11px] font-semibold text-[#032816] xs:px-3 xs:text-xs lg:bottom-3 lg:left-3 lg:text-sm"
+                ? "absolute bottom-2 left-2 max-w-[calc(100%-1rem)] rounded-full bg-white px-2.5 py-1 text-xs font-semibold text-[#032816] xs:px-3 lg:bottom-3 lg:left-3 lg:text-sm"
                 : "text-sm font-semibold text-[#032816]"
             }
           >

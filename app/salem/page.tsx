@@ -144,8 +144,8 @@ export default function SalemPage() {
             { value: '60 km', label: 'FROM SALEM' },
             { value: '2', label: 'PROGRAMMES' },
           ].map((stat) => (
-            <li key={stat.label} className="px-4 py-4 text-[#032816] bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:bg-white lg:p-6">
-              <div className="text-2xl font-semibold text-[#0b6d41] leading-[1.1] lg:text-[30px] lg:tracking-[-0.018em] xl:text-[36px]">{stat.value}</div>
+            <li key={stat.label} className="px-[min(1rem,4.5vw)] py-4 text-[#032816] bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:bg-white lg:p-6">
+              <div className="text-[min(1.5rem,8vw)] font-semibold text-[#0b6d41] leading-[1.1] lg:text-[30px] lg:tracking-[-0.018em] xl:text-[36px]">{stat.value}</div>
               <div className="text-xs font-semibold text-[#46564d] tracking-wide mt-1 lg:mt-2">{stat.label}</div>
             </li>
           ))}
@@ -173,7 +173,7 @@ export default function SalemPage() {
       {/* ── Snippet Answer Section ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-5">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-5">
             Are There Any Dental Colleges in Salem?
           </h2>
           <div className="lg:grid lg:grid-cols-2 lg:gap-x-8 lg:grid-rows-[auto_1fr]">
@@ -277,7 +277,7 @@ export default function SalemPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="lg:grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-x-14 lg:items-start lg:mb-8">
-<h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+<h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Why Salem Learners Choose JKKN Dental
           </h2>
           <div className="lg:[&>*:last-child]:mb-0">
@@ -308,7 +308,7 @@ export default function SalemPage() {
       {/* ── BDS and MDS Programmes ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS and MDS Programmes at JKKN Dental College
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Choose the right programme for your career goals</p>
@@ -333,7 +333,7 @@ export default function SalemPage() {
                   ))}
                 </dl>
                 <p className="text-[#46564d] text-sm mb-6">{prog.eligibility}</p>
-                <div className="flex flex-col sm:flex-row gap-3">
+                <div className="flex flex-col lg:flex-row gap-3">
                   <Link
                     href={prog.href}
                     className="flex-1 block border-[1.5px] border-[#0b6d41] hover:bg-[#0b6d41] hover:text-white active:bg-[#085032] text-[#0b6d41] font-bold px-6 sm:px-8 py-3.5 rounded-[10px] transition-colors text-base text-center"
@@ -370,7 +370,7 @@ export default function SalemPage() {
       {/* ── Placement Highlights ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Placement Highlights
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Outcomes of the 2024-25 batch, as filed in JKKN&apos;s <a href="/pdf/NIRF-2026-Dental.pdf" target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] hover:underline font-medium">NIRF 2026 submission</a></p>
@@ -396,7 +396,7 @@ export default function SalemPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="lg:grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-x-14 lg:items-start lg:mb-8">
-<h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+<h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             NEET Admission from Salem — BDS 2027-28 Guide
           </h2>
           <div className="lg:[&>*:last-child]:mb-0">
@@ -448,7 +448,7 @@ export default function SalemPage() {
       {/* ── Key Facts (AI Citation Target) ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Key Facts: JKKN Dental College from Salem
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Quick reference for Salem learners and learning partners</p>
@@ -467,7 +467,7 @@ export default function SalemPage() {
       {/* ── FAQ ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Common questions from Salem learners about dental college admissions</p>
@@ -490,7 +490,7 @@ export default function SalemPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="lg:grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-x-14 lg:items-start lg:mb-8">
-<h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+<h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             How Far Is JKKN Dental College from Salem?
           </h2>
           <div className="lg:[&>*:last-child]:mb-0">
@@ -522,7 +522,7 @@ export default function SalemPage() {
       {/* ── Campus & Facilities ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Campus and Facilities at JKKN Dental College
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Everything you need for a world-class education experience</p>
@@ -538,7 +538,7 @@ export default function SalemPage() {
       {/* ── Explore More Cities ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Explore More Cities
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Find the best dental college near your city</p>

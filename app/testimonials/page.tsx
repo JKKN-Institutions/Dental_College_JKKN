@@ -105,7 +105,7 @@ export default function TestimonialsPage() {
         {/* CTA */}
         <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
           <div className="max-w-7xl mx-auto">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Begin Your Journey at JKKN
             </h2>
             <p className="mb-8 max-w-[680px] text-base leading-[1.65] text-[#46564d] lg:text-lg">

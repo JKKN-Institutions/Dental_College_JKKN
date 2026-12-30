@@ -162,7 +162,7 @@ export default function Academics() {
       {/* MDS Specializations */}
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             MDS Specializations
           </h2>
           <div className="card-grid">
@@ -201,7 +201,7 @@ export default function Academics() {
               <Link key={index} href={spec.href} className="group">
                 <div className="h-full rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-5 transition-colors group-hover:border-[#0b6d41] sm:p-6">
                   <div className="mb-2 flex items-start justify-between gap-3">
-                    <h3 className="text-lg font-semibold leading-snug text-[#032816]">
+                    <h3 className="text-[min(1.125rem,5.4vw)] font-semibold leading-snug text-[#032816]">
                       {spec.name}
                     </h3>
                     <span className="shrink-0 whitespace-nowrap rounded-full bg-[#e4f3ea] px-3 py-1 text-sm font-semibold text-[#0b6d41]">
@@ -221,7 +221,7 @@ export default function Academics() {
       {/* Academic Resources */}
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             Academic Resources
           </h2>
           <div className="grid gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-4">
@@ -294,7 +294,7 @@ export default function Academics() {
       {/* CTA Section */}
       <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Begin Your Dental Education Journey?
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">

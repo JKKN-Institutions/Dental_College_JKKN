@@ -408,7 +408,7 @@ export default function CampusBlogContent({
         {relatedPosts.length > 0 && (
           <div className="border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6">
           <div className="mx-auto max-w-7xl py-12 sm:py-16">
-            <h2 className="mb-6 text-[26px] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:mb-8 sm:text-[32px]">
+            <h2 className="mb-6 text-[clamp(23px,6.4vw,26px)] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:mb-8 sm:text-[32px]">
               Related Posts
             </h2>
             <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 sm:gap-5 lg:grid-cols-3">

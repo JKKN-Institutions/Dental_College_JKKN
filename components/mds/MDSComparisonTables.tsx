@@ -31,7 +31,7 @@ export default function MDSComparisonTables() {
 
         <h2
           id="mds-comparison-heading"
-          className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4"
+          className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4"
         >
           How JKKN&rsquo;s MDS Seats and Fees Compare
         </h2>

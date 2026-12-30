@@ -440,7 +440,7 @@ export default function AdmissionPage() {
           </p>
 
           {/* Hero Stats */}
-          <div className="grid grid-cols-2 sm:grid-cols-4 mb-10 gap-3 sm:gap-4 lg:!col-start-2 lg:[grid-row:1/span_8] lg:self-center lg:grid-cols-2 lg:mb-0 lg:p-6 lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5]">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] sm:grid-cols-4 mb-10 gap-3 sm:gap-4 lg:!col-start-2 lg:[grid-row:1/span_8] lg:self-center lg:grid-cols-2 lg:mb-0 lg:p-6 lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5]">
             {[
               { number: `${collegeFacts.bdsSeatCount}`, label: 'BDS Seats' },
               { number: `${collegeFacts.mdsSeatCount}`, label: 'MDS Seats' },
@@ -475,13 +475,13 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       <section className="px-4 sm:px-6 py-6 sm:py-8 bg-white border-y border-[#d9e4dc]">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 md:gap-6">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] lg:grid-cols-4 gap-3 md:gap-6">
             {trustBadges.map((badge) => (
               <div
                 key={badge.label}
                 className="flex items-center gap-2.5 px-2.5 py-3 sm:gap-3 sm:px-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]"
               >
-                <div className="shrink-0 flex h-9 w-9 flex-none sm:h-12 sm:w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
+                <div className="shrink-0 flex h-9 w-9 flex-none max-[359px]:h-7 max-[359px]:w-7 sm:h-12 sm:w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">
                   <badge.icon className="w-6 h-6 text-[#0b6d41]" />
                 </div>
                 <div className="min-w-0">
@@ -504,7 +504,7 @@ export default function AdmissionPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Programs Offered
             </h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -576,7 +576,7 @@ export default function AdmissionPage() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-8 grid items-center gap-6 lg:mb-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14">
             <div>
-              <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
                 Clinical Training in Our Own Hospital
               </h2>
               <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
@@ -595,11 +595,11 @@ export default function AdmissionPage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 mb-10">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.2rem),1fr))] md:grid-cols-4 gap-6 mb-10">
             {clinicalStats.map((stat) => (
               <div
                 key={stat.label}
-                className="p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]"
+                className="p-6 max-[359px]:px-4 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px]"
               >
                 <stat.icon className="w-8 h-8 text-[#0b6d41] mb-3" />
                 <div className="text-3xl sm:text-4xl font-bold text-[#032816] mb-1">
@@ -634,7 +634,7 @@ export default function AdmissionPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Admission Process
             </h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -667,7 +667,7 @@ export default function AdmissionPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Admission Resources
             </h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -729,7 +729,7 @@ export default function AdmissionPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Career Paths After BDS & MDS
             </h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -763,7 +763,7 @@ export default function AdmissionPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
               Why Choose JKKN Dental College?
             </h2>
           </div>
@@ -787,7 +787,7 @@ export default function AdmissionPage() {
       {/* ============================================================ */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#e4f3ea]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Start Your Dental Career?
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">

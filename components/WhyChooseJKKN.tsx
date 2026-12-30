@@ -5,7 +5,7 @@ export default function WhyChooseJKKN() {
         {/* Top: heading */}
         <div className="mb-8 lg:mb-12">
           <h3 className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Why Choose JKKN</h3>
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
             Why Students Choose JKKN Dental College in Tamil Nadu
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">JKKN Dental College stands out with 39+ years of excellence, 500+ daily patients for clinical exposure, AI-integrated campus technology, and 93.9% placed or in higher studies (2024-25 batch) backed by JKKN Institutions since 1952.</p>

@@ -274,7 +274,7 @@ export default function MDSProsthodontics() {
           <div className="grid lg:grid-cols-2 gap-0 rounded-[20px] overflow-hidden border border-[#d9e4dc] bg-white">
             {/* Left - Dark Green Content Panel */}
             <div className="p-5 sm:p-6 lg:p-14 flex flex-col justify-center bg-[#e4f3ea]">
-              <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
                 About MDS Prosthodontics & Crown and Bridge
               </h2>
 
@@ -303,7 +303,7 @@ export default function MDSProsthodontics() {
 
               {/* Feature Items */}
               <div className="bg-white p-4 sm:p-6">
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,7.5rem),1fr))] gap-3">
                   <div className="flex items-center gap-2 px-3 py-2.5 bg-white rounded-[14px] border border-[#d9e4dc]">
                     <div className="bg-[#0b6d41] rounded-full p-1 flex-shrink-0 text-[#032816]">
                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
@@ -371,7 +371,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">COURSE STRUCTURE</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             3-Year Learning Framework
           </h2>
 
@@ -553,7 +553,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">WHAT YOU&apos;LL ACHIEVE</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Learning Outcomes
           </h2>
 
@@ -659,7 +659,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">WHO CAN APPLY</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Eligibility & Admission
           </h2>
 
@@ -667,7 +667,7 @@ export default function MDSProsthodontics() {
             Join our prestigious MDS program by meeting the following eligibility criteria and completing the admission process.
           </p>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Eligibility Criteria */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-3 mb-6">
@@ -815,7 +815,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">WORLD-CLASS INFRASTRUCTURE</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Our Facilities
           </h2>
 
@@ -901,7 +901,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">CAMPUS LIFE</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Photo Gallery
           </h2>
 
@@ -921,7 +921,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">YOUR FUTURE</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Career Opportunities
           </h2>
 
@@ -1008,7 +1008,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">INVESTMENT IN YOUR FUTURE</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Fee Structure
           </h2>
 
@@ -1084,7 +1084,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">GOT QUESTIONS?</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions
           </h2>
 
@@ -1182,7 +1182,7 @@ export default function MDSProsthodontics() {
             <span className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">RECOGNITION</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Accreditations & Affiliations
           </h2>
 
@@ -1223,7 +1223,7 @@ export default function MDSProsthodontics() {
       {/* Final CTA Section */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#e4f3ea]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Begin Your Journey to Becoming a Prosthodontic Specialist
           </h2>
 

@@ -221,7 +221,7 @@ export default function Alumni() {
 
             {/* Committee Table */}
             <div className="mb-8 max-w-[900px] overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
-              <table className="w-full border-separate border-spacing-0 text-left text-sm leading-[1.5] sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+              <table className="w-full border-separate border-spacing-0 text-left text-[min(0.875rem,4.4vw)] leading-[1.5] max-sm:[&_td]:px-[min(0.75rem,3.34vw)] max-sm:[&_th]:px-[min(0.75rem,3.34vw)] sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
                 <thead>
                   <tr>
                     <th scope="col" className="bg-[#e4f3ea] px-3 py-3 align-bottom text-[13px] font-semibold text-[#032816] sm:px-5 sm:text-sm">

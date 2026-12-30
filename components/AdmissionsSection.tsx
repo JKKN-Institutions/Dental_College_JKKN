@@ -12,7 +12,7 @@ export default function AdmissionsSection() {
           {/* Left - Eligibility */}
           <div className="flex flex-col gap-5 lg:contents">
             <h3 className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] -mb-1.5 lg:col-span-2 lg:row-start-1 lg:-mb-2.5">Admissions 2027-28</h3>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance -mb-1.5 lg:col-span-2 lg:row-start-2 lg:-mb-2.5">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance -mb-1.5 lg:col-span-2 lg:row-start-2 lg:-mb-2.5">
               Begin Your Journey to Dental Excellence
             </h2>
             <p className="text-[#46564d] leading-relaxed text-sm sm:text-base text-pretty lg:col-span-2 lg:row-start-3">
@@ -163,7 +163,7 @@ export default function AdmissionsSection() {
             {/* Eligibility Comparison Table */}
             <div className="lg:col-start-1 lg:row-start-7 lg:row-span-2">
               <h3 className="text-xl leading-[1.3] font-bold text-[#0b6d41] mb-4">Eligibility Criteria at a Glance</h3>
-              <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden text-sm max-[350px]:hyphens-auto">
+              <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden text-sm max-[350px]:hyphens-auto break-words max-[359px]:[&_tr>:first-child]:pl-1.5 max-[359px]:[&_tr>:first-child]:pr-0">
                 <thead>
                   <tr className="bg-[#e4f3ea] text-[#032816]">
                     <th className="w-[34%] pl-2.5 pr-1 py-3 sm:px-1.5 lg:px-3 text-left text-xs sm:text-sm font-semibold">Criteria</th>

@@ -111,8 +111,8 @@ export default function TiruppurPage() {
             { value: '67km', label: 'FROM TIRUPPUR' },
             { value: '2', label: 'PROGRAMMES' },
           ].map((stat) => (
-            <li key={stat.label} className="px-4 py-4 text-[#032816] bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:bg-white lg:p-6">
-              <div className="text-2xl font-semibold text-[#0b6d41] leading-[1.1] lg:text-[30px] lg:tracking-[-0.018em] xl:text-[36px]">{stat.value}</div>
+            <li key={stat.label} className="px-[min(1rem,4.5vw)] py-4 text-[#032816] bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:bg-white lg:p-6">
+              <div className="text-[min(1.5rem,8vw)] font-semibold text-[#0b6d41] leading-[1.1] lg:text-[30px] lg:tracking-[-0.018em] xl:text-[36px]">{stat.value}</div>
               <div className="text-xs font-semibold text-[#46564d] tracking-wide mt-1 lg:mt-2">{stat.label}</div>
             </li>
           ))}
@@ -146,7 +146,7 @@ export default function TiruppurPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]" id="dental-colleges-tiruppur">
         <div className="max-w-7xl mx-auto">
           <div className="lg:grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-x-14 lg:items-start lg:mb-8">
-<h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+<h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Are There Any Dental Colleges in Tiruppur?
           </h2>
           <div className="lg:[&>*:last-child]:mb-0">
@@ -199,7 +199,7 @@ export default function TiruppurPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="lg:grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-x-14 lg:items-start lg:mb-8">
-<h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+<h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Why Tiruppur Learners Choose JKKN Dental
           </h2>
           <div className="lg:[&>*:last-child]:mb-0">
@@ -227,7 +227,7 @@ export default function TiruppurPage() {
       {/* ── Programmes Offered ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Programmes Offered
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Choose the right programme for your career goals</p>
@@ -272,7 +272,7 @@ export default function TiruppurPage() {
       {/* ── BDS Admission Guide ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS Admission 2027-28 — How to Apply from Tiruppur
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Step-by-step admission process for Tiruppur learners</p>
@@ -287,7 +287,7 @@ export default function TiruppurPage() {
             ].map((item) => (
               <li key={item.step} className="flex gap-4 items-start p-5 bg-white rounded-[14px] border border-[#d9e4dc] lg:flex-col lg:gap-3">
                 <span className="text-xs font-bold px-3 py-1.5 rounded-lg flex-shrink-0 mt-0.5 bg-[#e4f3ea] text-[#0b6d41]">{item.step}</span>
-                <div>
+                <div className="min-w-0 [overflow-wrap:anywhere]">
                   <p className="font-bold text-[#032816] text-sm mb-1">{item.title}</p>
                   <p className="text-[#46564d] text-sm leading-relaxed">{item.desc}</p>
                 </div>
@@ -305,7 +305,7 @@ export default function TiruppurPage() {
       {/* ── Placement Highlights ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Placement Highlights
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Outcomes of the 2024-25 batch, as filed in JKKN&apos;s <a href="/pdf/NIRF-2026-Dental.pdf" target="_blank" rel="noopener noreferrer" className="text-[#0b6d41] hover:underline font-medium">NIRF 2026 submission</a></p>
@@ -328,7 +328,7 @@ export default function TiruppurPage() {
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
           <div className="lg:grid lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-x-14 lg:items-start lg:mb-8">
-<h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+<h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             How Far Is JKKN Dental College from Tiruppur?
           </h2>
           <div className="lg:[&>*:last-child]:mb-0">
@@ -348,7 +348,7 @@ export default function TiruppurPage() {
               {transportRows.map((row, i) => (
                 <li key={row.label} className={`flex items-start gap-4 px-6 py-5 ${i < transportRows.length - 1 ? 'border-b border-[#d9e4dc]' : ''}`}>
                   <div className="flex-shrink-0 flex h-12 w-12 items-center justify-center rounded-[10px] bg-[#e4f3ea] text-[#0b6d41]">{row.icon}</div>
-                  <div>
+                  <div className="min-w-0 break-words">
                     <p className="text-xs font-semibold tracking-widest text-[#46564d] mb-1">{row.label}</p>
                     <p className="text-[#032816] text-sm leading-relaxed">{row.text}</p>
                   </div>
@@ -362,7 +362,7 @@ export default function TiruppurPage() {
       {/* ── Campus & Facilities ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Campus &amp; Facilities
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Everything you need for a world-class education experience</p>
@@ -375,7 +375,7 @@ export default function TiruppurPage() {
       {/* ── Key Facts (AI Citation Target) ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]" id="about-jkkn-tiruppur">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             JKKN Dental College &amp; Hospital — Key Facts
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Essential information for Tiruppur learners considering dental education</p>
@@ -403,7 +403,7 @@ export default function TiruppurPage() {
       {/* ── FAQ ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-white">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Common questions about dental education options near Tiruppur, Tamil Nadu</p>
@@ -425,7 +425,7 @@ export default function TiruppurPage() {
       {/* ── Explore More Cities ── */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Explore More Cities
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">Find the best dental college near your city</p>

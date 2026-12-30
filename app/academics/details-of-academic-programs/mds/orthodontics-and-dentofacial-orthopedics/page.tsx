@@ -269,7 +269,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">PROGRAM OVERVIEW</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Master the Art of Creating Perfect Smiles</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Master the Art of Creating Perfect Smiles</h2>
           </div>
 
           <div className="grid md:grid-cols-2 gap-12 items-start">
@@ -284,7 +284,7 @@ export default function MDSOrthodontics() {
               </p>
 
               {/* Features Grid */}
-              <div className="grid grid-cols-2 gap-4">
+              <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.5rem),1fr))] gap-4">
                 <div className="flex items-start gap-3">
                   <div className="bg-[#0b6d41] rounded-full p-1 mt-1 shrink-0 text-[#032816]">
                     <svg className="w-4 h-4 text-white" fill="currentColor" viewBox="0 0 20 20">
@@ -366,7 +366,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">COURSE STRUCTURE</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Comprehensive Learning Framework</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Comprehensive Learning Framework</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Our learning framework is designed to provide both theoretical knowledge and extensive clinical experience in orthodontic diagnosis and treatment.
             </p>
@@ -570,7 +570,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">WHAT YOU'LL ACHIEVE</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Learning Outcomes</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Learning Outcomes</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Our graduates are equipped with comprehensive skills to excel in clinical practice, research, and academic leadership in orthodontics.
             </p>
@@ -671,13 +671,13 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">ADMISSION REQUIREMENTS</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Eligibility Criteria</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Eligibility Criteria</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Review the qualifications and documents required for admission to the MDS Orthodontics program.
             </p>
           </div>
 
-          <div className="grid md:grid-cols-2 gap-12">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-12">
             {/* Eligibility Requirements */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-3 mb-6">
@@ -816,14 +816,14 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">WORLD-CLASS INFRASTRUCTURE</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Department Facilities</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Department Facilities</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Our state-of-the-art facilities provide Learners with hands-on experience using the latest orthodontic technology and equipment.
             </p>
           </div>
 
           {/* Facilities Grid */}
-          <div className="grid md:grid-cols-2 gap-6 md:[&>*:last-child]:col-span-2">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:[&>*:last-child]:col-span-2">
             {/* Digital Orthodontics Lab */}
             <div className="p-5 sm:p-7 bg-white rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-4 mb-6">
@@ -940,7 +940,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">CAMPUS LIFE</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Department Gallery</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Department Gallery</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Explore our modern facilities, clinical settings, and vibrant academic environment.
             </p>
@@ -956,7 +956,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">YOUR FUTURE</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               MDS Orthodontics opens doors to diverse and rewarding career paths in dental healthcare.
             </p>
@@ -1050,7 +1050,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">INVESTMENT IN YOUR FUTURE</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Fee Structure</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Fee Structure</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Transparent and competitive fee structure with flexible payment options and scholarship opportunities.
             </p>
@@ -1122,7 +1122,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">HAVE QUESTIONS?</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Frequently Asked Questions</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Frequently Asked Questions</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Find answers to common questions about the MDS Orthodontics program at JKKN.
             </p>
@@ -1216,7 +1216,7 @@ export default function MDSOrthodontics() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">RECOGNITION & ACCREDITATION</p>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Our Accreditations</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Our Accreditations</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Our programs are recognized by leading regulatory bodies ensuring quality education.
             </p>
@@ -1263,7 +1263,7 @@ export default function MDSOrthodontics() {
       {/* CTA Section */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#e4f3ea]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Begin Your Journey to Becoming an Orthodontic Specialist
           </h2>
           <p className="text-[#032816] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">

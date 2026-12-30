@@ -41,7 +41,7 @@ export default function FaqAccordion({
           <span className="block text-[#0b6d41] text-xs sm:text-sm font-bold uppercase tracking-wider mb-3">
             FAQs
           </span>
-          <h2 className={clean ? 'text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance' : 'text-2xl sm:text-3xl md:text-4xl font-bold text-[#0b6d41] leading-tight'}>
+          <h2 className={clean ? 'text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance' : 'text-2xl sm:text-3xl md:text-4xl font-bold text-[#0b6d41] leading-tight'}>
             {title}
           </h2>
           {intro ? (

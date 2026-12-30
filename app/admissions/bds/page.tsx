@@ -476,7 +476,7 @@ export default function BDSAdmissionPage() {
             dental chairs, and 93.9% placed or in higher studies (2024-25 batch).
           </p>
 
-          <div className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4 lg:mb-0 lg:!col-start-2 lg:grid-cols-2 lg:self-center lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5] lg:p-6 lg:[grid-row:1/span_8]">
+          <div className="mb-8 grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] gap-3 sm:grid-cols-4 sm:gap-4 lg:mb-0 lg:!col-start-2 lg:grid-cols-2 lg:self-center lg:rounded-[20px] lg:border lg:border-[#d9e4dc] lg:bg-[#f3f9f5] lg:p-6 lg:[grid-row:1/span_8]">
             {heroStats.map((stat) => (
               <div key={stat.label} className="rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] p-4 lg:bg-white lg:p-6">
                 <div className="text-2xl font-semibold leading-[1.1] tracking-[-0.018em] text-[#0b6d41] sm:text-3xl lg:text-[36px]">{stat.number}</div>
@@ -502,7 +502,7 @@ export default function BDSAdmissionPage() {
       {/* TRUST BADGES */}
       <section className="border-y border-[#d9e4dc] bg-white px-4 sm:px-6 py-5 sm:py-6">
         <div className="max-w-7xl mx-auto">
-          <div className="grid grid-cols-2 gap-3 lg:grid-cols-4 lg:gap-6">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] gap-3 lg:grid-cols-4 lg:gap-6">
             {trustBadges.map((badge) => (
               <div key={badge.label} className="flex items-center gap-2.5 rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] px-2.5 py-3 sm:gap-3 sm:px-4">
                 <div className="flex h-9 w-9 flex-none items-center justify-center rounded-[10px] max-[359px]:h-7 max-[359px]:w-7 bg-[#e4f3ea] text-[#0b6d41] sm:h-12 sm:w-12">
@@ -523,7 +523,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for BDS?</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for BDS?</h2>
           </div>
 
           <div className="grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-4">
@@ -541,7 +541,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Fee Structure 2026-27</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Fee Structure 2026-27</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Transparent fee structure across Government Quota and Management Quota seats.{' '}
               {collegeFacts.nextYearFeeNote}
@@ -586,7 +586,7 @@ export default function BDSAdmissionPage() {
       {/* NEET UG 2027 (replaces the 2026-27 dates table, all of which had passed by October 2026). */}
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="mx-auto max-w-7xl lg:grid lg:grid-cols-[minmax(0,0.8fr)_minmax(0,1fr)] lg:items-baseline lg:gap-x-14">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4 lg:mb-0">Planning for 2027?</h2>
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4 lg:mb-0">Planning for 2027?</h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
             NEET UG 2027 dates will be added here when NTA announces them. Leave your number above and our
             admission team will call you with the counselling steps and fees.
@@ -598,7 +598,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <article className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">About the BDS Programme</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">About the BDS Programme</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               The Bachelor of Dental Surgery (BDS) at JKKN is a 5-year undergraduate
               dental programme designed to produce skilled, ethical dental surgeons with
@@ -606,7 +606,7 @@ export default function BDSAdmissionPage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 gap-3 sm:gap-6 lg:grid-cols-4">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] gap-3 sm:gap-6 lg:grid-cols-4">
             {[
               { label: 'Duration', value: '5 Years (4 + 1 CRRI)', icon: Clock },
               { label: 'Seats', value: '100', icon: Users },
@@ -627,7 +627,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Eligibility Criteria</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Eligibility Criteria</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Candidates must satisfy all of the following requirements to be eligible for BDS admission.
             </p>
@@ -651,7 +651,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Admission Process</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">BDS Admission Process</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               A transparent, NEET-based admission process completed in five simple steps.
             </p>
@@ -680,7 +680,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Documents Required for BDS Admission</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Documents Required for BDS Admission</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Keep these documents ready (originals + 2 sets of self-attested photocopies) for verification.
             </p>
@@ -703,7 +703,7 @@ export default function BDSAdmissionPage() {
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities After BDS</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities After BDS</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               A BDS degree from JKKN opens up diverse career options — from private
               practice to global healthcare.
@@ -727,7 +727,7 @@ export default function BDSAdmissionPage() {
       {/* FAQ */}
       <section className="bg-white px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-8 lg:mb-10">
             BDS Admission — FAQs
           </h2>
 
@@ -750,7 +750,7 @@ export default function BDSAdmissionPage() {
       {/* FINAL CTA */}
       <section className="bg-[#e4f3ea] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Ready to Begin Your BDS Journey?</h2>
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Ready to Begin Your BDS Journey?</h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
             Join 100 BDS learners admitted every year at JKKN Dental College &
             Hospital — NDC approved, NAAC A grade, with industry-leading clinical

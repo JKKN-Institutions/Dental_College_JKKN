@@ -461,14 +461,14 @@ export default function DentalCollegesInTamilNadu() {
               counselling dates.
             </p>
             <div className="lg:mt-6">
-              <dl className="grid grid-cols-2 gap-3">
+              <dl className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] gap-3">
                 {[
                   ['Rs 4,50,000', 'a year, day scholar'],
                   ['Rs 5,50,000', 'a year, with hostel'],
                 ].map(([amount, who]) => (
                   <div key={who} className="flex flex-col-reverse justify-end rounded-[14px] border border-[#d9e4dc] bg-[#f3f9f5] px-3.5 py-3 lg:px-5 lg:py-4">
                     <dt className="text-[13px] text-[#46564d] sm:text-sm">{who}</dt>
-                    <dd className="whitespace-nowrap text-xl font-semibold tabular-nums text-[#0b6d41] lg:text-[28px] lg:leading-tight">{amount}</dd>
+                    <dd className="whitespace-nowrap text-[min(1.25rem,5.8vw)] leading-7 font-semibold tabular-nums text-[#0b6d41] lg:text-[28px] lg:leading-tight">{amount}</dd>
                   </div>
                 ))}
               </dl>

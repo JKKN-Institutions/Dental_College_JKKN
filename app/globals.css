@@ -376,6 +376,7 @@
    instead of leaving a hole. 1 column on phones, 2 on tablets, 3 on laptops; four cards stand 2 x 2. */
 .card-grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
 }
 @media (min-width: 640px) {
@@ -590,7 +591,10 @@
   }
   .seat-cards > * > tr > .seat-count {
     display: inline-block;
-    margin: 4px 14px 0 0;
+    margin: 1px 10px 0 0;
+    font-size: 13px;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
     font-weight: 600;
     color: #032816;
   }
@@ -599,14 +603,23 @@
     font-weight: 400;
     color: #46564d;
   }
+  /* Nineteen colleges with up to nine specialities each: up to three to a line, little air, so the page
+     does not grow long and the enquiry form does not move far down. No padding on the right: the gap
+     after the last speciality of a line does that job. */
   .seat-cards > * > tr:has(.seat-count) {
-    padding-right: 16px;
+    padding: 11px 0 11px 16px;
+  }
+  .seat-cards > * > tr:has(.seat-count) > td:not(.seat-total) {
+    line-height: 1.45;
   }
   .seat-cards > * > tr:has(.seat-count) > th {
     padding-right: 64px;
+    padding-bottom: 1px;
+    line-height: 1.35;
   }
+  /* New line after "place, type"; the hard spaces keep a long place name off the right border. */
   .seat-cards > * > tr:has(.seat-count) > td:nth-of-type(2)::after {
-    content: "\a";
+    content: "\00a0\00a0\00a0\a";
     white-space: pre;
   }
   .seat-cards > tbody > tr > .seat-none {

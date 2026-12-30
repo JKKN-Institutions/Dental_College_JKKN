@@ -9,7 +9,7 @@ export default function AcademicPrograms() {
         {/* Header */}
         <div className="mb-8 lg:mb-12">
           <h3 className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Academic Programs</h3>
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
             Comprehensive Dental Education Programs
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty">
@@ -137,7 +137,7 @@ export default function AcademicPrograms() {
         <div className="mb-14">
           <h2 className="text-xl lg:text-2xl leading-[1.3] font-bold text-[#032816] mb-4">BDS vs MDS – Program Comparison</h2>
           <p className="text-[#46564d] text-sm sm:text-base mb-6 max-w-2xl text-pretty">BDS is a 5-year undergraduate dental program with 100 seats, while MDS is a 3-year postgraduate specialization with 18 seats across 5 branches at JKKN Dental College.</p>
-          <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden max-[350px]:hyphens-auto">
+          <table className="w-full table-fixed border-separate border-spacing-0 bg-white rounded-[14px] border border-[#d9e4dc] overflow-hidden max-[350px]:hyphens-auto break-words max-[359px]:[&_tr>:first-child]:pl-1.5 max-[359px]:[&_tr>:first-child]:pr-0">
             <thead>
               <tr className="bg-[#e4f3ea] text-[#032816]">
                 <th className="w-[34%] sm:w-[24%] pl-2.5 pr-1 py-3 sm:px-4 text-left text-xs sm:text-base font-semibold">Criteria</th>

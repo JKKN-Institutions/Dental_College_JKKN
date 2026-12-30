@@ -323,14 +323,14 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">TOP 10 REASONS</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             What to Check Before Choosing a BDS College - and How JKKN Compares
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
             Discover what makes JKKN Dental College a preferred choice for aspiring dental professionals across Tamil Nadu, from <a href="/erode/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">Erode</a>, <a href="/salem/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">Salem</a>, <a href="/coimbatore/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">Coimbatore</a>, and beyond.
           </p>
 
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             {[
               { num: 1, title: 'NDC Approved & NAAC Accredited (A)', desc: 'Fully approved by the National Dental Commission and accredited by NAAC (A), ensuring nationally recognized standards of dental education and patient care.' },
               { num: 2, title: '200+ Dental Chairs', desc: 'A large dental clinical facility in the Namakkal-Erode-Salem corridor with 200+ operational dental chairs and 100+ hospital beds for comprehensive training.' },
@@ -368,7 +368,7 @@ export default function BDSProgram() {
 
           <div className="grid md:grid-cols-2 gap-12 items-start">
             <div>
-              <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
                 Shape Your Future in Dental Healthcare at JKKN
               </h2>
 
@@ -432,47 +432,47 @@ export default function BDSProgram() {
                   <h3 className="text-2xl font-bold text-white text-center">Our Campus</h3>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
+              <div className="flex flex-wrap items-start gap-3">
                 <div className="flex h-11 w-11 flex-none items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 9.397L5 10.12v4.102a8.969 8.969 0 00-1.05-.174 1 1 0 01-.89-.89 11.115 11.115 0 01.25-3.762zM9.3 16.573A9.026 9.026 0 007 14.935v-3.957l1.818.78a3 3 0 002.364 0l5.508-2.361a11.026 11.026 0 01.25 3.762 1 1 0 01-.89.89 8.968 8.968 0 00-5.35 2.524 1 1 0 01-1.4 0zM6 18a1 1 0 001-1v-2.065a8.935 8.935 0 00-2-.712V17a1 1 0 001 1z" />
                   </svg>
                 </div>
-                <div>
+                <div className="min-w-0 flex-1 basis-28">
                   <h3 className="font-bold text-[#0b6d41] mb-1 text-base">NDC Approved Program</h3>
                   <p className="text-sm text-[#46564d]">Fully recognized by the National Dental Commission with 100 BDS seats</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
+              <div className="flex flex-wrap items-start gap-3">
                 <div className="flex h-11 w-11 flex-none items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path fillRule="evenodd" d="M6 6V5a3 3 0 013-3h2a3 3 0 013 3v1h2a2 2 0 012 2v3.57A22.952 22.952 0 0110 13a22.95 22.95 0 01-8-1.43V8a2 2 0 012-2h2zm2-1a1 1 0 011-1h2a1 1 0 011 1v1H8V5zm1 5a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1z" clipRule="evenodd" />
                     <path d="M2 13.692V16a2 2 0 002 2h12a2 2 0 002-2v-2.308A24.974 24.974 0 0110 15c-2.796 0-5.487-.46-8-1.308z" />
                   </svg>
                 </div>
-                <div>
+                <div className="min-w-0 flex-1 basis-28">
                   <h3 className="font-bold text-[#0b6d41] mb-1 text-base">200+ Dental Chairs & 100+ Beds</h3>
                   <p className="text-sm text-[#46564d]">Comprehensive hospital facility for clinical training with 500+ daily patients</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
+              <div className="flex flex-wrap items-start gap-3">
                 <div className="flex h-11 w-11 flex-none items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
                   </svg>
                 </div>
-                <div>
+                <div className="min-w-0 flex-1 basis-28">
                   <h3 className="font-bold text-[#0b6d41] mb-1 text-base">Expert Faculty (Senior Learners)</h3>
                   <p className="text-sm text-[#46564d]">Highly qualified and experienced faculty across 9 departments</p>
                 </div>
               </div>
-              <div className="flex items-start gap-3">
+              <div className="flex flex-wrap items-start gap-3">
                 <div className="flex h-11 w-11 flex-none items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                   <svg className="w-6 h-6 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                     <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
                   </svg>
                 </div>
-                <div>
+                <div className="min-w-0 flex-1 basis-28">
                   <h3 className="font-bold text-[#0b6d41] mb-1 text-base">Modern NDC Learning Framework</h3>
                   <p className="text-sm text-[#46564d]">Updated learning pathway aligned with latest NDC guidelines and competency-based education</p>
                 </div>
@@ -489,14 +489,14 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">CLINICAL INFRASTRUCTURE</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Hospital & Clinical Infrastructure
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
             A 200+ chair teaching hospital seeing about 500 patients a day, giving BDS learners hands-on clinical exposure
           </p>
 
-          <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-6">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.2rem),1fr))] md:grid-cols-3 lg:grid-cols-6 gap-6">
             {[
               { value: '200+', label: 'Dental Chairs', icon: 'M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4' },
               { value: '100+', label: 'Hospital Beds', icon: 'M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6' },
@@ -505,7 +505,7 @@ export default function BDSProgram() {
               { value: 'A', label: 'NAAC Grade (CGPA 3.01)', icon: 'M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z' },
               { value: '4', label: 'MoUs on Record', icon: 'M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9' },
             ].map((stat, idx) => (
-              <div key={idx} className="bg-white border border-[#d9e4dc] rounded-xl p-6 text-center hover:border-[#0b6d41] transition-colors duration-300">
+              <div key={idx} className="bg-white border border-[#d9e4dc] rounded-xl p-6 max-[359px]:px-4 text-center hover:border-[#0b6d41] transition-colors duration-300">
                 <div className="w-12 h-12 mx-auto mb-3 bg-[#e4f3ea] rounded-[10px] flex items-center justify-center text-[#032816]">
                   <svg className="w-[22px] h-[22px] text-[#0b6d41]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d={stat.icon} />
@@ -551,7 +551,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">QUICK FACTS</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS Program at a Glance — Admission 2027-28
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -613,14 +613,14 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">ADMISSIONS 2027-28</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS Eligibility & Admission Process — 2027-28
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
             Your pathway to becoming a dental professional at a NDC-approved, NAAC A Grade BDS college starts here. <a href="/admission/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View full admission details</a>.
           </p>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {/* Eligibility Criteria */}
             <div className="bg-white border border-[#d9e4dc] rounded-[14px] p-5 sm:p-8">
               <div className="flex items-center gap-3 mb-6">
@@ -683,7 +683,7 @@ export default function BDSProgram() {
               </div>
 
               <div className="mt-8 bg-[#0b6d41]/10 rounded-lg p-4">
-                <p className="text-sm text-[#0b6d41] font-semibold">
+                <p className="text-sm text-[#0b6d41] font-semibold break-words">
                   For admission and management-quota counselling enquiries: <a href="tel:+919345855001" className="underline">+91 93458 55001</a> | <a href="mailto:dental@jkkn.ac.in" className="underline">dental@jkkn.ac.in</a> | <a href="https://www.jkkn.ai/apply/jkkn-admission-2026?utm_source=dental.jkkn.ac.in&utm_campaign=academics-details-of-academic-programs-bds" target="_blank" rel="noopener noreferrer" className="underline">www.jkkn.ai/apply/jkkn-admission-2026</a>
                 </p>
               </div>
@@ -699,7 +699,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">NEET CUTOFF DATA</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             NEET Cutoff for BDS at JKKN Dental College
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -773,7 +773,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">FEE STRUCTURE</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS Fees 2026-27 at JKKN Dental College — Government Quota &amp; Management Quota
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -861,7 +861,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">ACADEMIC STRUCTURE</p>
 
-          <h2 id="curriculum" className="scroll-mt-20 lg:scroll-mt-32 text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 id="curriculum" className="scroll-mt-20 lg:scroll-mt-32 text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Comprehensive BDS Learning Framework — NDC Approved Learning Pathway
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -1011,7 +1011,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">INFRASTRUCTURE</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             World-Class Dental Facilities for BDS Learners
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -1045,7 +1045,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">OUR FACULTY (SENIOR LEARNERS)</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Our Faculty (Senior Learners) — Experts in Dental Sciences
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -1084,7 +1084,7 @@ export default function BDSProgram() {
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">PLACEMENTS & CAREERS</p>
 
           {/* Heading */}
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Career Opportunities & Placement Assistance
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -1115,7 +1115,7 @@ export default function BDSProgram() {
           </div>
 
           {/* Main Content Grid */}
-          <div className="grid lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
 
             {/* Left: Career Paths */}
             <div className="bg-white border border-[#d9e4dc] rounded-[14px] p-5 sm:p-8">
@@ -1171,14 +1171,14 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">SCHOLARSHIPS</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Scholarships & Financial Aid for BDS Learners
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
             Multiple scholarship options to make quality dental education accessible. <a href="/admission/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">Learn more about admissions and financial aid</a>.
           </p>
 
-          <div className="grid md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="bg-white border border-[#d9e4dc] rounded-[14px] p-6 hover:border-[#0b6d41] transition-colors duration-300">
               <div className="mb-4 flex h-11 w-11 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                 <svg className="w-[22px] h-[22px] text-[#0b6d41]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -1219,14 +1219,14 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">CAMPUS LIFE</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Hostel & Campus Life for BDS Learners
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
             A safe, comfortable, and enriching residential experience on campus. <a href="/facilities/hostel/" className="text-[#0b6d41] underline hover:text-[#0b6d41]">View hostel details</a>.
           </p>
 
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
             <div className="bg-white border border-[#d9e4dc] rounded-[14px] p-5 sm:p-8">
               <h3 className="text-2xl font-bold text-[#0b6d41] mb-6">Hostel Facilities</h3>
               <div className="space-y-4">
@@ -1286,7 +1286,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">LEARNER VOICES</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             What Our BDS Learners Say
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -1319,7 +1319,7 @@ export default function BDSProgram() {
         <div className="max-w-7xl mx-auto">
           <p className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">FREQUENTLY ASKED QUESTIONS</p>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             BDS Program — Frequently Asked Questions
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] mb-8 lg:mb-12 text-pretty">
@@ -1360,7 +1360,7 @@ export default function BDSProgram() {
             <span className="text-[#0b6d41] text-[13px] font-bold uppercase tracking-[0.08em]">BDS Admission Enquiry</span>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Begin Your Journey at a NDC-Approved, NAAC A Grade BDS College
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-3xl mb-7 text-pretty">

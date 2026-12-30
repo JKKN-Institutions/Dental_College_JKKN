@@ -152,7 +152,7 @@ export default async function BlogPage() {
         <section className="border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 py-10 sm:px-6 sm:py-14 lg:py-[72px]">
           <div className="mx-auto max-w-7xl">
             <div className="mb-6 sm:mb-10">
-              <h2 className="text-[28px] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:text-[34px] lg:text-[42px]">
+              <h2 className="text-[clamp(23px,6.4vw,28px)] font-semibold leading-[1.18] tracking-[-0.018em] text-[#032816] sm:text-[30px] md:text-[34px] lg:text-[42px]">
                 Latest Articles
               </h2>
               <p className="mt-2 text-base leading-[1.6] text-[#46564d]">

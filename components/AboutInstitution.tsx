@@ -21,7 +21,7 @@ export default function AboutInstitution() {
             <div>
               <h3 className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">About Our Institution</h3>
             </div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-balance">
               A NDC-Approved Dental College in Tamil Nadu Since 1987
             </h2>
             <p className="text-[#0b6d41] text-sm sm:text-base md:text-lg font-semibold mb-4 sm:mb-6">

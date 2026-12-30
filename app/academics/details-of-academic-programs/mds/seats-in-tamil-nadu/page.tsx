@@ -60,16 +60,16 @@ export default function MdsSeatsInTamilNadu() {
           How the 435 seats split across the nine specialities
         </h2>
         <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">
-          <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
+          <table className="w-full border-separate border-spacing-0 text-[min(0.875rem,4.4vw)] leading-5 sm:text-[15px] [&>tbody>tr:not(:last-child)>*]:border-b [&>tbody>tr>*]:border-[#e3ece6]">
             <thead>
               <tr className="bg-[#e4f3ea] text-left text-[#032816]">
-                <th scope="col" className="px-4 py-3 font-semibold">
+                <th scope="col" className="px-2 py-3 first:pl-4 last:pr-4 sm:px-4 font-semibold">
                   Speciality
                 </th>
-                <th scope="col" className="px-4 py-3 font-semibold text-right">
+                <th scope="col" className="px-2 py-3 first:pl-4 last:pr-4 sm:px-4 font-semibold text-right">
                   Seats
                 </th>
-                <th scope="col" className="px-4 py-3 font-semibold text-right">
+                <th scope="col" className="px-2 py-3 first:pl-4 last:pr-4 sm:px-4 font-semibold text-right">
                   Share of 435
                 </th>
               </tr>
@@ -77,13 +77,13 @@ export default function MdsSeatsInTamilNadu() {
             <tbody>
               {top.map((s) => (
                 <tr key={s.key} className="bg-white hover:bg-[#f3f9f5]">
-                  <th scope="row" className="px-4 py-3 text-left font-semibold text-[#032816]">
+                  <th scope="row" className="px-2 py-3 first:pl-4 last:pr-4 sm:px-4 text-left font-semibold text-[#032816]">
                     {s.label}
                   </th>
-                  <td className="px-4 py-3 text-right tabular-nums font-semibold text-[#0b6d41]">
+                  <td className="px-2 py-3 first:pl-4 last:pr-4 sm:px-4 text-right tabular-nums font-semibold text-[#0b6d41]">
                     {s.seats}
                   </td>
-                  <td className="px-4 py-3 text-right tabular-nums text-[#46564d]">
+                  <td className="px-2 py-3 first:pl-4 last:pr-4 sm:px-4 text-right tabular-nums text-[#46564d]">
                     {((s.seats / TN_MDS_TOTALS.seats) * 100).toFixed(1)}%
                   </td>
                 </tr>

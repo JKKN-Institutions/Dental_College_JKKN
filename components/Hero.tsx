@@ -103,7 +103,7 @@ export default function Hero() {
               <table className="w-full table-fixed text-left align-top text-[#46564d]">
                 <thead>
                   <tr className="text-xs uppercase">
-                    <th className="w-[74px] sm:w-24 py-1 pr-3 font-semibold">Batch</th>
+                    <th className="w-[4.625rem] sm:w-24 py-1 pr-3 font-semibold">Batch</th>
                     <th className="py-1 font-semibold">Placed + higher studies</th>
                   </tr>
                 </thead>

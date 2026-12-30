@@ -2676,7 +2676,7 @@ export default function NAAC() {
                 <div className="space-y-12">
                   {/* Criterion I */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion I
                     </h2>
 
@@ -2904,7 +2904,7 @@ export default function NAAC() {
 
                   {/* Criterion II */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion II
                     </h2>
 
@@ -3245,7 +3245,7 @@ export default function NAAC() {
 
                   {/* Criterion III */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion III
                     </h2>
 
@@ -3538,7 +3538,7 @@ export default function NAAC() {
 
                   {/* Criterion IV */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion IV
                     </h2>
 
@@ -3805,7 +3805,7 @@ export default function NAAC() {
 
                   {/* Criterion V */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion V
                     </h2>
 
@@ -4053,7 +4053,7 @@ export default function NAAC() {
 
                   {/* Criterion VI */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion VI
                     </h2>
 
@@ -4255,7 +4255,7 @@ export default function NAAC() {
 
                   {/* Criterion VII */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       Criterion VII
                     </h2>
 
@@ -4366,7 +4366,7 @@ export default function NAAC() {
 
                   {/* PART-B (Dental) */}
                   <section>
-                    <h2 className="text-[26px] sm:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
+                    <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[30px] md:text-[34px] font-semibold leading-[1.2] tracking-[-0.018em] text-[#032816] mb-6">
                       PART-B (Dental)
                     </h2>
                     <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white">

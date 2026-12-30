@@ -65,7 +65,7 @@ export default function OurManagement() {
 
                 {/* Name */}
                 <h2 className="text-xl sm:text-2xl lg:text-[28px] font-semibold tracking-[-0.01em] text-[#032816] mb-2">
-                  SMT.N.SENDAMARAAI
+                  SMT.N.<wbr />SENDAMARAAI
                 </h2>
 
                 {/* Position Badge */}
@@ -108,7 +108,7 @@ export default function OurManagement() {
 
                 {/* Name */}
                 <h2 className="text-xl sm:text-2xl lg:text-[28px] font-semibold tracking-[-0.01em] text-[#032816] mb-2">
-                  MR.S.OMMSHARRAVANA
+                  MR.S.<wbr />OMMSHARRAVANA
                 </h2>
 
                 {/* Position Badge */}

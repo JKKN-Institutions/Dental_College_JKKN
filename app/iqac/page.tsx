@@ -68,7 +68,7 @@ export default function IQAC() {
       </section>
 
       <section className="bg-[#f3f9f5] px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px]">
-        <div className="mx-auto grid max-w-7xl gap-3 sm:gap-6 lg:grid-cols-2">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 gap-3 sm:gap-6 lg:grid-cols-2">
           <div className="rounded-[14px] border border-[#d9e4dc] bg-white p-5 sm:p-7">
             <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea] mb-4">
               <Target className="h-6 w-6 text-[#0b6d41]" aria-hidden="true" />
@@ -77,7 +77,7 @@ export default function IQAC() {
               Objectives of IQAC
             </h3>
 
-          <ul className="list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+          <ul className="list-outside list-disc space-y-2.5 break-words pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
             <li>
               To ensure timely, efficient, and progressive performance of academic, administrative, and financial tasks.
             </li>
@@ -113,7 +113,7 @@ export default function IQAC() {
               Functions of IQAC
             </h3>
 
-          <ul className="list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+          <ul className="list-outside list-disc space-y-2.5 break-words pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
             <li>
               Development and application of quality benchmarks/parameters for various academic and administrative activities.
             </li>
@@ -198,7 +198,7 @@ export default function IQAC() {
               Key Activities
             </h3>
 
-          <ul className="list-outside list-disc space-y-2.5 pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
+          <ul className="list-outside list-disc space-y-2.5 break-words pl-5 text-base leading-[1.6] text-[#46564d] marker:text-[#0b6d41]">
             <li>
               Conducting regular IQAC meetings and maintaining minutes
             </li>

@@ -210,7 +210,7 @@ export default function MdsClusterPage({
 
       <section className="border-t border-[#d9e4dc] bg-[#f3f9f5] px-4 sm:px-6 py-10 sm:py-14 lg:py-[72px]">
         <div className="mx-auto max-w-7xl">
-          <h2 className="mb-6 sm:mb-10 text-[26px] sm:text-[32px] lg:text-[36px] font-semibold text-[#032816] leading-[1.18] tracking-[-0.018em] text-balance">
+          <h2 className="mb-6 sm:mb-10 text-[clamp(23px,6.4vw,26px)] sm:text-[32px] lg:text-[36px] font-semibold text-[#032816] leading-[1.18] tracking-[-0.018em] text-balance">
             Questions parents and NEET MDS candidates ask
           </h2>
           <div className="grid gap-x-12 gap-y-6 lg:grid-cols-2 lg:gap-y-8">
@@ -230,7 +230,7 @@ export default function MdsClusterPage({
 
       <section className="border-t border-[#d9e4dc] px-4 sm:px-6 py-10 sm:py-14 lg:py-[72px] lg:!pb-0">
         <div className="mx-auto max-w-7xl">
-          <h2 className="mb-6 sm:mb-8 text-[26px] sm:text-[32px] lg:text-[36px] font-semibold text-[#032816] leading-[1.18] tracking-[-0.018em] text-balance">
+          <h2 className="mb-6 sm:mb-8 text-[clamp(23px,6.4vw,26px)] sm:text-[32px] lg:text-[36px] font-semibold text-[#032816] leading-[1.18] tracking-[-0.018em] text-balance">
             More on MDS in Tamil Nadu
           </h2>
           <div className="grid sm:grid-cols-3 gap-4">

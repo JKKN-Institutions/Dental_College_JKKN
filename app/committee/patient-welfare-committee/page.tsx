@@ -72,7 +72,7 @@ export default function PatientWelfareCommittee() {
                 <div className="flex h-11 w-11 flex-shrink-0 items-center justify-center rounded-[10px] bg-[#e4f3ea]">
                   <User className="w-6 h-6 text-[#0b6d41]" />
                 </div>
-                <p className="text-base font-semibold leading-snug text-[#032816]">{member}</p>
+                <p className="min-w-0 text-base font-semibold leading-snug text-[#032816] [overflow-wrap:anywhere]">{member}</p>
               </div>
             ))}
           </div>

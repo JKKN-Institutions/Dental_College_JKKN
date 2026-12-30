@@ -160,7 +160,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </div>
 
             <section id="what-is-perio" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">What is MDS Periodontics?</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">What is MDS Periodontics?</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 <strong>Periodontics</strong> is the dental specialisation dealing with the
                 periodontium — the supporting structures around teeth: gums (gingiva), periodontal
@@ -188,7 +188,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             <BlogEnquiryBox sourcePage="blog-mds-perio-guide" variant="mds" programmeKey="mds-periodontics" />
 
             <section id="eligibility" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-5">
                 MDS admission is conducted entirely through <strong>NEET-MDS</strong>. JKKN follows
                 eligibility set by NDC and the TN Selection Committee.
@@ -227,7 +227,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="admission-process" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Admission Process 2027-28 — Step-by-Step</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Admission Process 2027-28 — Step-by-Step</h2>
               <div className="space-y-5 mb-5">
                 {[
                   { num: 1, title: 'Appear for NEET-MDS 2027', desc: 'Apply on the NBE portal and attempt NEET-MDS. Result publishes percentile and AIR.' },
@@ -249,7 +249,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="duration-structure" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Course Duration &amp; Structure</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Course Duration &amp; Structure</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 MDS Periodontics is a <strong>3-year full-time program</strong> per NDC PG
                 Regulations and TNMGRMU syllabus, blending didactic, surgical and clinical
@@ -270,7 +270,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="syllabus" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Syllabus — Core Topics</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Syllabus — Core Topics</h2>
               <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
                 <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
                   <thead><tr className="bg-[#e4f3ea] text-left">
@@ -296,7 +296,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="fees" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Fee Structure &amp; Stipend</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Fee Structure &amp; Stipend</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 MDS Periodontics fees at JKKN are levied as per <strong>Government of Tamil Nadu
                 norms</strong>, with Government, Management and NRI Quotas. Current exact figures
@@ -310,7 +310,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="career" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Career &amp; Salary After MDS Periodontics</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Career &amp; Salary After MDS Periodontics</h2>
               <ul className="space-y-2.5 mb-5">
                 {[
                   ['Periodontal & Implant Specialist:', 'standalone or partner practice — implant surgery is the largest revenue driver'],
@@ -356,7 +356,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="why-jkkn" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for MDS Periodontics</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for MDS Periodontics</h2>
               <ul className="space-y-2.5 mb-6">
                 {[
                   ['NDC-permitted 2 PG seats (2026-27):', 'Periodontics MDS affiliated to TN Dr. MGR Medical University'],
@@ -383,7 +383,7 @@ export default function MdsPeriodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="faq" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">Frequently Asked Questions</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">Frequently Asked Questions</h2>
               <div className="space-y-3">
                 {faqs.map((faq, i) => (
                   <div key={i} className="border border-[#d9e4dc] rounded-[14px] bg-white overflow-hidden">

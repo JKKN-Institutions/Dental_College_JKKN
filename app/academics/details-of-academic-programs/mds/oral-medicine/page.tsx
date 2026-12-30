@@ -276,7 +276,7 @@ export default function MDSOralMedicine() {
           <div className="grid lg:grid-cols-2 gap-0 rounded-[20px] overflow-hidden border border-[#d9e4dc] bg-white">
             {/* Left - Dark Green Content Panel */}
             <div className="p-5 sm:p-6 lg:p-14 flex flex-col justify-center bg-[#e4f3ea]">
-              <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">About MDS Oral Medicine & Radiology</h2>
+              <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">About MDS Oral Medicine & Radiology</h2>
 
               <p className="text-[#46564d] mb-5 leading-relaxed">
                 The Master of Dental Surgery (MDS) in Oral Medicine and Radiology is a comprehensive three-year postgraduate program designed to develop specialists in oral diagnosis, dental imaging, and management of oral diseases. This specialty bridges dentistry with general medicine, focusing on the diagnosis and non-surgical treatment of oral conditions.
@@ -303,7 +303,7 @@ export default function MDSOralMedicine() {
 
               {/* Feature Items */}
               <div className="bg-white p-4 sm:p-6">
-                <div className="grid grid-cols-2 gap-3">
+                <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,7.5rem),1fr))] gap-3">
                   <div className="flex items-center gap-2 px-3 py-2.5 bg-white rounded-[14px] border border-[#d9e4dc]">
                     <div className="bg-[#0b6d41] rounded-full p-1 flex-shrink-0 text-[#032816]">
                       <svg className="w-3 h-3 text-white" fill="currentColor" viewBox="0 0 20 20">
@@ -369,7 +369,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Course Structure</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">3-Year Learning Framework</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">3-Year Learning Framework</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               A comprehensive learning framework designed to build expertise progressively from foundational diagnostic skills to advanced imaging interpretation and clinical mastery.
             </p>
@@ -510,7 +510,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">What You'll Achieve</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Learning Outcomes</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Learning Outcomes</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Upon completion of the program, Learners will possess comprehensive skills in oral diagnosis and radiographic interpretation.
             </p>
@@ -610,13 +610,13 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Admission Requirements</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Eligibility & Documents</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Eligibility & Documents</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Review the eligibility criteria and prepare the required documents for your MDS application.
             </p>
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Eligibility Criteria */}
             <div className="p-5 sm:p-7 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
               <div className="flex items-center gap-3 mb-6">
@@ -715,7 +715,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">World-Class Infrastructure</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">State-of-the-Art Facilities</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">State-of-the-Art Facilities</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Our department is equipped with cutting-edge diagnostic equipment and modern infrastructure for comprehensive training.
             </p>
@@ -796,7 +796,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Campus Life</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Photo Gallery</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Photo Gallery</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Experience the vibrant academic environment at J.K.K. Nattraja Dental College.
             </p>
@@ -811,7 +811,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Your Future</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Career Opportunities</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               An MDS in Oral Medicine & Radiology opens diverse career pathways in clinical practice, diagnostics, and research.
             </p>
@@ -905,7 +905,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Investment in Your Future</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Fee Structure</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Fee Structure</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Transparent fee structure with various scholarship opportunities and financial aid options.
             </p>
@@ -986,7 +986,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Have Questions?</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Frequently Asked Questions</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Frequently Asked Questions</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Find answers to common questions about our MDS Oral Medicine & Radiology program.
             </p>
@@ -1091,7 +1091,7 @@ export default function MDSOralMedicine() {
         <div className="max-w-7xl mx-auto">
           <div className="mb-12">
             <div className="text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em] mb-3">Recognition</div>
-            <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Accreditations & Affiliations</h2>
+            <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">Accreditations & Affiliations</h2>
             <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
               Our programs are recognized by leading regulatory bodies ensuring quality education.
             </p>
@@ -1129,7 +1129,7 @@ export default function MDSOralMedicine() {
       {/* CTA Section */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#e4f3ea]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Begin Your Journey to Becoming an Oral Medicine Specialist
           </h2>
           <p className="text-[#032816] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">

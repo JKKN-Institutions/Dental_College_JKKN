@@ -225,7 +225,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 1: What is BDS */}
             <section id="what-is-bds" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 What is BDS? Course Overview
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
@@ -255,7 +255,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
             <BlogEnquiryBox sourcePage="blog-bds-guide" variant="bds" programmeKey="bds" />
 
             <section id="eligibility" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Eligibility &amp; NEET-UG 2027 Qualifying Percentile
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-5">
@@ -320,7 +320,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 3: Admission Process */}
             <section id="admission-process" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Admission Process 2027-28 — Step-by-Step
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-5">
@@ -360,7 +360,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 4: Duration & Internship */}
             <section id="duration-internship" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 Course Duration &amp; Rotational Internship
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
@@ -386,7 +386,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 5: Syllabus */}
             <section id="syllabus" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Syllabus — Year-Wise Subjects
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-5">
@@ -427,7 +427,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 6: Fees */}
             <section id="fees" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 BDS Fee Structure &amp; Scholarships at JKKN
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
@@ -473,7 +473,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 7: Career */}
             <section id="career" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 Career &amp; Salary After BDS
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
@@ -540,7 +540,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* Section 8: Why JKKN + CTA */}
             <section id="why-jkkn" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">
                 Why Choose JKKN Dental College &amp; Hospital
               </h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-5">
@@ -587,7 +587,7 @@ export default function BdsGuideClient({ faqs }: { faqs: FAQ[] }) {
 
             {/* FAQs */}
             <section id="faq" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">
                 Frequently Asked Questions
               </h2>
               <div className="space-y-3">

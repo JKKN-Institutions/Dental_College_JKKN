@@ -155,7 +155,7 @@ export default function AddOnCourses() {
                 </div>
               </div>
 
-              <div className="p-5 sm:p-7 grid md:grid-cols-2 gap-6 md:gap-8">
+              <div className="p-5 sm:p-7 grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
                 {/* Coordinators */}
                 <div>
                   <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-[#0b6d41] mb-3">Course coordinator:</p>
@@ -171,7 +171,7 @@ export default function AddOnCourses() {
                   <div className="mt-6 p-4 bg-[#f3f9f5] rounded-[14px] border border-[#d9e4dc]">
                     <p className="text-sm font-bold text-[#0b6d41] mb-2">For Registration &amp; Inquiries:</p>
                     <p className="font-bold text-[#032816] text-sm">+91 9443236200 | +91 9842796293</p>
-                    <p className="text-[#46564d] text-sm">hodprosthodontics@jkkn.ac.in</p>
+                    <p className="text-[#46564d] text-sm break-words">hodprosthodontics@jkkn.ac.in</p>
                   </div>
                 </div>
 

@@ -162,7 +162,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </div>
 
             <section id="what-is-endo" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">What is MDS Conservative Dentistry &amp; Endodontics?</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">What is MDS Conservative Dentistry &amp; Endodontics?</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 <strong>Conservative Dentistry</strong> deals with diagnosis, prevention and
                 restoration of teeth affected by caries, trauma, attrition, abrasion, erosion and
@@ -190,7 +190,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             <BlogEnquiryBox sourcePage="blog-mds-endo-guide" variant="mds" programmeKey="mds-conservative" />
 
             <section id="eligibility" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Eligibility &amp; NEET-MDS 2027 Qualifying Percentile</h2>
               <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
                 <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
                   <thead><tr className="bg-[#e4f3ea] text-left">
@@ -226,7 +226,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="admission-process" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Admission Process 2027-28 — Step-by-Step</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Admission Process 2027-28 — Step-by-Step</h2>
               <div className="space-y-5 mb-5">
                 {[
                   { num: 1, title: 'Appear for NEET-MDS 2027', desc: 'Apply on the NBE portal and attempt NEET-MDS.' },
@@ -248,7 +248,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="duration-structure" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Course Duration &amp; Structure</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Course Duration &amp; Structure</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 MDS Conservative Dentistry &amp; Endodontics is a <strong>3-year full-time
                 program</strong> per NDC PG Regulations and the TNMGRMU syllabus.
@@ -268,7 +268,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="syllabus" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Syllabus — Core Topics</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Syllabus — Core Topics</h2>
               <div className="overflow-hidden rounded-[14px] border border-[#d9e4dc] bg-white mb-6">
                 <table className="w-full border-separate border-spacing-0 text-sm sm:text-[15px] [&_td]:align-top">
                   <thead><tr className="bg-[#e4f3ea] text-left">
@@ -294,7 +294,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="fees" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Fee Structure &amp; Stipend</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Fee Structure &amp; Stipend</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 MDS fees at JKKN are levied as per <strong>Government of Tamil Nadu norms</strong>
                 with Government, Management and NRI Quotas. Current exact figures published at{' '}
@@ -305,7 +305,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="career" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Career &amp; Salary After MDS Endodontics</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Career &amp; Salary After MDS Endodontics</h2>
               <p className="text-base text-[#46564d] leading-[1.7] mb-4">
                 Endodontics has the highest case-throughput among dental specialisations. Every
                 general dental practice and corporate chain refers complex root canals, retreatments
@@ -356,7 +356,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="why-jkkn" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for MDS Conservative &amp; Endodontics</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-4">Why Choose JKKN for MDS Conservative &amp; Endodontics</h2>
               <ul className="space-y-2.5 mb-6">
                 {[
                   ['NDC-permitted 5 PG seats (2026-27):', 'in Conservative Dentistry & Endodontics, TNMGRMU affiliated'],
@@ -383,7 +383,7 @@ export default function MdsEndodonticsClient({ faqs }: { faqs: FAQ[] }) {
             </section>
 
             <section id="faq" className="mb-10 sm:mb-14 scroll-mt-24">
-              <h2 className="text-[26px] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">Frequently Asked Questions</h2>
+              <h2 className="text-[clamp(23px,6.4vw,26px)] sm:text-[32px] font-semibold text-[#032816] leading-[1.2] tracking-[-0.018em] text-balance mb-6">Frequently Asked Questions</h2>
               <div className="space-y-3">
                 {faqs.map((faq, i) => (
                   <div key={i} className="border border-[#d9e4dc] rounded-[14px] bg-white overflow-hidden">

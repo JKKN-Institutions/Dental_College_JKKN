@@ -262,19 +262,19 @@ export default function MDSProgram() {
 
               {/* Stats Grid */}
               <div className="grid grid-cols-2 gap-2 sm:gap-4 mb-8 lg:mb-0 lg:grid-cols-4 lg:gap-3">
-                <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
+                <div className="p-3 max-sm:px-[min(0.75rem,3.34vw)] sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">5</div>
                   <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">Specializations</div>
                 </div>
-                <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
+                <div className="p-3 max-sm:px-[min(0.75rem,3.34vw)] sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">3</div>
                   <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">Years Duration</div>
                 </div>
-                <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
+                <div className="p-3 max-sm:px-[min(0.75rem,3.34vw)] sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">18</div>
                   <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">Total Seats</div>
                 </div>
-                <div className="p-3 sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
+                <div className="p-3 max-sm:px-[min(0.75rem,3.34vw)] sm:p-6 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] lg:p-3 xl:p-4">
                   <div className="text-2xl sm:text-4xl font-bold text-[#0b6d41] mb-2 lg:text-[26px] lg:leading-[1.2]">7 of 7</div>
                   <div className="text-xs text-[#46564d] uppercase sm:text-sm lg:text-[11px] xl:text-xs">MDS placed (NIRF 2026)</div>
                 </div>
@@ -311,7 +311,7 @@ export default function MDSProgram() {
           hero and on /fees-structure/. */}
       <section id="mds-fee-structure" className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-pretty">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] mb-4 text-pretty">
             MDS fee structure in Tamil Nadu 2026-27 &mdash; government, self-financing and management quota
           </h2>
           <p className="mds-direct-answer text-[#46564d] text-sm sm:text-base leading-relaxed mb-6 max-w-3xl">
@@ -400,7 +400,7 @@ export default function MDSProgram() {
               {/* Heading with accent underline */}
               <div className="mb-6">
                 <span className="mb-3 block text-[#0b6d41] text-[13px] leading-[1.4] font-bold uppercase tracking-[0.08em]">About MDS</span>
-                <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+                <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
                   What is MDS (Master of Dental Surgery)?
                 </h2>
                 
@@ -415,7 +415,7 @@ export default function MDSProgram() {
               </p>
 
               {/* Features Grid */}
-              <div className="grid grid-cols-2 gap-3">
+              <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] gap-3">
                 {[
                   {
                     title: 'NDC Learning Framework',
@@ -459,7 +459,7 @@ export default function MDSProgram() {
             </div>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Choose Your Path to Excellence
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -651,7 +651,7 @@ export default function MDSProgram() {
             </div>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Program Highlights
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -659,9 +659,9 @@ export default function MDSProgram() {
           </p>
 
           {/* Stats Grid */}
-          <div className="grid grid-cols-2 lg:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-6">
+          <div className="grid grid-cols-2 max-[429px]:grid-cols-[repeat(auto-fit,minmax(min(100%,8.6rem),1fr))] lg:grid-cols-3 xl:grid-cols-6 gap-3 sm:gap-6">
             {/* Expert Faculty */}
-            <div className="p-8 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
+            <div className="p-8 max-[359px]:px-4 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
               <div className="bg-[#e4f3ea] w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
@@ -672,7 +672,7 @@ export default function MDSProgram() {
             </div>
 
             {/* Dental Chairs */}
-            <div className="p-8 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
+            <div className="p-8 max-[359px]:px-4 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
               <div className="bg-[#e4f3ea] w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M4 4a2 2 0 012-2h8a2 2 0 012 2v12a1 1 0 110 2h-3a1 1 0 01-1-1v-2a1 1 0 00-1-1H9a1 1 0 00-1 1v2a1 1 0 01-1 1H4a1 1 0 110-2V4zm3 1h2v2H7V5zm2 4H7v2h2V9zm2-4h2v2h-2V5zm2 4h-2v2h2V9z" clipRule="evenodd" />
@@ -683,7 +683,7 @@ export default function MDSProgram() {
             </div>
 
             {/* Patients/Year */}
-            <div className="p-8 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
+            <div className="p-8 max-[359px]:px-4 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
               <div className="bg-[#e4f3ea] w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M13 6a3 3 0 11-6 0 3 3 0 016 0zM18 8a2 2 0 11-4 0 2 2 0 014 0zM14 15a4 4 0 00-8 0v3h8v-3zM6 8a2 2 0 11-4 0 2 2 0 014 0zM16 18v-3a5.972 5.972 0 00-.75-2.906A3.005 3.005 0 0119 15v3h-3zM4.75 12.094A5.973 5.973 0 004 15v3H1v-3a3 3 0 013.75-2.906z" />
@@ -694,7 +694,7 @@ export default function MDSProgram() {
             </div>
 
             {/* NDC Approved */}
-            <div className="p-8 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
+            <div className="p-8 max-[359px]:px-4 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
               <div className="bg-[#e4f3ea] w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
@@ -705,7 +705,7 @@ export default function MDSProgram() {
             </div>
 
             {/* Publications */}
-            <div className="p-8 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
+            <div className="p-8 max-[359px]:px-4 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
               <div className="bg-[#e4f3ea] w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.29-3.5.804v10A7.969 7.969 0 015.5 14c1.669 0 3.218.51 4.5 1.385A7.962 7.962 0 0114.5 14c1.255 0 2.443.29 3.5.804v-10A7.968 7.968 0 0014.5 4c-1.255 0-2.443.29-3.5.804V12a1 1 0 11-2 0V4.804z" />
@@ -716,7 +716,7 @@ export default function MDSProgram() {
             </div>
 
             {/* MDS outcome (was "Global Recognition", a claim with nothing behind it) */}
-            <div className="p-8 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
+            <div className="p-8 max-[359px]:px-4 transition-all duration-300 bg-[#f3f9f5] border border-[#d9e4dc] rounded-[14px] hover:border-[#0b6d41]">
               <div className="bg-[#e4f3ea] w-16 h-16 rounded-2xl flex items-center justify-center mb-6">
                 <svg className="w-8 h-8 text-[#0b6d41]" fill="currentColor" viewBox="0 0 20 20">
                   <path fillRule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zM4.332 8.027a6.012 6.012 0 011.912-2.706C6.512 5.73 6.974 6 7.5 6A1.5 1.5 0 019 7.5V8a2 2 0 004 0 2 2 0 011.523-1.943A5.977 5.977 0 0116 10c0 .34-.028.675-.083 1H15a2 2 0 00-2 2v2.197A5.973 5.973 0 0110 16v-2a2 2 0 00-2-2 2 2 0 01-2-2 2 2 0 00-1.668-1.973z" clipRule="evenodd" />
@@ -739,7 +739,7 @@ export default function MDSProgram() {
             </div>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             World-Class Facilities
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -814,7 +814,7 @@ export default function MDSProgram() {
             </div>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Admission Information
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -941,7 +941,7 @@ export default function MDSProgram() {
             </div>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Frequently Asked Questions
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -995,7 +995,7 @@ export default function MDSProgram() {
             </div>
           </div>
 
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Accreditation & Affiliations
           </h2>
           <p className="text-[#46564d] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -1035,7 +1035,7 @@ export default function MDSProgram() {
       {/* CTA Section */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#e4f3ea]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             Ready to Specialize in Dentistry?
           </h2>
           <p className="text-[#032816] text-base lg:text-lg leading-[1.65] max-w-[680px] text-pretty mb-8 lg:mb-12">
@@ -1071,7 +1071,7 @@ export default function MDSProgram() {
           signal at all, which is what left /bds/ weak on the homepage side (GL6-25). */}
       <section className="px-4 sm:px-6 py-12 sm:py-16 lg:py-[72px] bg-[#f3f9f5]">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-[#032816] font-semibold text-[28px] sm:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
+          <h2 className="text-[#032816] font-semibold text-[clamp(23px,6.4vw,28px)] sm:text-[30px] md:text-[34px] lg:text-[42px] leading-[1.18] tracking-[-0.018em] text-balance mb-4">
             MDS seats and specialities in Tamil Nadu
           </h2>
           <p className="text-[#46564d] text-sm sm:text-base leading-relaxed mb-8 max-w-3xl">
