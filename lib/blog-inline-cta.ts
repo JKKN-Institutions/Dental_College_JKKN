@@ -16,11 +16,13 @@
 // a later CMS edit that wraps the body in a <div> can never produce broken markup.
 
 /** Which copy the box shows (components/lead/BlogEnquiryBox.tsx). */
-export type BoxVariant = 'neet-bds' | 'bds' | 'mds' | 'general' | 'counselling';
+export type BoxVariant = 'neet-bds' | 'bds-mbbs' | 'bds' | 'mds' | 'general' | 'counselling';
 
 /** Posts with their own wording / place. Every other post gets the default below. */
 export const BLOG_INLINE_CTA: Readonly<Record<string, { beforeH2: number; sourcePage: string; variant: BoxVariant }>> = {
   'neet-cutoff-for-bds-2026-category-wise-marks-college-list': { beforeH2: 2, sourcePage: 'blog-neet-cutoff', variant: 'neet-bds' },
+  // same place and same lead tag as the default gives; only the wording of the box differs
+  'bds-vs-mbbs-salary-scope-which-is-better-after-neet': { beforeH2: 2, sourcePage: 'blog-bds-vs-mbbs-salary-scope-which-is-better', variant: 'bds-mbbs' },
 };
 
 /** Every other post: the box goes just before its 2nd <h2> (after the first answer section). */

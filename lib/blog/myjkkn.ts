@@ -1,6 +1,7 @@
 import { cache } from 'react';
 import { MYJKKN_URL } from '@/lib/careers/config';
 import { withAdmissionYear } from '@/lib/blog/admission-year';
+import { BDS_VS_MBBS_DESCRIPTION, BDS_VS_MBBS_HTML, BDS_VS_MBBS_READ_TIME, BDS_VS_MBBS_UPDATED, isOldBdsVsMbbs } from '@/lib/blog/bds-vs-mbbs';
 
 /**
  * Blog posts read from MyJKKN (Website Blog) instead of this site's own
@@ -85,6 +86,7 @@ export interface SiteComment {
 
 function toSitePost(p: ApiPost): SitePost {
   const when = p.published_at ?? p.updated_at;
+  const sourced = isOldBdsVsMbbs(p.slug, p.content_html);
   const fix = <T extends string | null | undefined>(text: T): T => withAdmissionYear(p.slug, text);
   return {
     id: p.id,
@@ -96,13 +98,13 @@ function toSitePost(p: ApiPost): SitePost {
     excerpt: fix(p.excerpt),
     published_at: p.published_at,
     created_at: when,
-    updated_at: p.updated_at,
+    updated_at: sourced ? BDS_VS_MBBS_UPDATED : p.updated_at,
     tags: p.tags.length ? p.tags.join(', ') : null,
-    read_time: p.read_time_minutes ? `${p.read_time_minutes} min read` : null,
-    content: fix(p.content_html ?? ''),
+    read_time: sourced ? BDS_VS_MBBS_READ_TIME : p.read_time_minutes ? `${p.read_time_minutes} min read` : null,
+    content: sourced ? BDS_VS_MBBS_HTML : fix(p.content_html ?? ''),
     sections: null,
     allow_comments: p.allow_comments,
-    seo: { ...p.seo, title: fix(p.seo.title), description: fix(p.seo.description) },
+    seo: { ...p.seo, title: fix(p.seo.title), description: sourced ? BDS_VS_MBBS_DESCRIPTION : fix(p.seo.description) },
   };
 }
 

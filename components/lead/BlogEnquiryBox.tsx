@@ -26,6 +26,12 @@ const COPY: Record<BoxVariant, { label: string; title: string; text: string; lin
       "Ask our admission team about BDS management quota at JKKN Dental College: the fee, the seats and the counselling steps.",
     link: "See the BDS fee table",
   },
+  "bds-mbbs": {
+    label: "BDS admission enquiry",
+    title: "BDS or MBBS? Ask our dental admission team",
+    text: "Tell us your NEET mark on call or WhatsApp. We will explain BDS seats and fees at JKKN Dental College.",
+    link: "See the BDS fee table",
+  },
   bds: {
     label: "BDS admission enquiry",
     title: "Get BDS Fee & Admission Details",
