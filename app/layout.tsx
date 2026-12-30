@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Poppins } from "next/font/google";
+import "./fonts/poppins-now.css";
 import "./globals.css";
 import { ClientLayoutWrapper } from "@/components/ClientLayoutWrapper";
 import { MetaPixel } from "@/components/MetaPixel";
@@ -12,11 +13,19 @@ import { GoogleAnalytics } from "@next/third-parties/google";
 const IS_PRODUCTION_BUILD =
   process.env.NODE_ENV === "production" && process.env.ANALYTICS_OFF !== "1";
 
+// Second in line behind "Poppins Now" (app/fonts/poppins-now.css), which carries the latin letters
+// inside the stylesheet. This one is only for the letters that file does not have, so no preload.
 const poppins = Poppins({
   subsets: ["latin"],
   weight: ["300", "400", "500", "600", "700"],
   display: "swap",
+  preload: false,
 });
+const fontFamily = `"Poppins Now", ${poppins.style.fontFamily}`;
+
+// Runs before the first paint: without it the browser draws one frame in the stand-in font even
+// though the font is already in the stylesheet, and the page jumps when it swaps.
+const READY_FONT = `document.fonts&&["400","500","600","700"].forEach(function(w){document.fonts.load(w+' 1em "Poppins Now"')})`;
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://dental.jkkn.ac.in'),
@@ -110,7 +119,12 @@ export default function RootLayout({
         <link rel="llms" type="text/plain" href="/llms.txt" title="llms.txt — structured summary for AI systems" />
         <link rel="llms" type="text/plain" href="/llms-full.txt" title="llms-full.txt — full reference for AI systems" />
       </head>
-      <body className={`${poppins.className} antialiased pt-16 xs:pt-18 sm:pt-20 lg:pt-24 xl:pt-28`} suppressHydrationWarning>
+      <body
+        className={`${poppins.className} antialiased pt-16 xs:pt-18 sm:pt-20 lg:pt-24 xl:pt-28`}
+        style={{ fontFamily }}
+        suppressHydrationWarning
+      >
+        <script dangerouslySetInnerHTML={{ __html: READY_FONT }} />
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[200] focus:bg-white focus:px-4 focus:py-2 focus:rounded-md focus:shadow-lg focus:text-primary focus:font-semibold focus:outline-none"
