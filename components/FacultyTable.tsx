@@ -36,38 +36,45 @@ interface FacultyTableProps {
   members: FacultyMember[];
 }
 
+// On a phone four columns left room for 12 px letters only. Below 640 px every member is two lines:
+// number and name, then designation on the left and qualification on the right. The roles keep it a
+// table for screen readers (a row that is laid out as a grid is no longer one to the browser).
 export default function FacultyTable({ departmentName, members }: FacultyTableProps) {
   return (
     <div className="overflow-x-auto rounded-[14px] border border-[#d9e4dc] bg-white">
-      <table className="w-full border-collapse text-[11px] leading-snug tracking-tight text-[#032816] min-[360px]:text-xs min-[360px]:tracking-normal sm:text-base">
+      <table role="table" className="w-full border-collapse text-sm text-[#032816] max-sm:block sm:text-base">
         <caption className="sr-only">Faculty list of the Department of {departmentName}</caption>
-        <thead>
-          <tr className="bg-[#e4f3ea] text-[#032816]">
-            <th scope="col" className="w-10 border-b border-[#d9e4dc] sm:w-16 px-1 py-3 xs:px-1.5 sm:px-5 text-center font-semibold">
+        <thead role="rowgroup" className="max-sm:sr-only">
+          <tr role="row" className="bg-[#e4f3ea] text-[#032816]">
+            <th role="columnheader" scope="col" className="w-16 border-b border-[#d9e4dc] px-5 py-3 text-center font-semibold">
               S.No.
             </th>
             {SHOW_PHOTO_COLUMN && (
-              <th scope="col" className="w-24 border-b border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-center font-semibold sm:w-28">
+              <th role="columnheader" scope="col" className="w-28 border-b border-[#d9e4dc] px-5 py-3 text-center font-semibold">
                 Photo
               </th>
             )}
-            <th scope="col" className="border-b border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-left font-semibold">
+            <th role="columnheader" scope="col" className="border-b border-[#d9e4dc] px-5 py-3 text-left font-semibold">
               Name
             </th>
-            <th scope="col" className="border-b border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-left font-semibold">
+            <th role="columnheader" scope="col" className="border-b border-[#d9e4dc] px-5 py-3 text-left font-semibold">
               Designation
             </th>
-            <th scope="col" className="border-b border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-left font-semibold">
+            <th role="columnheader" scope="col" className="border-b border-[#d9e4dc] px-5 py-3 text-left font-semibold">
               Qualification
             </th>
           </tr>
         </thead>
-        <tbody>
+        <tbody role="rowgroup" className="max-sm:block">
           {members.map((member, index) => (
-            <tr key={`${member.name}-${index}`} className={index % 2 === 1 ? 'bg-[#f3f9f5]' : 'bg-white'}>
-              <td className="border-t border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-center align-middle">{index + 1}</td>
+            <tr
+              role="row"
+              key={`${member.name}-${index}`}
+              className={`max-sm:grid max-sm:grid-cols-[1.75rem_minmax(0,1fr)_auto] max-sm:items-baseline max-sm:gap-x-2 max-sm:gap-y-0.5 max-sm:border-[#d9e4dc] max-sm:px-4 max-sm:py-3 max-sm:[&:not(:first-child)]:border-t ${index % 2 === 1 ? 'bg-[#f3f9f5]' : 'bg-white'}`}
+            >
+              <td role="cell" className="border-[#d9e4dc] p-0 align-middle max-sm:font-semibold max-sm:text-[#0b6d41] sm:border-t sm:px-5 sm:py-3 sm:text-center">{index + 1}</td>
               {SHOW_PHOTO_COLUMN && (
-                <td className="border-t border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-center align-middle">
+                <td role="cell" className="border-[#d9e4dc] p-0 align-middle max-sm:col-span-2 max-sm:col-start-2 max-sm:row-start-3 max-sm:pt-2 sm:border-t sm:px-5 sm:py-3 sm:text-center">
                   {member.photo ? (
                     <Image
                       src={member.photo}
@@ -75,23 +82,23 @@ export default function FacultyTable({ departmentName, members }: FacultyTablePr
                       width={224}
                       height={280}
                       sizes="(min-width: 640px) 80px, 64px"
-                      className="mx-auto h-auto w-16 rounded bg-[#FBFBEE] sm:w-20"
+                      className="h-auto w-16 rounded bg-[#FBFBEE] sm:mx-auto sm:w-20"
                     />
                   ) : (
                     <span
                       aria-hidden="true"
-                      className="mx-auto flex aspect-[4/5] w-16 items-center justify-center rounded bg-[#7cb983] text-lg font-bold text-[#002309] sm:w-20"
+                      className="flex aspect-[4/5] w-16 items-center justify-center rounded bg-[#7cb983] text-lg font-bold text-[#002309] sm:mx-auto sm:w-20"
                     >
                       {initialsOf(member.name)}
                     </span>
                   )}
                 </td>
               )}
-              <th scope="row" className="border-t border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 text-left align-middle font-semibold">
+              <th role="rowheader" scope="row" className="border-[#d9e4dc] p-0 text-left align-middle font-semibold max-sm:col-span-2 max-sm:text-base max-sm:leading-snug sm:border-t sm:px-5 sm:py-3">
                 {breakAfterDots(member.name)}
               </th>
-              <td className="border-t border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 align-middle">{member.designation}</td>
-              <td className="border-t border-[#d9e4dc] px-1 py-3 xs:px-1.5 sm:px-5 align-middle">
+              <td role="cell" className="border-[#d9e4dc] p-0 align-middle max-sm:col-start-2 max-sm:row-start-2 max-sm:text-[#46564d] sm:border-t sm:px-5 sm:py-3">{member.designation}</td>
+              <td role="cell" className="border-[#d9e4dc] p-0 align-middle max-sm:col-start-3 max-sm:row-start-2 max-sm:flex max-sm:flex-wrap max-sm:justify-end max-sm:gap-x-2 max-sm:font-medium sm:border-t sm:px-5 sm:py-3">
                 {member.qualification.map((degree) => (
                   <span key={degree} className="block">
                     {degree}
